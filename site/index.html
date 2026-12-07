@@ -3,117 +3,274 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Why MLBB teams win: an open pro-match predictor</title>
-<meta name="description" content="An open research project predicting professional Mobile Legends: Bang Bang (MPL) matches. 65.5% before the match, 71.7% once the draft is locked, 300 research rounds, failures included.">
-<meta property="og:title" content="Why MLBB teams win: an open pro-match predictor">
-<meta property="og:description" content="300 research rounds on what actually decides MPL matches. Drafts matter, most narratives don't.">
+<title>Who wins? An open MLBB pro-match predictor</title>
+<meta name="description" content="300 research rounds on what decides professional Mobile Legends matches. 65.5% before the match, 71.7% once the draft is locked. Every failed idea published.">
+<meta property="og:title" content="Who wins? An open MLBB pro-match predictor">
+<meta property="og:description" content="300 research rounds on what decides MPL matches. Drafts matter, getting stomped carries over, most narratives don't.">
 <meta property="og:image" content="/assets/accuracy_ladder.png">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232563eb'/><path d='M7 22l6-7 5 4 7-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b0c0f'/><path d='M6 23l7-8 5 4 8-10' stroke='%23f2b33d' stroke-width='3.2' fill='none' stroke-linecap='square'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#16181d;--muted:#5b616e;--line:#e4e6eb;--bg:#fafafa;--card:#fff;--accent:#2563eb;--accent-ink:#1d4ed8}
+:root{
+  --bg:#0b0c0f; --bg2:#111318; --line:#23262e; --line2:#30343e;
+  --ink:#eceef2; --ink2:#a3a8b3; --ink3:#6b707c;
+  --gold:#f2b33d; --red:#ff5b4a; --blue:#6aa8ff; --gray:#3a3f4a;
+  --display:"Archivo",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
 *{box-sizing:border-box}
-body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:var(--accent-ink)}
-.wrap{max-width:860px;margin:0 auto;padding:0 20px}
-header{padding:56px 0 28px}
-.eyebrow{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
-h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 14px;letter-spacing:-.01em}
-.lede{font-size:19px;color:var(--muted);margin:0 0 26px;max-width:640px}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--display);font-stretch:100%;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration-thickness:1px;text-underline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+.tag{font:600 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+
+/* top bar */
+.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,12,15,.92);backdrop-filter:blur(6px);z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:52px}
+.brand{font:800 15px/1 var(--display);font-stretch:112%;letter-spacing:.02em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.brand b{color:var(--gold)}
+.top nav a{color:var(--ink2);text-decoration:none;font-size:14px;margin-left:22px}
+.top nav a:hover{color:var(--ink)}
+@media(max-width:640px){.top nav a:not(.gh){display:none}}
+
+/* hero */
+.hero{padding:72px 0 40px}
+.hero h1{font:900 clamp(56px,11vw,132px)/.86 var(--display);font-stretch:68%;letter-spacing:-.01em;text-transform:uppercase;margin:14px 0 22px}
+.hero h1 span{color:var(--gold)}
+.hero p.lede{font-size:19px;color:var(--ink2);max-width:620px;margin:0 0 30px}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-.btn:hover{filter:brightness(.96)}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:34px 0 8px}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-.kpi b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.01em}
-.kpi span{font-size:14px;color:var(--muted)}
-section{padding:30px 0;border-top:1px solid var(--line)}
-h2{font-size:24px;margin:0 0 12px}
-figure{margin:18px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px}
-figure img{width:100%;height:auto;display:block}
-figcaption{font-size:14px;color:var(--muted);padding:6px 6px 2px}
-.find{display:grid;gap:12px;margin:16px 0 0;padding:0;list-style:none}
-.find li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
-.find b{display:block;margin-bottom:2px}
-.callout{background:#eff4ff;border:1px solid #cfdcfb;border-radius:14px;padding:16px 18px}
-table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}
-th{background:#f3f4f6;font-weight:600}
-footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-code{background:#eef0f3;padding:1px 5px;border-radius:5px;font-size:.92em}
+.btn{font:700 14px/1 var(--display);letter-spacing:.02em;padding:13px 18px;border:1px solid var(--line2);color:var(--ink);text-decoration:none;border-radius:4px}
+.btn.solid{background:var(--gold);border-color:var(--gold);color:#16120a}
+.btn:hover{border-color:var(--ink3)}
+
+/* accuracy track */
+.track{margin:56px 0 8px;padding:28px 0 8px;border-top:1px solid var(--line)}
+.track-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.track-head h2{font:800 22px/1.2 var(--display);font-stretch:90%;margin:0}
+.rail{position:relative;height:190px;margin:22px 0 0}
+.rail .axis{position:absolute;left:0;right:0;top:94px;height:2px;background:var(--line2)}
+.rail .fill{position:absolute;left:0;top:93px;height:4px;background:linear-gradient(90deg,var(--gray),var(--gold))}
+.mark{position:absolute;top:0;height:101px;transform:translateX(-50%);text-align:center;width:150px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.mark .v{font:700 26px/1 var(--mono);display:block}
+.mark .l{font-size:12.5px;color:var(--ink2);line-height:1.25;display:block;margin:6px 0 10px}
+.mark .dot{width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--gold);flex:none}
+.mark.base .v{color:var(--ink3)} .mark.base .dot{border-color:var(--ink3)}
+.mark.edge{transform:translateX(-7px);align-items:flex-start;text-align:left}
+.mark.low{top:87px;height:auto;flex-direction:column-reverse;justify-content:flex-end}
+.mark.low .l{margin:6px 0 0}.mark.low .v{margin-top:10px}
+.ticks{position:relative;height:20px;margin-top:0}
+.ticks span{position:absolute;transform:translateX(-50%);font:12px var(--mono);color:var(--ink3)}
+@media(max-width:720px){.rail{height:auto}.rail .axis,.rail .fill,.ticks{display:none}.mark,.mark.low,.mark.edge{position:static;transform:none;width:auto;height:auto;display:flex;flex-direction:row;align-items:baseline;justify-content:flex-start;gap:12px;text-align:left;padding:10px 0;border-bottom:1px solid var(--line)}.mark .dot{display:none}.mark .l,.mark.low .l{margin:0}.mark.low .v{margin:0}.mark .v{width:72px;flex:none}}
+
+section{padding:76px 0;border-top:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:120px 1fr;gap:24px;margin-bottom:36px}
+.sec-head .num{font:600 13px var(--mono);color:var(--gold);padding-top:10px}
+.sec-head h2{font:800 clamp(32px,5vw,52px)/1 var(--display);font-stretch:75%;text-transform:uppercase;margin:0 0 12px;letter-spacing:.005em}
+.sec-head p{color:var(--ink2);margin:0;max-width:640px}
+@media(max-width:720px){.sec-head{grid-template-columns:1fr;gap:6px}}
+
+/* stomp */
+.stomp{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.stomp > div{background:var(--bg2);padding:30px}
+.big{font:700 clamp(64px,10vw,112px)/1 var(--mono);letter-spacing:-.04em}
+.big.red{color:var(--red)} .big.dim{color:var(--ink3)}
+.stomp .cap{color:var(--ink2);margin-top:10px;max-width:360px}
+.note{font-size:14px;color:var(--ink3);margin-top:16px}
+@media(max-width:720px){.stomp{grid-template-columns:1fr}}
+
+/* skill split */
+.split{display:flex;height:64px;border-radius:3px;overflow:hidden;margin:8px 0 14px}
+.split div{display:flex;align-items:center;padding:0 12px;font:600 15px var(--mono);color:#121212;white-space:nowrap;overflow:hidden}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.legend div{border-left:3px solid;padding:2px 0 2px 12px}
+.legend b{display:block;font:600 20px var(--mono)}
+.legend span{font-size:14px;color:var(--ink2)}
+
+/* graveyard */
+.grave{display:grid;gap:14px}
+.grow{display:grid;grid-template-columns:200px 1fr 120px;gap:16px;align-items:center}
+.grow .name{font-weight:600;font-size:15px}
+.cells{display:flex;flex-wrap:wrap;gap:4px}
+.cells i{width:16px;height:16px;border-radius:2px;display:block}
+.c-A{background:var(--gold)} .c-C{background:transparent;box-shadow:inset 0 0 0 2px var(--gold)} .c-N{background:var(--gray)} .c-W{background:var(--red)}
+.grow .rate{font:13px var(--mono);color:var(--ink2);text-align:right}
+.key{display:flex;flex-wrap:wrap;gap:20px;margin-top:26px;font-size:14px;color:var(--ink2)}
+.key span{display:flex;align-items:center;gap:8px}
+@media(max-width:720px){.grow{grid-template-columns:1fr}.grow .rate{text-align:left}}
+
+/* ruled out */
+.dead{display:flex;flex-wrap:wrap;gap:10px}
+.dead span{border:1px solid var(--line2);padding:9px 14px;border-radius:3px;color:var(--ink2);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;font-size:15px}
+
+/* ceiling */
+.ceil{display:grid;gap:22px}
+.crow{display:grid;grid-template-columns:130px 1fr;gap:16px;align-items:center}
+.crow .lg{font-weight:700}
+.cbar{position:relative;height:34px;border-bottom:1px dashed var(--line2)}
+.cbar .gap{position:absolute;top:15px;height:4px;background:var(--line2)}
+.cbar .m,.cbar .c{position:absolute;top:8px;width:18px;height:18px;border-radius:50%;transform:translateX(-50%)}
+.cbar .m{background:var(--gold)} .cbar .c{border:3px solid var(--ink2);background:var(--bg)}
+.cbar .lab{position:absolute;top:-14px;transform:translateX(-50%);font:12px var(--mono);color:var(--ink2);white-space:nowrap}
+.cscale{display:grid;grid-template-columns:130px 1fr;gap:16px}
+.cscale div{position:relative;height:18px}
+.cscale span{position:absolute;transform:translateX(-50%);font:12px var(--mono);color:var(--ink3)}
+
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.rules div{background:var(--bg2);padding:22px}
+.rules b{display:block;font-size:17px;margin-bottom:6px}
+.rules p{margin:0;color:var(--ink2);font-size:15px}
+.next{margin-top:28px;border-left:3px solid var(--gold);padding:6px 0 6px 18px;color:var(--ink2)}
+.next b{color:var(--ink)}
+
+code{font:14px var(--mono);background:var(--bg2);border:1px solid var(--line);padding:1px 6px;border-radius:3px;color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--ink3);font-size:14px}
+footer p{max-width:760px}
 </style>
 </head>
 <body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="#">MPL <b>/</b> who wins</a>
+  <nav><a href="#stomp">Findings</a><a href="#graveyard">Failed ideas</a><a href="#method">Method</a><a href="#contact">Suggest an idea</a><a class="gh" href="https://github.com/frenxpog1/mlbb-mpl-predictor">GitHub ↗</a></nav>
+</div></div>
+
 <div class="wrap">
-<header>
-  <p class="eyebrow">Mobile Legends: Bang Bang · pro esports · open research</p>
-  <h1>Why do MLBB pro teams win?</h1>
-  <p class="lede">A student research project that predicts MPL matches (Philippines, Indonesia, Malaysia, Singapore, MSC and the M-series), tests one idea at a time, and publishes every result, including the ideas that failed.</p>
+<header class="hero">
+  <div class="tag">Mobile Legends: Bang Bang · MPL PH / ID / MY / SG · MSC · M-series</div>
+  <h1>Who wins<br>an <span>MPL</span> series?</h1>
+  <p class="lede">I built a model that predicts pro MLBB matches, then spent 300 research rounds testing what actually decides them. Most ideas failed. They're all published here anyway.</p>
   <div class="btns">
-    <a class="btn primary" href="https://github.com/frenxpog1/mlbb-mpl-predictor">Code and data on GitHub</a>
-    <a class="btn" href="https://github.com/frenxpog1/mlbb-mpl-predictor/blob/main/RESEARCH_LOG.md">Read the research log</a>
-    <a class="btn" href="#findings">Jump to findings</a>
+    <a class="btn solid" href="https://github.com/frenxpog1/mlbb-mpl-predictor">Code + data on GitHub</a>
+    <a class="btn" href="https://github.com/frenxpog1/mlbb-mpl-predictor/blob/main/RESEARCH_LOG.md">Read all 300 rounds</a>
   </div>
-  <div class="kpis">
-    <div class="kpi"><b>65.5%</b><span>series called right before the match</span></div>
-    <div class="kpi"><b>71.7%</b><span>live, once the draft is locked</span></div>
-    <div class="kpi"><b>~77%</b><span>when the model is 70%+ confident</span></div>
-    <div class="kpi"><b>300+</b><span>research rounds, about 260 ideas tested</span></div>
+
+  <div class="track">
+    <div class="track-head"><h2>How often it calls the winner</h2><span class="tag">rolling out-of-sample · 3,492 MPL series · 2019-26</span></div>
+    <div class="rail" aria-label="Accuracy track">
+      <div class="axis"></div><div class="fill" style="width:83.4%"></div>
+      <div class="mark base edge" style="left:0%"><span class="v">50.0</span><span class="l">coin flip</span><div class="dot"></div></div>
+      <div class="mark" style="left:44.3%"><span class="v">65.5</span><span class="l">before the match</span><div class="dot"></div></div>
+      <div class="mark low" style="left:62%"><span class="v">71.7</span><span class="l">draft locked, live</span><div class="dot"></div></div>
+      <div class="mark" style="left:76.6%"><span class="v">76.8</span><span class="l">when the model is 70%+ sure</span><div class="dot"></div></div>
+      <div class="mark low" style="left:83.4%"><span class="v">79.2</span><span class="l">after game 1</span><div class="dot"></div></div>
+    </div>
+    <div class="ticks"><span style="left:0%">50%</span><span style="left:28.6%">60%</span><span style="left:57.1%">70%</span><span style="left:85.7%">80%</span></div>
   </div>
 </header>
-
-<section>
-  <h2>How often the model calls the winner</h2>
-  <p>Every number is a rolling, out-of-sample test: the model only sees matches played before the one it predicts. 3,492 MPL series across four leagues, 2019 to 2026.</p>
-  <figure><img src="assets/accuracy_ladder.svg" alt="Coin flip 50%, pre-match model 65.5%, live with draft 71.7%, confident picks 76.8%, after game 1 79.2%" width="760" height="330"><figcaption>Series accuracy by situation.</figcaption></figure>
-</section>
-
-<section id="findings">
-  <h2>What we found</h2>
-  <ul class="find">
-    <li><b>Getting stomped carries over.</b>A team that loses a map in under about 13 minutes wins the next map only about a third of the time, worse than the two teams' strength alone would suggest.</li>
-    <li><b>Most narratives add nothing.</b>Form streaks, fatigue, rest days, coaching changes, patches, travel and crowds didn't predict anything beyond a plain season-strength rating.</li>
-    <li><b>The draft is the one live signal that works.</b>Hero form in the current patch plus team-wide counters lift live series accuracy from 71.0% to 71.7%. Drafting well isn't a stable team skill, so it only helps once picks are locked.</li>
-    <li><b>Pick order doesn't seem to matter.</b>It added nothing to predictions, at least in the ~3,300 older maps where it was recorded.</li>
-    <li><b>Be selective.</b>Model calls at 70%+ in domestic leagues, or 65%+ at internationals, land about 77% of the time.</li>
-  </ul>
-</section>
-
-<section>
-  <h2>How predictable is MPL, really?</h2>
-  <p>Even knowing each team's true season strength in hindsight, only about 64 to 74% of series are predictable. Indonesia's model is already at that ceiling. In the other leagues, most of the gap sits in each team's first few series of a season, before results show how good a reshuffled roster is.</p>
-  <figure><img src="assets/league_ceiling.svg" alt="Model vs hindsight ceiling by league: Philippines 69.7 vs 73.8, Malaysia 67.8 vs 73.6, Singapore 62.9 vs 67.3, Indonesia 63.8 vs 64.1" width="760" height="330" loading="lazy"><figcaption>Model accuracy against the hindsight ceiling, by league.</figcaption></figure>
-</section>
-
-<section>
-  <h2>Ideas tested, and which ones stuck</h2>
-  <p>Only 12 ideas out of roughly 260 made it into the model. Each null result rules out a reason teams win that the ratings don't already capture.</p>
-  <figure><img src="assets/idea_families.svg" alt="Ideas tested by kind: draft and heroes 6 of 29 adopted, in-game 1 of 6, past results 3 of 35, rosters 1 of 31, schedule 0 of 17, outside data 0 of 4" width="760" height="330" loading="lazy"><figcaption>Rounds 1 to 122, grouped by the kind of idea.</figcaption></figure>
-</section>
-
-<section>
-  <h2>How the research works</h2>
-  <table>
-    <tr><th>Rule</th><th>Why</th></tr>
-    <tr><td>Chronological only</td><td>Each prediction uses only information from before the series starts.</td></tr>
-    <tr><td>One idea per round</td><td>Compared with the current model on log loss and accuracy, with bootstrap intervals by tournament.</td></tr>
-    <tr><td>Correct for luck</td><td>With hundreds of tests some look good by chance, so promising ideas are frozen and scored on future seasons.</td></tr>
-    <tr><td>No leakage</td><td>End-of-game stats (gold, towers, KDA) describe a result, they don't forecast it.</td></tr>
-  </table>
-  <p class="callout" style="margin-top:18px"><b>Next up:</b> the M8 World Championship (17 Dec 2026 to 23 Jan 2027) is the first truly forward-looking test, followed by MPL Season 19. Results will be added to the <a href="https://github.com/frenxpog1/mlbb-mpl-predictor/blob/main/RESEARCH_LOG.md">research log</a> as they come in.</p>
-</section>
-
-<section>
-  <h2>Use it yourself</h2>
-  <p>Everything runs with Python 3.12. <code>python3 v2/tools/reproduce_scoreboard.py</code> rebuilds every number on this page in about 20 seconds, and <code>v2/picks/live_model.py</code> gives live series odds from a score and a locked draft.</p>
-  <div class="btns"><a class="btn primary" href="https://github.com/frenxpog1/mlbb-mpl-predictor">Open the repository</a></div>
-</section>
-
-<footer>
-  <p>Made by Frenx, a CS student and MPL fan. Data: Liquipedia Mobile Legends contributors (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) and MLBBHub (<a href="https://mpl.mlbbhub.com/">mpl.mlbbhub.com</a>). Mobile Legends: Bang Bang is a trademark of Moonton; this project is independent and not affiliated with Moonton, MPL or any team.</p>
-  <p>This site counts visits with Vercel Web Analytics, which uses no cookies and stores no personal data.</p>
-</footer>
 </div>
+
+<section id="stomp"><div class="wrap">
+  <div class="sec-head"><div class="num">01 / finding</div><div>
+    <h2>Getting stomped carries over</h2>
+    <p>When a team loses a map in under about 13 minutes, it usually loses the next one too. Not because it's the weaker team: the model already accounts for that. Something about a fast, one-sided loss sticks.</p>
+  </div></div>
+  <div class="stomp">
+    <div><div class="tag">next-map win rate after a stomp loss</div><div class="big red">33.6%</div><div class="cap">What teams actually won, across 599 maps in MPL 2019-26.</div></div>
+    <div><div class="tag">what strength alone predicts</div><div class="big dim">50.2%</div><div class="cap">What the ratings expected for those same matchups.</div></div>
+  </div>
+  <p class="note">Holds when the draft is already known, and points the same way at MSC and the M-series (38.7% vs 44.4%). A long, close loss barely matters. Research rounds 101-102, 172.</p>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><div class="num">02 / finding</div><div>
+    <h2>Where the live model's edge comes from</h2>
+    <p>Split of the live model's skill once a series has started. Team strength does most of the work. The draft is the only new signal that earned a real share. Blue or red side adds nothing.</p>
+  </div></div>
+  <div class="split" role="img" aria-label="Team strength 69%, draft 17%, stomp 8%, score 3%, side 0%">
+    <div style="width:69%;background:var(--gold)">69% team strength</div>
+    <div style="width:17%;background:var(--blue)">17%</div>
+    <div style="width:8%;background:var(--red)">8%</div>
+    <div style="width:3%;background:var(--ink3)"></div>
+    <div style="width:3%;background:transparent"></div>
+  </div>
+  <div class="legend">
+    <div style="border-color:var(--gold)"><b>69%</b><span>Team strength (season ratings)</span></div>
+    <div style="border-color:var(--blue)"><b>17%</b><span>The locked draft: hero form this patch + team-wide counters</span></div>
+    <div style="border-color:var(--red)"><b>8%</b><span>Stomp: length of the previous map</span></div>
+    <div style="border-color:var(--ink3)"><b>3%</b><span>Current series score</span></div>
+    <div style="border-color:var(--line2)"><b>0%</b><span>Blue or red side</span></div>
+  </div>
+</div></section>
+
+<section id="graveyard"><div class="wrap">
+  <div class="sec-head"><div class="num">03 / the graveyard</div><div>
+    <h2>122 ideas tested, 11 adopted</h2>
+    <p>Every square is one idea from rounds 1-122, grouped by the kind of information it used. Draft ideas did best, with about one in five making it. Schedule and outside data went 0 for 21.</p>
+  </div></div>
+  <div class="grave" id="grave"></div>
+  <div class="key">
+    <span><i class="c-A" style="width:14px;height:14px;display:block;border-radius:2px"></i>Adopted</span>
+    <span><i class="c-C" style="width:14px;height:14px;display:block;border-radius:2px"></i>Promising, waiting on M8</span>
+    <span><i class="c-N" style="width:14px;height:14px;display:block;border-radius:2px"></i>No effect</span>
+    <span><i class="c-W" style="width:14px;height:14px;display:block;border-radius:2px"></i>Made it worse</span>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><div class="num">04 / ruled out</div><div>
+    <h2>Things that didn't matter</h2>
+    <p>Each of these was tested on its own round and added nothing on top of a plain season-strength rating. Some of them are favourite caster talking points.</p>
+  </div></div>
+  <div class="dead">
+    <span>Form streaks</span><span>Long breaks between matches</span><span>Fatigue</span><span>Rest days</span><span>Coaching changes</span><span>Meta shifts</span><span>New patches</span><span>Travel</span><span>Home crowd</span><span>Gold margins</span><span>Box-score stats</span><span>Hero synergy</span><span>Bans</span><span>First pick</span><span>Pick order</span><span>Blue/red side</span><span>Players' old teams</span>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="sec-head"><div class="num">05 / the ceiling</div><div>
+    <h2>Upsets are built in</h2>
+    <p>Even with perfect hindsight about every team's true season strength, only 64-74% of series are predictable. Indonesia is already at its ceiling. Elsewhere, the gap sits in each team's first few series of a season, before results show how good a reshuffled roster is.</p>
+  </div></div>
+  <div class="ceil" id="ceil"></div>
+  <div class="cscale"><div></div><div><span style="left:0%">60%</span><span style="left:33.3%">65%</span><span style="left:66.7%">70%</span><span style="left:100%">75%</span></div></div>
+  <div class="key"><span><i style="width:14px;height:14px;border-radius:50%;background:var(--gold);display:block"></i>Model, 2023-26</span><span><i style="width:14px;height:14px;border-radius:50%;border:3px solid var(--ink2);display:block"></i>Hindsight ceiling</span></div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <div class="sec-head"><div class="num">06 / method</div><div>
+    <h2>How each round works</h2>
+    <p>The rules that keep 300 rounds from fooling me.</p>
+  </div></div>
+  <div class="rules">
+    <div><b>Past only</b><p>Every prediction uses only what was known before the series started. Fit on the past, predict the next block, move forward.</p></div>
+    <div><b>One idea per round</b><p>Scored against the current model on log loss and accuracy, with bootstrap intervals by tournament.</p></div>
+    <div><b>Correct for luck</b><p>Test 300 ideas and some look good by chance. Promising ones get frozen and scored on future seasons without refitting.</p></div>
+    <div><b>No leakage</b><p>End-of-game gold, towers and KDA describe a result. They don't forecast it, so they're never used to "predict" the same game.</p></div>
+  </div>
+  <p class="next"><b>Next: M8 World Championship, 17 Dec 2026 to 23 Jan 2027.</b> The first fully forward-looking test, then MPL Season 19. Results go into the <a href="https://github.com/frenxpog1/mlbb-mpl-predictor/blob/main/RESEARCH_LOG.md">research log</a> as they happen.</p>
+  <p style="margin-top:28px;color:var(--ink2)">Run it yourself: <code>python3 v2/tools/reproduce_scoreboard.py</code> rebuilds every number on this page in about 20 seconds.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="sec-head"><div class="num">07 / your turn</div><div>
+    <h2>Got an idea? Tell me</h2>
+    <p>Think something decides MPL games that isn't tested here? Spotted a mistake, or want a team or league added? Send it over. Good suggestions become research rounds, and you'll get credit in the log.</p>
+  </div></div>
+  <div class="btns">
+    <a class="btn solid" id="mail" href="#contact">Email me</a>
+    <a class="btn" href="https://github.com/frenxpog1/mlbb-mpl-predictor/issues/new">Open a GitHub issue</a>
+  </div>
+  <p class="note" id="mailtext"></p>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Made by Frenx, a CS student and MPL fan. Data: Liquipedia Mobile Legends contributors (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) and MLBBHub (<a href="https://mpl.mlbbhub.com/">mpl.mlbbhub.com</a>). Mobile Legends: Bang Bang is a trademark of Moonton. This project is independent and not affiliated with Moonton, MPL or any team.</p>
+  <p>Visits are counted with Vercel Web Analytics: no cookies, no personal data.</p>
+</div></footer>
+
+<script>
+const u=['frenzterp','gmail.com'].join('@');const ml=document.getElementById('mail');ml.href='mailto:'+u+'?subject='+encodeURIComponent('MLBB predictor idea');document.getElementById('mailtext').textContent=u;
+const fams=[["Draft & heroes",{A:6,C:0,N:19,W:4}],["In-game / live",{A:1,C:1,N:4,W:0}],["Past results, remixed",{A:3,C:3,N:23,W:6}],["Rosters & people",{A:1,C:7,N:22,W:1}],["Schedule & context",{A:0,C:2,N:15,W:0}],["Outside data",{A:0,C:0,N:4,W:0}]];
+const names={A:"adopted",C:"promising",N:"no effect",W:"made it worse"};
+document.getElementById('grave').innerHTML=fams.map(([n,d])=>{const tot=d.A+d.C+d.N+d.W;let cells='';for(const k of ['A','C','N','W'])for(let i=0;i<d[k];i++)cells+=`<i class="c-${k}" title="${n}: ${names[k]}"></i>`;return `<div class="grow"><div class="name">${n}</div><div class="cells">${cells}</div><div class="rate">${d.A} of ${tot} adopted</div></div>`}).join('');
+const lg=[["Philippines",69.7,73.8],["Malaysia",67.8,73.6],["Singapore",62.9,67.3],["Indonesia",63.8,64.1]];
+const x=v=>((v-60)/15*100).toFixed(2);
+document.getElementById('ceil').innerHTML=lg.map(([n,m,c])=>`<div class="crow"><div class="lg">${n}</div><div class="cbar"><div class="gap" style="left:${x(m)}%;width:${(x(c)-x(m)).toFixed(2)}%"></div><div class="m" style="left:${x(m)}%"></div><div class="c" style="left:${x(c)}%"></div><div class="lab" style="left:${x(m)}%">${m}</div><div class="lab" style="left:${x(c)}%;transform:translateX(${c-m<1.5?'10%':'-50%'})">${c}</div></div></div>`).join('');
+</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

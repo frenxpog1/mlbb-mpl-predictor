@@ -25,6 +25,8 @@ Every pending check: what it needs, when, whether a script exists, and its pass 
 | Blue side in international Bo1 | R179 | M8 wildcard/Swiss Bo1 maps | Jan 2027 | manual | **added now:** blue rate vs 51.7%, binomial 1-sided p < .05 | |
 | Ranked hero win rates as draft prior | R334 | 30+ daily mlbb.io snapshots (6-hourly task) | ~2027-01-05 | **missing** (to write when data is ready) | R332 screen (ambiguity >= 2x, signal >= 0.05), then dLL CI excluding 0 on M8/S19 maps | write ranked_prior.py in January |
 | Expert pre-season rankings | R343-346 | pre-week-1 articles, PH S19 / ID S19 / MY S18 | Feb-Mar 2027 | preseason_rank.py --season | >= 12 league-seasons; rho >= .25 and season-block CI excluding 0 | follow PRESEASON_RANKING_LOG.md |
+| Stacked first-5 hints (two-season start blend + early fast-win weighting) | R358/R364 | S19 weeks 1-3 (domestic) | ~Mar 2027 | tools/watch_first5.py (automated, R379) | first-5 slice: dLL < 0, one-sided tournament-bootstrap p < .05, >= 30 series; w/m/n frozen, k/regress picked on the 2 prior years | `tools/watch_first5.py --after 2026-12-07` after rolling_eval on the new snapshot |
+| Early residual feedback (last-series residual, c=0.1 frozen, either team < 5 series this tournament) | R384/R385 | S19 weeks 1-3 (domestic) + M8 | ~Mar 2027 | tools/watch_first5.py key r384 (automated, R385) | first-5 slice: dLL < 0, one-sided tournament-bootstrap p < .05, >= 30 series; nothing tuned | `tools/watch_first5.py --after 2026-12-07` after rolling_eval on the new snapshot |
 | Player age (birth dates) | R335/338 | Mac player_cache coverage count | next Mac session | **missing** (parse step) | coverage >= 60%, then rolling test like R336 | data-expansion thread / RC |
 
 ## M8 runbook (notes/M8_RUNBOOK.md)
@@ -39,3 +41,14 @@ Every pending check: what it needs, when, whether a script exists, and its pass 
 1. Six manual watch items had no written pass rule. Rules were added above (marked "added now", written before any new data exists).
 2. The ranked-prior script does not exist yet. Write it once the snapshots cover about 30 days.
 3. Player age has no parser. It needs a Mac session.
+
+## Update (round 379)
+tools/watch_first5.py now scores the R364 item automatically. Code-path checks on old data (NOT tests): --pseudo-after 2025-06-01 gives first-5 dLL -0.0012 (p .25, n 272); --pseudo-after 2026-01-15 (2026 = S18 era) gives +0.0006 (p .56, n 174). The item was already fading in 2026, so expect a fail.
+
+## R385 update
+
+tools/watch_first5.py now also scores the R384 item (key r384). Code-path check on old data (NOT a test; 2026 data overlaps the selection period): --pseudo-after 2026-01-15 gives first-5 dLL -0.0036 (p .057, n 175), all series -0.0014. --after 2026-12-07 reports not enough data yet, as expected. tools/reproduce_scoreboard.py re-run: no mismatches (21.5 s).
+
+## R386 update
+
+Robustness of R384 (residual_feedback_robust.py): lag-1 early-only holds with either base; ID/MY carry it, SG opposite sign. Jointly with R364 the R384 item takes all the information, so R364 is superseded (still scored for the record). R384 stays frozen at c = 0.1.

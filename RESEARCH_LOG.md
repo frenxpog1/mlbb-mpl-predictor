@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-376: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-391: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -415,6 +415,21 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 374 | Literature dive 21: series formats in other esports | CS/Dota map-1 momentum is strength information, already used | Notes only |
 | 375 | Brainstorm 5: new information sources | No free, rule-respecting source with value left; focus on prospective tests (M8, S19) | Notes only |
 | 376 | Housekeeping | Public log rows and website status updated | No change |
+| 377 | Meta-review 26 | Next ideas queued (M8 pipeline, S19 scorer, data check) | Review |
+| 378 | M8 pipeline re-check | All tools dry-run clean | No change |
+| 379 | S19 scorer for the early-season watch item (tools/watch_first5.py) | Pseudo run on 2026 data +0.0006 log loss (fading); the real run waits for S19 | Tool built |
+| 380 | Data check | Nothing new | No change |
+| 381 | Internal planning | Not published | No change |
+| 382 | Summary doc update | Rounds 367-381 | Summary doc |
+| 383 | Meta-review 27 | Next ideas queued | Review |
+| 384 | Do early-season surprises repeat? (residual autocorrelation within a tournament) | Yes, a little: early lag-1 correlation +0.064 (p .001). A small feedback term (tuned on 2019-21) gives 2022-26 -0.0008 log loss (CI just excludes 0), -0.0021 in early series | **Candidate, pre-registered for S19** |
+| 385 | Watch scorer gains the round-384 item + reproducibility re-run | Scoreboard reproduces exactly | Tool updated |
+| 386 | Stress test of round 384 | Holds with an EB-Kalman base, with last-series-only and early-only versions; MPL ID and MY carry it, SG goes the other way; replaces the round-364 watch item | Watch item (round 364 superseded) |
+| 387 | Brainstorm 6: why early surprises repeat | 9 hypotheses, duplicates checked | Notes only |
+| 388 | Map margin, slow updating, carry across tournaments | Map-share residual adds nothing; carrying into the next tournament hurts (+0.0003); a cumulative K bump is not significant | Null |
+| 389 | Off-season turnover x feedback; persistence by league | No turnover interaction; gain largest for stable rosters; SG early autocorrelation -0.09 | Null / descriptive |
+| 390 | Data check | Nothing new (M8 not started, no S19 yet) | No change |
+| 391 | Meta-review 28 | Next ideas queued | Review |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

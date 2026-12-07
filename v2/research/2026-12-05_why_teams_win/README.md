@@ -2820,3 +2820,186 @@ Bottom line: no free, rule-respecting source plausibly adds early-season informa
 ## 421. Round 376: housekeeping
 
 GitHub rows 362-376 are in github_publish/research_rows_362-376.md, sent to the repo thread with SIMPLICITY_LADDER.md suggested as a README section. Site research_status (v8) now reads 376 rounds, 289 tests, 12 adopted (site_r376/).
+
+## 422. Round 377: meta-review 26
+
+Rounds 362-376: 0 adopted, 1 watch item (R364 stacked first-5), 1 null (R365), 3 descriptives (R370 simplicity ladder, R371 label noise, R372 learning curve), 2 literature dives and 2 brainstorms. Brainstorm 5 found no free source left. Tests: about 289. Adopted: 12, none since R200.
+
+Status: research is at diminishing returns. The value now lies in prospective scoring (M8 from Dec 17, S19 Feb-Mar) and in tooling that scores it without bugs. M8 pipeline dry runs already passed (R283: m8_score.py on M7, m8_live.py, s19_preseason.py, score_preregistered.py). The known gap (line ~1555) is that watch items have no single frozen scorer.
+
+Next block:
+- **R378:** M8 pipeline re-check. Re-run the R283 dry runs after the R355-376 changes, which touched no picks/ code; a quick confirmation.
+- **R379:** s19_scorer.py, one script that scores every frozen test and watch item for a given season (dry run on S18 as if it were S19), including the R364 stacked first-5 item.
+- **R380:** data check, date-gated to Dec 12.
+- **R381:** learning-path outline in notes/ (kept internal; offered only in January).
+- **R382:** summary doc and site.
+- **R383:** meta-review 27.
+
+Pacing: lighter rounds are fine; 1-minute chaining continues.
+
+## 423. Round 378: M8 pipeline re-check (no code changes)
+
+Every step passes:
+- **m8_score.py on M7:** runs. Calibration bins are printed, with knockout p_ke LL 0.613.
+- **m8_live.py --once:** no live or upcoming series; next M8 slot 2026-12-17T12:00Z (Data: MLBBHub).
+- **s19_preseason.py --dry-run on PH S18:** runs (for example Team Liquid PH predicted rank 2.4, actual 1).
+- **score_preregistered.py --after 2026-12-07:** runs; the items wait for data.
+- **live_model.py --exact:** Bo3, pre 65%, at 1-0 gives 85.8%.
+- **draft_helper.py form:** works (data up to 2026-11-15, 21,125 maps).
+- **frenx_vs_model copies:** all 13 picks/ files are md5-identical.
+
+## 424. Round 379: watch-item scorer for R364 (tools/watch_first5.py, out_watch_first5.json)
+
+Frozen tests are already scored by score_preregistered.py, and live-map watch items by tools/watch_score.py. The new tools/watch_first5.py covers the one pre-match watch item (R364 stacked first-5 hints) with the same CLI (--after / --pseudo-after):
+- w = 0.5, m = 1.5 and n = 6 are frozen.
+- k and regress are picked per league on the two years before the cut, for both the stacked and the plain Elo, each paired with EB-Kalman.
+- PASS rule: first-5 slice, dLL < 0, one-sided p < .05, at least 30 series.
+
+Code-path checks on old data (NOT tests):
+
+| Cut | First-5 dLL | p | n | All series dLL |
+|---|---|---|---|---|
+| --pseudo-after 2025-06-01 | -0.0012 | .25 | 272 | -0.0014 |
+| --pseudo-after 2026-01-15 (S18 era) | +0.0006 | .56 | 174 | -0.0021 (p .20) |
+
+--after 2026-12-07 reports "not enough data yet". The S18-era check confirms the hint was already fading, so a fail in S19 is the likely outcome.
+
+WATCHLIST_READINESS and M8_RUNBOOK were updated with the scorer commands; copies are in frenx_vs_model/. Every frozen test and watch item now has a script or a written manual rule, except ranked_prior (about Jan 5) and player age (Mac).
+
+## 425. Round 380: data check
+
+Nothing new. Ranked snapshot 2026-12-07, Mac snapshot 06b, MLBBHub M8 0 matches.
+
+## 426. Round 381: learning-path module map (internal)
+
+notes/LEARNING_PATH_DRAFT.md gained a 10-module map tying recent rounds to the 8-week plan: simplicity ladder, plain Elo, priors and cold start, Kalman, ensembles, rolling backtests and learning curves, calibration, live models, data quality, and pre-registration. Each module has a script, an exercise and the transferable quant skill. The file stays internal (excluded from GitHub) until it is offered in January.
+
+## 427. Round 382: summary doc update
+
+The summary doc gained "Update, rounds 367-381": simplicity, robustness, saturation, no free sources left, tooling ready. Next anchor: mpy6dzx40n6.29628.
+
+## 428. Round 383: meta-review 27 (plan to the M8 draw, Dec 12)
+
+Most of the trigger's candidates have already been run:
+- **(a) Which seasons are predictable:** R167 balance (Noll-Scully vs accuracy, r 0.75, 58 seasons) and R168 early balance (null).
+- **(c) International gap:** league offsets, R59/R62/R113, cross-region 71-73%.
+- **(d) Selective picking:** R50/R51.
+- **(e) Forecasting-competition lessons:** R113.
+- **(f) Reproducibility:** R204 tools/reproduce_scoreboard.py, R300 re-run with no mismatches.
+- **Match slot / time of day:** R163.
+
+The one genuinely new question is (b): do model residuals autocorrelate within a team's season beyond what the Kalman/Elo updates absorb? If they do, the drift q is too small or there is a missed "trend" state (trend_kalman was null). It is a cheap diagnostic.
+
+Queue:
+- **R384:** within-season team residual autocorrelation (lag-1 to lag-3 series residuals per team-season, ensemble vs Elo vs EB, permutation test).
+- **R385:** reproducibility re-run (tools/reproduce_scoreboard.py) after R355-383. Light: no model files changed, but it confirms nothing drifted.
+- **R386:** brainstorm 6, Frenx-style out-of-the-box hypotheses, each checked against README.
+- **R387-388:** whatever R386 yields, or a deeper literature dive if nothing survives.
+- **R389:** data check, gated to Dec 12 or later (M8 draw, then seeded m8_sim).
+- **R390:** meta-review 28.
+
+## 429. Round 384: within-season residual autocorrelation (residual_autocorr.py, residual_feedback.py) CANDIDATE (small)
+
+**(a) Diagnostic.** Each team-season gives a sequence of that team's series residuals (516 team-seasons, 6,939 team-series, 2019-26 rolling). The pooled lag-1 autocorrelation is tested against a within-team-season permutation null:
+
+| Slice | Elo | EB-Kalman | Ensemble | Null / p |
+|---|---|---|---|---|
+| All series | +0.022 | +0.019 | +0.018 | null about 0, p .06-.09 |
+| **First 5 series** | +0.078 | +0.057 | **+0.064** | null +0.014, **p .001** |
+| Later series | | | -0.004 | p .82 |
+
+Lags 2 and 3 are slightly negative and n.s. By league (ensemble lag-1): MY +0.050 (p .03), ID +0.031 (p .08), PH 0.003, SG -0.078 (n.s.).
+
+Reading: early in a tournament, a team that beat (or fell short of) its prediction in one series tends to do the same in the next. Ratings adapt too slowly in weeks 1-2. Later in the season the residuals are white noise.
+
+**(b) Fix test.** For a series where either team has played fewer than 5 series, add c x (team A's last residual - team B's last residual) to the ensemble logit. c was tuned on 2019-21 (c = 0.1), then scored on 2022-26 (2,339 series, tournament bootstrap):
+
+| Test | LL change | CI |
+|---|---|---|
+| All series | **-0.0008** | -0.0016..-0.0000 |
+| Early series (n 918) | **-0.0021** | -0.0040..-0.0000 |
+| Expanding-window c (0.1-0.3) | -0.0012 | |
+| c = 0.05 | -0.0004 | -0.0008..-0.0000 |
+| c = 0.15 | -0.0011 | n.s. |
+| c = 0.2 | -0.0014 | n.s. |
+
+By year: 2022 +0.0005, 2023 -0.0014, 2024 -0.0019, 2025 +0.0001, 2026 -0.0014. Accuracy 65.7% -> 65.8%.
+
+Verdict: a small out-of-sample gain whose CI only just excludes 0. Unlike R364 it holds in 2023-26, and it is the residual-level version of the same early-season under-adaptation. It is not adopted into the default: it is one of about 290 tests, below Holm, and needs a prospective check. **Pre-registered for S19 with c = 0.1 frozen:** first-5 slice, dLL < 0, one-sided p < .05, at least 30 series. A scorer will be added to tools/ next round. Watch-list entry added.
+
+## 430. Round 385: R384 added to the S19/M8 watch scorer + reproducibility re-run
+
+tools/watch_first5.py gained a second item (output key `r384`): early residual feedback with c = 0.1 frozen, applied
+walk-forward to the ensemble from out_rolling_predictions.csv when either team has played < 5 series of the
+tournament. Same PASS rule as the R364 item (first-5 dLL < 0, one-sided tournament-bootstrap p < .05, >= 30 series).
+Dry runs: --pseudo-after 2026-01-15 (NOT A TEST, data overlaps selection) first-5 -0.0036 (p .057, n 175), all
+series -0.0014; R364 item on the same window +0.0006. --after 2026-12-07: not enough data yet. Reproducibility:
+tools/reproduce_scoreboard.py, mismatches none. WATCHLIST_READINESS row + R385 section added (copy in frenx_vs_model/).
+
+## 431. Round 386: robustness of R384 early residual feedback (residual_feedback_robust.py)
+
+c tuned on 2019-21 only (grid 0-.5), scored 2022-26 (2,339 series, 918 early), tournament bootstrap.
+- Base (ensemble, lag-1, early only): c .1, all -0.00082 (CI -0.0016..-0.0000), early -0.0021 (CI excl 0).
+- (i) EB-Kalman base: c .1, all -0.00072, early -0.0019 (CIs touch 0): same sign, slightly weaker.
+- (ii) 2-series memory: tunes to c = 0 (no gain). The signal is lag-1 only, as the autocorrelation said.
+- (iii) all series, c .1: all -0.0002 (later series give the gain back). Decaying c (tuned .3): all -0.0005,
+  early -0.0032, CIs span 0. Early-only stays best.
+- (iv) per league at c .1: ID -0.0011 and MY -0.0023 (CIs excl 0), PH -0.0007 (n.s.), SG +0.0020 (n.s., wrong sign).
+- (v) joint with R364 stack (2022-26, watch_first5 machinery with pseudo-after 2022-01-01): early series vs plain-Elo
+  ensemble R364 -0.0001, R384 -0.0017, both -0.0018. Both vs R364 -0.0017; both vs R384 -0.0001. R384 carries the
+  information; R364 adds nothing beyond it.
+Verdict: R384 holds up in shape (lag-1, early only, either base), small and not uniform across leagues (SG opposite).
+Stays a frozen S19/M8 watch item (c = 0.1). R364 is effectively superseded by R384. Nothing adopted.
+
+## 432. Round 387: brainstorm 6, why early residuals persist (notes/BRAINSTORM_R387.md)
+
+Nine hypotheses for the R384 signal, each with the data in hand to test it and a duplicate check (R22, R117/R233,
+R27/R87, R9/R160, R4). Skip psychology/momentum (duplicate). Queue: R388 map-margin residual + series-vs-map
+under-reaction + cross-tournament lag; R389 off-season turnover x feedback + per-league persistence; R390 data check
+Dec 12+; R391 meta-review 28.
+
+## 433. Round 388: what carries the R384 signal? (residual_margin.py) NULL for all alternatives
+
+Frame of R384 (ensemble, early = either team < 5 series, c tuned 2019-21, scored 2022-26, 2,339 series, 918 early).
+Map-share expectation: q inverted from the series p under first-to-n, expected share by exact path enumeration.
+- Series residual (R384, reference): c .1, all -0.00082 (CI -0.0016..-0.0001), early -0.0021 (CI excl 0).
+- (a) Map-share residual: tunes to c = 0. Corr with the series residual .90 on early series; the map margin adds nothing.
+- (b) Series + map together: map c = 0, same as R384.
+- (c) Cross-tournament carry (last residual of the previous tournament, first series of the next; 177 test series):
+  c .1 tuned, +0.0003 on all (CI +0.0001..+0.0006), worse. Surprises do not carry over the off-season break.
+- (d) Cumulative residual c/(1+n) on all series (series-level k bump): c .3, +0.0006 all, -0.0005 early, n.s.
+Reading: the signal is not general under-reaction (H1) or map margin (H2), and it resets between tournaments (H7).
+It is specifically the last series result inside a tournament's early weeks. Nothing changes; R384 stays the frozen
+watch item. Next R389 turnover x feedback + per-league persistence.
+
+## 434. Round 389: off-season turnover x residual feedback, per-league persistence (residual_turnover.py) NULL
+
+Frame of R384 (918 early series 2022-26). Turnover = share of roster-card players not on the same team name's previous
+card in that league (new teams 1.0; mean on early series .60).
+- c = c0 + c1*turnover tuned on 2019-21: c0 .1, c1 0 (identical to R384). H4 not supported.
+- R384 gain by turnover tercile: low (<.5) -0.0032 (CI excl 0), mid -0.0021, high (>=.7) -0.0014 (both CIs span 0).
+  If anything the feedback works best for stable rosters, the opposite of H4.
+- Per league (early lag-1 residual autocorrelation / R384 early gain / Round-1 persistence):
+  ID .12 / -0.0034 (CI excl 0) / .97; MY .18 / -0.0052 (CI excl 0) / .83; PH .09 / -0.0022 (n.s.) / .97;
+  SG -.09 / +0.0032 (n.s.) / .64. SG, the least persistent league, is the one with negative autocorrelation (H3 fits
+  for SG only; MY > ID does not follow persistence). Descriptive, four leagues.
+Nothing changes; R384 stays the frozen watch item at c .1 for all leagues (no per-league tuning: too few seasons).
+
+## 435. Round 390: data check (2026-12-07 22:37Z), nothing new
+
+MLBBHub /events/m8: results_published False, matches 0. MLBBHub seasons per region (/regions/{ph,id,my}/seasons):
+17-18 only (no S19). mlbb.io snapshots: files 12-05..12-07, still the single source update. Newest data-thread ZIP
+is r142 (no newer snapshot). Web search: no M8 Swiss draw result yet (M7's draw was Dec 12-13, 2025), so re-check
+from Dec 12. No code or model changes.
+
+## 436. Round 391: meta-review 28
+
+R384-R390: one small candidate (R384 early residual feedback, c .1, frozen watch item scored by tools/watch_first5.py),
+R364 superseded by it (R386), robustness passed in shape (R386), mechanism narrowed to the last series result early in a
+tournament (R388 map margin / carry / k bump all null; R389 turnover null, SG reverses), R387 brainstorm, R390 nothing new.
+Scoreboard unchanged (pre 65.5, live series 71.7, live map 62.8). GitHub rows 377-391 sent
+(github_publish/research_rows_377-391.md).
+Queue: R392 SG mean-reversion (league-sign term tuned 2019-21 only; watch item if any), R393 R384 at internationals
+(early Swiss/group series, MSC/M-series), R394 R384 inside the live map model (series-level residual as a G1 prior
+shift), R395 summary doc section 382-394, R396 site research_status v9, R397 lit dive 23 (rating lag vs genuine form,
+"hot hand" in rating systems), R398 data check (Dec 12+ items), R399 meta-review 29.

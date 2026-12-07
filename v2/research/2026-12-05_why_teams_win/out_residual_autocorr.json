@@ -1,0 +1,113 @@
+{
+ "team_seasons": 516,
+ "series_obs": 6939,
+ "all": {
+  "elo": {
+   "lag1": {
+    "ac": 0.0222,
+    "null_mean": 0.003,
+    "p_two_sided": 0.0905
+   },
+   "lag2": {
+    "ac": -0.0135,
+    "null_mean": 0.0028,
+    "p_two_sided": 0.1985
+   },
+   "lag3": {
+    "ac": -0.0119,
+    "null_mean": 0.0021,
+    "p_two_sided": 0.2725
+   }
+  },
+  "eb_kalman": {
+   "lag1": {
+    "ac": 0.0193,
+    "null_mean": -0.0024,
+    "p_two_sided": 0.063
+   },
+   "lag2": {
+    "ac": -0.0163,
+    "null_mean": -0.0024,
+    "p_two_sided": 0.268
+   },
+   "lag3": {
+    "ac": -0.0147,
+    "null_mean": -0.003,
+    "p_two_sided": 0.3585
+   }
+  },
+  "ensemble": {
+   "lag1": {
+    "ac": 0.018,
+    "null_mean": -0.0023,
+    "p_two_sided": 0.077
+   },
+   "lag2": {
+    "ac": -0.018,
+    "null_mean": -0.0024,
+    "p_two_sided": 0.2185
+   },
+   "lag3": {
+    "ac": -0.0161,
+    "null_mean": -0.003,
+    "p_two_sided": 0.308
+   }
+  }
+ },
+ "early": {
+  "elo": {
+   "ac": 0.078,
+   "null_mean": 0.0308,
+   "p_two_sided": 0.001
+  },
+  "eb_kalman": {
+   "ac": 0.0566,
+   "null_mean": 0.0044,
+   "p_two_sided": 0.001
+  },
+  "ensemble": {
+   "ac": 0.0636,
+   "null_mean": 0.0138,
+   "p_two_sided": 0.001
+  }
+ },
+ "later": {
+  "elo": {
+   "ac": -0.0062,
+   "null_mean": -0.0032,
+   "p_two_sided": 0.817
+  },
+  "eb_kalman": {
+   "ac": 0.0027,
+   "null_mean": 0.0058,
+   "p_two_sided": 0.815
+  },
+  "ensemble": {
+   "ac": -0.004,
+   "null_mean": -0.0009,
+   "p_two_sided": 0.816
+  }
+ },
+ "by_league": {
+  "MPL ID": {
+   "ac": 0.0311,
+   "null_mean": -0.0046,
+   "p_two_sided": 0.075
+  },
+  "MPL MY": {
+   "ac": 0.0495,
+   "null_mean": 0.0036,
+   "p_two_sided": 0.029
+  },
+  "MPL PH": {
+   "ac": 0.0032,
+   "null_mean": 0.0033,
+   "p_two_sided": 0.99
+  },
+  "MPL SG": {
+   "ac": -0.0784,
+   "null_mean": -0.0285,
+   "p_two_sided": 0.179
+  }
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "tuned": [
+  0.1,
+  0
+ ],
+ "turnover_mean_early": 0.603,
+ "interaction_vs_base": {
+  "n": 918,
+  "d_ll": -0.0021,
+  "ci": [
+   -0.00395,
+   -8e-05
+  ]
+ },
+ "interaction_vs_R384": {
+  "n": 918,
+  "d_ll": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ]
+ },
+ "R384_by_turnover_tercile": {
+  "low": {
+   "n": 269,
+   "d_ll": -0.00324,
+   "ci": [
+    -0.00614,
+    -0.00055
+   ]
+  },
+  "mid": {
+   "n": 229,
+   "d_ll": -0.00206,
+   "ci": [
+    -0.00537,
+    0.00106
+   ]
+  },
+  "high": {
+   "n": 420,
+   "d_ll": -0.00139,
+   "ci": [
+    -0.00418,
+    0.0018
+   ]
+  }
+ },
+ "tercile_cuts": [
+  0.5,
+  0.7
+ ],
+ "per_league": {
+  "MPL ID": {
+   "persistence_R1": 0.97,
+   "lag1_early_autocorr": 0.122,
+   "n_pairs": 353,
+   "R384_early": {
+    "n": 232,
+    "d_ll": -0.00339,
+    "ci": [
+     -0.00554,
+     -0.00085
+    ]
+   }
+  },
+  "MPL MY": {
+   "persistence_R1": 0.83,
+   "lag1_early_autocorr": 0.176,
+   "n_pairs": 389,
+   "R384_early": {
+    "n": 264,
+    "d_ll": -0.00519,
+    "ci": [
+     -0.00804,
+     -0.00231
+    ]
+   }
+  },
+  "MPL PH": {
+   "persistence_R1": 0.97,
+   "lag1_early_autocorr": 0.087,
+   "n_pairs": 320,
+   "R384_early": {
+    "n": 206,
+    "d_ll": -0.00223,
+    "ci": [
+     -0.00535,
+     0.00059
+    ]
+   }
+  },
+  "MPL SG": {
+   "persistence_R1": 0.64,
+   "lag1_early_autocorr": -0.086,
+   "n_pairs": 316,
+   "R384_early": {
+    "n": 216,
+    "d_ll": 0.00321,
+    "ci": [
+     -0.00119,
+     0.00762
+    ]
+   }
+  }
+ }
+}

@@ -1,5 +1,90 @@
 # Research journal (running, newest first)
 
+## Round 391 (2026-12-07): meta-review 28
+
+R384 small candidate frozen; R364 superseded; mechanism narrowed (last series, early, within tournament); SG reverses.
+Queue: R392 SG mean reversion, R393 R384 at internationals, R394 R384 in live map model, R395 summary doc 382-394,
+R396 site v9, R397 lit dive 23 rating lag vs form, R398 data check, R399 meta-review 29.
+
+## Round 390 (2026-12-07 22:37Z): data check
+
+Nothing new: M8 no matches, MLBBHub S17-18 only, mlbb.io unchanged, no newer data-thread ZIP than r142, no M8 draw yet
+(re-check Dec 12+). Next R391 meta-review 28.
+
+## Round 389 (2026-12-07): turnover x feedback
+
+Turnover interaction tunes to 0; R384 gain larger for stable rosters (low tercile -0.0032). SG has negative early
+lag-1 autocorr (-.09), matching its low strength persistence; ID/MY/PH positive. No change. Next R390 data check.
+
+## Round 388 (2026-12-07): what carries R384
+
+Map margin adds nothing (c 0, corr .90 with series residual); cross-tournament carry hurts (+0.0003); cumulative
+series-level k bump n.s. The R384 effect is the last series result within early tournament weeks only. Next R389.
+
+## Round 387 (2026-12-07): brainstorm 6
+
+Why do early residuals persist? Nine hypotheses in notes/BRAINSTORM_R387.md. Next R388 map margin / under-reaction /
+cross-tournament carry, R389 turnover x feedback, R390 data check, R391 meta-review 28.
+
+## Round 386 (2026-12-07): R384 robustness
+
+R384 early residual feedback holds in shape: EB-Kalman base similar (-0.0007), lag-1 only (2-series memory tunes to
+c=0), early-only beats all-series and decaying c. Per league: ID/MY carry it, PH weak, SG wrong sign. Joint with R364:
+R384 takes all the information (R364 adds -0.0001 on top). Keep R384 frozen as watch item; R364 superseded. Next R387
+brainstorm 6.
+
+## Round 385 (2026-12-07): watch scorer for R384 + reproducibility
+
+Housekeeping round. tools/watch_first5.py now scores R384 (frozen c=0.1) beside R364. Pseudo dry run on 2026 data
+(not a test): R384 first-5 -0.0036 (p .057), R364 +0.0006, so R384 is the livelier watch item. Real scoring waits
+for S19/M8 data. reproduce_scoreboard.py: no mismatches. Next: R386 robustness of R384 (EB-Kalman base, 2-series
+memory, all series smaller c, per league, joint with R364).
+
+## Round 384 (2026-12-07) residual autocorrelation: small candidate
+
+**Diagnostic:** first-5-series lag-1 residual autocorrelation is +0.064 vs null +0.014 (p .001). Later series show none. Ratings adapt too slowly early.
+
+**Fix:** add 0.1 x (team A's last residual - team B's last residual) to the early-series logit, c tuned on 2019-21. On 2022-26:
+- all series -0.0008 LL (CI -0.0016..-0.0000);
+- early series -0.0021;
+- 3 of 5 years negative.
+
+Not adopted (below Holm). Pre-registered for S19 with c = 0.1 frozen.
+
+## Round 383 (2026-12-07) meta-review 27
+
+Most candidate questions were already answered (R167/168, R50/51, R113, R163, R204/R300). The one new item is R384, within-season residual autocorrelation. Then R385 reproducibility re-run, R386 brainstorm 6, R387-388 from it, R389 data check (Dec 12+), R390 meta-review 28.
+
+## Round 382 (2026-12-07) summary doc update
+
+Section for rounds 367-381 added. Next anchor mpy6dzx40n6.29628.
+
+## Round 381 (2026-12-07) learning-path module map
+
+Internal addendum to LEARNING_PATH_DRAFT.md: 10 modules mapped to scripts, exercises and skills. To be offered in January.
+
+## Round 380 (2026-12-07) data check
+
+Nothing new.
+
+## Round 379 (2026-12-07) watch-item scorer
+
+tools/watch_first5.py scores the R364 item with frozen settings. Old-data code checks: 2025-06 cut -0.0012 (p .25); S18-era 2026 cut +0.0006, so the hint has already faded. The readiness note and runbook are updated. All items now have scorers except ranked_prior and player age.
+
+## Round 378 (2026-12-07) M8 pipeline re-check
+
+All dry runs pass (m8_score on M7, m8_live, s19_preseason, score_preregistered, live_model, draft_helper), and the frenx_vs_model copies are identical. No changes.
+
+## Round 377 (2026-12-07) meta-review 26
+
+Rounds 362-376: 0 adopted, 1 watch item. Research is at diminishing returns, so the focus is prospective scoring tooling:
+- R378 M8 pipeline re-check;
+- R379 s19_scorer.py (one scorer for all frozen tests and watch items, dry run on S18);
+- R380 data check;
+- R381 learning-path outline (internal until January);
+- R382 summary/site;
+- R383 meta-review 27.
+
 ## Round 376 (2026-12-07) housekeeping
 
 GitHub rows 362-376 sent; site status 376/289/12.

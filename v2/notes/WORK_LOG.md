@@ -871,3 +871,17 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-07 R373 data check nothing; R374 lit 22 formats: all covered.
 - 2026-12-07 R375 brainstorm 5: no new free source with value; shift to prospective + learning material.
 - 2026-12-07 R376 housekeeping: GitHub rows 362-376, site v8.
+- 2026-12-07 R377 meta-review 26: queue R378-383 (prospective tooling).
+- 2026-12-07 R378 M8 pipeline re-check: all pass, copies identical.
+- 2026-12-07 R379 tools/watch_first5.py (R364 scorer); S18-era pseudo check +0.0006 (fading).
+- 2026-12-07 R380 data check nothing; R381 learning-path module map (internal).
+- 2026-12-07 R382 summary doc 367-381 (anchor mpy6dzx40n6.29628).
+- 2026-12-07 R383 meta-review 27: queue R384-390.
+- 2026-12-07 R384 residual autocorr: early lag-1 +0.064 (p .001); residual feedback c=0.1 test 2022-26 -0.0008 LL (CI excl 0 barely), early -0.0021; pre-registered for S19.
+- 2026-12-07 22:2xZ R385: watch_first5.py r384 item (pseudo 2026 first-5 -0.0036 p .057; live not enough data); reproduce_scoreboard no mismatches; ZIP r753.
+- 2026-12-07 22:3xZ R386: residual_feedback_robust.py - R384 holds (EB-K similar, lag-1 only, early only; ID/MY carry, SG opposite); R364 adds nothing beyond R384; ZIP r755.
+- 2026-12-07 22:3xZ R387: brainstorm 6 (notes/BRAINSTORM_R387.md), queue R388-R391; ZIP r757.
+- 2026-12-07 22:3xZ R388: residual_margin.py - map-share residual c=0, cross-tournament carry worse, cumulative n.s.; R384 unchanged; ZIP r759.
+- 2026-12-07 22:3xZ R389: residual_turnover.py - turnover interaction c1=0; gain largest for stable rosters; SG negative autocorr; ZIP r761.
+- 2026-12-07 22:3xZ R390: data check, nothing new; ZIP r763.
+- 2026-12-07 22:4xZ R391: meta-review 28, queue R392-399; GitHub rows 377-391 sent; ZIP r765.

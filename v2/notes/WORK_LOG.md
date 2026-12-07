@@ -845,3 +845,16 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 2026-12-07 R345 data check nothing new; brainstorm 2 -> expert-rank decomposition. ZIP r681.
 2026-12-07 R346 expert decomposition: public proxies explain part of experts but not truth; leftover private signal .20 (CI .007-.345). ZIP r683.
 2026-12-07 R347 GitHub rows 332-347; site research_status v6. ZIP r685.
+2026-12-07 R348 meta-review 22; queue R349-356. ZIP r687.
+2026-12-07 R349 VOI pre-season: expert-level ~+0.4pt, ceiling ~+3pt. ZIP r689.
+2026-12-07 R350 PRESEASON_RANKING_LOG + preseason_rank.py --season. ZIP r691.
+2026-12-07 R351 watch-list readiness table; 6 pass rules added. ZIP r693.
+2026-12-07 R352 summary doc 338-351. ZIP r695.
+2026-12-07 R353 brainstorm 3 -> live gap decomposition. ZIP r697.
+2026-12-07 R354 live gap: carried season-start strength error; draft orthogonal. ZIP r699.
+- 2026-12-07 R355 meta-review 23: one lever = early-season strength; queue R356-363.
+- 2026-12-07 R356 lit dive 20 cold-start priors: new idea = turnover-scaled start variance (R359).
+- 2026-12-07 R357 off-season draft prior: NULL by prior evidence (R15/R32/R219), no script.
+- 2026-12-07 R358 first-5 margin speed: first-5 -0.0015 LL (CI excl 0) but fades 2023-26, n.s. overall; watch item.
+- 2026-12-07 R359 start variance by turnover/parity: NULL (+0.0003 LL).
+- 2026-12-07 R360 data check nothing new; R361 GitHub rows 348-361 + site status.

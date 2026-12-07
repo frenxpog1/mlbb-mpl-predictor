@@ -1,5 +1,60 @@
 # Research journal (running, newest first)
 
+## Round 361 (2026-12-07) housekeeping
+
+GitHub rows 348-361 sent via a file; site status set to 361 rounds, 284 tests, 12 adopted.
+
+## Round 360 (2026-12-07) data check
+
+Nothing new (ranked snapshot 12-07, Mac snapshot 12-06b, MLBBHub M8 0 matches).
+
+## Round 359 (2026-12-07) team-specific start variance: NULL
+
+The start variance was scaled by roster turnover and league parity, on top of the existing known-player split. Rolling ensemble +0.0003 LL (n.s.), first-5 series +0.0009, eb_calibrated +0.0008. The extra freedom overfits; the existing known-share split already prices start uncertainty. Closed.
+
+## Round 358 (2026-12-07) first-5 margin speed: weak hint, not adopted
+
+Duration-weighted Elo steps applied only in a team's first n maps of a tournament (R43 had applied them all season).
+
+- **Rolling 2019-26:** all series -0.0004 LL (n.s.). First-5 series -0.0015 (CI -0.0028..-0.0002), accuracy 64.6% to 64.9%.
+- **By period:** the gain is concentrated in 2019-22 (-0.0025). 2023-26 is -0.0007 (n.s.).
+- **Grid:** the result is sensitive to the grid. A wider m grid makes it n.s.
+
+Watch item for S19.
+
+## Round 357 (2026-12-07) off-season draft-quality prior: NULL by prior evidence
+
+Duplicate of R15: draft edge persists only at r 0.04-0.07 across tournaments and adds 0.0000 LL pre-series. Also covered by R32 (meta fit, worse) and the hero-pool rounds. R219 shows the off-season coverage is thin: 54% of returning team-seasons played anything, median 5 series, so the reliability is about 0. Closed without a script.
+
+## Round 356 (2026-12-07) literature dive 20: cold-start priors
+
+TrueSkill, Matchbox, evaluations of rating systems, SP+. Almost everything is already tested here: feature-based prior mean, two-season mix, continuity, early shrink. The one new idea is a per-team start variance scaled by roster turnover, so churned teams learn faster in weeks 1-3. R359 now tests it together with parity. Notes in notes/LITERATURE_COLDSTART_2026-12.md.
+
+## Round 355 (2026-12-07) meta-review 23
+
+Rounds 348-354 point at one lever: early-season team strength. It makes up 53% of the pre-match gap to hindsight and 71% of the live gap to the oracle. Draft information is orthogonal. Experts add at most about +0.4 pt, and a perfect oracle caps the gain at about +3 pts. Queue R356-363: cold-start literature, off-season draft-quality prior, first-5-series box-score speed, prior variance by parity, data check from Dec 12, GitHub rows, brainstorm 4, meta-review 24.
+
+## Round 354 (2026-12-07) live gap decomposition
+The live map model's gap to a hindsight-strength oracle (0.0105 LL) is 71% early-season and about 0 late, with G1 the largest share. Draft gains are identical with perfect strength, so they are orthogonal. All remaining live headroom is the same season-start strength problem.
+
+## Round 353 (2026-12-07) brainstorm 3
+Four of five reframed questions were already answered. R355 decomposes the live map model's gap against hindsight.
+
+## Round 352 (2026-12-07) summary doc update
+Summary doc now covers rounds 338-351 in plain language.
+
+## Round 351 (2026-12-07) watch-list readiness
+One table of every pending check. Pass rules were written for 6 manual items before any new data. Gaps: ranked-prior script (Jan), age parser (Mac).
+
+## Round 350 (2026-12-07) pre-season ranking log scaffold
+Protocol and the --season scorer are ready. First use expected around Feb-Mar 2027 (PH S19, ID S19, MY S18).
+
+## Round 349 (2026-12-07) value of pre-season information
+Oracle mix of hindsight strength into the season-start prior. Expert-level knowledge (rank corr 0.47) would be worth about -0.003 ensemble LL / +0.4 pt. Scrim-level knowledge (0.73) would give +1.3 pts, and near-perfect knowledge caps at about +3 pts (68.5% pre-match). This bounds the season-start lever.
+
+## Round 348 (2026-12-07) meta-review 22
+The season-start information gap is the main open thread. Next: value-of-information ceiling (R349), ranking log scaffold, watch-list review, summary doc, brainstorm 3, data check, test, meta-review 23.
+
 ## Round 347 (2026-12-07) housekeeping
 GitHub rows 332-347 sent. Site status v6 (347/282/12).
 

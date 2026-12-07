@@ -1,0 +1,118 @@
+{
+ "n_maps": 4502,
+ "model_ll": 0.6449,
+ "oracle_ll": 0.6343,
+ "gap": 0.0105,
+ "gap_without_draft_terms": 0.0101,
+ "draft_gain_model": -0.0077,
+ "draft_gain_oracle": -0.0081,
+ "by_mapno": {
+  "1": {
+   "n": 1698,
+   "model_ll": 0.6354,
+   "oracle_ll": 0.6222,
+   "gap": 0.0132,
+   "share": 0.473
+  },
+  "2": {
+   "n": 1698,
+   "model_ll": 0.6414,
+   "oracle_ll": 0.6323,
+   "gap": 0.0091,
+   "share": 0.326
+  },
+  "3+": {
+   "n": 1106,
+   "model_ll": 0.6646,
+   "oracle_ll": 0.656,
+   "gap": 0.0086,
+   "share": 0.2
+  }
+ },
+ "by_state": {
+  "ahead": {
+   "n": 1095,
+   "model_ll": 0.6456,
+   "oracle_ll": 0.6426,
+   "gap": 0.003,
+   "share": 0.07
+  },
+  "behind": {
+   "n": 918,
+   "model_ll": 0.6524,
+   "oracle_ll": 0.6428,
+   "gap": 0.0097,
+   "share": 0.188
+  },
+  "level": {
+   "n": 2489,
+   "model_ll": 0.6417,
+   "oracle_ll": 0.6276,
+   "gap": 0.0141,
+   "share": 0.743
+  }
+ },
+ "by_phase": {
+  "early": {
+   "n": 1306,
+   "model_ll": 0.6419,
+   "oracle_ll": 0.616,
+   "gap": 0.0259,
+   "share": 0.714
+  },
+  "late": {
+   "n": 1820,
+   "model_ll": 0.6555,
+   "oracle_ll": 0.6573,
+   "gap": -0.0017,
+   "share": -0.066
+  },
+  "mid": {
+   "n": 1376,
+   "model_ll": 0.6335,
+   "oracle_ll": 0.6214,
+   "gap": 0.0121,
+   "share": 0.352
+  }
+ },
+ "by_draft": {
+  "known": {
+   "n": 4502,
+   "model_ll": 0.6449,
+   "oracle_ll": 0.6343,
+   "gap": 0.0105,
+   "share": 1.0
+  }
+ },
+ "by_league": {
+  "MPL ID": {
+   "n": 1575,
+   "model_ll": 0.6634,
+   "oracle_ll": 0.6566,
+   "gap": 0.0067,
+   "share": 0.224
+  },
+  "MPL MY": {
+   "n": 1089,
+   "model_ll": 0.6388,
+   "oracle_ll": 0.6206,
+   "gap": 0.0182,
+   "share": 0.418
+  },
+  "MPL PH": {
+   "n": 1299,
+   "model_ll": 0.6338,
+   "oracle_ll": 0.6244,
+   "gap": 0.0094,
+   "share": 0.258
+  },
+  "MPL SG": {
+   "n": 539,
+   "model_ll": 0.6296,
+   "oracle_ll": 0.6208,
+   "gap": 0.0088,
+   "share": 0.1
+  }
+ },
+ "note": "oracle prior uses other series of the same tournament incl. future ones: a ceiling for strength knowledge, not a model"
+}

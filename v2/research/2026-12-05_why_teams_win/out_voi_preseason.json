@@ -1,0 +1,148 @@
+{
+ "note": "oracle ceiling: m0 mixes hindsight strength (future maps); not a model",
+ "results": {
+  "0.0": {
+   "rank_corr_m0_vs_truth": 0.37,
+   "eb_kalman": {
+    "dLL": 0.0,
+    "acc": [
+     0.6561,
+     0.6561
+    ],
+    "by_phase": {
+     "early": 0.0,
+     "late": 0.0,
+     "mid": 0.0
+    }
+   },
+   "ensemble": {
+    "dLL": 0.0,
+    "acc": [
+     0.6546,
+     0.6546
+    ],
+    "by_phase": {
+     "early": 0.0,
+     "late": 0.0,
+     "mid": 0.0
+    }
+   }
+  },
+  "0.1": {
+   "rank_corr_m0_vs_truth": 0.596,
+   "eb_kalman": {
+    "dLL": -0.0131,
+    "acc": [
+     0.6561,
+     0.6649
+    ],
+    "by_phase": {
+     "early": -0.02607,
+     "late": -0.00421,
+     "mid": -0.00866
+    }
+   },
+   "ensemble": {
+    "dLL": -0.00688,
+    "acc": [
+     0.6546,
+     0.6635
+    ],
+    "by_phase": {
+     "early": -0.0132,
+     "late": -0.0026,
+     "mid": -0.00467
+    }
+   }
+  },
+  "0.2": {
+   "rank_corr_m0_vs_truth": 0.732,
+   "eb_kalman": {
+    "dLL": -0.02526,
+    "acc": [
+     0.6561,
+     0.6758
+    ],
+    "by_phase": {
+     "early": -0.0473,
+     "late": -0.00926,
+     "mid": -0.01861
+    }
+   },
+   "ensemble": {
+    "dLL": -0.01352,
+    "acc": [
+     0.6546,
+     0.6681
+    ],
+    "by_phase": {
+     "early": -0.02483,
+     "late": -0.00539,
+     "mid": -0.01004
+    }
+   }
+  },
+  "0.3": {
+   "rank_corr_m0_vs_truth": 0.824,
+   "eb_kalman": {
+    "dLL": -0.0367,
+    "acc": [
+     0.6561,
+     0.6847
+    ],
+    "by_phase": {
+     "early": -0.06657,
+     "late": -0.01528,
+     "mid": -0.0274
+    }
+   },
+   "ensemble": {
+    "dLL": -0.02015,
+    "acc": [
+     0.6546,
+     0.6741
+    ],
+    "by_phase": {
+     "early": -0.03622,
+     "late": -0.0087,
+     "mid": -0.01509
+    }
+   }
+  },
+  "0.5": {
+   "rank_corr_m0_vs_truth": 0.932,
+   "eb_kalman": {
+    "dLL": -0.05459,
+    "acc": [
+     0.6561,
+     0.703
+    ],
+    "by_phase": {
+     "early": -0.09557,
+     "late": -0.02472,
+     "mid": -0.04234
+    }
+   },
+   "ensemble": {
+    "dLL": -0.03202,
+    "acc": [
+     0.6546,
+     0.6853
+    ],
+    "by_phase": {
+     "early": -0.05615,
+     "late": -0.01456,
+     "mid": -0.02468
+    }
+   }
+  }
+ },
+ "expert_matched": {
+  "a_approx": 0.044,
+  "how": "linear interpolation of rank corr 0.37 (a=0) -> 0.596 (a=0.1) to experts 0.47",
+  "est_eb_kalman_dLL": -0.0058,
+  "est_ensemble_dLL": -0.003,
+  "est_ensemble_acc_pts": 0.4,
+  "caveat": "oracle: hindsight includes the predicted series; linear interpolation; experts measured on 69 team-seasons only"
+ }
+}

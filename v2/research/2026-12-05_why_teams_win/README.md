@@ -2492,3 +2492,145 @@ Reading: experts partly re-weight public signals, which doesn't help, and partly
 
 ## 392. Round 347: housekeeping (2026-12-07)
 GitHub rows 332-347 + safe-file list sent (/mnt/project-files/github_publish/research_rows_332-347.md). I flagged preseason_rankings.csv: it holds third-party ranks + URLs, no text. Site research_status is now v6: 347 rounds / 282 tests (+R340, R343, R344, R346) / 12 adopted (site_r347/).
+
+## 393. Round 348: meta-review 22 (2026-12-07)
+Rounds 340-347:
+- side x patch null;
+- gap decomposition: early-season lopsided series = 53% of the gap, early phase calibrated (extends R213);
+- crowds lit;
+- expert pre-season rankings: they beat our prior at ranking new seasons (0.47 vs 0.38), residual 0.22, n.s.;
+- decomposition: the useful part of expert judgment looks private;
+- housekeeping.
+
+Scoreboard unchanged; 282 tests, 12 adopted. The main open thread is the season-start information gap, which looks like a data problem.
+
+Dropped as duplicates: the lit dive on structural breaks / off-season (R223) and Swiss/tournament simulation checks (R57, R65, R66, R83).
+
+Queue:
+- R349: value of information (VOI). How much LL would better pre-season information buy? Mix the EB prior with the hindsight strength at weight a, find the a matching the experts' 0.47 rank correlation, and report the LL/accuracy gain. This puts a ceiling on what logging rankings could deliver.
+- R350: prospective ranking log scaffold (notes/PRESEASON_RANKING_LOG.md + preseason_rank.py --season) for PH S19, ID S19, MY S18. No fetch until articles appear.
+- R351: watch-list readiness review (table of every watch item, data needed and date).
+- R352: summary doc update for rounds 338-351.
+- R353: brainstorm 3, reframed questions.
+- R354: date-gated data check (M8 draw from Dec 12).
+- R355: test from brainstorm 3.
+- R356: meta-review 23.
+
+## 394. Round 349: value of pre-season information (voi_preseason.py, 2026-12-07)
+This is an oracle ceiling, not a model. The EB-Kalman starting mean is mixed with hindsight season strength at weight a, inside the official rolling_eval (2019-26, 3,492 series).
+- **Ranking quality of the starting estimate** (within-season Spearman with the truth): 0.37 at a=0, which matches the prior's 0.38 in R344. It rises to 0.60 at a=0.1, 0.73 at 0.2 and 0.93 at 0.5.
+- **Ensemble LL gain:** -0.0069 at a=0.1, -0.0135 at 0.2, -0.0202 at 0.3, -0.0320 at 0.5. Accuracy 65.5 -> 66.4 / 66.8 / 67.4 / 68.5%. Most of the gain is early season (EB early -0.026 at a=0.1).
+- **At expert level** (Spearman 0.47, a ~0.044 by interpolation): about -0.003 ensemble LL and +0.4 pt accuracy. That is comparable to the adopted draft gains, but the source is opinion data. A 0.2-level source (scrim-level knowledge) would be worth about +1.3 pts.
+
+Reading: pre-season information is the single biggest lever left. Even perfect-ish knowledge (a 0.5) caps the pre-match gain at about +3 pts (68.5%). Expert rankings would buy at most about +0.4 pt. Worth logging prospectively; not worth bending the opinion-data rule for.
+
+## 395. Round 350: prospective pre-season ranking log (2026-12-07)
+notes/PRESEASON_RANKING_LOG.md (copy in frenx_vs_model/) holds the protocol for logging pre-week-1 expert rankings (WebFetch, one article at a time), freezing our EB prior the same day, and scoring after the season. Pre-registered rule: >= 12 league-seasons, rho >= 0.25 with the CI excluding 0. preseason_rank.py gains `--season "MPL PH|Season 19"` (expert / prior / truth printout); the default output is unchanged (0.221). Season starts: PH S19 not announced (odd seasons started Feb 28, 2025 and Mar 20, 2026, so expect Feb-Mar 2027), ID S19 ~Feb-Mar, MY S18 ~Mar 2027.
+
+## 396. Round 351: watch-list readiness (2026-12-07)
+notes/WATCHLIST_READINESS_2026-12.md (copy in frenx_vs_model/) lists 7 frozen tests, 10 watch items and 4 M8 runbook steps, each with its data, date, script and pass rule. Six manual watch items had no written pass rule; rules were added now, before any new data exists. Two gaps remain: a ranked-prior script (write ~Jan 5 when 30 days of snapshots exist) and a player-age parser (needs the Mac).
+
+## 397. Round 352: summary doc update, rounds 338-351 (2026-12-07)
+Research summary doc section "Update, rounds 338-351" added: side x patch null, gap decomposition, expert rankings, value-of-information ceiling, ranking log + readiness table. Scoreboard unchanged.
+
+## 398. Round 353: brainstorm 3 (2026-12-07)
+notes/BRAINSTORM_R353.md: 5 reframed questions. Four are closed by earlier rounds: Bo1 volatility (R65/R82/R105), cross-region calibration (R59/R62/R113), stable rosters (R213), and roster-conditional learning speed (R22; already built into EB-Kalman's start variance). Chosen for R355: a live-model gap decomposition against a hindsight-map oracle, to see whether live headroom is carried-over strength error or map-specific.
+
+## 399. Round 354: where the live model's error sits (live_gap.py, 2026-12-07)
+4,502 maps (2023-26, all with drafts). Live map model LL 0.6449 vs an oracle with hindsight map strength 0.6343, so the gap is 0.0105.
+- **By phase:** early 71%, mid 35%, late -7%. This is the same pattern as pre-match (R341).
+- **By map number:** G1 47%, G2 33%, G3+ 20%.
+- **By score state:** level 74%, behind 19%, ahead 7%.
+- **By league:** MY 42%.
+- **Draft terms:** they help equally with or without perfect strength knowledge (-0.0077 model vs -0.0081 oracle). The gap is the same with no draft terms at all (0.0101).
+
+Reading: the live headroom is almost entirely carried-over team-strength error from the season start. Draft information is orthogonal to strength, and the model already uses it fully. Better draft modelling cannot close the live gap; only better early-season strength knowledge can (see R349).
+
+## 400. Round 355: meta-review 23
+
+Rounds 348-354 point at one lever, **early-season team strength**:
+- Pre-match: early-season lopsided series make up 53% of the 0.0233 LL gap to hindsight. The late-season gap is about 0.
+- Live: 71% of the 0.0105 LL gap to the oracle is early-season. Draft information is orthogonal to strength and already used fully.
+- Experts' pre-season rankings carry a small private signal (residual rho 0.20). Matching it is worth about -0.003 LL (+0.4 pt).
+- A perfect strength oracle at a=0.5 is worth about +3 pts (68.5%). That is the cap for any pre-season prior.
+
+Duplicate check for the new queue: role swaps (R215), week-1 game length and stomps (R43/R85) and gold (R8) are done. Tuned prior variance per league exists (line ~817), but not by league-season parity.
+
+Queue:
+- R356: literature dive 20, cold-start priors in rating and recommender systems.
+- R357: off-season draft quality (hero-pool breadth and counter score in off-season events) as a season-start prior.
+- R358: box-score speed in a team's first 5 series only, across all leagues, as a fast prior update (skip if it collapses to R43/R85).
+- R359: prior variance by league-season parity (how bunched last season's table was).
+- R360: data check, from Dec 12 (M8 draw).
+- R361: GitHub rows 348-360 and site status.
+- R362: brainstorm 4.
+- R363: meta-review 24.
+
+## 401. Round 356: literature dive 20, cold-start priors
+
+notes/LITERATURE_COLDSTART_2026-12.md covers TrueSkill, Matchbox feature priors, evaluations of rating systems, and SP+/TeamRankings preseason components. Most of it has already been tested here:
+- feature-based prior mean (R2, R103, R336);
+- two-season mix (R27);
+- headcount continuity (R26, R103);
+- global early shrink (R28, R157);
+- production-weighted continuity (a watch item since R223).
+
+One idea is new: a **team-specific start variance driven by roster turnover**, the TrueSkill idea that "newer" entities should learn faster. Earlier rounds changed the prior mean or the global shrink, never a per-team start variance. R359 is widened to test turnover-scaled variance together with the parity scaling.
+
+## 402. Round 357: off-season draft quality as a season-start prior (NULL by prior evidence, no script)
+
+This is a duplicate of earlier rounds, so no new test was run:
+- **R15 (items 52-53):** a team's draft edge (hero form plus counters of its picks) barely persists. The correlation from one tournament to the next is r 0.04-0.07 (642 team pairs). A team's decayed past draft edge adds 0.0000 LL (CI ±0.0004) to pre-series predictions.
+- **R32:** pre-draft meta fit of a team's hero pool was +0.0010 LL (worse), and +0.0013 in the first 5 series.
+- **R23, R133, R184, R187:** hero-pool variety, depth, entropy and overlap were all null.
+- **R219:** off-season coverage is thin. 54% of 357 returning MPL team-seasons played anything off-season (median 5 series, roughly 12 maps). An off-season draft-edge estimate from about 12 maps of a trait with r below 0.1 has reliability near 0, so it cannot move a season-start prior.
+
+The idea is closed. The draft only carries information once heroes are locked, and that is already used live (R11-R13).
+
+## 403. Round 358: first-5 margin speed (first5_margin.py, first5_margin_check.py) NOT ADOPTED, weak hint
+
+R43 weighted every map's Elo step by win speed all season. That was null overall and in the first 5 series. Its `n` argument was never used. This round applies the weight only while a team has played fewer than n maps of the tournament. The weight is (16 min / duration)^m, clipped 0.5-2, with n in {6, 12} and m in {0, 0.5, 1, 1.5}. Settings were chosen per league and year on the previous two years, then tested rolling 2019-26 over 3,492 series. The ensemble is Elo plus EB-Kalman, and the comparison baseline is identical to the official ensemble (max difference 8e-6).
+
+| Slice | LL change | CI |
+|---|---|---|
+| All series | -0.0004 | -0.0011..+0.0003 |
+| First-5 series (n 1,373) | -0.0015 | -0.0028..-0.0002 |
+| First 5, 2019-22 | -0.0025 | -0.0045..-0.0006 |
+| First 5, 2023-26 | -0.0007 | -0.0023..+0.0010 |
+| Wider m grid (up to 3), all series | -0.0003 | n.s. |
+| Wider m grid, first 5 | -0.0011 | n.s. |
+
+The first-5 accuracy of the ensemble went from 64.6% to 64.9%. m = 1.5, the edge of the grid, was chosen for 67% of series.
+
+Reading: fast early wins say a little about a team's true strength while its rating is still unsettled. But the gain lives mostly in 2019-22, fades in recent years, is not significant overall, and depends on the grid. It does not pass the gate. It is logged as a watch item for S19 week 1-2 (prospective: first-5 ensemble LL with and without the weight, cumulative).
+
+## 404. Round 359: team-specific start variance (start_variance.py, out_start_variance.json) NULL
+
+This is the TrueSkill idea from R356: teams whose rosters changed should start with a wider rating uncertainty, so they re-rate faster.
+
+Setup:
+- EB-Kalman's start variance already has a two-level split on known-player share (0.6 or more vs less).
+- On top of that, each team's start variance was multiplied by (1 + bt x turnover) x parity^cp:
+  - turnover = 1 - the share of the roster that came from the same previous team;
+  - parity = the spread of the league's previous season relative to its earlier seasons, past data only.
+- Grid: bt in {0, 0.5, 1, 2} and cp in {-1, 0, 1}, crossed with the usual (scale, q).
+- rolling_eval picked the settings per league and year from the two previous years. The baseline reproduces the official predictions exactly.
+
+Results over 2019-26 (3,492 series):
+
+| Model | All series LL | CI | First-5 series LL |
+|---|---|---|---|
+| Ensemble | +0.0003 | -0.0005..+0.0011 | +0.0009 (n 1,373) |
+| eb_calibrated | +0.0008 | -0.0010..+0.0027 | +0.0018 |
+
+Ensemble accuracy went from 65.5% to 65.2%. The year-to-year signs are mixed.
+
+Reading: the extra freedom only overfits. The existing split on known-player share already captures how uncertain a team's start is. Faster re-rating of churned teams does not close the early-season gap, consistent with R28/R157 (early shrink already priced) and R22b (faster early learning null). Closed.
+
+## 405. Round 360: data check
+
+Nothing new. The newest ranked snapshot is 2026-12-07.csv and the newest Mac snapshot is mac_update_2026-12-06b. MLBBHub /api/v2/events/m8 shows 0 matches (results_published false). The M8 draw is expected from Dec 12.
+
+## 406. Round 361: housekeeping
+
+GitHub rows 348-361 are in github_publish/research_rows_348-361.md. Site research_status updated to 361 rounds, 284 tests, 12 adopted.

@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-347: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-361: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -386,6 +386,20 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 345 | Data check + brainstorm 2 | Public proxies for expert knowledge were all tested earlier | Notes only |
 | 346 | What expert rankings know | Public proxies explain part of the experts' ranks but not results; leftover expert signal .20 (CI .007 to .345), likely private info such as scrims | Descriptive |
 | 347 | Housekeeping | Public log rows and website status updated | No change |
+| 348 | Meta-review 22 | Next ideas queued | Review |
+| 349 | How much is pre-season information worth? (oracle blend) | Knowing true strength at half weight would give 68.5% (+3 pts); expert-level information is worth only ~0.003 log loss, +0.4 pt | Descriptive |
+| 350 | Prospective pre-season ranking log | Protocol and pre-registered rule (12+ league-seasons, rank correlation .25+, CI excluding 0) | Notes only |
+| 351 | Watch-list readiness | 7 frozen tests and 10 watch items, with pass rules in the M8 runbook | Notes only |
+| 352 | Summary doc update | Rounds 338-351 | Summary doc |
+| 353 | Brainstorm 3 | 5 reframed questions; 4 already answered by earlier rounds | Notes only |
+| 354 | Live model's gap to an oracle | 0.0105 log loss, 71% of it early in the season; the draft gain is the same with the oracle (independent signals) | Descriptive |
+| 355 | Meta-review 23 | One lever left: early-season team strength | Review |
+| 356 | Literature dive 19: cold-start priors (TrueSkill, Matchbox, SP+) | One new idea: scale start-of-season uncertainty by roster turnover | Notes only |
+| 357 | Off-season draft quality as a prior | Duplicate of rounds 15/32/219: drafting edge is not a stable team trait | Null |
+| 358 | Weighting fast early wins more (first 6-12 maps) | First 5 series -0.0015 log loss (CI excludes 0) but mostly 2019-22; not significant overall | Watch item |
+| 359 | Start-of-season variance by roster turnover and league parity | +0.0003 log loss, not significant | Null |
+| 360 | Data check | Nothing new | No change |
+| 361 | Housekeeping | Public log rows and website status updated | No change |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

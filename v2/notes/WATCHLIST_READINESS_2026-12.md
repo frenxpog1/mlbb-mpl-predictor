@@ -1,0 +1,41 @@
+# Watch-list readiness (round 351, 2026-12-07)
+
+Every pending check: what it needs, when, whether a script exists, and its pass rule. Nothing gets refit on new data. The general rule from notes/PREREGISTERED_S19.md is a one-sided p < .05 with no refit, unless a row below says otherwise.
+
+## Pre-registered (frozen) tests, notes/PREREGISTERED_S19.md
+| # | Item | Data needed | Earliest | Script | Pass rule | Next step |
+|---|---|---|---|---|---|---|
+| F1 | Experienced-core index | S19 domestic results | ~May 2027 (S19 end) | score_preregistered.py | frozen rule in PREREGISTERED_S19 | run after S19 |
+| F2 | Stomp term (live) | M8 + S19 maps with durations | Jan 23 2027 (M8), S19 | score_preregistered.py | frozen | run after M8 / S19 |
+| F3 | Team1 listing bonus | S19 | S19 end | score_preregistered.py | frozen | |
+| F4 | Unrated newcomer discount | S19 | S19 end | score_preregistered.py | frozen | |
+| F5 | Hot underdog shrink | S19 | S19 end | score_preregistered.py | frozen | |
+| F6 | Exact-score extra variance | S19 + M8 | Jan 23 2027 | score_preregistered.py | frozen | |
+| F7 | International settings (group discount, sd 75, slow updates) | M8 | Jan 23 2027 | picks/m8_score.py | frozen | after each M8 day |
+
+## Watch items (reported, adopted only if they hold)
+| Item | Origin | Data needed | Earliest | Script | Pass rule | Next step |
+|---|---|---|---|---|---|---|
+| Strength-adjusted hero stats | R317-320 | S19 maps (MPL domestic) | S19 mid-season | tools/watch_score.py (automated) | LL improvement with series-bootstrap CI excluding 0, no refit | `tools/watch_score.py --after 2026-12-07` |
+| Underdog hero-uncertainty term | R241 | M8/S19 maps | Jan 2027 | draft_uncertainty.py (research script; manual) | **added now:** dLL < 0 with CI excluding 0 on post-2026-12-07 maps, frozen coefs | run draft_uncertainty.py restricted to day >= 2026-12-07 |
+| Role-specific counter weights | R171 | S19 maps | S19 mid | manual | **added now:** same as above | |
+| Champions start badly (-16 pts first 3 weeks) | R173 | S19 first 3 weeks, M8 champion | ~Mar 2027 | manual | **added now:** sign matches and 1-sided p < .10 (small n, descriptive) | |
+| Re-pick a hero just lost with (intl) | R174 | M8 drafts | Jan 23 2027 | manual | **added now:** sign matches, report n | |
+| Lower bracket vs unbeaten (playoffs) | R165 | S19 playoffs | ~May 2027 | manual | descriptive only (36 cases) | |
+| Blue side in international Bo1 | R179 | M8 wildcard/Swiss Bo1 maps | Jan 2027 | manual | **added now:** blue rate vs 51.7%, binomial 1-sided p < .05 | |
+| Ranked hero win rates as draft prior | R334 | 30+ daily mlbb.io snapshots (6-hourly task) | ~2027-01-05 | **missing** (to write when data is ready) | R332 screen (ambiguity >= 2x, signal >= 0.05), then dLL CI excluding 0 on M8/S19 maps | write ranked_prior.py in January |
+| Expert pre-season rankings | R343-346 | pre-week-1 articles, PH S19 / ID S19 / MY S18 | Feb-Mar 2027 | preseason_rank.py --season | >= 12 league-seasons; rho >= .25 and season-block CI excluding 0 | follow PRESEASON_RANKING_LOG.md |
+| Player age (birth dates) | R335/338 | Mac player_cache coverage count | next Mac session | **missing** (parse step) | coverage >= 60%, then rolling test like R336 | data-expansion thread / RC |
+
+## M8 runbook (notes/M8_RUNBOOK.md)
+| Step | Trigger | Script | Status |
+|---|---|---|---|
+| Swiss draw + rosters | Liquipedia M8 page (draw expected Dec 12-16) | Mac snapshot, then picks/m8_model.py | waiting |
+| Pre-event odds | after the snapshot | picks/m8_sim.py --sims 20000 | ready |
+| Daily scoring | each match day Dec 17 - Jan 23 | picks/m8_score.py | ready |
+| Frenx's title pick (Team Falcons PH) | after Jan 23 | frenx_vs_model/m8_title_picks.csv | ready |
+
+## Gaps found
+1. Six manual watch items had no written pass rule. Rules were added above (marked "added now", written before any new data exists).
+2. The ranked-prior script does not exist yet. Write it once the snapshots cover about 30 days.
+3. Player age has no parser. It needs a Mac session.

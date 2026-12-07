@@ -26,4 +26,9 @@ PH 62-76% (about 69%), ID 58-73%, MY 59-73%, SG 58-72%. A season outside these i
 - draft_agreement_cheatsheet.md (how often favourites win by draft agreement)
 - m8_draft_cheatsheet.md, draft_helper.py, live_model.py
 - Your title pick: Team Falcons PH (scored after Jan 23).
-- (R268) Bo5/Bo7 exact scores: Beta urn kappa 10 vs independent maps on M8 knockouts (MSL -0.038 LL n.s.; MPL R127 slightly worse n.s.).
+
+- R241 underdog hero-uncertainty term (riskier underdog drafts beat form slightly): -0.0010 LL 2025-26 test, 1 of 2 variants. Recheck on M8/S19 maps.
+- R317-R320 strength-adjusted hero stats (credit 0.5 + result - expected; hero_adjusted_all.py variant B, mm_adjusted.py): rolling -0.0006 n.s., MSL holdout -0.0025 borderline, 2021-22 worse. Score raw vs adjusted on M8/S19 maps, no refit.
+- R334 ranked-meta hero strength (mlbb.io daily snapshots since 2026-12-06): add ranked hero WR to the live-map draft features once 30+ snapshots exist (~2027-01-05); screen first (ambiguity >= 2x, signal >= 0.05), then score on M8/S19 maps.
+- R343-344 expert pre-season power rankings: residual over EB prior Spearman 0.22 (season-block CI -0.03..0.46, 69 team-seasons PH/ID/MY). Log the S19 pre-season ranking (before week 1) prospectively and score vs prior after the season. Research only, opinion data.
+- R358 first-5 margin speed (first5_margin.py): duration-weighted Elo steps only in a team's first 6-12 maps of the tournament. Rolling first-5 ensemble -0.0015 LL (CI -0.0028..-0.0002) but 2023-26 -0.0007 n.s., overall n.s., grid-sensitive. In S19 weeks 1-2, score the first-5 ensemble LL with vs without the weight (cumulative); adopt only if it holds over 2+ league-seasons.

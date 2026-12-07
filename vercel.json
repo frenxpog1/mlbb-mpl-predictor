@@ -1,6 +1,6 @@
 {
   "framework": null,
   "installCommand": "echo skip install",
-  "buildCommand": "echo static site, nothing to build",
-  "outputDirectory": "site"
+  "buildCommand": "pwd; if [ -f index.html ]; then D=.; elif [ -d site ]; then D=site; else D=../site; fi; echo \"using $D\"; rm -rf /tmp/o && mkdir -p /tmp/o && cp -r \"$D\"/. /tmp/o/ && rm -rf out && mv /tmp/o out && ls out",
+  "outputDirectory": "out"
 }

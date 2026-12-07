@@ -1,0 +1,243 @@
+{
+ "models": {
+  "frozen M8 (k32 r0.9 off16)": {
+   "n": 394,
+   "acc": 0.6599,
+   "ll": 0.6194,
+   "cross_region_acc": 0.7143,
+   "chosen": [
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 16,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 16,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 16,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 16,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 16,
+     "dom_carry": false,
+     "s": 0.0
+    }
+   ]
+  },
+  "rolling base grid": {
+   "n": 394,
+   "acc": 0.6751,
+   "ll": 0.6158,
+   "cross_region_acc": 0.7256,
+   "chosen": [
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 16,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    }
+   ],
+   "d_ll": -0.0036,
+   "ci95": [
+    -0.0131,
+    0.0062
+   ],
+   "p_holm": 1
+  },
+  "rolling + domestic carry": {
+   "n": 394,
+   "acc": 0.6751,
+   "ll": 0.6158,
+   "cross_region_acc": 0.7256,
+   "chosen": [
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 16,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    }
+   ],
+   "d_ll": -0.0036,
+   "ci95": [
+    -0.0131,
+    0.0062
+   ],
+   "p_holm": 1
+  },
+  "rolling + offset shrink": {
+   "n": 394,
+   "acc": 0.6751,
+   "ll": 0.6158,
+   "cross_region_acc": 0.7256,
+   "chosen": [
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 16,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    }
+   ],
+   "d_ll": -0.0036,
+   "ci95": [
+    -0.0131,
+    0.0062
+   ],
+   "p_holm": 0.934
+  },
+  "rolling all variants": {
+   "n": 394,
+   "acc": 0.6751,
+   "ll": 0.6158,
+   "cross_region_acc": 0.7256,
+   "chosen": [
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 16,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    },
+    {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 8,
+     "dom_carry": false,
+     "s": 0.0
+    }
+   ],
+   "d_ll": -0.0036,
+   "ci95": [
+    -0.0131,
+    0.0062
+   ],
+   "p_holm": 0.467
+  }
+ }
+}

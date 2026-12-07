@@ -1,0 +1,48 @@
+{
+ "weights": {
+  "form": 0.163,
+  "counter": 1.299
+ },
+ "persistence": {
+  "within_tournament": {
+   "n": 916,
+   "r": 0.085
+  },
+  "next_tournament": {
+   "n": 642,
+   "r": 0.07
+  }
+ },
+ "coef_last": [
+  0.117,
+  0.89,
+  -0.395
+ ],
+ "pre_series": {
+  "ensemble (recalibrated)": {
+   "n": 1865,
+   "ll": 0.6122,
+   "acc": 0.6649
+  },
+  "+team draft edge": {
+   "n": 1865,
+   "ll": 0.6122,
+   "acc": 0.6638,
+   "d_ll": 0.0001,
+   "ci95": [
+    -0.0003,
+    0.0004
+   ]
+  },
+  "ensemble (raw)": {
+   "n": 1865,
+   "ll": 0.6139,
+   "acc": 0.6627,
+   "d_ll": 0.0017,
+   "ci95": [
+    -0.0285,
+    0.0296
+   ]
+  }
+ }
+}

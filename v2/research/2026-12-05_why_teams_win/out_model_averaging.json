@@ -1,0 +1,56 @@
+{
+ "bma_T_chosen": 0,
+ "hedge_chosen": [
+  1.0,
+  0.97
+ ],
+ "tune_ll": {
+  "bma_tuned": 0.62535,
+  "equal_avg": 0.62535,
+  "hedge_tuned": 0.62439,
+  "pick": 0.63329
+ },
+ "bma_tuned": {
+  "n": 1865,
+  "elo_dLL_vs_pick": -0.00021,
+  "ci95": [
+   -0.00527,
+   0.0044
+  ],
+  "d_acc_pts": -0.43,
+  "ensemble_dLL_vs_shipped": 0.00088,
+  "ens_ci95": [
+   -0.0015,
+   0.00302
+  ]
+ },
+ "equal_avg": {
+  "n": 1865,
+  "elo_dLL_vs_pick": -0.00021,
+  "ci95": [
+   -0.00527,
+   0.0044
+  ],
+  "d_acc_pts": -0.43,
+  "ensemble_dLL_vs_shipped": 0.00088,
+  "ens_ci95": [
+   -0.0015,
+   0.00302
+  ]
+ },
+ "hedge_tuned": {
+  "n": 1865,
+  "elo_dLL_vs_pick": -0.00111,
+  "ci95": [
+   -0.00546,
+   0.00289
+  ],
+  "d_acc_pts": -0.05,
+  "ensemble_dLL_vs_shipped": 0.00046,
+  "ens_ci95": [
+   -0.00162,
+   0.0024
+  ]
+ },
+ "sanity_mean_abs_diff_rebuilt_vs_shipped_ensemble": 3e-06
+}

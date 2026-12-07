@@ -1,0 +1,52 @@
+{
+ "created": "2026-12-05",
+ "players": 3564,
+ "player_methods": {
+  "page": 1403,
+  "redirect": 344,
+  "no_page": 1512,
+  "not_fetched": 298,
+  "not_fetched_name_matched_to_page": 7
+ },
+ "players_in_2plus_competitions": 772,
+ "page_players_in_2plus": 625,
+ "team_keys": 1719,
+ "team_methods": {
+  "exact": 1193,
+  "normalized": 97,
+  "prefix_or_initials": 141,
+  "abbreviation_same_initial": 115,
+  "unmatched": 146,
+  "starts_at_later_word": 10,
+  "ambiguous": 17
+ },
+ "main_stage_series": 4514,
+ "series_with_both_rosters": 4175,
+ "by_league": {
+  "International": {
+   "series": 602,
+   "both_rosters": 571
+  },
+  "MPL ID": {
+   "series": 1262,
+   "both_rosters": 1205
+  },
+  "MPL MY": {
+   "series": 751,
+   "both_rosters": 655
+  },
+  "MPL MY/SG": {
+   "series": 340,
+   "both_rosters": 241
+  },
+  "MPL PH": {
+   "series": 1131,
+   "both_rosters": 1099
+  },
+  "MPL SG": {
+   "series": 428,
+   "both_rosters": 404
+  }
+ },
+ "admitted_to_training": false
+}

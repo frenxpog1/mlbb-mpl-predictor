@@ -1,0 +1,18 @@
+{
+ "created": "2026-12-05",
+ "source": "Liquipedia api.php (CC BY-SA 3.0), fetched on Frenx's Mac",
+ "pages": 70,
+ "rows": 8950,
+ "first_date": "2017-07-26",
+ "last_date": "2026-12-04",
+ "checks": {
+  "row_has_date": "FLAG",
+  "row_has_player": "FLAG",
+  "row_has_a_team": "FLAG"
+ },
+ "pages_without_rows": 6,
+ "templates": [
+  "Transfer Row"
+ ],
+ "admitted_to_training": false
+}

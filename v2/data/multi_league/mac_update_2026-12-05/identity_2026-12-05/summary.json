@@ -1,0 +1,71 @@
+{
+ "created": "2026-12-05",
+ "players": 4877,
+ "player_methods": {
+  "page": 1797,
+  "redirect": 416,
+  "no_page": 2663,
+  "not_fetched": 1
+ },
+ "players_in_2plus_competitions": 931,
+ "page_players_in_2plus": 751,
+ "team_keys": 2383,
+ "team_methods": {
+  "exact": 1720,
+  "normalized": 119,
+  "prefix_or_initials": 170,
+  "abbreviation_same_initial": 132,
+  "unmatched": 206,
+  "starts_at_later_word": 11,
+  "ambiguous": 25
+ },
+ "main_stage_series": 5564,
+ "series_with_both_rosters": 5159,
+ "by_league": {
+  "International": {
+   "series": 602,
+   "both_rosters": 571
+  },
+  "MPL Brazil": {
+   "series": 208,
+   "both_rosters": 208
+  },
+  "MPL Cambodia": {
+   "series": 287,
+   "both_rosters": 270
+  },
+  "MPL ID": {
+   "series": 1262,
+   "both_rosters": 1205
+  },
+  "MPL LATAM": {
+   "series": 155,
+   "both_rosters": 148
+  },
+  "MPL MENA": {
+   "series": 232,
+   "both_rosters": 223
+  },
+  "MPL MY": {
+   "series": 751,
+   "both_rosters": 655
+  },
+  "MPL MY/SG": {
+   "series": 340,
+   "both_rosters": 241
+  },
+  "MPL Myanmar": {
+   "series": 168,
+   "both_rosters": 135
+  },
+  "MPL PH": {
+   "series": 1131,
+   "both_rosters": 1099
+  },
+  "MPL SG": {
+   "series": 428,
+   "both_rosters": 404
+  }
+ },
+ "admitted_to_training": false
+}

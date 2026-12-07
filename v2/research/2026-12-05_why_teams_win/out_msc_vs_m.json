@@ -1,0 +1,239 @@
+{
+ "ph_by_event": {
+  "MSC/2017": {
+   "n": 7,
+   "ph_expected": 0.504,
+   "ph_won": 0.714,
+   "gap": 0.21
+  },
+  "MSC/2018": {
+   "n": 10,
+   "ph_expected": 0.709,
+   "ph_won": 0.9,
+   "gap": 0.191
+  },
+  "MSC/2019": {
+   "n": 10,
+   "ph_expected": 0.782,
+   "ph_won": 0.6,
+   "gap": -0.182
+  },
+  "M1 World Championship": {
+   "n": 8,
+   "ph_expected": 0.723,
+   "ph_won": 0.625,
+   "gap": -0.098
+  },
+  "M2 World Championship": {
+   "n": 11,
+   "ph_expected": 0.598,
+   "ph_won": 0.727,
+   "gap": 0.129
+  },
+  "MSC/2021": {
+   "n": 10,
+   "ph_expected": 0.722,
+   "ph_won": 0.9,
+   "gap": 0.178
+  },
+  "M3 World Championship": {
+   "n": 15,
+   "ph_expected": 0.794,
+   "ph_won": 0.867,
+   "gap": 0.073
+  },
+  "MSC/2022": {
+   "n": 10,
+   "ph_expected": 0.799,
+   "ph_won": 0.8,
+   "gap": 0.001
+  },
+  "M4 World Championship": {
+   "n": 13,
+   "ph_expected": 0.808,
+   "ph_won": 0.846,
+   "gap": 0.038
+  },
+  "MSC/2023": {
+   "n": 10,
+   "ph_expected": 0.768,
+   "ph_won": 0.8,
+   "gap": 0.032
+  },
+  "M5 World Championship": {
+   "n": 14,
+   "ph_expected": 0.705,
+   "ph_won": 0.786,
+   "gap": 0.081
+  },
+  "MSC/2024": {
+   "n": 8,
+   "ph_expected": 0.942,
+   "ph_won": 1.0,
+   "gap": 0.058
+  },
+  "M6 World Championship": {
+   "n": 11,
+   "ph_expected": 0.831,
+   "ph_won": 0.727,
+   "gap": -0.104
+  },
+  "MSC/2025": {
+   "n": 11,
+   "ph_expected": 0.823,
+   "ph_won": 0.818,
+   "gap": -0.005
+  },
+  "M7 World Championship": {
+   "n": 12,
+   "ph_expected": 0.827,
+   "ph_won": 0.833,
+   "gap": 0.007
+  },
+  "MSC/2026": {
+   "n": 8,
+   "ph_expected": 0.797,
+   "ph_won": 0.375,
+   "gap": -0.422
+  }
+ },
+ "ph_by_type": {
+  "MSC_all": {
+   "events": 9,
+   "n": 84,
+   "ph_expected": 0.765,
+   "ph_won": 0.774
+  },
+  "MSC_2022_26": {
+   "events": 5,
+   "n": 47,
+   "ph_expected": 0.822,
+   "ph_won": 0.766
+  },
+  "M-series_all": {
+   "events": 7,
+   "n": 84,
+   "ph_expected": 0.758,
+   "ph_won": 0.786
+  },
+  "M-series_2022_26": {
+   "events": 4,
+   "n": 50,
+   "ph_expected": 0.789,
+   "ph_won": 0.8
+  }
+ },
+ "msc_champion_next_m": {
+  "MSC/2017": {
+   "champion": "idonotsleep esports",
+   "next_m": "M1 World Championship",
+   "series": 0,
+   "expected_wins": 0.0,
+   "actual_wins": 0
+  },
+  "MSC/2018": {
+   "champion": "aether main",
+   "next_m": "M1 World Championship",
+   "series": 0,
+   "expected_wins": 0.0,
+   "actual_wins": 0
+  },
+  "MSC/2019": {
+   "champion": "louvre esports",
+   "next_m": "M1 World Championship",
+   "series": 0,
+   "expected_wins": 0.0,
+   "actual_wins": 0
+  },
+  "MSC/2021": {
+   "champion": "execration",
+   "next_m": "M3 World Championship",
+   "series": 0,
+   "expected_wins": 0.0,
+   "actual_wins": 0
+  },
+  "MSC/2022": {
+   "champion": "rsg ph",
+   "next_m": "M4 World Championship",
+   "series": 4,
+   "expected_wins": 1.9,
+   "actual_wins": 1
+  },
+  "MSC/2023": {
+   "champion": "onic",
+   "next_m": "M5 World Championship",
+   "series": 7,
+   "expected_wins": 5.4,
+   "actual_wins": 6
+  },
+  "MSC/2024": {
+   "champion": "selangor red giants",
+   "next_m": "M6 World Championship",
+   "series": 10,
+   "expected_wins": 6.2,
+   "actual_wins": 6
+  },
+  "MSC/2025": {
+   "champion": "team liquid ph",
+   "next_m": "M7 World Championship",
+   "series": 28,
+   "expected_wins": 14.6,
+   "actual_wins": 15
+  },
+  "MSC/2026": {
+   "champion": "team spirit",
+   "next_m": null
+  }
+ },
+ "msc_weight": {
+  "0": {
+   "m_series_ll": 0.6168,
+   "m_2022_26_ll": 0.64197,
+   "other_intl_ll": 0.62285,
+   "m_acc": 0.6636
+  },
+  "0.25": {
+   "m_series_ll": 0.61129,
+   "m_2022_26_ll": 0.6357,
+   "other_intl_ll": 0.61025,
+   "m_acc": 0.6788
+  },
+  "0.5": {
+   "m_series_ll": 0.60852,
+   "m_2022_26_ll": 0.63244,
+   "other_intl_ll": 0.60455,
+   "m_acc": 0.6727
+  },
+  "0.75": {
+   "m_series_ll": 0.60722,
+   "m_2022_26_ll": 0.63074,
+   "other_intl_ll": 0.60362,
+   "m_acc": 0.6576
+  },
+  "1.0": {
+   "m_series_ll": 0.60693,
+   "m_2022_26_ll": 0.63008,
+   "other_intl_ll": 0.60601,
+   "m_acc": 0.6636
+  },
+  "1.25": {
+   "m_series_ll": 0.60744,
+   "m_2022_26_ll": 0.63024,
+   "other_intl_ll": 0.61079,
+   "m_acc": 0.6788
+  },
+  "1.5": {
+   "m_series_ll": 0.60865,
+   "m_2022_26_ll": 0.63113,
+   "other_intl_ll": 0.61735,
+   "m_acc": 0.6758
+  }
+ },
+ "best_w_on_m": 1.0,
+ "dLL_m_best_vs_1": 0.0,
+ "ci": [
+  0.0,
+  0.0
+ ],
+ "m_series_n": 330
+}

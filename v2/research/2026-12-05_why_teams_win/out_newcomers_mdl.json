@@ -1,0 +1,75 @@
+{
+ "a": {
+  "newcomer_team_seasons": 137,
+  "desc": {
+   "all": {
+    "n": 641,
+    "newcomer_expected": 0.429,
+    "newcomer_won": 0.396
+   },
+   "2022_26": {
+    "n": 289,
+    "newcomer_expected": 0.427,
+    "newcomer_won": 0.381
+   }
+  },
+  "chosen_w": {
+   "2022": -0.1,
+   "2023": -0.1,
+   "2024": -0.1,
+   "2025": -0.05,
+   "2026": -0.15
+  },
+  "dLL": -0.00034,
+  "ci": [
+   -0.00107,
+   0.00041
+  ],
+  "n_test": 2339
+ },
+ "b": {
+  "summary": {
+   "neither": {
+    "n": 126,
+    "wr_before": 0.51,
+    "wr_after": 0.537,
+    "change": 0.027,
+    "change_if_below_half": 0.198,
+    "n_below_half": 53
+   },
+   "coach_and_mid": {
+    "n": 9,
+    "wr_before": 0.6,
+    "wr_after": 0.588,
+    "change": -0.012,
+    "change_if_below_half": 0.244,
+    "n_below_half": 3
+   },
+   "mid_only": {
+    "n": 16,
+    "wr_before": 0.604,
+    "wr_after": 0.506,
+    "change": -0.098,
+    "change_if_below_half": -0.067,
+    "n_below_half": 4
+   },
+   "coach_only": {
+    "n": 18,
+    "wr_before": 0.52,
+    "wr_after": 0.539,
+    "change": 0.018,
+    "change_if_below_half": 0.128,
+    "n_below_half": 6
+   }
+  },
+  "fuego": [
+   {
+    "team": "teamfuego",
+    "from_s": "MDL/Philippines/Season 7",
+    "to_s": "MDL/Philippines/Season 8",
+    "wr1": 0.4,
+    "wr2": 0.75
+   }
+  ]
+ }
+}

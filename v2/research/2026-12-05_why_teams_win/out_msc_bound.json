@@ -1,0 +1,35 @@
+{
+ "events": 16,
+ "flagged_series": 75,
+ "all": {
+  "n": 75,
+  "bound_won": 0.853,
+  "expected": 0.59,
+  "excess_pts": 26.3,
+  "z": 4.85
+ },
+ "playoffs": {
+  "n": 40,
+  "bound_won": 0.85,
+  "expected": 0.572,
+  "excess_pts": 27.8,
+  "z": 3.73
+ },
+ "regular": {
+  "n": 35,
+  "bound_won": 0.857,
+  "expected": 0.611,
+  "excess_pts": 24.6,
+  "z": 3.11
+ },
+ "tune_2021_22": -0.00285,
+ "rolling_2023_26": {
+  "n": 1865,
+  "dLL": -0.00429,
+  "ci": [
+   -0.00772,
+   -0.00048
+  ]
+ },
+ "full_coef": 1.361
+}

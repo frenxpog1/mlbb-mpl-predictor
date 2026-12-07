@@ -1,0 +1,90 @@
+{
+ "chosen_weight_on_C": 0.75,
+ "table": {
+  "0.0": {
+   "tune": {
+    "n": 169,
+    "accuracy": 0.6095,
+    "log_loss": 0.6542
+   },
+   "test": {
+    "n": 384,
+    "accuracy": 0.6823,
+    "log_loss": 0.5866
+   },
+   "S18": {
+    "n": 64,
+    "accuracy": 0.8281,
+    "log_loss": 0.4693
+   }
+  },
+  "0.25": {
+   "tune": {
+    "n": 169,
+    "accuracy": 0.6095,
+    "log_loss": 0.6509
+   },
+   "test": {
+    "n": 384,
+    "accuracy": 0.6927,
+    "log_loss": 0.5853
+   },
+   "S18": {
+    "n": 64,
+    "accuracy": 0.8438,
+    "log_loss": 0.4682
+   }
+  },
+  "0.5": {
+   "tune": {
+    "n": 169,
+    "accuracy": 0.6036,
+    "log_loss": 0.6488
+   },
+   "test": {
+    "n": 384,
+    "accuracy": 0.6953,
+    "log_loss": 0.5867
+   },
+   "S18": {
+    "n": 64,
+    "accuracy": 0.8438,
+    "log_loss": 0.4678
+   }
+  },
+  "0.75": {
+   "tune": {
+    "n": 169,
+    "accuracy": 0.6213,
+    "log_loss": 0.6479
+   },
+   "test": {
+    "n": 384,
+    "accuracy": 0.6849,
+    "log_loss": 0.5911
+   },
+   "S18": {
+    "n": 64,
+    "accuracy": 0.8438,
+    "log_loss": 0.4681
+   }
+  },
+  "1.0": {
+   "tune": {
+    "n": 169,
+    "accuracy": 0.6272,
+    "log_loss": 0.6481
+   },
+   "test": {
+    "n": 384,
+    "accuracy": 0.6667,
+    "log_loss": 0.5982
+   },
+   "S18": {
+    "n": 64,
+    "accuracy": 0.8125,
+    "log_loss": 0.4689
+   }
+  }
+ }
+}

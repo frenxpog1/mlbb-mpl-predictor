@@ -1,0 +1,54 @@
+{
+ "coach_flagged_team_seasons": 430,
+ "domestic_series_with_both_known": 715,
+ "domestic": {
+  "imp": {
+   "n": 582,
+   "flagged_won": 0.522,
+   "expected": 0.513,
+   "excess_pts": 0.9,
+   "z": 0.48
+  },
+  "ph_abroad": {
+   "n": 231,
+   "flagged_won": 0.485,
+   "expected": 0.488,
+   "excess_pts": -0.4,
+   "z": -0.12
+  }
+ },
+ "international": {
+  "imp": {
+   "n": 13,
+   "flagged_won": 0.231,
+   "expected": 0.546,
+   "excess_pts": -31.6,
+   "z": -2.59
+  },
+  "ph_abroad": {
+   "n": 22,
+   "flagged_won": 0.182,
+   "expected": 0.364,
+   "excess_pts": -18.2,
+   "z": -1.85
+  }
+ },
+ "rolling_2023_26": {
+  "imp": {
+   "n": 1865,
+   "dLL": 0.00038,
+   "ci": [
+    -0.00049,
+    0.00127
+   ]
+  },
+  "ph_abroad": {
+   "n": 1865,
+   "dLL": 9e-05,
+   "ci": [
+    -0.00028,
+    0.00046
+   ]
+  }
+ }
+}

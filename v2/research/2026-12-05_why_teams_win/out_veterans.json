@@ -1,0 +1,279 @@
+{
+ "n": 3270,
+ "career_years": {
+  "coef_full": [
+   0.1078,
+   0.8635,
+   0.09
+  ],
+  "n": 2267,
+  "dLL": 0.00142,
+  "ci": [
+   -0.00261,
+   0.00587
+  ],
+  "acc": [
+   0.6634,
+   0.6542
+  ]
+ },
+ "titleless_vet_share": {
+  "coef_full": [
+   0.1083,
+   0.8904,
+   -0.4277
+  ],
+  "n": 2267,
+  "dLL": 0.00077,
+  "ci": [
+   -0.00124,
+   0.00278
+  ],
+  "acc": [
+   0.6634,
+   0.6621
+  ]
+ },
+ "champion_share": {
+  "coef_full": [
+   0.1059,
+   0.8318,
+   0.3023
+  ],
+  "n": 2267,
+  "dLL": -0.00207,
+  "ci": [
+   -0.00401,
+   -0.00013
+  ],
+  "acc": [
+   0.6634,
+   0.6603
+  ]
+ },
+ "all3": {
+  "coef_full": [
+   0.1073,
+   0.8171,
+   0.0904,
+   -0.5191,
+   0.1142
+  ],
+  "n": 2267,
+  "dLL": 0.00172,
+  "ci": [
+   -0.00409,
+   0.00786
+  ],
+  "acc": [
+   0.6634,
+   0.6568
+  ]
+ },
+ "team_season_resid_corr": {
+  "n": 330,
+  "vet_share": -0.11,
+  "career": 0.058
+ },
+ "teams_vet_share_ge_40pct": {
+  "n": 30,
+  "mean_resid_pts": -1.0
+ },
+ "examples": {
+  "page:Pheww": [
+   {
+    "team": "MPL/Philippines/Season 3|cignal ultra",
+    "n": 13,
+    "won": 0.54,
+    "expected": 0.61
+   },
+   {
+    "team": "MPL/Philippines/Season 4|cignal ultra",
+    "n": 9,
+    "won": 0.22,
+    "expected": 0.42
+   },
+   {
+    "team": "MPL/Philippines/Season 5|bren esports",
+    "n": 12,
+    "won": 0.75,
+    "expected": 0.66
+   },
+   {
+    "team": "MPL/Philippines/Season 6|bren esports",
+    "n": 16,
+    "won": 0.94,
+    "expected": 0.79
+   },
+   {
+    "team": "MPL/Philippines/Season 7|bren esports",
+    "n": 15,
+    "won": 0.53,
+    "expected": 0.59
+   },
+   {
+    "team": "MPL/Philippines/Season 8|bren esports",
+    "n": 14,
+    "won": 0.36,
+    "expected": 0.4
+   }
+  ],
+  "page:Pheww_titles": 3,
+  "page:EDWARD": [
+   {
+    "team": "MPL/Philippines/Season 10|blacklist international",
+    "n": 17,
+    "won": 0.71,
+    "expected": 0.62
+   },
+   {
+    "team": "MPL/Philippines/Season 11|blacklist international",
+    "n": 18,
+    "won": 0.61,
+    "expected": 0.59
+   },
+   {
+    "team": "MPL/Philippines/Season 12|blacklist international",
+    "n": 19,
+    "won": 0.58,
+    "expected": 0.52
+   },
+   {
+    "team": "MPL/Philippines/Season 5|blacklist international",
+    "n": 11,
+    "won": 0.45,
+    "expected": 0.45
+   },
+   {
+    "team": "MPL/Philippines/Season 6|blacklist international",
+    "n": 14,
+    "won": 0.5,
+    "expected": 0.52
+   },
+   {
+    "team": "MPL/Philippines/Season 7|blacklist international",
+    "n": 14,
+    "won": 0.93,
+    "expected": 0.72
+   }
+  ],
+  "page:EDWARD_titles": 5,
+  "page:OhMyV33NUS": [
+   {
+    "team": "MPL/Philippines/Season 10|blacklist international",
+    "n": 17,
+    "won": 0.71,
+    "expected": 0.62
+   },
+   {
+    "team": "MPL/Philippines/Season 11|blacklist international",
+    "n": 18,
+    "won": 0.61,
+    "expected": 0.59
+   },
+   {
+    "team": "MPL/Philippines/Season 4|onic philippines",
+    "n": 13,
+    "won": 0.77,
+    "expected": 0.61
+   },
+   {
+    "team": "MPL/Philippines/Season 5|onic esports ph",
+    "n": 14,
+    "won": 0.71,
+    "expected": 0.63
+   },
+   {
+    "team": "MPL/Philippines/Season 6|onic philippines",
+    "n": 16,
+    "won": 0.62,
+    "expected": 0.58
+   },
+   {
+    "team": "MPL/Philippines/Season 7|blacklist international",
+    "n": 14,
+    "won": 0.93,
+    "expected": 0.72
+   }
+  ],
+  "page:OhMyV33NUS_titles": 4,
+  "page:Kelra": [
+   {
+    "team": "MPL/Indonesia/Season 18|onic",
+    "n": 17,
+    "won": 0.41,
+    "expected": 0.59
+   },
+   {
+    "team": "MPL/Philippines/Season 9|omega esports",
+    "n": 19,
+    "won": 0.47,
+    "expected": 0.43
+   },
+   {
+    "team": "MPL/Philippines/Season 10|omega esports",
+    "n": 15,
+    "won": 0.53,
+    "expected": 0.56
+   },
+   {
+    "team": "MPL/Philippines/Season 11|omega esports",
+    "n": 15,
+    "won": 0.4,
+    "expected": 0.44
+   },
+   {
+    "team": "MPL/Philippines/Season 12|omega esports",
+    "n": 15,
+    "won": 0.47,
+    "expected": 0.46
+   },
+   {
+    "team": "MPL/Philippines/Season 7|execration",
+    "n": 16,
+    "won": 0.5,
+    "expected": 0.48
+   }
+  ],
+  "page:Kelra_titles": 3,
+  "page:Ch4knu": [
+   {
+    "team": "MPL/Philippines/Season 10|omega esports",
+    "n": 15,
+    "won": 0.53,
+    "expected": 0.56
+   },
+   {
+    "team": "MPL/Philippines/Season 12|omega esports",
+    "n": 15,
+    "won": 0.47,
+    "expected": 0.46
+   },
+   {
+    "team": "MPL/Philippines/Season 4|execration",
+    "n": 12,
+    "won": 0.58,
+    "expected": 0.5
+   },
+   {
+    "team": "MPL/Philippines/Season 6|execration",
+    "n": 16,
+    "won": 0.56,
+    "expected": 0.53
+   },
+   {
+    "team": "MPL/Philippines/Season 7|execration",
+    "n": 16,
+    "won": 0.5,
+    "expected": 0.48
+   },
+   {
+    "team": "MPL/Philippines/Season 13|omega esports",
+    "n": 14,
+    "won": 0.21,
+    "expected": 0.35
+   }
+  ],
+  "page:Ch4knu_titles": 2
+ }
+}

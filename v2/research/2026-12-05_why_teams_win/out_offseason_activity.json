@@ -1,0 +1,88 @@
+{
+ "offseason_series_pool": 23766,
+ "returning_team_seasons": 357,
+ "share_active": 0.541,
+ "median_series_if_active": 5.0,
+ "all": {
+  "n": 3309,
+  "any_active": {
+   "coef": 0.0244,
+   "z": 1.66
+  },
+  "log_series": {
+   "coef": 0.0106,
+   "z": 1.36
+  },
+  "shrunk_winrate": {
+   "coef": 0.0786,
+   "z": 0.68
+  },
+  "resid_active_pts": 0.6,
+  "resid_idle_pts": -1.8
+ },
+ "<=2022": {
+  "n": 1473,
+  "any_active": {
+   "coef": 0.0236,
+   "z": 1.21
+  },
+  "log_series": {
+   "coef": 0.0072,
+   "z": 0.63
+  },
+  "shrunk_winrate": {
+   "coef": -0.1696,
+   "z": -0.85
+  },
+  "resid_active_pts": 0.9,
+  "resid_idle_pts": -1.5
+ },
+ "2023-26": {
+  "n": 1836,
+  "any_active": {
+   "coef": 0.0258,
+   "z": 1.2
+  },
+  "log_series": {
+   "coef": 0.0134,
+   "z": 1.26
+  },
+  "shrunk_winrate": {
+   "coef": 0.2136,
+   "z": 1.51
+  },
+  "resid_active_pts": 0.5,
+  "resid_idle_pts": -2.1
+ },
+ "term": {
+  "coef_any_winrate": [
+   -0.154,
+   -0.687
+  ],
+  "n_train": 496,
+  "n_test": 644,
+  "dLL": 0.00666,
+  "ci95": [
+   0.00217,
+   0.011
+  ]
+ },
+ "single_terms": {
+  "any": {
+   "coef": -0.168,
+   "dLL": 0.00525,
+   "ci95": [
+    0.0014,
+    0.00899
+   ]
+  },
+  "winrate": {
+   "coef": -0.758,
+   "dLL": 0.002,
+   "ci95": [
+    -0.00033,
+    0.00434
+   ]
+  }
+ }
+}

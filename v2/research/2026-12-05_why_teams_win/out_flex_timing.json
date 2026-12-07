@@ -1,0 +1,20 @@
+{
+ "maps": 3311,
+ "tournaments": 32,
+ "heroes_with_flex": 130,
+ "flex_mean": 0.38,
+ "flex_max": 1.258,
+ "ll_base": 0.6879,
+ "ll_with_early_flex": 0.6882,
+ "delta": 0.0003,
+ "ci": [
+  -0.0003,
+  0.001
+ ],
+ "coef_early_flex_full": -0.08,
+ "pick_position_ols_per_sd": {
+  "flex": -0.022,
+  "presence": -0.343
+ },
+ "note": "pick position 0-4 within team; negative = earlier. Flex from 2023+ role lists applied to 2020-22 maps."
+}

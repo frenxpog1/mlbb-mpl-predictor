@@ -1,0 +1,32 @@
+{
+ "created": "2026-12-05",
+ "source": "Liquipedia api.php (CC BY-SA 3.0), fetched on Frenx's Mac",
+ "pages": 568,
+ "queue_left": 0,
+ "not_returned": [
+  "M6 World Championship/Showmatch"
+ ],
+ "series_rows": 5191,
+ "played": 5180,
+ "maps": 11460,
+ "roster_rows": 9499,
+ "checks": {
+  "agrees_with_dex_layer:FLAG": 1,
+  "agrees_with_dex_layer:pass": 4,
+  "date_readable:FLAG": 38,
+  "date_readable:pass": 5142,
+  "draft_complete_when_present:pass": 22632,
+  "every_match_in_a_container:pass": 559,
+  "game_numbers_contiguous:pass": 4542,
+  "no_duplicate_series:FLAG": 5,
+  "opponent_score_equals_map_wins:FLAG": 3,
+  "opponent_score_equals_map_wins:pass": 196,
+  "pages_outside_scope_with_matches:pass": 1,
+  "ph_matches_official:FLAG": 2,
+  "ph_matches_official:pass": 11,
+  "timezone_unambiguous:FLAG": 156,
+  "winner_reached_majority:FLAG": 2,
+  "winner_reached_majority:pass": 3666
+ },
+ "admitted_to_training": false
+}

@@ -1,0 +1,50 @@
+{
+ "finals_scored": 73,
+ "domestic": 59,
+ "international": 14,
+ "favourite_won": 0.603,
+ "player_experience": {
+  "all": {
+   "n": 69,
+   "more_experienced_won": 0.536,
+   "expected": 0.563,
+   "excess_pts": -2.7,
+   "z": -0.49
+  },
+  "domestic": {
+   "n": 56,
+   "more_experienced_won": 0.554,
+   "expected": 0.574,
+   "excess_pts": -2.0,
+   "z": -0.34
+  },
+  "international": {
+   "n": 13,
+   "more_experienced_won": 0.462,
+   "expected": 0.516,
+   "excess_pts": -5.4,
+   "z": -0.44
+  }
+ },
+ "org_experience": {
+  "all": {
+   "n": 57,
+   "more_experienced_won": 0.474,
+   "expected": 0.573,
+   "excess_pts": -9.9,
+   "z": -1.66
+  }
+ },
+ "loo_player_term": {
+  "n": 73,
+  "dLL": 0.0127,
+  "se": 0.0029,
+  "full_coef": -0.063
+ },
+ "loo_org_term": {
+  "n": 73,
+  "dLL": -0.0052,
+  "se": 0.032,
+  "full_coef": -0.13
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "created": "2026-12-05",
+ "leagues": {
+  "MPL PH": {
+   "own_league_only": {
+    "settings": {
+     "k": 16,
+     "regress": 0.5
+    },
+    "tune": {
+     "n": 267,
+     "accuracy": 0.5655,
+     "log_loss": 0.6535
+    },
+    "test": {
+     "n": 512,
+     "accuracy": 0.6953,
+     "log_loss": 0.5949
+    }
+   },
+   "pooled_all_leagues": {
+    "settings": {
+     "k": 16,
+     "regress": 0.5,
+     "k_off": 64
+    },
+    "tune": {
+     "n": 267,
+     "accuracy": 0.573,
+     "log_loss": 0.6538
+    },
+    "test": {
+     "n": 512,
+     "accuracy": 0.6797,
+     "log_loss": 0.5995
+    }
+   },
+   "luck_ceiling": {
+    "true_win_share_sd": 0.15,
+    "strength_sd_elo": 112.5,
+    "bo3_ceiling": 0.724,
+    "seasons": 8
+   }
+  },
+  "MPL ID": {
+   "own_league_only": {
+    "settings": {
+     "k": 16,
+     "regress": 0.9
+    },
+    "tune": {
+     "n": 256,
+     "accuracy": 0.668,
+     "log_loss": 0.5861
+    },
+    "test": {
+     "n": 624,
+     "accuracy": 0.6298,
+     "log_loss": 0.6481
+    }
+   },
+   "pooled_all_leagues": {
+    "settings": {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 64
+    },
+    "tune": {
+     "n": 256,
+     "accuracy": 0.6836,
+     "log_loss": 0.5864
+    },
+    "test": {
+     "n": 624,
+     "accuracy": 0.6298,
+     "log_loss": 0.6462
+    }
+   },
+   "luck_ceiling": {
+    "true_win_share_sd": 0.109,
+    "strength_sd_elo": 70.7,
+    "bo3_ceiling": 0.657,
+    "seasons": 8
+   }
+  },
+  "MPL MY": {
+   "own_league_only": {
+    "settings": {
+     "k": 24,
+     "regress": 0.5
+    },
+    "tune": {
+     "n": 300,
+     "accuracy": 0.6233,
+     "log_loss": 0.6597
+    },
+    "test": {
+     "n": 451,
+     "accuracy": 0.6718,
+     "log_loss": 0.6084
+    }
+   },
+   "pooled_all_leagues": {
+    "settings": {
+     "k": 16,
+     "regress": 0.9,
+     "k_off": 16
+    },
+    "tune": {
+     "n": 300,
+     "accuracy": 0.6267,
+     "log_loss": 0.656
+    },
+    "test": {
+     "n": 451,
+     "accuracy": 0.6608,
+     "log_loss": 0.6077
+    }
+   },
+   "luck_ceiling": {
+    "true_win_share_sd": 0.16,
+    "strength_sd_elo": 114.3,
+    "bo3_ceiling": 0.726,
+    "seasons": 8
+   }
+  },
+  "MPL SG": {
+   "own_league_only": {
+    "settings": {
+     "k": 48,
+     "regress": 0.9
+    },
+    "tune": {
+     "n": 144,
+     "accuracy": 0.6944,
+     "log_loss": 0.5777
+    },
+    "test": {
+     "n": 278,
+     "accuracy": 0.6151,
+     "log_loss": 0.653
+    }
+   },
+   "pooled_all_leagues": {
+    "settings": {
+     "k": 32,
+     "regress": 0.9,
+     "k_off": 0
+    },
+    "tune": {
+     "n": 144,
+     "accuracy": 0.6944,
+     "log_loss": 0.5915
+    },
+    "test": {
+     "n": 278,
+     "accuracy": 0.6259,
+     "log_loss": 0.6434
+    }
+   },
+   "luck_ceiling": {
+    "true_win_share_sd": 0.148,
+    "strength_sd_elo": 101.9,
+    "bo3_ceiling": 0.709,
+    "seasons": 8
+   }
+  }
+ },
+ "international": {
+  "ratings_no_league_offsets": {
+   "settings": {
+    "k": 32,
+    "regress": 0.9
+   },
+   "tune": {
+    "n": 198,
+    "accuracy": 0.702,
+    "log_loss": 0.5841
+   },
+   "test": {
+    "n": 394,
+    "accuracy": 0.6447,
+    "log_loss": 0.6308
+   }
+  },
+  "ratings_with_league_offsets": {
+   "settings": {
+    "k": 32,
+    "regress": 0.9,
+    "k_off": 16
+   },
+   "tune": {
+    "n": 198,
+    "accuracy": 0.7222,
+    "log_loss": 0.5808
+   },
+   "test": {
+    "n": 394,
+    "accuracy": 0.6599,
+    "log_loss": 0.6194
+   }
+  },
+  "region_record_only": {
+   "test": {
+    "n": 394,
+    "accuracy": 0.5914,
+    "log_loss": 0.6411
+   }
+  },
+  "with_offsets_cross_region_only": {
+   "n": 266,
+   "accuracy": 0.7143,
+   "log_loss": 0.5897
+  },
+  "learned_offsets_elo": {
+   "unknown": 182.0,
+   "MPL PH": 129.1,
+   "MPL ID": 79.5,
+   "other:mm": 62.3,
+   "other:us": 38.7,
+   "other:th": 18.5,
+   "other:cn": 13.5,
+   "other:tr": -6.6,
+   "other:mn": -8.8,
+   "other:vn": -14.0,
+   "other:jp": -15.2,
+   "other:ru": -18.3,
+   "other:peru": -19.7,
+   "other:br": -26.5,
+   "other:saudi arabia": -28.7,
+   "other:laos": -40.9,
+   "other:kh": -43.0,
+   "other:la": -54.9,
+   "MPL MY": -78.1,
+   "MPL SG": -169.0
+  }
+ },
+ "ph_gate": {
+  "n": 384,
+  "own_league": {
+   "n": 384,
+   "accuracy": 0.6771,
+   "log_loss": 0.6026
+  },
+  "pooled": {
+   "n": 384,
+   "accuracy": 0.651,
+   "log_loss": 0.6066
+  },
+  "delta_log_loss": 0.004,
+  "ci95": [
+   -0.0033,
+   0.0112
+  ],
+  "reference_team_elo_official_codes": "68.2% / 0.5866 on the same 384 series (earlier gate test)"
+ }
+}

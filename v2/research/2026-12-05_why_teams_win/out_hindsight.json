@@ -1,0 +1,66 @@
+{
+ "MPL PH": {
+  "walk_forward_elo": {
+   "series_2023_26": 512,
+   "accuracy_2023_26": 0.6953,
+   "log_loss_2023_26": 0.5949,
+   "rho_2021_26": 0.149,
+   "rho_se": 0.037
+  },
+  "hindsight_strength": {
+   "series_2023_26": 512,
+   "accuracy_2023_26": 0.7383,
+   "log_loss_2023_26": 0.5624,
+   "rho_2021_26": 0.025,
+   "rho_se": 0.042
+  }
+ },
+ "MPL ID": {
+  "walk_forward_elo": {
+   "series_2023_26": 624,
+   "accuracy_2023_26": 0.6298,
+   "log_loss_2023_26": 0.6481,
+   "rho_2021_26": 0.066,
+   "rho_se": 0.036
+  },
+  "hindsight_strength": {
+   "series_2023_26": 624,
+   "accuracy_2023_26": 0.641,
+   "log_loss_2023_26": 0.6346,
+   "rho_2021_26": 0.0,
+   "rho_se": 0.038
+  }
+ },
+ "MPL MY": {
+  "walk_forward_elo": {
+   "series_2023_26": 451,
+   "accuracy_2023_26": 0.6718,
+   "log_loss_2023_26": 0.6084,
+   "rho_2021_26": 0.116,
+   "rho_se": 0.038
+  },
+  "hindsight_strength": {
+   "series_2023_26": 451,
+   "accuracy_2023_26": 0.7361,
+   "log_loss_2023_26": 0.5563,
+   "rho_2021_26": -0.026,
+   "rho_se": 0.043
+  }
+ },
+ "MPL SG": {
+  "walk_forward_elo": {
+   "series_2023_26": 278,
+   "accuracy_2023_26": 0.6151,
+   "log_loss_2023_26": 0.653,
+   "rho_2021_26": 0.156,
+   "rho_se": 0.056
+  },
+  "hindsight_strength": {
+   "series_2023_26": 278,
+   "accuracy_2023_26": 0.6727,
+   "log_loss_2023_26": 0.6632,
+   "rho_2021_26": 0.037,
+   "rho_se": 0.061
+  }
+ }
+}

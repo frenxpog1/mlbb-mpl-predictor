@@ -1,0 +1,87 @@
+{
+ "maps": 3329,
+ "tournaments": 32,
+ "ll_base": 0.6878,
+ "share_mid_picks_opponent_had_played": 0.571,
+ "middle_picks": {
+  "delta": -0.0056,
+  "ci": [
+   -0.0113,
+   -0.0003
+  ],
+  "coef": [
+   -0.18
+  ]
+ },
+ "all_picks": {
+  "delta": -0.0069,
+  "ci": [
+   -0.013,
+   -0.0003
+  ],
+  "coef": [
+   -0.224
+  ]
+ },
+ "own_and_opp_comfort": {
+  "delta": -0.0069,
+  "ci": [
+   -0.0135,
+   -0.0006
+  ],
+  "coef": [
+   0.305,
+   -0.139
+  ]
+ },
+ "strength_proxy_only": {
+  "delta": -0.0407,
+  "ci": [
+   -0.0628,
+   -0.0202
+  ],
+  "coef": [
+   0.116,
+   1.09
+  ]
+ },
+ "all_picks_plus_strength_vs_strength_proxy": {
+  "delta": 0.0003,
+  "ci": [
+   0.0001,
+   0.0004
+  ]
+ },
+ "all_picks_plus_strength": {
+  "delta": -0.0404,
+  "ci": [
+   -0.0609,
+   -0.0205
+  ],
+  "coef": [
+   0.117,
+   1.09,
+   0.001
+  ]
+ },
+ "own_opp_plus_strength_vs_strength_proxy": {
+  "delta": 0.0003,
+  "ci": [
+   -0.0003,
+   0.001
+  ]
+ },
+ "own_opp_plus_strength": {
+  "delta": -0.0404,
+  "ci": [
+   -0.0613,
+   -0.0197
+  ],
+  "coef": [
+   0.116,
+   1.088,
+   0.066,
+   0.069
+  ]
+ }
+}

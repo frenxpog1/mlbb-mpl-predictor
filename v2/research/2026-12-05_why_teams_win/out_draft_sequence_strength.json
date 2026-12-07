@@ -1,0 +1,104 @@
+{
+ "maps": 343,
+ "tournaments": [
+  "MPL/Indonesia/Season 9",
+  "MPL/MYSG/Season 6",
+  "MPL/Malaysia/Season 8",
+  "MPL/Malaysia/Season 9",
+  "MPL/Philippines/Season 9",
+  "MPL/Singapore/Season 3"
+ ],
+ "strength_only_ll": 0.6815,
+ "full_draft_gain": 0.0049,
+ "full_ci": [
+  -0.0033,
+  0.008
+ ],
+ "steps": [
+  {
+   "after": "none",
+   "gain": 0.0,
+   "share": 0.0
+  },
+  {
+   "after": "B1",
+   "gain": -0.0023,
+   "share": -0.47
+  },
+  {
+   "after": "R1",
+   "gain": -0.0048,
+   "share": -0.97
+  },
+  {
+   "after": "R2",
+   "gain": -0.0036,
+   "share": -0.73
+  },
+  {
+   "after": "B2",
+   "gain": -0.0022,
+   "share": -0.44
+  },
+  {
+   "after": "B3",
+   "gain": 0.0007,
+   "share": 0.15
+  },
+  {
+   "after": "R3",
+   "gain": 0.0033,
+   "share": 0.66
+  },
+  {
+   "after": "R4",
+   "gain": 0.0074,
+   "share": 1.49
+  },
+  {
+   "after": "B4",
+   "gain": 0.0071,
+   "share": 1.44
+  },
+  {
+   "after": "B5",
+   "gain": 0.0047,
+   "share": 0.95
+  },
+  {
+   "after": "R5",
+   "gain": 0.0049,
+   "share": 1.0
+  }
+ ],
+ "counter_coef_single": 5.402,
+ "split_per_pair_coefs": {
+  "R5_last": 0.589,
+  "B4B5_vs_first4": 1.258,
+  "other": 3.568
+ },
+ "split_equal_value_expect": [
+  1.08,
+  1.728,
+  2.593
+ ],
+ "split_ci90": [
+  [
+   -2.14,
+   1.581
+  ],
+  [
+   -1.621,
+   5.48
+  ],
+  [
+   2.834,
+   6.232
+  ]
+ ],
+ "split_vs_single_ll": 0.0129,
+ "compare_r282_draft_only_shares_B1_R5step": [
+  0.37,
+  0.28
+ ]
+}

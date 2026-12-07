@@ -1,0 +1,20 @@
+{
+ "maps": 3329,
+ "tournaments": 32,
+ "mean_adherence": 0.249,
+ "ll_base": 0.6878,
+ "ll_with_adherence": 0.6882,
+ "delta": 0.0003,
+ "ci": [
+  0.0,
+  0.0007
+ ],
+ "coef_adherence_full": -0.026,
+ "blue_win_by_adherence_diff_tercile": {
+  "low": 0.53,
+  "mid": 0.494,
+  "high": 0.509
+ },
+ "team_trait_split_half_r": 0.446,
+ "team_tournaments": 243
+}

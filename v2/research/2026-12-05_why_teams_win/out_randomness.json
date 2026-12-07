@@ -1,0 +1,244 @@
+{
+ "MPL PH": {
+  "skill_share_all": 0.769,
+  "true_win_share_sd": 0.156,
+  "by_year": {
+   "2018": {
+    "seasons": 2,
+    "skill_share": 0.752,
+    "true_sd": 0.184
+   },
+   "2019": {
+    "seasons": 2,
+    "skill_share": 0.656,
+    "true_sd": 0.133
+   },
+   "2020": {
+    "seasons": 2,
+    "skill_share": 0.853,
+    "true_sd": 0.223
+   },
+   "2021": {
+    "seasons": 2,
+    "skill_share": 0.723,
+    "true_sd": 0.129
+   },
+   "2022": {
+    "seasons": 2,
+    "skill_share": 0.686,
+    "true_sd": 0.115
+   },
+   "2023": {
+    "seasons": 2,
+    "skill_share": 0.6,
+    "true_sd": 0.097
+   },
+   "2024": {
+    "seasons": 2,
+    "skill_share": 0.812,
+    "true_sd": 0.165
+   },
+   "2025": {
+    "seasons": 2,
+    "skill_share": 0.756,
+    "true_sd": 0.135
+   },
+   "2026": {
+    "seasons": 2,
+    "skill_share": 0.844,
+    "true_sd": 0.181
+   }
+  },
+  "within_season_persistence": 0.967,
+  "seasons_for_persistence": 18,
+  "intra_series": {
+   "series": 779,
+   "maps12_same": 462,
+   "expected_if_independent": 406.3,
+   "rho": 0.149,
+   "rho_se": 0.037,
+   "bo3": 601,
+   "bo3_sweeps": 369,
+   "bo3_sweeps_expected": 315.0
+  }
+ },
+ "MPL ID": {
+  "skill_share_all": 0.735,
+  "true_win_share_sd": 0.135,
+  "by_year": {
+   "2018": {
+    "seasons": 2,
+    "skill_share": 0.791,
+    "true_sd": 0.195
+   },
+   "2019": {
+    "seasons": 2,
+    "skill_share": 0.701,
+    "true_sd": 0.133
+   },
+   "2020": {
+    "seasons": 2,
+    "skill_share": 0.762,
+    "true_sd": 0.145
+   },
+   "2021": {
+    "seasons": 2,
+    "skill_share": 0.779,
+    "true_sd": 0.148
+   },
+   "2022": {
+    "seasons": 2,
+    "skill_share": 0.76,
+    "true_sd": 0.139
+   },
+   "2023": {
+    "seasons": 2,
+    "skill_share": 0.694,
+    "true_sd": 0.115
+   },
+   "2024": {
+    "seasons": 2,
+    "skill_share": 0.65,
+    "true_sd": 0.1
+   },
+   "2025": {
+    "seasons": 2,
+    "skill_share": 0.712,
+    "true_sd": 0.116
+   },
+   "2026": {
+    "seasons": 2,
+    "skill_share": 0.614,
+    "true_sd": 0.099
+   }
+  },
+  "within_season_persistence": 0.964,
+  "seasons_for_persistence": 18,
+  "intra_series": {
+   "series": 880,
+   "maps12_same": 497,
+   "expected_if_independent": 469.9,
+   "rho": 0.066,
+   "rho_se": 0.036,
+   "bo3": 742,
+   "bo3_sweeps": 415,
+   "bo3_sweeps_expected": 396.1
+  }
+ },
+ "MPL MY": {
+  "skill_share_all": 0.72,
+  "true_win_share_sd": 0.15,
+  "by_year": {
+   "2017": {
+    "seasons": 1,
+    "skill_share": 0.8,
+    "true_sd": 0.22
+   },
+   "2018": {
+    "seasons": 1,
+    "skill_share": 0.484,
+    "true_sd": 0.093
+   },
+   "2019": {
+    "seasons": 2,
+    "skill_share": 0.645,
+    "true_sd": 0.131
+   },
+   "2020": {
+    "seasons": 2,
+    "skill_share": 0.762,
+    "true_sd": 0.176
+   },
+   "2021": {
+    "seasons": 2,
+    "skill_share": 0.717,
+    "true_sd": 0.132
+   },
+   "2022": {
+    "seasons": 2,
+    "skill_share": 0.621,
+    "true_sd": 0.104
+   },
+   "2023": {
+    "seasons": 2,
+    "skill_share": 0.749,
+    "true_sd": 0.165
+   },
+   "2024": {
+    "seasons": 2,
+    "skill_share": 0.652,
+    "true_sd": 0.134
+   },
+   "2025": {
+    "seasons": 2,
+    "skill_share": 0.742,
+    "true_sd": 0.174
+   },
+   "2026": {
+    "seasons": 2,
+    "skill_share": 0.783,
+    "true_sd": 0.149
+   }
+  },
+  "within_season_persistence": 0.833,
+  "seasons_for_persistence": 18,
+  "intra_series": {
+   "series": 750,
+   "maps12_same": 435,
+   "expected_if_independent": 393.8,
+   "rho": 0.116,
+   "rho_se": 0.038,
+   "bo3": 517,
+   "bo3_sweeps": 296,
+   "bo3_sweeps_expected": 273.0
+  }
+ },
+ "MPL SG": {
+  "skill_share_all": 0.634,
+  "true_win_share_sd": 0.148,
+  "by_year": {
+   "2021": {
+    "seasons": 2,
+    "skill_share": 0.742,
+    "true_sd": 0.179
+   },
+   "2022": {
+    "seasons": 2,
+    "skill_share": 0.635,
+    "true_sd": 0.142
+   },
+   "2023": {
+    "seasons": 2,
+    "skill_share": 0.702,
+    "true_sd": 0.159
+   },
+   "2024": {
+    "seasons": 2,
+    "skill_share": 0.742,
+    "true_sd": 0.192
+   },
+   "2025": {
+    "seasons": 2,
+    "skill_share": 0.276,
+    "true_sd": 0.074
+   },
+   "2026": {
+    "seasons": 2,
+    "skill_share": 0.436,
+    "true_sd": 0.108
+   }
+  },
+  "within_season_persistence": 0.643,
+  "seasons_for_persistence": 9,
+  "intra_series": {
+   "series": 397,
+   "maps12_same": 248,
+   "expected_if_independent": 220.5,
+   "rho": 0.156,
+   "rho_se": 0.056,
+   "bo3": 225,
+   "bo3_sweeps": 145,
+   "bo3_sweeps_expected": 126.5
+  }
+ }
+}

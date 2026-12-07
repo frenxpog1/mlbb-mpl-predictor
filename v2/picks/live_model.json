@@ -1,0 +1,92 @@
+{
+ "created": "2026-12-05",
+ "source": "research/2026-12-05_why_teams_win/live_calibration.py",
+ "hero_half": 90,
+ "pair_half": 365,
+ "features_without_draft": [
+  "const",
+  "logit_map_p_pre",
+  "score_diff",
+  "team1_blue"
+ ],
+ "features_with_draft": [
+  "const",
+  "logit_map_p_pre",
+  "score_diff",
+  "team1_blue",
+  "form",
+  "counter"
+ ],
+ "coefs_without_draft": [
+  0.066,
+  0.9281,
+  0.147,
+  0.0883
+ ],
+ "coefs_with_draft": [
+  0.0639,
+  0.916,
+  0.1508,
+  0.0796,
+  0.2431,
+  2.8802
+ ],
+ "test_2023_26": {
+  "without_draft": {
+   "map_ll": 0.6529,
+   "map_acc": 0.617,
+   "series_ll": 0.5571,
+   "series_acc": 0.7099
+  },
+  "with_draft": {
+   "map_ll": 0.6475,
+   "map_acc": 0.6229,
+   "series_ll": 0.5543,
+   "series_acc": 0.7167
+  }
+ },
+ "hero_stats": "core + extra layer (mac_update_2026-12-06)",
+ "updated": "2026-12-06 round 102 (optional previous-map minutes term)",
+ "shrink": [
+  40,
+  10,
+  3
+ ],
+ "features_prev_map": "adds dm = +-max(0,(16-minutes)/4), sign +1 when team A lost the previous map (round 102)",
+ "coefs_without_draft_prev_map": [
+  0.0656,
+  0.9181,
+  0.0545,
+  0.0937,
+  -0.3364
+ ],
+ "coefs_with_draft_prev_map": [
+  0.0634,
+  0.9053,
+  0.0545,
+  0.085,
+  0.2476,
+  2.8989,
+  -0.3499
+ ],
+ "prev_map_test_2023_26": {
+  "without_draft_dLL": -0.00182,
+  "ci": [
+   -0.00309,
+   -0.00044
+  ],
+  "with_draft_dLL": -0.00193,
+  "ci_draft": [
+   -0.00326,
+   -0.00048
+  ],
+  "intl_2022_26_dLL": -0.00294,
+  "intl_ci": [
+   -0.00776,
+   0.00192
+  ],
+  "note": "used only when --prev-minutes and --last are given"
+ },
+ "exact_kappa_bo3": 10,
+ "exact_note": "round 127: Bo3 exact scores use Beta urn kappa 10; Bo5/Bo7 independent maps"
+}

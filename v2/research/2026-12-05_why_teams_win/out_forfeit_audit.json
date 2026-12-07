@@ -1,0 +1,152 @@
+{
+ "core": {
+  "series": 6896,
+  "status": {
+   "played": 6797,
+   "walkover": 27,
+   "no_result": 72
+  },
+  "played": 6797,
+  "score_only": 925,
+  "maps_under6": 1,
+  "maps_under5": 1,
+  "under5_examples": [
+   [
+    "lp1787-MPLIDS5MD6-m2",
+    "1",
+    "2:04"
+   ]
+  ],
+  "gapped_game_numbers": 0,
+  "map_vs_score_mismatch": 3,
+  "mismatch_examples": [
+   "lp1756-MPLMSS6MD4-m2",
+   "lp1864-MPLSGS1MD2-m8",
+   "lp10647-bVnq7IklqT-m2"
+  ],
+  "impossible_scores": 5,
+  "impossible_examples": [
+   "lp926-M1World1TH-r2m1",
+   "lp2405-m3J3Z79E8A-r1m1",
+   "lp13918-MPLLTMS3PL-r4m2",
+   "lp13774-MPLLAS2RD5-m1",
+   "lp10613-MSC24MMQQC-r1m1"
+  ],
+  "in_events": {
+   "short5": 1,
+   "mismatch": 3,
+   "impossible": 0,
+   "walkover_or_noresult": 0,
+   "score_only": 452
+  },
+  "impossible_detail": [
+   [
+    "lp926-M1World1TH-r2m1",
+    "5",
+    "1",
+    "2",
+    "regional_qualifier"
+   ],
+   [
+    "lp2405-m3J3Z79E8A-r1m1",
+    "3",
+    "0",
+    "1",
+    "qualifier"
+   ],
+   [
+    "lp13918-MPLLTMS3PL-r4m2",
+    "5",
+    "4",
+    "0",
+    "main"
+   ],
+   [
+    "lp13774-MPLLAS2RD5-m1",
+    "3",
+    "3",
+    "1",
+    "main"
+   ],
+   [
+    "lp10613-MSC24MMQQC-r1m1",
+    "5",
+    "1",
+    "2",
+    "regional_qualifier"
+   ]
+  ]
+ },
+ "extra": {
+  "series": 3386,
+  "status": {
+   "played": 3340,
+   "walkover": 18,
+   "no_result": 28
+  },
+  "played": 3340,
+  "score_only": 632,
+  "maps_under6": 0,
+  "maps_under5": 0,
+  "under5_examples": [],
+  "gapped_game_numbers": 0,
+  "map_vs_score_mismatch": 4,
+  "mismatch_examples": [
+   "lp8052-l46vJmlOhG-m13",
+   "lp7712-JSwn0LPjDI-m1",
+   "lp7712-vxMG2vr1rz-m6",
+   "lp7712-vxMG2vr1rz-m12"
+  ],
+  "impossible_scores": 7,
+  "impossible_examples": [
+   "lp7476-Haekb1KgKG-r1m1",
+   "lp7634-oGjFjDpoJQ-r1m1",
+   "lp12321-qJ9FZxDyB4-r1m1",
+   "lp16079-MDLPHS6RSP-r2m1",
+   "lp16079-MDLPHS6RSP-r2m2",
+   "lp16079-MDLPHS6RSP-r2m3",
+   "lp16079-MDLPHS6RSP-r2m4"
+  ]
+ },
+ "more": {
+  "series": 23749,
+  "status": {
+   "played": 22915,
+   "no_result": 377,
+   "walkover": 426,
+   "not_played": 31
+  },
+  "played": 22915,
+  "score_only": 7467,
+  "maps_under6": 2,
+  "maps_under5": 1,
+  "under5_examples": [
+   [
+    "lp2349-DGWIB2022C-m15",
+    "1",
+    "2:36"
+   ]
+  ],
+  "gapped_game_numbers": 11,
+  "map_vs_score_mismatch": 48,
+  "mismatch_examples": [
+   "lp16631-AZTCHA25PO-r1m1",
+   "lp16631-AZTCHA25PO-r1m2",
+   "lp16631-AZTCHA25PO-rxmtp",
+   "lp16631-AZTCHA25PO-r2m1",
+   "lp16619-AZCH25GFD2-m1",
+   "lp16619-AZCH25GFD4-m2"
+  ],
+  "impossible_scores": 119,
+  "impossible_examples": [
+   "lp12353-KCtZi6zdr8-r1m1",
+   "lp12437-n12MQbXWQS-r1m1",
+   "lp15282-BBROLS7POM-r2m3",
+   "lp15282-BBROLS7POM-r2m4",
+   "lp11305-KirVbMKbCx-r3m1",
+   "lp15255-Uz23RDwmzO-r1m1",
+   "lp2256-CGSKHJUN21-r1m1",
+   "lp7100-v2TUNufIDa-rxmtp"
+  ]
+ }
+}

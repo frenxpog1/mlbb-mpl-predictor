@@ -1,0 +1,68 @@
+{
+ "to2022": {
+  "next_map_prev_loser": {
+   "n": 3435,
+   "mean_edge": -0.0006,
+   "ci95": [
+    -0.0068,
+    0.0064
+   ],
+   "pos_share": 0.495
+  },
+  "map1_eventual_loser": {
+   "n": 2371,
+   "mean_edge": -0.0108,
+   "ci95": [
+    -0.0186,
+    -0.003
+   ],
+   "pos_share": 0.48
+  },
+  "prev_loser_won": 0.414,
+  "won_when_edge_pos": 0.431,
+  "won_when_edge_neg": 0.396,
+  "map2_loser_edge_map3_minus_map1": {
+   "n": 949,
+   "mean": 0.0028,
+   "ci95": [
+    -0.0154,
+    0.0195
+   ],
+   "edge_map1": -0.0009,
+   "edge_map3": 0.0019
+  }
+ },
+ "2023+": {
+  "next_map_prev_loser": {
+   "n": 5446,
+   "mean_edge": -0.0009,
+   "ci95": [
+    -0.0065,
+    0.0043
+   ],
+   "pos_share": 0.494
+  },
+  "map1_eventual_loser": {
+   "n": 3379,
+   "mean_edge": -0.0264,
+   "ci95": [
+    -0.0341,
+    -0.0194
+   ],
+   "pos_share": 0.439
+  },
+  "prev_loser_won": 0.432,
+  "won_when_edge_pos": 0.477,
+  "won_when_edge_neg": 0.387,
+  "map2_loser_edge_map3_minus_map1": {
+   "n": 1545,
+   "mean": 0.0026,
+   "ci95": [
+    -0.0118,
+    0.0168
+   ],
+   "edge_map1": 0.0114,
+   "edge_map3": 0.014
+  }
+ }
+}

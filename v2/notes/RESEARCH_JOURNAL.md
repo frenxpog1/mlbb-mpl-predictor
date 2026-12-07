@@ -1,0 +1,1524 @@
+# Research journal (running, newest first)
+
+## Round 295 (2026-12-07) S19 season-start pre-registration
+PREREGISTERED_S19.md season-start addendum: S1 transfer-filled priors (transfer_prior_rolling.py), S2 two-season memory
+(two_season.py ens_two), S3 experienced-core index on first-5 subset; scored on each team's first 5 S19 series,
+cumulative rule. Scripts frozen by md5. Null/retired season-start ideas listed as not added.
+
+## Round 294 (2026-12-07) pick-sequence weights with team strength (+ istlesports check)
+draft_sequence_strength.py: only 343 MPL maps (2022 S9 PH/ID/MY/MYSG, S8 MY, SG S3) are both draft-order and in the
+rolling test. With strength, full draft gain 0.0049 (CI -0.0033..+0.0080, n.s.); step shares erratic (negative until
+B3); the R288 'last pick ~2.5x' does not replicate (R5 per-pair 0.59 vs 1.08 equal-value, CI -2.1..1.6). R282/R288
+stay descriptive draft-only patterns, not confirmed with strength (sample too small). Also: istlesports.com (Frenx's
+link) = Liquipedia + id-mpl.com repackaged, no pick order/per-map lineups/timelines - not used.
+
+## Round 293 (2026-12-07) strength-control audit
+Draft-only tests R280-R290 audited. Team-count features only in R289 (fixed there). Reruns with the strength proxy in
+base and test (base LL 0.688 -> 0.647): adherence +0.0003, early flex +0.0002 - both stay null. Hero-only features
+(R282 sequence shares, R288 last-pick weight) have no team counts but could still absorb strength through hero choice;
+R294 checks them with real ratings on MPL 2022. R281 bans and R280 order checks have no outcome term.
+
+## Round 292 (2026-12-07) meta-review 15
+Data check 14:34Z: nothing new. R286-R291: 0 adopted (discipline = team style, flex null, last pick ~2.5x per pair,
+denial confounded by strength, era split ok, site refreshed). ~256 tests, 12 adopted, none since R225. Pick-order
+family mostly exhausted. Queue (grep-checked):
+- R293 strength-control audit (R289 lesson): list every draft-only or team-count test since R277 and re-check any
+  without a team-strength control.
+- R294 with-strength check of the pick-sequence weights: MPL 2022 draft-order maps in the live model (ratings known),
+  do blue's first pick and red's last counter still carry the most?
+- R295 S19 season-start addendum to PREREGISTERED_S19.md (options to freeze before S19 starts).
+- R296 lit dive 13: draft AI / sequential pick evaluation.
+- R297 M8 viewing pack note on draft reading (first pick, last counter, bans on open roles).
+- R298 data check.
+- R299 meta-review 16.
+
+## Round 291 (2026-12-07) showcase website refresh
+datasets/research_status on the showcase site now reads round 290, ~256 tests, 12 adopted, 0 since R200 (asset
+/_blob/e938f49f..., CSV in site_r291/). Pick-order work is descriptive, so the adopted list is unchanged.
+
+## Round 290 (2026-12-07) data check + era split of R282
+12:44Z: M8 still schedule only, no S19, snapshot 12-06b, m8_teams.csv still name fallback (0 players). Era split
+(draft_sequence_era.py): 2020-21 drafts carry almost no signal (845 maps, gain 0.001; shares meaningless); 2022+ (2,530
+maps, gain 0.0061) B1 31%, R5 step 21% - the first-pick/last-pick pattern holds where there is signal, slightly smaller.
+
+## Round 289 (2026-12-07) pick denial
+pick_denial.py, 3,329 draft-order maps. Raw, 'denial' looked significant (-0.0069 LL) but with the wrong sign: picking
+heroes you play more than the opponent helps. It is a strength proxy (comfort counts grow with games played): a team
+volume + win-rate proxy alone gives -0.041, and on top of it denial adds +0.0003 (CI +0.0001..+0.0004, coef 0.001),
+own/opp comfort +0.0003 n.s. Null. Lesson: in draft-only tests, team-count features need a strength control.
+
+## Round 288 (2026-12-07) last-pick counter value
+last_pick_counter.py, 3,311 draft-order maps: per counter pair, red's last pick (R5 x blue five) weighs ~2.5x an average
+pair (coef 0.99 vs 0.40 if equal, 90% CI 0.59-1.55); B4/B5 vs red's first four weigh less (0.27 vs 0.65, CI wide). So
+the last counter pick matters most per pair (matches R282's 28%), but splitting adds nothing to prediction (-0.0002 LL,
+CI -0.0012..+0.0009): the single counter term already captures it. Descriptive.
+
+## Round 287 (2026-12-07) flex-pick timing
+flex_timing.py, 3,311 draft-order maps: flex heroes are not picked earlier at equal presence (-0.02 slots per SD vs -0.34
+for presence) and early flex does not win (+0.0003 LL, CI -0.0003..+0.0010). Null; flex roles measured on 2023+ lists.
+
+## Round 286 (2026-12-07) draft discipline
+draft_discipline.py, 3,329 draft-order maps: teams mostly take contested heroes first (mean adherence +0.25) and how much
+they do is a stable team style (split-half r .45, 243 team-tournaments), but it does not win: +0.0003 LL (worse, CI
+0.0000-0.0007), coefficient ~0, blue win 53/49/51% by adherence-gap tercile. Null.
+
+## Round 285 (2026-12-07) meta-review 14
+Data check 12:27Z: nothing new (M8 matches 0; snapshot 12-06b). R280-R284: 0 adopted (pick order extended to 3,365 maps and
+confirmed by phase-2 bans; pick-sequence shares; readiness OK; summary doc refreshed). Totals ~250 tests, 12 adopted,
+none since R225. Queue R286-R292 (grep-checked: R119 ban denial, R112 MCTS lit, R137 flex, R15 team trait):
+- R286 draft discipline: on draft-order maps, does following meta priority (high-presence heroes picked early) win
+  beyond form+counters?
+- R287 flex-pick timing: heroes with ambiguous roles picked early vs late (hide role), effect beyond R137 hero flex.
+- R288 last-pick counter value: counter term for the final pick (R5/B5 pair) vs earlier picks, by era.
+- R289 pick denial: do blue's B2-B3 picks take heroes red wanted (red comfort/meta), and does denial pay off?
+  (R119 tested denial by bans only.)
+- R290 data check + M8 roster check.
+- R291 showcase website research_status refresh.
+- R292 meta-review 15.
+
+## Round 284 (2026-12-07) summary doc refresh
+Summary doc Aj2TCuJXVQ8vgCMAgZ9gxg has "Update, rounds 253-283" (pick order + ban confirmation, pick-sequence shares,
+Murphy, transitivity, M8 readiness, data rules). Next R285 meta-review 14.
+
+## Round 283 (2026-12-07) S19/M8 readiness + data check (12:21Z)
+MLBBHub: seasons PH/ID/MY still 17-18 (no S19); /events/m8 schedule only (matches 0, results_published false); /live empty.
+Newest Mac snapshot still mac_update_2026-12-06b; ranked snapshots up to 2026-12-07. Dry runs OK: m8_score.py (M7),
+m8_live.py --once, s19_preseason.py (S18 dry run), score_preregistered.py. Runbook unchanged. Next M8 slot 12-17 12:00Z.
+
+## Round 282 (2026-12-07) win chance along the real pick sequence
+draft_sequence.py, 3,375 draft-order maps (32 tournaments, mostly 2020-22), draft-only model, leave-one-tournament-out.
+Full draft -0.0054 LL vs side-only (CI 0.0009-0.0102; acc 51 -> 55%; weaker than modern MPL, as R15). Share of the edge
+after B1 37%, R2 39%, B3 43%, R3 53%, R4 58%, B5 72%, R5 100%: blue's first pick and red's last pick carry the most
+(first pick = top meta hero, last pick = counter with full view). Noisy per step. Descriptive; viewing aid only.
+
+## Round 281 (2026-12-07) phase-2 bans vs the opponent's open roles
+ban_phase2_roles.py on 2,602 draft-order maps (32 tournaments): a team's phase-2 bans hit a role the opponent has not yet
+filled 74.8% of the time vs 41.6% for its phase-1 bans (chance 42.9%); diff +0.33 (CI 0.31-0.35). They also hit the roles
+the opponent then picks last 62.7% vs 38.5%. Strong independent confirmation that these lists are real draft order and
+that ban phases are as assumed. Descriptive (bans are known before the map; R119 bans added nothing). Next R282.
+
+## Round 280 (2026-12-07) pick order in the extra + more layers
+pick_order_layers.py: of 267 tournaments (>=30 maps) in extra/more, 19 (1,555 maps) look like real snake draft order
+(mostly 2021-22: MDL ID S5, SEA Games 2021, women's leagues, Razer/Upoint invitationals; also GMX Lightborn 2025),
+240 (20,750 maps) role order, 8 unclear. Lower tiers switched to role order earlier than MPL. With R277: ~3,365 maps
+with likely draft order in total. No model change (R277: order adds nothing); R281/R282 can use the wider set.
+
+## Round 279 (2026-12-07) meta-review 13
+0 adopted R271-R278 (~244 tests, 12 adopted, none since R225). Pick order found (no gain). Queue R280-R285: pick order in
+extra/more layers, ban-phase validation, in-draft win probability by real sequence, S19/M8 readiness, summary doc,
+meta-review 14. Next: R280.
+
+## Round 278 (2026-12-07) data check + lit dive 12
+No new data. mElo/blade-chest need cyclic structure (none, R271); first-pick literature weak, matches R277. Next: R279
+meta-review 13.
+
+## Round 277 (2026-12-07) pick order found in pre-2023 Liquipedia lists (Frenx's request)
+13 tournaments / 1,810 maps follow the 1-2-2-2-2-1 snake in presence and form = likely real draft order. Late picks
+don't counter better; order features add nothing (+0.0009). Next: R278 lit dive 12, R279 meta-review 13.
+
+## Round 276 (2026-12-07) Dota 2 replication -> literature only
+OpenDota robots.txt disallows Anthropic agents -> not used, host removed. Literature: Dota/CS:GO map dependence and weak
+hero-only prediction match our MLBB findings. Next: R277 data check + lit dive 12.
+
+## Round 275 (2026-12-07) M8 monitoring plan
+notes/M8_MONITORING_PLAN.md: accuracy bands by checkpoint (final 80% 63-76%), e-process E>=20 rule (98.5% power if
+honest); versions need ~630 series. Next: R276 Dota 2 replication.
+
+## Round 274 (2026-12-07) forfeits/walkovers/remakes audit
+Walkovers never enter events(); 3 core series with map-vs-score contradictions and one 2:04 map flagged, not fixed
+(no second source, ~0 effect). Extra/more layers noisier but only feed draft stats from full-pick maps. Next: R275.
+
+## Round 273 (2026-12-07) Murphy decomposition
+Pre-match Brier: reliability 0.001, resolution 0.033, uncertainty 0.249; ensemble gain is resolution. Per-year
+reliability = binning noise. Gains need separating information, not recalibration. Learning-path addendum. Next: R274.
+
+## Round 272 (2026-12-07) hero Bradley-Terry ratings
+Joint hero ratings find the draft signal (-0.0053 vs no draft) but lose to adopted form+counter (+0.0014, CI excl 0),
+add-on also worse; corr with form 0.94. WORSE, no change. Next: R273 Murphy decomposition.
+
+## Round 271 (2026-12-07) intransitivity / style cycles
+Triangles: 321 cycles vs 442 simulated from ensemble odds (fewer in every league) = results more transitive than
+pre-match odds (season-start gap), no rock-paper-scissors. Blade-chest rank-2 term shrinks to zero (test 0.0000). NULL.
+Next: R272 hero Bradley-Terry ratings.
+
+## Round 270 (2026-12-07) meta-review 12
+Nothing new in data (M8 schedule only). 0 adopted R263-R268 (~236 tests, 12 adopted, none since R225). Queue R271-R278:
+intransitivity/blade-chest, hero Bradley-Terry ratings, Murphy decomposition, forfeit audit, M8 SPRT plan, Dota 2
+replication via OpenDota, data check + lit dive 12, meta-review 13. Next: R271.
+
+## Round 268 (2026-12-07) Bo5/Bo7 exact scores on MSL
+35 Bo5 + 6 Bo7: urn kappa 10 -0.038 LL Bo5 (CI spans 0); more 3-0s than independence (15 vs 9.7). Split with MPL
+(R127 urn slightly worse), crude Elo caveat. No change; watch item for M8 knockouts. Next: R270 meta-review 12.
+
+## Round 267 (2026-12-07) showcase website refresh
+Hero KPIs on the scoreboard, Research status section (266 rounds, ~230 tests, 12 adopted, 0 since R200), adopted
+list, MLBBHub credit. Data in research/2026-12-05_why_teams_win/site_r267/. Next: R268 Bo5 exact-score sheet vs MSL.
+
+## 2026-12-07 — Round 244: literature dive 8 (tournament formats)
+m8_sim already does the key thing (rating noise); pairing/seeding refinements wait for M8 seeds. Next: R245 data check.
+
+## 2026-12-07 — Round 243: information arrival (information_arrival.py)
+Results carry 98% of in-series learning; drafts matter in deciders (~5 pts). Viewing guide INFO_ARRIVAL.md.
+Next: R244 lit dive 8 (tournament formats).
+
+## 2026-12-07 — Round 242: Swiss-stage check of m8_sim (swiss_backtest.py)
+M6 Swiss odds beat naive clearly (log loss 0.52 vs 0.69); keep sd 150. Found M7 team-key duplicates (srg.og/SRG, dfyg).
+Next: R243 information arrival.
+
+## 2026-12-07 — Round 241: underdog draft risk (underdog_risk.py)
+Underdogs don't take more draft risk. Uncertainty term -0.0010 out of sample (1 of 2 variants) - watch item only.
+Next: R242 Swiss-stage calibration of m8_sim.
+
+## 2026-12-07 — Round 240: meta-review 8
+0 adopted in R233-R239. Queue R241-R246 (grep-checked):
+- R241 underdog draft risk: do underdogs pick higher-variance drafts (counter-heavy, low-form, rare heroes), and do
+  those drafts pay off for them beyond form+counters? (game-theory: trailing side should take variance).
+- R242 Swiss-stage calibration of picks/m8_sim.py: replay past Swiss stages (M6/M7 if Swiss in core) and compare
+  predicted qualification odds with outcomes (Brier vs naive), since M8 has a Swiss stage Jan 3-10.
+- R243 information arrival: per-series odds timeline (pre, G1 draft, G1 result, G2 draft, ...) on 2023-26; how much
+  each step moves the odds and reduces log loss - a 'when to trust the call' guide for Frenx's M8 viewing.
+- R244 literature dive 8: forecasting tournament formats (Swiss, double elimination) and simulation calibration.
+- R245 data freshness + M8 roster check (MLBBHub /events/m8, regions/seasons, Mac snapshot).
+- R246 meta-review 9.
+
+## 2026-12-07 — Round 239: S19 scoring path via MLBBHub (tools/hub_to_score.py)
+Pipeline check passes (925/925 map winners). Next: R240 meta-review 8.
+
+## 2026-12-07 — Round 238: literature dive 7 (player ratings)
+Fixed fives make player ratings noise; season-boundary carry already tested. Next: R239 S19/M8 scoring dry run on hub data.
+
+## 2026-12-07 — Round 237: MLBBHub data audit (hub_audit.py)
+Hub data agrees with Liquipedia/id-mpl.com on winners 99.9%, sides 100%, durations 98%, drafts 99%, players 100%.
+Next: R238 lit dive 7 (player rating systems).
+
+## 2026-12-07 — Round 236: player-hero comfort (comfort_hub.py)
+Null in all three leagues; no first-time-hero penalty. Next: R237 MLBBHub data audit.
+
+## 2026-12-07 — Round 235: player Elo from actual lineups, 3 leagues (player_elo_hub.py)
+Null (blend +0.003 LL vs ensemble on 203 S18 series). PH-only hint is one cell of nine. Next: R236 player-hero comfort.
+
+## 2026-12-07 — Round 234: mid-series substitutions (subs_hub.py)
+Too rare to test (14 of ~1,100 team-maps, n 10 usable). Next: R235 player ratings from actual lineups.
+
+## 2026-12-07 — Round 233: PH/MY/ID lineup deviation (lineup_hub.py)
+Null in all three leagues (series -1.2 pts, maps +1.8 pts, CIs span 0); replicates R8. Next: R234 mid-series subs.
+
+## 2026-12-07 — Round 232: meta-review 7
+0 adopted in R225-R231; tools ready for M8. Queue R233-R240 (grep-checked):
+- R233 PH/MY lineup deviation (MLBBHub S17-18 per-map players): a player outside the usual five, pre-series and
+  next-map; extends R8 (ID, -1.5 pts n.s.) and R185 (not testable then). Pool with ID for power.
+- R234 mid-series substitutions: a player swapped in after a lost map - next-map effect beyond score + stomp.
+- R235 player Elo from actual lineups for PH/MY S17-18 (R154 was ID-only weak candidate -0.0062); pooled 3 leagues.
+- R236 player-hero comfort for PH/MY (R16 was ID-only, null): player's own shrunk record on the hero vs hero form.
+- R237 data audit: MLBBHub durations (ID/MY) and lineups vs Liquipedia/id-mpl.com; flag disagreements.
+- R238 literature dive 7: player-level rating systems for team esports (TrueSkill/OpenSkill, lineup-based Elo).
+- R239 S19/M8 scoring dry run reading MLBBHub as source (score_preregistered.py input adapter, pseudo split).
+- R240 meta-review 8.
+
+## 2026-12-07 — Round 231: data freshness check
+Nothing new (no S19, M8 has no teams/matches yet, no newer snapshot). Next: R232 meta-review 7.
+
+## 2026-12-07 — Round 230: summary doc refreshed to round 229
+Next: R231 data freshness + M8 roster check.
+
+## 2026-12-07 — Round 229: literature dive 6 (in-play win probability)
+In-map models need a minute timeline we don't have; between-map dominance = stomp (adopted) + R225 watch item.
+Next: R230 summary doc refresh.
+
+## 2026-12-07 — Round 228: live poller replay over all S18 (m8_live_replay.py)
+Two bugs fixed before M8 (MY label-only game teams credited to team B; Bo7 finals listed as Bo5). 208/208 linked,
+557 maps; pipeline works end to end (in-sample, not a test). Next: R229 lit dive 6 (in-play objectives).
+
+## 2026-12-07 — Round 227: M8 live poller (picks/m8_live.py)
+Tool built and checked (once: no live games; replay of an S18 PH match equals live_model.py output). Runbook 3c.
+Next: R228 replay over all S18 matches (pipeline + calibration).
+
+## 2026-12-07 — Round 226: hero box-score prior (hero_boxscore.py)
+Null: damage share is role, not strength (as R8 for players). Next: R227 M8 live poller.
+
+## 2026-12-07 — Round 225: PH previous-map objectives (objectives_live.py)
+Fixed MLBBHub PH summary orientation (blue-first). Previous-map tower/gold dominance carries to the next map (all four
+-0.010 LL, CI just spans 0, n 209) - the stomp family. Watch item for S19/M8. Next: R226 hero box-score prior.
+
+## 2026-12-07 — Round 224: meta-review 6
+0 adopted in R209-R223; scoreboard unchanged. Queue R225-R232 (grep-checked):
+- R225 PH previous-map objective control (lord/turtle/towers/gold share, MLBBHub S17-18) in the live map model beyond
+  score + stomp (R10 tested last-map gold/kills on other data: <0.001; lord/turtle untested).
+- R226 hero strength from box scores (MLBBHub hero gold/damage efficiency) as a draft prior vs win-rate form - low
+  power (931 games), exploratory.
+- R227 M8 live poller: picks/m8_live.py polls MLBBHub /live (<= 1 request/min, well under 600/min) during M8 and
+  prints live_model odds after each map (score + previous-map minutes + draft) - product for Frenx's M8 viewing.
+- R228 dry run of the live poller against S18 match details (replay mode) to check the pipeline end to end.
+- R229 literature dive 6: in-play win probability from objectives (Dota/LoL), to plan live-model features for when
+  M8/S19 per-game data accumulates.
+- R230 summary doc refresh to R229.
+- R231 data freshness + M8 roster check (MLBBHub + Liquipedia), rerun m8_model/m8_sim/viewing pack if names land.
+- R232 meta-review 7.
+
+## 2026-12-07 — Round 223: literature dive 5 (off-season change)
+Literature agrees: regression + roster carry is what is predictable; experts don't beat last season. New watch item:
+production-weighted returning share (needs more season boundaries of MLBBHub box scores). Next: R224 meta-review 6.
+
+## 2026-12-07 — Rounds 221-222: MLBBHub API (new permitted source)
+MLBBHub gave permission (credit required). mpl.mlbbhub.com added to the allowlist; 425 responses fetched; 931 games
+with per-map players and box scores; scores agree with Liquipedia on 347/348 matched series. No pick order. Value is
+mostly forward (S19/M8 per-map lineups). Literature dive 5 moves to R223, meta-review 6 to R224.
+
+## 2026-12-07 — Round 220: S19 standings intervals
+s19_preseason.py now gives 80% bands; calibration needs ~140 Elo of pre-season rating error to cover 80% of actual
+win totals (schedule luck alone covers 51%). Next: R221 literature dive 5 (off-season change).
+
+## 2026-12-07 — Round 219: off-season activity (offseason_activity.py)
+Idle returning teams start ~2 pts below the model, active ones on par (z 1.7), but series-level terms fitted on
+<=2022 flip sign and hurt 2023-26. Null. Next: R220 S19 standings intervals.
+
+## 2026-12-07 — Round 218: model averaging over the Elo grid (model_averaging.py)
+Averaging beats picking for Elo alone in 2019-22 (0.633 -> 0.625) but not in 2023-26, and adds nothing inside the
+ensemble. Null. Next: R219 off-season activity.
+
+## 2026-12-07 — Round 217: coach change x previous strength (coach_strength.py)
+Null; if anything strong teams with a new coach do slightly better (n.s.). Coach family closed.
+Queue R218-R224 (grep-checked: no 'model averaging', 'off-season activity', 'conformal' in README):
+- R218 online Hedge / Bayesian model averaging over the Elo k/regress grid instead of picking one config per year
+  (R216 showed picks jump between grid edges - averaging may beat picking).
+- R219 off-season activity: maps/events a returning team played between MPL seasons (extra + more layers) vs its
+  first-10-series residual (R213 says the headroom is off-season change; activity is the one visible proxy left).
+- R220 conformal / bootstrap standings intervals for S19 (product for s19_preseason.py).
+- R221 literature dive 5: what predicts off-season change in team sports/esports (preseason ranking accuracy,
+  continuity indices, 'second-year' effects).
+- R222 meta-review 6 (since R209).
+- R223 data freshness check + summary doc refresh to R222.
+- R224 best idea from R221, else M8 readiness re-check (rosters due ~Dec 17).
+
+## 2026-12-07 — Round 216: league-specific carry (league_regress.py)
+Already in the default (per-league, per-year tuned regress/k; R22 early K). Wider grid / longer tuning window both
+worse. Lesson: check the pipeline's own tuning before queueing 'per-league' variants. Next: R217 coach change x strength.
+
+## 2026-12-07 — Round 215: role changed over the off-season (role_change.py)
+Null: no role (jungler, roamer or other) predicts a returning team's early residual; term worse OOS. Card-name noise
+caveat. Next: R216 league-specific season-start carry weight.
+
+## 2026-12-07 — Round 214: opening-schedule bias (opening_schedule.py)
+Hard early schedules leave teams ~1-2 pts underrated afterwards, same sign in both periods, but the usable term is
+-0.0005 LL n.s. - too small to ever confirm. Null. Next: R215 jungler/roamer change at season start.
+
+## 2026-12-07 — Round 213: gap anatomy (gap_anatomy.py)
+Headroom = returning teams whose strength moved in the off-season, misread in their first 5 (PH, SG) to 10 (MY)
+series; new teams are not the problem. Results/roster-based fixes already failed, so the missing signal is off-season
+change that shows only in play: scrims (unavailable), off-season tournaments (R7 null), draft/meta readiness at season
+start (R214-216 angles: opening schedule, role changes, league carry weight). Next: R214 opening-schedule bias.
+
+## 2026-12-07 — Round 212: M8 viewing pack
+picks/m8_viewing_pack.py -> M8_VIEWING_PACK.md (28 top-8 pairs; provisional ratings). Added to runbook flow (rerun after
+rosters). Next: R213 where the PH/MY gap lives.
+
+## 2026-12-07 — Round 211: literature dive 4 (player carry)
+notes/LITERATURE_CARRY_2026-12.md. Published carry methods = ours or need data we lack. New: coach change x previous
+strength (KenPom) -> R217. Next: R212 M8 viewing pack.
+
+## 2026-12-07 — Round 210: D2 power table (power_table.py)
+One S19 + M8 gives only 7-35% power for the frozen tests at their observed effects (best: stomp 35%, intl-champ dip
+30%). A single-season fail is uninformative, so PREREGISTERED_S19.md gets a cumulative-scoring addendum (before any
+data); items needing >20 seasons retired as untestable. Lesson: small LL effects (~0.001-0.003) need thousands of
+series; future candidates should state their power before testing. Next: R211 literature dive 4 (player carry).
+
+## 2026-12-07 — Round 209: D1 luck ceilings with uncertainty (ceiling_ci.py)
+Tournament-bootstrap 90% CIs: PH ceiling 73.8 (68.0-79.1), ID 64.1 (61.1-67.0), MY 73.6 (70.8-76.4), SG 67.3
+(61.3-73.2). Model gap PH 4.1, ID 0.3 (CI spans 0), MY 5.8, SG 4.3. ID has no headroom; PH/MY/SG headroom sits at
+season starts. Back-to-back rounds resumed (Frenx's standing rule: go deeper, don't slow). Next: R210 D2 power table.
+
+## 2026-12-07 — Round 208: meta-review 5 + pacing
+Rounds 201-207: 2 nulls, 5 tools/products. No new data anywhere. Every idea I can still list is a re-run of a tested
+family (checked against README), so 1-minute back-to-back rounds would now mostly burn usage on duplicates - usage
+better kept for M8 (Dec 17 - Jan 23), when genuinely new data arrives. This is not standby: the 6-hourly task keeps
+doing one deep item per run, and every run checks for new data first. Frenx gets a decision card to override.
+Deep queue for the 6-hourly runs:
+- D1 luck ceilings with uncertainty: Bayesian intervals for each league's ceiling (round 1 gave point values).
+- D2 per-item power table for the frozen S19/M8 tests: series needed for each to reach p < .05 at its effect size.
+- D3 literature dive 4: rating systems that carry players across rosters (NBA/soccer player-value carry, esports
+  roster Elo) - anything we have not tried in rounds 1-2, 27-29, 87-90.
+- D4 M8 viewing pack: one-page odds sheet per likely knockout matchup once rosters land.
+When data lands: M8 rosters -> rerun m8_model/m8_sim (runbook); M8 results -> m8_score + watch items; S19 pages ->
+s19_preseason.py; S19 results -> score_preregistered.py; MLBBHub yes -> pick-order import + tests; mlbb.io updates
+(>= 10 distinct) -> pro-vs-ranked test; Frenx's Polymarket builder sign-up -> market benchmark.
+
+## 2026-12-07 — Round 207: S19 pre-season pipeline (picks/s19_preseason.py)
+Ready for S19 pages. S18 dry run: PH Spearman 0.95, MY 0.74, ID -0.03 (ID S18 was unpredictable pre-season, as R150).
+Next: R208 meta-review 5.
+
+## 2026-12-07 — Round 206: learning-path draft
+notes/LEARNING_PATH_DRAFT.md (8 weeks, exercises on this repo). Held for January. Next: R207 S19 pre-season pipeline.
+
+## 2026-12-07 — Round 205: literature dive 3 (live win probability)
+LoL 2026 paper's ideas already tested here (side form, margins, deciders). Polymarket has MLBB markets with a public
+price API, but its Terms bar automated collection outside the builder program: not used, offered to Frenx as an
+option (benchmark only). Next: R206 learning-path notes.
+
+## 2026-12-07 — Round 204: reproducibility pack
+tools/reproduce_scoreboard.py rebuilds all scoreboard numbers in ~21 s; all match. Next: R205 literature dive 3.
+
+## 2026-12-07 — Round 203: summary doc refresh
+Summary doc updated to round 202 (new section at the end). Next: R204 reproducibility pack.
+
+## 2026-12-07 — Round 202: upset-rate persistence (upset_regime.py)
+Recent league upset rate (7-28 days) does not predict the next series (|r| <= 0.01; term +0.0007 LL). No chaotic-meta
+regimes. NULL. Next: R203 summary doc refresh.
+
+## 2026-12-07 — Round 201: matchday common shock (matchday_shock.py)
+Same-day upsets across different matches are uncorrelated (ICC ~0.005, p 0.45); earlier same-day results add nothing
+(+0.0001 LL). NULL. Next: R202 upset-rate persistence.
+
+## 2026-12-07 — Round 200: milestone meta-review 4
+~175 tests: 12 adopted, ~16 frozen/watch, 5 leakage catches, rest null. Scoreboard vs 12-05: pre-match 65.2 -> 65.5%,
+live series 71.0 -> 71.7%, live map 61.7 -> 62.8%. Since R123: 1 adoption in ~57 tests. Waiting on: M8 rosters (~Dec
+17), M8/S19 results, MLBBHub reply, ranked history (~Dec 21). Queue (README-checked, non-duplicates):
+- R201 matchday common shock: are upsets across different matches on the same day/league correlated (shared
+  patch/meta surprise)? If yes, live within-day updating of other matches.
+- R202 shock persistence: does a league's recent upset rate (last 7 days) predict the next days' upsets (regime/HMM)?
+- R203 summary doc refresh: research summary Claude Doc (last at round 69) brought to round 200 for Frenx.
+- R204 reproducibility pack: one script that rebuilds every scoreboard number from the snapshot.
+- R205 literature dive 3: in-game/live win-probability models in esports (LoL/Dota) for live-model ideas.
+- R206 learning-path notes for Frenx's January study plan, using this project's models (offer in January).
+- R207 S19 pre-season standings table prep (needs rosters; build the pipeline now).
+- R208 meta-review 5 and pacing decision.
+
+## 2026-12-07 — Round 199: live error anatomy 2 (live_anatomy2.py)
+No state x favourite-size x decider cell survives BH; game-1 favourites still look underpriced (+5 pts) as in R132,
+deciders slightly overpriced, not stable or fixable out of sample. NULL. Next: R200 meta-review 4.
+
+## 2026-12-07 — Round 198: ranked snapshot check
+mlbb.io served the same stats (created 12-06 03:04Z) on all three days: 1 distinct snapshot, not 3. Snapshot tool
+now skips unchanged data. Pro-vs-ranked test waits for >= 10 distinct updates (~12-21). Next: R199 live error anatomy.
+
+## 2026-12-07 — Round 197: uncertainty of quoted chances (call_bands.py)
+Each favourite band is honest within ~+-5 pts (90% intervals contain the quote); engine disagreement is no shakiness
+flag (shrink term null). Table for Frenx: frenx_vs_model/CALL_BANDS.md. Next: R198 ranked snapshot check.
+
+## 2026-12-07 — Round 196: free-source scan 3
+No new usable source (notes/SOURCE_SCAN_3.md). MLBBHub's new agents.md is friendly but its Terms still require written
+permission (Frenx asked them 12-06). Next: R197 uncertainty intervals.
+
+## 2026-12-07 — Round 195: M8 day-1 readiness
+All M8 scripts run clean on the 12-06b snapshot and reproduce shipped files; copies in frenx_vs_model match.
+Runbook gained a watch-item scoring section. Still waiting on M8 player names / results. Next: R196 source scan 3.
+
+## 2026-12-07 — Round 194: data quality pass 2 (data_quality2.py)
+notes/DATA_COVERAGE.md: core leagues ~100% complete from 2019; gaps intl 2022 (84%), Brazil 2022, SG 2023, 35 undated
+SG maps; lower tiers 50-75%. Alias 'matilda' -> mathilda added; 'js' likely Johnson but unverified, left.
+Next: R195 M8 readiness run.
+
+## 2026-12-07 — Round 193: exact-score sheet (exact_sheet.py)
+Product for Frenx: frenx_vs_model/exact_score_sheet.md. Bo3 predicted score chances match 2023-26 actuals within ~5
+pts per band; Bo5/Bo7 samples small. Next: R194 data quality pass.
+
+## 2026-12-07 — Rounds 191-192: skipped (duplicates of R111 / R142)
+Map-length and stomp-chance forecasts were already null in rounds 111 and 142 (R2 ~0 within league-season).
+Lesson: check README before queueing. Next: R193 exact-score sheet.
+
+## 2026-12-07 — Round 190: meta-review 3 (rounds 171-189)
+15 tests: 0 adopted, 2 weak candidates (R171, R174) + R173 hint on the S19/M8 watch list, 10 null, 1 leakage (R186),
+1 not testable (R185). Since R123: 1 adopted in 48. Pre-match is saturated on our data; the live/draft side and new
+targets are where value is left. No newer snapshot. Queue (new targets + readiness):
+- R191 map-duration forecast from pre-map strength + locked draft (feeds the stomp term before the map ends).
+- R192 stomp chance (map < 13.3 min) forecast and its calibration; does it sharpen the live series call?
+- R193 exact-score sheet for Frenx: pre-match chances of 2-0/2-1/... by favourite band, with backtest calibration.
+- R194 data quality: resolve 'js' alias, coverage of side/duration/bans by league-year, flag gaps.
+- R195 M8 day-1 readiness: run every M8 script on the current snapshot end to end, fix rot.
+- R196 free-source scan 3: public MLBB esports APIs/datasets (GitHub, Kaggle, HF) with dates + drafts, check terms.
+- R197 uncertainty intervals: bootstrap/conformal bands for series probabilities (how sure is 70%?).
+- R198 ranked snapshot check (mlbb.io): accumulation, alignment with pro meta (test only after 2+ weeks).
+- R199 per-league live-tool error anatomy 2023-26: where the live model is most wrong (states, leagues).
+- R200 meta-review 4 + round-log summary refresh.
+
+## 2026-12-07 — Round 189: literature dive 2 (luck, rating methods)
+notes/LITERATURE_LUCK_2026-12.md: EsportsBench (Elo-family best on sparse esports), luck-vs-skill coefficient
+(luck sets the ceiling, = our R167), temporalized Massey. Massey on map margins: alone 63.1%, blend -0.0002 LL n.s.
+NULL. Next: R190 meta-review 3.
+
+## 2026-12-07 — Round 188: giant-killer persistence (giant_killer.py)
+Underdog over-performance does not carry to the next tournament (r -0.04, 278 pairs); prior giant-killers +2.7 pts
+as underdogs (z 1.6) but the term is null out of sample (-0.00016 LL). NULL. Next: R189 literature dive 2.
+
+## 2026-12-07 — Round 187: hero-pool overlap / ban war (pool_overlap.py)
+Teams wanting the same heroes (pool cosine) neither flatten nor sharpen favourites (terciles +0.9/-3.6/+0.6 pts, not
+monotonic; rolling -0.00006 LL); ban-war share and overlap terms in the live map model null. NULL.
+Next: R188 giant-killer persistence.
+
+## 2026-12-07 — Round 186: MSC/M-bound teams in domestic play (msc_bound.py) — LEAKAGE
+Teams about to play MSC/M won 85.3% vs 59.0% expected (z 4.85) and the flag cut rolling LL by 0.0043, but the slot
+is earned by those very results (selection on the outcome). Not adopted; lesson logged: any 'later status' flag must
+be fixed before the series. Next: R187 hero-pool overlap / ban war.
+
+## 2026-12-07 — Round 185: lineup deviation, all leagues (not testable)
+events() players are season roster cards (0/615 team-seasons vary), so per-series lineup tests only work for MPL ID
+(round 8). Parked. Next: R186 MSC-qualified teams in domestic playoffs.
+
+## 2026-12-07 — Round 184: hero-pool depth in long series (pool_depth.py)
+Deeper pools: Bo3 +0.7 pts, Bo5/7 0.0; terms add nothing. NULL. Next: R185 lineup deviation (all leagues).
+
+## 2026-12-07 — Round 183: import coaches (import_coach.py)
+Foreign or Filipino head coaches abroad: domestic +0.9 / -0.4 pts, terms add nothing; intl samples tiny. NULL;
+coach family closed. Next: R184 Bo5 hero-pool depth.
+
+## 2026-12-07 — Round 182: grand-final pedigree (final_pedigree.py)
+73 finals: experienced finalists do not beat expectation (players -2.7, orgs -9.9 pts, n.s.). NULL.
+Next: R183 import coaches.
+
+## 2026-12-07 — Round 181: Pythagorean luck (pyth_luck.py)
+Winning more close series than map share implies neither regresses next season (r -0.05) nor helps in-season
+(-0.0003 LL n.s.). NULL. Next: R182 grand-final pedigree.
+
+## 2026-12-07 — Round 180: S19/M8 readiness + queue R181-R190
+No new snapshot; watch list written (frenx_vs_model/S19_M8_watchlist.md). Queue (existing data, Frenx-style):
+- R181 Pythagorean luck: teams whose series record beats their map differential (close-series luck) regress next season?
+- R182 grand-final pedigree: first-time finalists vs repeat finalists in finals specifically.
+- R183 import coaches (staff flags differ from league country) - domestic and at internationals.
+- R184 Bo5/Bo7 hero-pool depth: unique heroes a team used in the season vs long-series results.
+- R185 lineup deviation in all leagues: series where a team fields a player outside its usual five (events players).
+- R186 already-qualified-for-MSC teams in domestic playoffs (motivation/split focus).
+- R187 hero-pool overlap between opponents (both want the same heroes - ban war) as a variance term.
+- R188 giant-killer trait: do teams that upset favourites keep doing it (persistence of upset rate)?
+- R189 literature dive 2: luck vs skill, regression to the mean, Pythagorean expectation in esports.
+- R190 third meta-review.
+
+## 2026-12-07 — Round 179: international Bo1 side (bo1_side.py)
+Blue wins 54.8% of intl Bo1 maps vs 51.7% expected (n 93); terms add nothing. NULL, underpowered; recheck after M8.
+Next: R180 S19 readiness / meta-check.
+
+## 2026-12-07 — Round 178: nothing to play for (tanking.py)
+Teams already locked in dip -3 pts, eliminated teams +6.5 (n 71), both n.s.; terms worse. No tanking. NULL.
+Next: R179 intl Bo1 side.
+
+## 2026-12-07 — Round 177: draft-agreement confidence tiers (draft_tiers.py)
+Cheat sheet for M8 in frenx_vs_model/: strong favourite + agreeing draft 83.5% (domestic), against 64.9%; slight
+favourite with the draft against loses more than half (domestic 47.9%, intl 40.3%). Descriptive. Next: R178.
+
+## 2026-12-07 — Round 176: franchise-slot sales / rebrands (rebrand.py)
+Renamed teams keeping their core and same-name teams with new rosters both start as expected; the prior follows
+players. NULL. Next: R177 draft-agreement pick rule.
+
+## 2026-12-07 — Round 175: dataset audit (data_audit.py)
+No cross-layer duplicate maps; 7 repeated drafts in core (wiki copy errors, harmless); 12k partial drafts dropped
+in the lower-tier layer; alias 'zx' -> zhuxin added. Data fit for purpose. Next: R176 franchise-slot sales.
+
+## 2026-12-07 — Round 174: same-hero re-picks inside a series (repick.py)
+Domestic: nothing. Internationals: re-picking a hero you just lost with helps a bit (-0.0016 LL, every year), weak
+candidate (8 comparisons) for the M8 watch list. Next: R175 dataset audit.
+
+## 2026-12-07 — Round 173: champion hangover (hangover.py)
+Domestic champions keep their level (+2.8 pts); international champions dip early in their next domestic season
+(-16 pts in first 3 weeks, z -2.4, n 47) then recover; terms add nothing. NULL with a hint to watch in S19.
+
+## 2026-12-07 — Round 172: live duration kernel (duration_kernel.py)
+Richer previous-map length shapes add nothing over the adopted 16-min stomp term (hinge +0.0005, long +0.0006,
+linear worse). NULL, adopted shape confirmed. Next: R173 champion hangover.
+
+## 2026-12-07 — Round 171: slot-weighted draft (slot_draft.py)
+Per-slot counters -0.0005 LL (lam 10 CI just excl 0, every year), per-slot form worse. Mid-lane counters and
+gold/roam hero form carry the most. Weak candidate (6 variants), S19 watch list. Next: R172 live duration kernel.
+
+## 2026-12-07 — Round 170: second meta-review (meta_review2.py)
+Rounds 123-169: 1 adopted / 29 tests (3%); draft family saturated (0/14); context hypotheses all priced in.
+Queue R171-R180 (existing data, live/draft-slot/Frenx-style):
+- R171 slot-weighted draft: per role-slot weights for hero form and counters (R144: slot 3 most informative).
+- R172 live duration kernel: long close losses (>20 min) vs stomps as a continuous next-map signal.
+- R173 champion hangover: domestic champion's next season vs expectation (Frenx-style).
+- R174 same-hero re-pick inside a series: teams re-picking a hero that won/lost the previous map.
+- R175 dataset audit: duplicate series across core/extra/more layers, date flags, alias collisions.
+- R176 relegated/rebranded orgs: does a franchise slot sold to a new org keep strength (Frenx-style)?
+- R177 confidence by draft agreement: pick-only-when-draft-agrees selection rule (decision value).
+- R178 late-season tanking/seeding locked: teams with nothing to play for (standings sim from R150).
+- R179 intl group-stage Bo1 draft-first teams (blue side in Bo1 at internationals).
+- R180 S19 readiness: rerun pipeline on newest snapshot if any; else third meta-check.
+
+## 2026-12-07 — Round 169: rivalries (rivalry.py)
+Long-running pairs (ONIC-RRQ etc.) behave like any matchup; H2H record adds nothing beyond ratings. NULL.
+Next: R170.
+
+## 2026-12-07 — Round 168: read a season's balance early? (early_balance.py)
+First 21 days' spread says nothing about the rest (r .05); stretch/shrink by early balance or surprise adds nothing.
+NULL. Balance is only visible in hindsight. Next: R169.
+
+## 2026-12-07 — Round 167: competitive balance vs predictability (balance.py)
+How uneven a season is explains accuracy (r .75) and the whole PH predictability lead; but it is not known in advance
+(prev-season r .19). S19 bands (68%): PH 62-76, ID 58-73, MY 59-73, SG 58-72. Use these when judging S19 results.
+
+## 2026-12-07 — Round 166: brand-new heroes (new_heroes.py)
+Teams picking heroes in their first 30/60 pro days win as expected (terms +0.0001 LL, coefs ~0). NULL. Next: R167.
+
+## 2026-12-07 — Round 165: lower-bracket run momentum (lower_bracket.py)
+36 lower-bracket vs unbeaten meetings: +2.9 pts (z 0.4), residual terms add nothing. NULL, underpowered. Next: R166.
+
+## 2026-12-07 — Round 164: own-league meta comfort at internationals (home_meta.py)
+Drafting heroes popular in your own league adds nothing at MSC/M (domestic coefs 0.0000; intl-only LOTO +0.0014
+worse). NULL. Next: R165.
+
+## 2026-12-07 — Round 163: match slot within the matchday (day_slot.py)
+Start times exist (minute UTC). Favourites hold equally in every slot and hour (3rd slot -3.0 pts, z -1.6; late
+night -2.8, z -1.1); second series of a day rare (84). Residual terms worse out of sample. NULL. Next: R164.
+
+## 2026-12-07 — Round 162: revenge rematches (revenge.py)
+Last meeting's loser wins exactly as often as expected (38.7 vs 38.5%, 1,447 rematches); no sweep/close, gap or
+league effect; residual terms add nothing (rolling 2023-26). NULL. Next: R163.
+
+## 2026-12-07 — Round 161: upset anatomy by draft (upset_draft.py)
+Favourites >= 65% lose 33% of maps. The draft leans to the underdog on 55% of those (44% on fav wins) but flips the
+live model on only 4.5% and explains ~1% of upset log loss; strongly bad drafts drop the fav to 57% (8% of maps).
+23% of series upsets had no draft warning at all. Descriptive; nothing to adopt. Next: R162 Frenx-style hypothesis.
+
+## 2026-12-07 — Round 160: discount hero form after a patch changed it (patch_discount.py)
+Official site's patch API is signed with a server key: not used (no bypass). With patches.csv (35 hero-change patches)
+no variant helps the live map model: fresh-hero form split +0.0003, since-patch reset +0.0005, buff/nerf +0.0004 LL
+(all CIs span 0). NULL; confirms round 14. Next: R161 upset anatomy by draft.
+
+## 2026-12-07 — Round 159: pretrain + fine-tune draft model (nn_pretrain.py), Frenx-approved
+Small embedding net pretrained on 41k maps incl. lower tiers, refit quarterly, fine-tuned on MPL: worse than the
+current form+counter terms (+0.0046 LL, CI excl 0); pretraining adds nothing over core-only training. NULL.
+Environment: api.gms.moontontech.com added by Claude (01:42Z; Frenx wants Claude to add hosts itself). Next: R160
+official patch notes via that API (robots/terms check first), then R161 upset anatomy.
+
+## 2026-12-07 — Round 158: official patch-notes source (parked)
+mobilelegends.com content comes from api.gms.moontontech.com (blocked); asked Frenx to allow it. Archive still resets.
+Next: R159 Frenx-approved fine-tuning test (pretrain draft representation on all ~53k drafted maps, fine-tune on MPL).
+
+## 2026-12-07 — Round 157: rating uncertainty vs trust (uncertainty_trust.py)
+Early-tournament series are not less reliable at a given probability (slope 1.27, slightly under-confident); shrinking
+by uncertainty group hurts out of sample. NULL. Next: R158 official patch notes from www.mobilelegends.com (now
+reachable, no robots.txt) - patch dates/numbers as meta-change markers.
+
+## 2026-12-07 — Round 156: the "90%+ MPL Malaysia" study (box_score_leakage.py)
+Frenx asked (09:34 Manila). Found: UPN Jatim 2025 CatBoost thesis, MPL MY S14, 96.5% - features are the same game's
+end-of-match GPM/tower damage/KDA, so it predicts the past. On our ID box scores: more-gold-wins 97.6%, same-game
+logistic 98.9-99.6%; previous-maps box scores -> next map 52.9%. Not usable. Round 156 (uncertainty) moves to 157.
+
+## 2026-12-07 — Round 155: LoL-paper benchmark (lol_benchmark.py)
+The published LoL pre-game design (ridge strength + same-side EWMA) is clearly worse on our data than the ensemble
+(+0.012 LL on game-1 maps, CI excl 0). Our approach is at or above the published state of the art for this setup.
+Frenx added web.archive.org + mobilelegends.com himself (09:29 Manila): mobilelegends.com reachable but redirects to
+www (asked him to add www.mobilelegends.com); web.archive.org passes the proxy but the site resets connections -
+retry later. Next: R156 rating uncertainty vs trust.
+
+## 2026-12-07 — Round 154: MPL ID player Elo from official lineups (id_player_elo.py)
+A properly tuned player Elo (previous lineup only) blended 50/50 with the ensemble: -0.0062 LL on S11-S18 MPL ID
+(CI spans 0; -0.0080 just significant if the game-1 lineup is used, which is only known at the draft). Same direction
+as the round-1 finding that strength travels with players. Weak candidate, MPL ID only; data source limits it.
+Frenx is back (01:25Z): environment change to allow web.archive.org + mobilelegends.com was rejected by the service
+twice; asked him to add them in the environment settings. Next: R155 LoL-paper benchmark.
+
+## 2026-12-07 — Round 153: MPL playoff title odds (playoff_title_odds.py)
+Domestic champions always come from the model's top 3 at playoff start (#1 half the time); PH is the most open (#1 won
+2/8). No overconfidence: top seed path chance 47% vs 50% realised; sd 150 noise hurts domestically (keep it for
+internationals only). Next: R154 player Elo from MPL ID official lineups.
+
+## 2026-12-07 — Round 152: decision value of picks (decision_value.py)
+Coverage curve: 65%+ picks cover half the series at ~75% right; 70%+ a third at ~79%. Against a market priced by plain
+Elo, Kelly growth is +0.004/series (CI just above 0): the ensemble's edge is real but too thin to survive a bookmaker
+margin. After G1 the model equals the game-1-winner rule (79.4 vs 79.1%) unless the draft is used. Next: R153 MPL
+playoff title-odds calibration.
+
+## 2026-12-07 — Round 151: reliability audit (reliability_audit.py, notes/RELIABILITY_2026-12.md)
+Shipped percentages are honest: pre-match ECE 0.023 (slope 0.95), live map ECE 0.006 (slope 1.05), Bo3 sweeps 58.3
+vs 58.9%. Only clear miscalibration: MPL SG pre-match favourites overrated (slope 0.75, CI excl 1), known since round
+21 (OOS rescaling failed then). Plain-language table for Frenx in notes/RELIABILITY_2026-12.md. Next: R152 decision
+value (Kelly) of picks.
+
+## 2026-12-07 — Round 150: season standings simulation (standings_sim.py)
+Pre-season the model ranks a league only moderately (Spearman 0.43; PH 0.60 best), and beats equal strengths for
+playoff qualification by ~8% Brier. At midseason, the results already in carry nearly all the information (ratings
+add ~3%). Consistent with round 22: the season-start gap is where pre-match accuracy is lost. No change to tools.
+Next: R151 reliability audit of the shipped tools.
+
+## 2026-12-07 — Round 149: modern-era-only hero stats (modern_era.py)
+All-history stats are as good or better (from-2022 +0.0008, from-2023 +0.0018; ~0 on 2024-26). Robustness check passed,
+nothing changes.
+
+Fresh deep queue R150-R157 (questions about how the model is USED, not new features):
+- R150 Tournament-level outcomes: how well do pre-season simulations rank final standings (Spearman vs actual,
+  playoff-qualification Brier) per league 2023-26; where do they miss?
+- R151 Prediction-interval coverage: are "70% favourites" right 70% of the time per confidence band, per league,
+  regular vs playoffs, after G1 - a full reliability audit of the shipped tools (pre-match, live, exact scores).
+- R152 Decision value: if each pick were a unit bet against a fair coin or vs a simple rule (higher seed / G1 winner),
+  what is the expected log-growth (Kelly) of model picks; does the confident-only rule beat all-pick?
+- R153 Bracket simulation calibration on MPL playoffs (as round 58 did for M-series): are title odds overconfident?
+- R154 Player-level Elo from per-map lineups (ID official pages, 725 matches) vs team Elo - with real lineups, does a
+  player model help MPL ID at all (round 8 tested lineup changes, not a player rating model)?
+- R155 Cross-game transfer: apply the LoL paired-comparison spec (round 139 paper) exactly to our data as a
+  benchmark model; does its ridge strength beat our ensemble?
+- R156 Uncertainty-aware picks: does the posterior variance of EB-Kalman ratings tell which predictions to trust?
+- R157 Upset anatomy by draft: in upsets, did the underdog win the draft (form+counter) - share of upsets "explained"
+  by draft vs unexplained.
+
+## 2026-12-07 — Round 148: asymmetric K (asym_k.py)
+Neither boosting nor damping updates after upsets helps out of sample (chosen a=-0.1: Elo +0.0018, ensemble +0.0008 on
+2023-26). NULL. Symmetric Elo stays. Next: R149 hero stats from the modern era only.
+
+## 2026-12-07 — Round 147: coach change and draft style (coach_draft_style.py)
+New head coaches do not shift a kept core's hero pool beyond the meta (JS diff +0.002, CI spans 0), and early style
+change says nothing about the season's strength change. NULL; closes the coach line with round 5. Next: R148
+asymmetric K (do upsets carry more information than expected wins?).
+
+## 2026-12-07 — Round 146: role-class hero shrinkage (role_shrink.py)
+Role-class win rates are ~50% by construction (one hero per role per team), so shrinking toward them equals shrinking
+toward 50%. NULL (-0.00004). A useful prior for new heroes would need outside information (e.g. ranked win rates from
+the daily mlbb.io snapshots once months of history exist). Next: R147 coach change -> draft style shift.
+
+## 2026-12-07 — Round 145: league offset drift (league_drift.py)
+PH's offset lead keeps widening (+36 Elo/yr since 2022), but extrapolating drift (momentum) hurts. Slower offset
+learning (k_off 8, chosen on 2019-21) beats k_off 16 on 2022-26 internationals by -0.0057 LL, CI spans 0 and the gain
+is concentrated in 2024-25. Weak candidate, not adopted (second time k_off 8 shows up: round 24). Next: R146
+role-class hero shrinkage.
+
+## 2026-12-07 — Round 144: draft timing (draft_timing.py)
+Draft edge accumulates about linearly in heroes known (1/2/3/4 of 5 per side -> 16/35/54/75% of the full gain).
+Role slot 3 is the most informative (39% of the gain lost without it), slot 1 the least (12%). For live use: the
+draft-aware odds are only worth showing once the draft is complete or nearly so. Next: R145 league offset drift.
+
+## 2026-12-07 — Round 143: Shapley decomposition of the live map model (shapley_info.py)
+Strength 69%, draft 17%, stomp 8%, score 3%, side 0% of the gain over a coin flip; draft share highest in MPL ID (28%).
+The gain is 0.050 LL and perfect-hindsight oracles would add only 0.005 more: ~92% of the reachable signal is already in.
+Implication for the queue: further gains must come from new information types, not better use of current ones.
+Next: R144 draft timing (how much of the draft edge is known after bans / after the first picks).
+
+## 2026-12-07 — Round 142: draft pace / map length (draft_pace.py)
+Hero pace stats split drafts into ~16.0 vs ~17.8-minute fifths, but within a league-season r is only 0.085 (R2 0.7%):
+the spread is mostly era drift. Pace interactions in the live win model add nothing (+0.0007 to +0.0013 LL). NULL.
+Map length is noise given what we know before the map. Next: R143 Shapley error decomposition of the live map model.
+
+## 2026-12-07 — Round 141: M8 readiness (notes/M8_RUNBOOK.md)
+No newer snapshot; M8 rosters still blank. Full pipeline dry run passed (m8_model, m8_sim, m8_score on M7 72.1%,
+score_preregistered pseudo). Runbook written for M8 days and the post-final scoring.
+
+Fresh deep queue (R142-R149), reframed questions rather than more features:
+- R142 Map-length target: can the model predict long vs short maps (pace) from drafts? A pace model could sharpen the
+  stomp term and Bo exact scores. (Round 111 said length unpredictable from strength; test drafts.)
+- R143 Error decomposition by information set: how much of live-map log loss is team strength vs draft vs side vs
+  noise (Shapley over nested models) - tells where any remaining gain could live.
+- R144 Draft "information value" timing: how much of the draft edge is known after bans only / after first 3 picks
+  (role-order proxy) - for live use during the draft broadcast.
+- R145 League-strength drift: are league offsets stable across years or trending (PH lead shrinking?) - season-start
+  intl priors.
+- R146 Small-sample hero stats: empirical-Bayes by hero role class (shrink new heroes toward role mean, not 50%).
+- R147 Coach-draft identity: do teams that change coach change draft style (pick-set JS divergence), and does that
+  predict a season-start shift? Uses staff data from round 5.
+- R148 Rating update asymmetry: do upsets carry more information than expected wins (asymmetric K)?
+- R149 Robustness: rerun the adopted live model with 2019-22 hero stats excluded (only modern-era stats).
+
+## 2026-12-07 — Round 140: team-specific same-side form (team_side_form.py)
+Idea from the literature dive (LoL pre-game model with same-side EWMA). Built each team's decayed, shrunk residual form
+overall and on each side, past days only, and added it to the adopted live map model. Rolling 2023-26: side-specific
++0.00007 LL (CI spans 0), overall residual form +0.0005 (worse; coefficient negative, i.e. mild mean reversion),
+internationals flat. NULL. The literature's one untested lead is closed. Next: round 141 M8 readiness (rerun
+m8_model/m8_sim/m8_score if the Mac snapshot has M8 rosters, otherwise dry run), then a new deep queue.
+
+## 2026-12-07 — Round 139: literature dive (notes/LITERATURE_DRAFT_2026-12.md)
+- Published pro results match ours (draft-only ~56-62%, pre-game Brier ~0.22); nearly every feature already tested.
+  One feasible untested idea: team-specific same-side form (round 140). Market odds, ranked mastery, in-game
+  snapshots parked (no free data).
+
+## 2026-12-07 — Round 138: side x meta concentration
+- Blue side not worth more in concentrated metas; no side x counter effect. Null. Next R139 lower-tier meta lead.
+
+## 2026-12-07 — Round 137: hero flex value
+- Flexible (multi-role) heroes add nothing to the live model, alone or with counters (2023-26 LOYO; intl). Next R138.
+
+## 2026-12-07 — Round 136: tier-weighted lower-tier hero stats
+- Weighting 20k third-layer maps by tier (B/C/D down-weighted) changes live log loss by -0.0004 (n.s.) domestic and
+  +0.0019 at internationals. Lower tiers add nothing, weighted or not (as round 73). Next R137 hero flex.
+
+## 2026-12-07 — Round 135: series draft adaptation
+- Swaps, adaptation gain and winner repeats add nothing beyond the new draft's form/counters (domestic and intl).
+  Next R136 tier-weighted counters.
+
+## 2026-12-07 — Round 134: evidence-dependent draft weights
+- Form/counter weights varying with hero/pair sample size: no out-of-sample gain (+0.0003 to +0.0005; intl worse).
+  Global shrinkage already handles thin evidence. Next R135: series draft adaptation.
+
+## 2026-12-07 — Fresh idea queue R134-R141 (written at round 134)
+Built from the round-122 lesson: only draft/live information has paid. Ranked by expected value / cost.
+1. R134 uncertainty-aware draft term - let the form/counter weights depend on how much evidence each map's heroes and
+   pairs have (interaction with log sample size). Extends the one family that keeps winning (shrinkage r72-73). EV
+   medium, cost low.
+2. R135 series draft adaptation - in game 2+, the previous loser's draft change (heroes swapped in, their form/counter
+   gain vs its previous draft) and the winner's repeat picks, as live terms. EV medium, cost low.
+3. R136 tier-weighted counters from all three layers (S-D tiers weighted, learned on 2021-22). Third layer added ~0
+   unweighted (r73); tier weights untested. EV low-medium, cost medium.
+4. R137 hero flex value - heroes seen in 2+ role slots (role-ordered picks from 2023) as an information-hiding term.
+   EV low, cost low.
+5. R138 side x draft by patch era - blue first-pick value as a function of meta concentration (top-hero pick share).
+   EV low (side and first pick were null), cost low.
+6. R139 lower-tier meta lead - heroes rising in MDL/third-layer events before MPL (lead-lag of hero form). R123 found
+   other-league form adds nothing; this checks lower tiers specifically. EV low, cost low.
+7. R140 literature dive: esports draft prediction 2024-26 (MOBA/LoL/Dota papers) for untested draft features. EV
+   medium (ideas), cost medium.
+8. R141 M8 readiness rerun (m8_model/m8_sim/m8_score) once the Mac snapshot has M8 rosters; otherwise a dry run on
+   MSC 2026. EV high when data lands, cost low.
+Blocked (need Frenx): Wayback ranked history and patch-note numbers (allowlist), per-map lineups PH/MY (permission).
+
+## 2026-12-07 — Round 133: hero-pool depth under bans
+- Pool cut by opponent bans, remaining depth and off-pool ('forced') picks all worsen the live model out of sample
+  (domestic and internationals). The draft's information is fully in hero form + counters. Round-122 queue is now
+  used up or blocked (Wayback/patch notes need allowlisting; lineups need permission): fresh 8-idea queue next.
+
+## 2026-12-07 — Round 132: live-tool audit by league / map / draft strength
+- Calibration fine in PH/ID/MY (slopes 0.96-1.05); SG, internationals and game 1 look underconfident in 2023-26 (slope
+  1.2-1.3), but recalibrations fitted <=2022 all hurt out of sample (slopes unstable across eras). Stomp term same sign
+  in every league. Shipped model unchanged.
+
+## 2026-12-07 — Round 131: tournament format
+- 38 segment tests (stage, league size, round-robin leg, elimination vs upper bracket, playoff round, season third):
+  none pass BH; favourites win as expected across formats. Playoff-round-1 hint (+8.6 pts) is selection noise.
+
+## 2026-12-07 — Round 130: comeback / late-game style (MPL ID official)
+- Comeback wins rare (6.5%); long-map skill is not a trait; neither predicts series or the map after a long map. Null,
+  same lesson as rounds 37/82/85.
+
+## 2026-12-07 — Round 129: role-specific experience
+- Roles on roster cards only from 2025 for junglers; within 2025-26 (LOTO CV) jungler/roamer experience and new-in-role
+  terms are worse than nothing; average roster experience -0.0046 (p .07, first-5 -0.011 p .03) = same family as the
+  frozen core index. Null for roles.
+
+## 2026-12-06 — Round 128: confirmatory scoring pipeline
+- score_preregistered.py scores all frozen items + live-tool items on post-freeze series without refitting; today 0 new
+  series. Pseudo check (NOT A TEST) shows the code path works and that one season has power only for effects of about
+  -0.004 or more, so small pre-match candidates may need S19+S20.
+
+## 2026-12-06 — Round 127: exact-score output in the live tool
+- live_model.py --exact prints the chance of each final score. Bo3 uses a Beta urn (kappa 10): sweep rate 58% vs 59%
+  actual (independent maps 54%), exact-score log loss -0.0026 (CI excl 0). Bo5/Bo7 stay independent (urn worse, n.s.).
+  Provisional until M8/S19. Next R129: S19/M8 scoring pipeline for the pre-registered candidates.
+
+## 2026-12-06 — Rounds 125-126: archive access parked; headroom study
+- R125 Wayback ranked history and R126 patch-note numbers blocked by the network allowlist (web.archive.org,
+  mobilelegends.com); allowlist request open with Frenx.
+- R126 run as the upper-bound study instead: hindsight oracles for hero and team strength add only ~0.005 map log loss
+  over the live model; draft terms already take ~80% of the hero-meta headroom. More gains need different information.
+
+## 2026-12-06 — Round 124: is pick order available anywhere free?
+- No. Liquipedia wikitext (all layers), id-mpl.com match pages, MLBBHub (copies Liquipedia), mlbb.io, a Hugging Face
+  dataset: picks without sequence. MY/SG official sites unreachable from the cloud. Only VODs show order (ruled out).
+  Last-pick counter test parked. Next R125: ranked hero history via Wayback.
+
+## 2026-12-06 — Round 123: leading meta from other leagues
+- Other-league hero form (30/60-day) and a meta-trend term add nothing to the live map model (-0.0002, CI spans 0;
+  internationals +0.0003). Correlation 0.87 with pooled form; pooled 90-day form already carries the meta. Next R124:
+  pick-order source check.
+
+## 2026-12-06 — Round 122: meta-review of what kinds of ideas worked
+- 122 tests over 121 rounds: adopted 11, candidate 13, null 87, worse 11. Draft/heroes 21% adoption, live 17%, results
+  remix 9% (none since round 58), roster/people 3%, context 0%, external text 0%. Gains live where new information
+  appears (draft, game time); pre-match is saturated at ~65.5%. New queue R123-R130 in README 170: leading-meta transfer,
+  pick-order source check, Wayback ranked hero history, patch-notes numbers, live tool v2, upper-bound study, S19/M8
+  scoring pipeline, lineup data ask (low priority).
+
+## 2026-12-06 — Round 121: venue/crowd
+- PH no-crowd S5-S9, ID S5-S8 (sourced). No crowd effect on favourites, upsets or big-fanbase orgs. No change.
+- Next: R122 meta-review (which kinds of ideas worked), then R123+ from that review.
+
+## 2026-12-06 — Round 120: causal DAG audit
+- Mermaid DAG in README 168; r106 (titles collider), r108 (retirement selection), r110/r117 (double counting) flagged.
+- Experienced-core index survives org control (-0.0028, p .03 one-sided); org effect alone useless.
+- Next: R121 venue/crowd; R122 meta-learning: which kinds of ideas worked (draft/live info) vs failed (pre-match results remix) - guide queue.
+
+## 2026-12-06 — Round 119: ban phases
+- Phase-1/phase-2 ban targets (comfort denial, meta denial) add nothing on top of picks. No change.
+- Next: R120 causal DAG audit; R121 venue/crowd (arena vs studio seasons).
+
+## 2026-12-06 — Round 118: network centrality
+- Mean PageRank of the roster: -0.0015 all / -0.0033 first-5 series, both n.s.; same experience family. No change.
+- Next: R119 ban phases; R120 causal DAG audit; R121 venue/crowd.
+
+## 2026-12-06 — Round 117: streak survival analysis
+- Streak lengths match independent-series simulation (PIT 0.497); no floodgates after a first loss; hot streaks slightly regress (n.s.).
+- Video thread note: pick lists are not in pick order; ban lists keep phase order (3 then 2) - queue a ban-phase test (R119).
+- Next: R118 transfer-network centrality; R119 ban phases; R120 causal DAG audit; R121 crowd/venue.
+
+## 2026-12-06 — Round 116: experienced-core index, pre-registered
+- Index (champion share + shared maps) 2024-26 -0.0030 (one-sided p .04, every year); frozen with 6 other candidates in notes/PREREGISTERED_S19.md.
+- Next deep queue: R117 psychology of home crowds/venue (MPL PH arena vs studio seasons); R118 information-flow: do scrim-partner orgs (sister teams, shared bootcamps) share metas (draft similarity)?; R119 survival analysis of upsets within a season (hazard of a favourite's first loss); R120 Bayesian network / causal DAG audit of what we test (confounders such as budget/org size); R121 network centrality of players (transfer graph) as talent proxy.
+
+## 2026-12-06 — Round 115: lane matchups
+- Lane-vs-lane rates add nothing (+0.0004) and can't replace team-wide counters. Confirms round 14.
+- Next: R116 experienced-core index (familiarity + champion share), pre-registered for S19.
+
+## 2026-12-06 — Round 114: team familiarity
+- Shared maps together (log) -0.0015 (CI just incl 0), same direction as champion share (r106). Borderline candidate; recheck with S19.
+- Next: R115 player-hero / lane matchup units; R116 combined 'experienced core' index (familiarity + champion share) pre-registered for S19.
+
+## 2026-12-06 — Round 113: forecasting-competition lessons
+- Extremizing (factor <1 wanted, OOS null), 3-member mean/median n.s. Members too similar. No change.
+- Next: R114 team science (maps the current five have played together).
+
+## 2026-12-06 — Round 112: drafting game theory
+- No pick order in data. Best-response gap = same info as form+counters (alone -0.0067, on top +0.0003). No change.
+- Next: R113 forecasting-competition lessons; R114 team science; R115 player-hero/lane units.
+
+## 2026-12-06 — Round 111: margins and map length
+- Bo3 sweeps 58.7% vs 54.2% predicted; beta-mixed map chance (kappa 10) better for exact scores (-0.0041, n.s.). Map length unpredictable pre-draft (R2 0.01); pace no win info.
+- Next: R112 game theory of drafting.
+
+## 2026-12-06 — Round 110: error anatomy
+- No newer data snapshot than r142 (M8 still empty). Upsets = 58% of log loss; only Bo1 tiebreakers pass BH (coin flips). SG favourites -4.6, hot underdogs +8 (n.s.). Biggest misses share no tag.
+- Next: R111 margins (2-0 vs 2-1) and map length.
+
+## 2026-12-06 — Round 109: team1 listing bias
+- Team1 +2.8 pts over prediction (Bo3 regular season, all leagues); pooled earlier-years intercept -0.0013 (CI incl 0), acc +0.4 pt. Weak candidate, recheck S19; internationals small.
+- Frenx (22:41Z): don't slow down when ideas thin; do deep research, reframe questions, think outside the box.
+- Deep queue: R110 M8 readiness; R111 error anatomy (where the model is most wrong and why); R112 predict margins (2-0 vs 2-1, map length); R113 game theory of drafting (pick-order value, last-pick counters); R114 forecasting-competition lessons (M4/M5, Kaggle) applied; R115 team science (roster cohesion, shared history minutes); R116 player-hero unit / lane matchups as ratings.
+
+## 2026-12-06 — Round 108: aging/decline (Frenx follow-up)
+- Final two tournaments before leaving -4.8 pts vs earlier (active control -2.2): ~-2.6 extra decline, only visible afterwards. Veteran-share pre-match term hurts (+0.0062). Not adopted.
+- Next: R109 team1 listing bias; R110 M8 readiness.
+
+## 2026-12-06 — Round 107: broadcast heart rate (parked)
+- No free published per-player BPM data (overlays only in streams/VODs). Literature: pre-match HRV doesn't separate winners; HR follows outcome/game state.
+- Next: R108 team1 listing bias; R109 M8 readiness.
+
+## 2026-12-06 — Round 106: veterans without titles (Frenx)
+- Title-less veterans n.s. (coef negative); past-champion share -0.0021 LL (CI just excl 0) weak candidate; Chaknu S13 Omega 21% vs 35% expected.
+- Next: R107 heart-rate data source search; R108 team1 listing bias; R109 M8 readiness.
+
+## 2026-12-06 — Round 105: methods audit
+- Only draft terms survive Holm/BH across ~150-300 tests; stomp/shrink/extra stats provisional until M8.
+- Live map ECE 0.007, series after G1 0.018, pre-match 0.034 (team1 listing shift +2.8 pts). DM: draft t -4.8, stomp t -3.0.
+- Frenx ideas queued (22:31Z): R106 veteran/career-stage effect (old players without titles, e.g. Chaknu, Edward, Phew); R107 broadcast heart-rate data source search (park if VOD-only).
+- Queue after: R108 team1 listing bias re-check by tournament organiser/format; R109 M8 readiness check.
+
+## 2026-12-06 — Round 104: draft entropy (null)
+- Pick entropy pre-series +0.0006 n.s.; draft surprise (own/field) live +0.0010/+0.0002 n.s. Off-script drafts carry no edge.
+- Frenx asked about the CS:GO pressure study: answered from round 98 (null; fav facing elimination 53.9% vs 59.5% expected, no gain once score known).
+- Next (round 105): methods audit vs pro analytics practice.
+
+## 2026-12-06 — Round 103: hierarchical Bayes season starts (null)
+- Partial pooling (kappa 2 from 2019-21) + continuity predictor: first-5 series 2022-26 -0.0002 n.s.; rolling ensemble +0.0001. Continuity again useless; using 1-2 carried players a slight hint only.
+- Next (round 104): draft entropy (information theory); 105 methods audit.
+
+## 2026-12-06 — Round 102: stomp term robust -> optional live input (ADOPTED)
+- With draft features: -0.0020 map LL (CI excl 0), adds on top of draft; internationals -0.0029 same sign (n.s.); series after G1 -0.0013 (borderline).
+- Score-diff coefficient 0.147 -> 0.055 once dm is in: the map-winner bounce is mostly fast wins.
+- picks/live_model.py: optional --prev-minutes/--last (coefs_*_prev_map); copied to frenx_vs_model. Re-check at M8.
+- Next (round 103): hierarchical Bayes for season starts; 104 draft entropy; 105 methods audit.
+
+## 2026-12-06 — Round 101: stomp losses (POSITIVE candidate) + Frenx's MDL case
+- Previous-map stomp loser wins next map 33.6% vs 50.2% expected; term -0.0013 LL (CI excl 0), continuous -0.0017. Live-only.
+- Frenx's case found: Lazy Esports (MDL S4 champ) players Der/Shizou -> AP.Bren MPL PH S15, 3-11.
+- Next (round 102): stomp term with draft features in live map model + internationals + series-level live gain; if robust, add to live_model.json as candidate.
+
+## 2026-12-06 — Round 100: MDL/promoted newcomers (Frenx)
+- Unrated MPL newcomers won 38.1% vs 42.7% expected (2022-26); discount negative in every fold but -0.0003 LL n.s. Candidate (re-check with S19 newcomers).
+- MDL below-.500 teams rebound ~+20 pts regardless (mean reversion); coach/mid changes too few to separate. Fuego S7 40% -> S8 75% (2nd) confirmed.
+- Next (round 101): tilt after a stomp loss (map duration as margin), then hierarchical Bayes (102), draft entropy (103), methods audit (104).
+
+## 2026-12-06 — Round 99: Whole-History Rating
+- WHR worse than Elo (+0.0048 LL) and in ensemble (+0.0023). Null; within-season strength is ~flat.
+- Next (round 100, Frenx): MDL/lower-tier -> MPL discount; promoted teams crushed. Frenx's case: the AP Bren-linked MDL PH champion (beat Lazy Esports in the MDL final) came up to MPL PH and finished ~9th. Also lower-tier jump after mid-laner + coach change (Fuego/Fire).
+
+## 2026-12-06 — Round 98: pressure / choking at deciders
+- Decider, match-point and late-season terms all null (|dLL| <= 0.0003). Favourites in deciders 59.2 vs 60.8 given (slight, n.s.).
+- Next (round 99): Whole-History Rating (Coulom 2008), weekly past-only refit, vs Elo/ensemble in rolling setup.
+
+## 2026-12-06 — Round 97: sister organisations (Frenx) + polymath idea queue
+- Sister-org effect null (domestic +1.9 pt descriptive, no model gain; intl -2.8 pt).
+- Frenx 22:02Z: go polymath (advanced math, psychology, how sports-analytics projects are run). Idea queue from literature:
+  R98 pressure/choking at decider maps (CS:GO overtime study, Vasiliev et al. JEBO 2024: -2% rating, -7% accuracy under overtime pressure; favourite edge in deciders?)
+  R99 Whole-History Rating (Coulom 2008) refit past-only each week vs Elo/Kalman
+  R100 tilt after a stomp loss vs close loss (next-map performance, map duration as margin proxy); LoL momentum paper (arXiv 2001.11274) found only +0.1 pt
+  R101 hierarchical Bayesian (team within league, partial pooling of season-start) via Laplace/EM
+  R102 information theory: draft predictability (entropy of a team's picks) as a pressure/adaptability marker
+  R103 how pro sports-analytics teams evaluate: proper scoring rules, CLV vs market (no free odds), backtest hygiene audit
+
+## 2026-12-06 — Round 96: title-sim backtest with the name link
+- sd log score flat 100-250 (150: 1.86); keep sd 150. MSC 2024/2026 upsets drive the noise.
+- Pace: pre-match and international levers are again exhausted; switch to 6-hourly backup pace until new data (M8 rosters/results from Dec 17, ranked snapshots, S19).
+
+## 2026-12-06 — Round 95: empty roster cards in domestic data
+- 16 team-seasons (mostly MY/SG); name link ensemble -0.0002 n.s. Small because domestic seasons regress hard. Option kept.
+- Next (round 96): pace check. Pre-match levers exhausted again; remaining: M8 prospective (Dec 17), S19 starts, ranked snapshots accumulating (patch-start test needs 2+ patches).
+
+## 2026-12-06 — Round 94: name link in M8 scoreboard; intl candidates rechecked
+- m8_score with NL: M7 dry run pre 72.1% (was 68.9%). Candidates sd75/KE unchanged in verdict (n.s.); group slope 0.64 vs KO 0.93 stands.
+- Next (round 95): scan domestic data for the same empty-roster/name-mismatch bug (team keys starting unrated mid-history), then idea queue.
+
+## 2026-12-06 — Round 93: unrated MPL teams at internationals (data fix)
+- 11 intl team keys with empty roster cards were rated 0 (e.g. MSC24 Bren, M7 SRG.OG and ONIC ID). Name link fixes them: 2022-26 intl 66.0 -> 68.0%, LL -0.0042 (n.s. but correct by construction).
+- Use NL (intl_name_link.py) in intl research engines and m8_score from now on.
+- Next (round 94): add NL to picks/m8_score.py frozen engine; recheck rounds 59/84/85 international candidates with NL on.
+
+## 2026-12-06 — Rounds 91-92: unrated debutants; Frenx's MSC-vs-M hypothesis
+- R91 debut_prior.py: recent unrated teams calibrated at 0; no change.
+- R92 msc_vs_m.py: PH MSC dip = MSC 2026 only; MSC champions match expectation at next M; full MSC weight best for M. Score PH-vs-other at M8 separately.
+- Next (round 93): PH vs other-region calibration by year at internationals with home detection fixed (unknown homes for PH teams).
+
+## 2026-12-06 — Round 91: prior for unrated international teams
+- Pre-2024 debutants under-performed (21% vs 28% expected) but 2024-26 are calibrated at 0 (43.0% vs 43.2%). c=-50 n.s. No change.
+- Next (round 92): idea queue check. Candidates: Bo1 coin-flip calibration at M8 Swiss (Bo1 slope), and whether map 1 side choice (team1 blue 61%) matters at internationals.
+
+## 2026-12-06 — Round 90: M8 rosters from transfers
+- Transfer rosters recall only ~1/3 of real players; worse than team-name fallback. Real rosters: 69.3% vs 64.1% fallback (153 intl series).
+- Priority: rerun m8_model/m8_sim as soon as M8 player slots fill (data thread ping). DreamMax alt rating 127.
+- Next (round 91): how fast do M8-style unknown teams (no rating) settle; prior for unrated wildcard teams by region (e.g. LATAM/CIS/TR past results in core layer).
+
+## 2026-12-06 — Round 89: transfer fill in both ensemble halves
+- Ensemble -0.0010 LL (CI incl 0), +0.06 pt; EB-only -0.0003. Not adopted; re-check after S19 season start.
+- Also: round-by-round doc for Frenx (private doc) (add a row per round).
+- Next (round 90): fill blank M8 rosters from dated transfers (players whose latest move is to each M8 team), re-rate M8 teams by player carry vs team-name fallback.
+
+## 2026-12-06 — Round 88: transfer fill in the official rolling setup
+- Elo -0.0019, ensemble -0.0009 LL (both CIs include 0), acc +0.1-0.3 pt; 2022 slightly worse. Matches audited, look correct.
+- Not adopted. Next (round 89): same fill in EB-Kalman's season-start prior (season_start.rows_with_end), then rerun.
+
+## 2026-12-06 — Round 87: transfers fill missing season-start priors (CANDIDATE)
+- 48 team keys (24 in 2022-26) get a prior from dated transfers where roster cards had <3 rated players.
+- Their first 5 series: -0.038 LL, 66.9 -> 71.0%; all 2022-26 domestic (pooled engine): -0.0025 LL, +0.3 pt.
+- Next (round 88): same fill in the per-league SET engines + EB-Kalman ensemble, rolling 2019-26, tournament bootstrap.
+
+## 2026-12-06 — Round 86: M8 scoreboard with stage split and in-event variants
+- m8_score.py: p_roll, p_ke columns + group/knockout split. M7 dry run: roll/ke better LL (0.590/0.601 vs 0.614), worse acc (61-62% vs 69%).
+- Next (round 87): S19 season-start prior from dated transfers (roster-weighted prior vs carry).
+
+## 2026-12-06 — Round 85: in-event K + series noise combined
+- KE 32/16 + sd75: -0.0078 LL on 2022-26 intl, CI incl 0. Nothing adopted; m8_model keeps --sd option only.
+- 2022-26 calibration slope: group/Swiss 0.62, knockout 0.98. Practical: discount group-stage favourites at M8.
+- Next (round 86): Swiss-stage M8 scoring plan (separate group vs KO in m8_score.py), then back to domestic ideas: S19 season-start prior from transfers.
+
+## 2026-12-06 — Round 84: slower Elo inside an international event
+- k_first/k_in split: tuned 48/8 gives -0.0017 LL on 2022-26 (CI wide); all k_in<32 cells beat default on test (32/16 -0.0040, 67.0%).
+- Consistent direction with round 83 (in-event over-reaction). Candidate for M8 alongside sd75 and k16. No change.
+- Next (round 85): combine k_in split with sd75 series noise and check calibration slope of intl group stage (round 64 found 0.85).
+
+## 2026-12-06 — Round 83: in-tournament record at internationals
+- Whole-tournament record/residual before each intl series: negative coefficient (over-performers regress) in both 2019-21 and 2022-26, -0.0024 LL n.s.
+- Reads as intl Elo over-reacting within an event (k=32); same story as k16 alt and overconfidence. Re-check on M8. No change.
+- Next (round 84): within-tournament k (separate k for updates inside the same event vs between events), tuned pre-2022.
+
+## 2026-12-06 — Round 82: draft model at international Bo1 (M8 wildcard prep)
+- Live map model applied unchanged to 2023-26 internationals. Bo1 (n 95): draft LL +0.0043 n.s., acc 61.1 -> 57.9%; confident picks only 60-63%.
+- All intl maps: -0.0058 n.s. (consistent with round 51's -0.0077). Game 1 of Bo3+: -0.0088 n.s.
+- Rule for M8 wildcard Bo1: near coin flips, draft as tiebreak only. No model change.
+- Next (round 83): ranked vs pro hero meta with daily snapshots (needs more days), or Swiss-stage record effects (2-0 vs 0-2 teams).
+
+## 2026-12-06 — Round 81: hero name aliases + M8 draft cheat sheet
+- ~60 short-name aliases found; merging them is neutral for the model. Cheat sheet delivered for M8.
+- Next (round 82): ranked vs pro hero meta, now with 2 daily snapshots: does mlbb.io ranked win rate predict next-month
+  pro hero form? Too few snapshots for a test yet; instead set up the panel script and re-check weekly.
+
+## 2026-12-06 — Round 80: learned hero matchup model (null) — back-to-back resumed (Frenx: "continue working")
+- Factorisation model on 41k maps adds nothing over shrunk form/counter win rates.
+- Next (round 81): M8 draft cheat sheet from the adopted model as of the latest data: top heroes by form (with game
+  counts), strongest counters to the 20 most-picked heroes, international-only vs all, for Frenx's M8 picks.
+
+## 2026-12-06 — Round 79: real M8 split in the simulator
+- Wildcard Dec 17-20 (Bangkok), Swiss Jan 3-10, knockout Jan 14-19, final Jan 23. Sim rerun with real split.
+- Waiting on: M8 player names (Mac updater), the 4 unconfirmed slots, results from Dec 17.
+
+## 2026-12-06 — Round 78: unrated M8 teams from lower-tier results (null) — back-to-back paused
+- Lower-tier Elo does not map onto the international scale (negative slope); worse for unrated teams. No change.
+- Per round 77's pace call: no concrete M8 work left until data lands. Back-to-back chaining stops here; the 6-hourly
+  task ((scheduled task)) continues with snapshots and checks for M8 names, wildcard split and results.
+
+## 2026-12-06 — Round 77: audit + pace decision
+- All headline numbers reproduce; notes/SCOREBOARD.md written. Live map LL -0.0078 vs baseline, series +0.7 pt.
+- Honest pace call: rounds 59-76 on results-only data were nearly all null; pre-match is saturated. Keep chaining only
+  while concrete, M8-relevant work remains; otherwise fall back to the 6-hourly task until new data lands (M8 names,
+  M8 results from Dec 17, newer Mac snapshots, weeks of ranked snapshots).
+- Bolder/useful queue: (78) rate the M8 teams that have no rating history (six at 0) from third-layer results of their
+  regions' events, backtested on past M/MSC debutants; (79) M8 wildcard/main split once listed; (80) third layer at
+  internationals for minor-region teams; later: ranked-vs-pro meta once 3-4 weeks of snapshots exist.
+
+## 2026-12-06 — Round 76: outside results between MPL teams (null, too little overlap)
+- Next (round 77): reproducibility audit on the r142 tree: rerun rolling_eval.py and the live model test end to end,
+  confirm the scoreboard (pre-match 65.5%, live 71.7% + shrink 40/10) and record exact numbers for the final report.
+
+## 2026-12-06 — Round 75: rolling side bias (null)
+- Monthly blue rate moves within noise; fixed side term stays.
+- Next (round 76): third layer for pre-match strength: results between MPL teams outside MPL (cups, S/A/B tier) by
+  name match, added to the own-league Elo with weight w (k multiplier), tuned before each test year, test 2023-26.
+
+## 2026-12-06 — Round 74: promotion prior (null)
+- Lower-tier Elo for newly promoted MPL teams: worse out of sample (127 matched test series).
+- Next (round 75): rolling side bias. Does the recent (last 30/60 days, all layers) blue-side win rate predict the
+  side advantage on the next map better than a fixed side term? Live map model, tuned pre-2023, tested 2023-26.
+
+## 2026-12-06 — Round 73: third layer in draft stats (small) + shrinkage ADOPTED
+- Third layer adds ~nothing on top of core+extra; shrink 40/10 adopted in live tools (-0.0011, CI excl 0).
+- Next (round 74): use the third layer elsewhere: team strength of tier-B/C teams that later reach MPL (promotion
+  prior: new MPL teams' first series predicted from their lower-tier record once team keys can be matched by name).
+
+## 2026-12-06 — Round 72: cold-start shrinkage (candidate, positive)
+- Hero 40 / pair 10 pseudo-games beat adopted 5/3 by -0.0011 LL (CI excl 0). Work tree moved to
+  /home/user/work/r142 (data thread's r142 adds liquipedia_more: 20,682 drafted maps, tiers S-D).
+- Next (round 73): third layer in draft stats (by tier filters S/A/B, +C, all) x shrinkage, tuned 2021-22, test 2023-26.
+
+## 2026-12-06 — Round 71: M8 scoreboard script
+- picks/m8_score.py ready; M7 dry run works (pre 68.9%, sd75 LL better 0.6048 vs 0.6140).
+- Next (round 72): cold-start heroes in the draft model: shrink a hero's form toward 50% with prior strength n0
+  (and toward its role mean), tuned pre-2023, tested 2023-26 on the live draft model.
+
+## 2026-12-06 — Round 70: summary doc update (rounds 41-69)
+- Comfort-ban idea = round 30 targeted bans (null); skipped.
+- Next (round 71): idea queue is thin for results-only data. Plan: (a) refresh M8 inputs when the data thread pings;
+  (b) prepare an M8 scoring script that, per day, records model vs actual for pre-match, sd75 variant, openers flag,
+  and draft-adjusted live p, so the prospective test runs itself from Dec 17.
+
+## 2026-12-06 — Round 69: fatigue (null)
+- More maps yesterday or a full-distance last series: no penalty out of sample.
+- Next (round 70): rebuild the scoreboard section in the summary doc (rounds 41-69), then try an idea queue refresh:
+  hero-pool depth vs bans received (teams banned out of comfort heroes) as a draft-time live feature.
+
+## 2026-12-06 — Round 68: cross-league imports at season start (weak hint, n.s.)
+- 4.8% of early-season series involve imports; offset-weighted -0.0021 (CI incl 0). No change.
+- Next (round 69): fatigue from long previous series: maps played by each team in the last 24/48 h (and whether the
+  previous series went the distance), domestic + intl, offset-logistic tuned pre-2023, test 2023-26.
+
+## 2026-12-06 — Round 67: late-season form at carry-over (null)
+- Late form overweighted hurts; underweighted a wash. Whole-season rating is the right carry value.
+- Next (round 68): new data angle. Ranked snapshots are only 2 days old; instead check the data thread for a third
+  draft layer / newer results; if none, test "roster continuity x player age/experience" interactions at season
+  start using transfers.csv (players arriving from a stronger league vs weaker league).
+
+## 2026-12-06 — Round 66: stakes in intl group games (unmeasurable) / openers (unstable)
+- 2022-26 event openers: favourites 69.5% given, 59.3% won; pre-2022 the reverse. Hypothesis for M8 only.
+- Next (round 67): change of angle. The intl thread is exhausted for now; go back to domestic pre-match: test
+  whether MPL S18 final standings + playoff results predict S19 openers better than carried Elo (S19 not played yet:
+  backtest on S12-S18 transitions with the 4 leagues), i.e. "end-of-season form" vs whole-season rating at carry-over.
+
+## 2026-12-06 — Round 65: stage-specific scale and debutants (null)
+- Group-stage miss is veteran-vs-veteran, not debutants. Stage-specific scale overfits.
+- Next (round 66): low-stakes group games: is the favourite already qualified/eliminated (or the last group round) when
+  it underperforms? Approximate stakes from group standings before each series.
+
+## 2026-12-06 — Round 64: where intl overconfidence sits
+- Map-level already (slope 0.85 in 2022-26); group/Swiss and Bo1 favourites disappoint, knockouts/Bo5 calibrated.
+- Next (round 65): stage-specific shrink (group/Swiss only) tuned pre-2022; and whether teams' first international
+  event (no intl history) drives the group-stage miss.
+
+## 2026-12-06 — Round 63: offset by seed (null)
+- Lower seeds of strong leagues are not over-credited (54.8% given, 57.2% won). Offsets stay league-wide.
+- Next (round 64): where does the international overconfidence sit? Calibration by Bo (1/3/5/7), stage (group vs
+  knockout) and favourite size, 2022-26; check whether the Bo formula is too steep at internationals.
+
+## 2026-12-06 — Round 62: regions converging? (no)
+- Offset decay/caps hurt 2022-26; calibration by year noisy, no trend. Keep full-memory offsets.
+- Next (round 63): does a league offset fit all of its teams? Offset scaled by the team's domestic standing (top seed
+  vs lower seeds at internationals), tuned pre-2022, tested 2022-26.
+
+## 2026-12-06 — Round 61: overconfidence vs cross-region evidence (null, reversed)
+- Thin-evidence matchups calibrated; rich-evidence ones overconfident (~69% vs 63%). Not missing evidence.
+- Next (round 62): are regions converging? Year-by-year intl calibration; offsets decayed toward 0 between events
+  (and/or cap on k_off history), tuned pre-2022, test 2022-26.
+
+## 2026-12-06 — Round 60: season-start uncertainty domestically (null, worse)
+- Domestic odds are not too sharp (LL +0.0010; PH/MY significantly worse). Overconfidence is an international thing:
+  cross-region strength is the uncertain part. m8_matrix.csv now carries sd75 columns for M8.
+- Next (round 61): international-only uncertainty source: is overconfidence larger for regions with few past
+  cross-region series (offset uncertainty)? Test sd tied to region offset sample size.
+
+## 2026-12-06 — Round 59: rating uncertainty in single international series
+- sd 75 (chosen pre-2022): test LL -0.0046 (CI -0.013..+0.004), favourites 69% predicted vs 65% won. Candidate only;
+  re-check on M8 (log sd 0 and sd 75 probabilities side by side).
+- Next (round 60): M8 pick sheet with both probabilities; then domestic check of the same idea at season starts
+  (where rating error is largest) with sd decaying over the first weeks.
+
+## 2026-12-06 — Round 58: does the tournament simulation give honest title chances?
+- Backtest on M4-M7, MSC 2023-26: raw sim overconfident (favourite avg 63%, won 2/8). Rating noise sd 150 per
+  tournament fixes most of it (log 1.70 vs raw ~2.0, uniform 2.24). m8_sim default now --sd 150: Spirit 21%.
+- Next (round 59): does the same rating uncertainty make single-series international odds too sharp? Integrate
+  series p over rating noise (sd chosen on pre-2022) and test LL on 2022-26 internationals.
+
+## 2026-12-06 — Audit after G1 + Round 57: M8 simulation
+- After G1: model 79.2% vs pick-G1-winner 79.1% (2,577 series); only Bo5/Bo7 gain. No free odds archive.
+- M8 sim (provisional): Spirit 43%, Aurora PH 22%, Aurora 21%, Falcons PH 9%.
+- Next (round 58): check calibration of the international model for favourites at M-series specifically (is 43%
+  for one team plausible? past M/MSC pre-event favourites' title rates vs simulated), possibly shrink ratings for sim.
+
+## 2026-12-06 — Round 56: ranked vs pro meta (descriptive)
+- Loose overlap (presence vs ranked ban 0.36; win rates 0.19). Keep collecting; test at patch starts later.
+- Next (round 57): M8 tournament simulation.
+
+## 2026-12-06 — Round 55: memory lengths (flat)
+- Next (round 56): first look at ranked snapshot vs pro hero form today (alignment of ranked and pro meta);
+  round 57: M8 tournament simulation (title / top-4 chances per team) from the frozen international model.
+
+## 2026-12-06 — Round 54: draft data recovery
+- Only 3 maps recoverable; asked data thread for more Liquipedia tournaments with drafts (third layer).
+- Next (round 55): time decay check on the adopted live tool — does weighting recent patches more (shorter counter
+  half-life now that there is more data) help with core+extra? (pair half-life 180/365/730 chosen on 2021-22).
+
+## 2026-12-06 — Round 53: live tools upgraded
+- draft_helper / live_model now use core+extra hero stats (refit). Scoreboard: pre-match 65.5%; live with draft
+  ~71.7% + extra-data gain (≈ −0.0012 LL); confident picks 70%+ → 76.8% (domestic), 65%+ → 76.6% (intl).
+- Next (round 54): even more draft data: the idmpl official per-map data and Liquipedia maps without dates (if any)
+  — check how many drafts are dropped by load_maps filters (no date, <5 picks) and whether recovering them helps.
+
+## 2026-12-06 — Round 52: draft at internationals; candidate adopted for live tools
+- Draft −0.0077 at MSC/M. Extra-data candidate third consistent test (pooled z≈−2.4) -> adopt in live tools.
+- Next (round 53): rebuild picks/draft_helper.py + draft_model.json and live_model.json with core+extra hero stats
+  from the r78 snapshot; refresh copies in /mnt/project-files/frenx_vs_model/.
+
+## 2026-12-06 — Round 51: selective picking at internationals
+- 65%+ → 76.6% on 53% of intl series; no-hindsight rule 73.0% on 77%. M8 confident-pick threshold: 65%.
+- Next (round 52): draft signal at internationals (live map model with intl pre-series p; core vs core+extra).
+
+## 2026-12-06 — Round 50: selective picking
+- Pick only at 70%+: 76.8% on 37.6% of series (pre-match, no hindsight); 80.3% on 35% after the G1 draft.
+- Ranked hero snapshots (mlbb.io) started daily in /mnt/project-files/ranked_snapshots/ (Frenx approved).
+- Next (round 51): the same selective curve for internationals (M-series/MSC with the frozen international model),
+  since M8 is next; confident-pick threshold for M8.
+
+## 2026-12-06 — Round 49: value of the game-1 draft
+- After the G1 draft: 66.3% → 66.7%, LL −0.0044 (sig.). Confident (65%+) half of series right 76.3%.
+- Next (round 50): selective picking curve (coverage vs accuracy) pre-match and after G1 draft, rolling; what
+  threshold gives 75% accuracy and on how many series (for the Frenx-vs-model log and the 75% goal).
+
+## 2026-12-06 — Round 48: draft signal out of region
+- Holds in Cambodia/MENA/LATAM/Brazil with frozen coefs (−0.0044). Extra-data candidate −0.0012 (n.s.), pooled z≈−2.1.
+- Crisis events (other thread): null, closed.
+- Next (round 49): draft-informed series model: use the draft features of map 1 (known before map 1) to update the
+  series chance, and quantify value of the draft at series start for Frenx's pick log (pick after the G1 draft).
+
+## 2026-12-06 — Round 47: refinements of extra draft data
+- Weighting, role-pair shrinkage, slot form: none helps. Candidate stays as round 46.
+- Next (round 48): validate the draft signal and the round-46 candidate out of region (MPL Cambodia, MENA, Brazil,
+  LATAM, Myanmar maps with own-league Elo pre-series p) for more test maps and a tighter CI.
+
+## 2026-12-06 — Round 46: extra events feed the draft statistics (candidate)
+- −0.0013 (CI −0.0026..+0.0001), consistent across years. Candidate, not adopted; re-check on M8.
+- Next (round 47): push the same direction: more/older draft data and better use of it (e.g. weighting extra-layer maps
+  lower, hero form by role, counters with hierarchical shrinkage toward hero-class pairs).
+
+## 2026-12-06 — Rounds 44-45
+- Preseason expert rankings (4 found) ~ model start ratings, no extra knowledge. Draft interactions in live model worse.
+- Next (round 46): feed the extra event layer (MDL, Snapdragon, MCT, SEA Games... 6,977 maps) into hero form/counter
+  statistics for the draft features (more draft data for the only positive signal).
+
+## 2026-12-06 — Rounds 42-43 (Frenx: burn tokens, bolder ideas)
+- Kitchen-sink boosting/logistic on all features: worse (+0.017 / +0.010). Duration-weighted Elo: null.
+- Next (round 44): expert preseason power rankings (published articles, dated before season start) as a
+  season-start prior for MPL PH, held out by season; aimed at the first-5-series gap.
+
+## 2026-12-06 — Statements corpus result (other thread)
+- Null: statements echo past results (README 87). Closed. Remaining new-data triggers: M8 names/results, S19 rosters,
+  ranked snapshots (if approved).
+
+## 2026-12-06 — Round 41: summary update, new-source search, pace
+- Summary doc updated with rounds 19-40: (private doc)
+- New source idea: daily ranked hero-stat snapshots (mlbb.io; blocked by allowlist, approval asked via coordinator;
+  MLBBHub terms forbid scraping). No history -> value only after ~3 months.
+- Pace: no testable idea left on current data; next rounds start when new data lands (statements table, M8 player
+  names / results from Dec 17, S19 rosters, ranked snapshots) with the 6-hourly task as backup.
+
+## 2026-12-06 — Round 40: map modes
+- No mode where favourites clearly differ; team x mode specialists worse out of sample (+0.0022). Revisit 2027.
+- Next (round 41): queue is thin -> write a compact scoreboard/summary of rounds 26-40 into the summary doc and
+  then explore data that is not results: hero patch notes (buff/nerf, round 14 null), MPL standings incentives
+  (done) ... consider pausing back-to-back pace until new data (M8 from Dec 17, statements table).
+
+## 2026-12-06 — Round 39: style clashes
+- Null (pace, fast-win share, interaction all ~0). Data thread: M8 page itself still has blank player slots.
+- Next (round 40): map-mode specialists (maps.csv 'mapmode', e.g. Expanding Rivers): team x map-mode effects in
+  the live map model.
+
+## 2026-12-06 — Round 38: M8 refresh attempt
+- M8 roster rows have no player names yet -> M8 model unchanged; asked data thread to check.
+- Next (round 39): style clashes (team style x opponent style) from game durations and role-ordered picks.
+
+## 2026-12-06 — Round 37: dated transfers (new data, r78 snapshot)
+- 622 mid-season moves matched; no dip or bounce after player or coach moves beyond ratings; offsets null/worse.
+- Next (round 38): refresh M8 model with the filled M8 rosters (r78) and rerun m8_model.py / pick-tool copies.
+
+## 2026-12-05 — Round 36: bounce-back / closing traits
+- Null (0.0000 both). Rounds 26-36 all null; scoreboard unchanged (pre 65.5%, live 71.7%).
+- Next (round 37): style clashes: team style (game length, hero-role mix) x opponent style interaction.
+
+## 2026-12-05 — Round 35: per-team volatility
+- Null (+0.0005). Rating-dynamics variants are exhausted (fast start, volatility, shrink, two-season, retention).
+- Next (round 36): live-model angle: is bounce-back after a lost map a team trait (past bounce-back rate predicts
+  next one beyond rating, score, draft)?
+
+## 2026-12-05 — Round 34: travel / time zones
+- Null (weight 0 in-sample, LOEO worse). Context effects at internationals (host crowd, travel) both absent.
+- Next (round 35): Glicko-2-style per-team volatility (teams in flux get bigger rating steps) in the rolling test.
+
+## 2026-12-05 — Round 33: map MVPs
+- Null (MVP rate −0.0003, star dependence worse). Statements corpus is being built by another thread
+  (/mnt/project-files/statements_corpus/); it will send a dated feature table to run through the rolling test.
+- Next (round 34): travel / time-zone shift at international events (teams far from home), residual vs the
+  international model.
+
+## 2026-12-05 — Round 32: hero-pool meta fit
+- Null/worse (+0.0010). Pre-draft meta fit is not a pre-match signal.
+- Next (round 33): series MVP field (Liquipedia) as a player-quality prior for reshuffled rosters, if coverage allows.
+
+## 2026-12-05 — Round 31: "teams get figured out" (coach Ynot)
+- No: first-half residual vs second-half r −0.01; top-quarter over-performers −2.4 pts later (n.s., bottom −1.9 too).
+- Next (round 32): roster hero-pool fit to the current meta (players' past heroes vs in-form heroes) as pre-match prior.
+
+## 2026-12-05 — Round 30: coach interviews (Frenx: understanding only, not model inputs)
+- Read: Duckeyyy (bans on the opponent star's comfort heroes), Yeb (game-to-game draft adjustment, MSC 2023 final),
+  Arcadia (roster unity, sub practice), Ynot (opponents adapt to a dominant team). Sources: tiebreakertimes.com.ph,
+  spin.ph, esports.inquirer.net, gosugamers.net (free articles). YouTube videos cannot be watched from here.
+- Tests: targeted bans = round 12 (null); "loser out-drafts next map" null; map-to-map draft adjustment not
+  systematic. Still open from interviews: "teams get figured out" (late-season decay of dominant teams' edge) ->
+  round 31 idea: does a team's edge over its rating shrink across a season as opponents adapt?
+
+## 2026-12-05 — Round 29: roster experience
+- Experience/rookie count adds nothing out of sample. Asked data thread for dated Liquipedia transfer pages.
+- Next (round 30): opponent-quality-weighted form? (done as form, null) -> instead: hero-meta fit of a roster's
+  past heroes vs current meta as a pre-match prior (draft signal is the only positive so far).
+
+## 2026-12-05 — Rounds 27–28: two-season memory, early shrink (Frenx: run back to back, no 6 h wait)
+- Two-season player memory: ensemble −0.0003 overall, −0.0011 first-5 (n.s.); candidate to re-check on S19.
+- Shrinking early predictions: worse (+0.0021, CI excludes 0). Early calibration slope 0.915 ≈ later 0.895.
+- Next (round 29): roster experience/age from cached player pages as a season-start prior; ask data thread for
+  dated Liquipedia transfer pages.
+
+## 2026-12-05 — Round 26: roster retention, home crowds (Frenx asked to continue now)
+- No newer Mac snapshot (latest even ZIP still r22). Two new angles, both null:
+  retention-aware season start (rookie value, weaker carry for rebuilt rosters) +0.0001 / ens +0.0002 n.s.;
+  host-country teams at internationals −1.7 pts (CI −8.7..+4.2), no home advantage.
+- Next ideas: data watch; M8 checks; S19 season-start prior when rosters appear; possibly Frenx's own ratings blended in.
+
+## 2026-12-05 — Round 25: M8 dry run
+- M7 replay: model 68.9% (frozen at start), scorer pipeline works end to end. Reference for M8 ~66–70%.
+- Pace change: rounds now run from the 6-hourly scheduled task; ideas are thin until new data (Mac snapshot with M8
+  rosters, M8 results, Frenx's picks). Candidate ideas queue: re-check intl k16/r0.9/off8 on M8; draft signal on M8
+  drafts; season-start prior once MPL S19 rosters appear.
+
+## 2026-12-05 — Round 24: international model
+- Variants (domestic carry, offset decay) never selected; rolling grid +1.5 pts n.s. M8 model unchanged; candidate
+  k16/r0.9/off8 to re-check on M8 results.
+- Next (round 25): data watch (new even ZIP from the Mac-updater thread?) and, if none, an M8 dry run of the pick
+  log (score_picks on the hypothetical M7 replay) so scoring works on day one.
+
+## 2026-12-05 — Round 23: departures (undated), hero-pool variety
+- Roster 'left' marks are undated: cannot time departures. Hero-pool variety/entropy: no pre-match gain.
+- Next (round 24): upgrade the international model used for M8 (Kalman with league offsets, domestic EB carry,
+  rolling 2022–26 internationals).
+
+## 2026-12-05 — Round 22: learning speed
+- 2/3 of the gap to the hindsight limit is in each team's first 5 series of a season (gap 4–7 pts vs 1.4 after).
+- Faster early learning (bigger Elo steps) does not help: the problem is information, not step size.
+- Asked the Mac-updater thread for a fresher snapshot (M8 rosters, results after Nov 15).
+- Next (round 23): mid-season roster changes from Liquipedia roster 'left' dates (open since round 5).
+
+## 2026-12-05 — Round 21: Bo format, upset patterns
+- Bo formula fine; per-format rescale worse OOS. SG regular season overconfident (−7.3 pts); playoff favourites
+  slightly underrated in PH/ID. Corrections do not survive out of sample.
+- Next (round 22): newer data (ask data-expansion thread for a fresh Mac snapshot: M8 rosters, MDL/other results
+  after Nov 15).
+
+## 2026-12-05 — Round 20: stacking
+- Learned weights do not beat the equal-weight Elo+EB ensemble (−0.0009 n.s.; per-league weights overfit).
+- Next (round 21): series-format calibration (Bo3/Bo5/Bo7) and upset patterns by strength gap.
+
+## 2026-12-05 — Round 19: draft-adjusted ratings
+- Removing draft luck from rating updates: −0.0006 log loss vs plain Elo (n.s.), no accuracy gain. Not adopted.
+- Scoreboard vs 2026-12-05 baseline: pre-match best still ensemble 65.5% (rolling); live 71.7% with draft (+0.7).
+- Next (round 20): stacking all rating models (Elo, Kalman, EB-Kalman, player Elo, TrueSkill-like) with a rolling
+  logistic stacker; then new data angles.
+
+## 2026-12-05 — Round 18: summary report; plan extended to 6 months
+- Plain-language summary of rounds 1–17: Claude Doc (private doc)
+- Frenx: research runs 6 months (to 2027-06-06), no stopping at 75% or a dead end; scoreboard vs baseline
+  (pre-match 65.1–65.6% rolling, live 71.0%).
+- Next (round 19): draft-adjusted rating updates (credit a map win less when the draft explained it) as a way
+  to cut noise in pre-match strength, since draft edge is not a team trait.
+
+## 2026-12-05 — Round 17: packaged live model
+- picks/live_model.py + live_model.json. Test 2023–26: series 71.0% → 71.7% with draft; calibration within ~2 pts.
+- Next (round 18): plain-language summary of rounds 1–17 for Frenx. Then pause unless a strong idea or new data.
+
+## 2026-12-05 — Round 16: player-hero records (MPL ID)
+- Player win rate / games on the hero and first-time heroes add nothing beyond the draft; no first-time penalty.
+- Next (round 17): package the live model (pre-series + score + side + draft) with a calibration check.
+
+## 2026-12-05 — Round 15: draft skill as a team trait
+- Draft edge is not a stable team trait (r 0.09 within, 0.04–0.07 next tournament); no pre-series gain (0.0000).
+- Counter signal only appears from ~2023 (negative weight before). Next (round 16): player-hero proficiency
+  from MPL ID official data.
+
+## 2026-12-05 — Round 14: patch meta vs hero form; lanes
+- Hero form = patch meta: since-patch win rate is interchangeable with decayed form; buff/nerf flags add nothing.
+- Counters are team-wide: lane-only pairs are worse than all 25 pairs.
+- Next (round 15): is draft quality a persistent team trait that helps before the series?
+
+## 2026-12-05 — Round 13: draft tuning, synergy, draft helper
+- Draft signal is robust to memory length (tuned 180/180 = round-11 90/365 on 2023–26). Synergy adds nothing.
+- Built picks/draft_helper.py (form table, counter suggestions, map/series chance for a full draft) for M8 live use.
+- Frenx asked for autonomous rounds: continue round after round without waiting; keep this journal current.
+
+## 2026-12-05 — Round 12: draft in the live model, bans, first pick
+- Live series chance after each draft: −0.0029 series log loss (CI excludes 0), 71.0% → 71.8% at draft-known states.
+- Bans and first pick add nothing beyond the picked heroes.
+
+## 2026-12-05 — Round 11: draft-time model
+- Locked draft predicts the map beyond strength: hero form + hero-vs-hero counters −0.0055 log loss (CI −0.0077 to
+  −0.0033), +0.7 pts map accuracy, every year and league, strict no-same-day leakage. First positive out-of-sample
+  result since round 3. Team comfort picks hurt slightly.
+- Next: put draft features into the live series model (after each draft), check calibration; try bans and
+  draft order (first pick) when Liquipedia lists them.
+
+## 2026-12-05 — Round 10: live in-series model, M8 pick log
+- Live: score + pre-series strength ≈ everything (73.7% on mid-series states). Gold/kill/length margins of the last
+  map (MPL ID official), blue/red side of the next map and team1 listing add < 0.001 log loss. Stomps don't carry over.
+- Team1 bias is real (+2.4 pts, z 3.1), partly side (team1 blue in 61% of game 1s; blue wins 52%), but too small and
+  unstable year to year to help out of sample.
+- M8 pick log ready: picks/m8_model.py + m8_teams.csv + m8_matrix.csv (also in /mnt/project-files/frenx_vs_model/).
+  M8 rosters on Liquipedia were still empty on the Dec 5 snapshot, so ratings use team-name matches for now.
+
+## 2026-12-05 — Round 9: gold prior, playoffs, safe-seed games, patches
+- Gold-margin season-start prior in MPL ID Kalman: −0.0007 log loss on S14–S18, n.s. Round-8 lead closed.
+- Playoffs: favourites hold up (slope 1.16); the model is a bit overconfident late in the regular season
+  (slope 0.79), but year-to-year variation makes out-of-sample rescaling worse (+0.0023).
+- Top-2 favourites in the final regular-season week −5.9 pts (z −1.85), not distinct from the general late-season drift.
+- Patches and big patches: no favourite slump.
+- Learned: results, lineups, box scores, schedule, staff, meta and patches are exhausted for pre-match gains.
+  Remaining independent signal: Frenx's own picks (M8 pick log), and live in-series state.
+
+## 2026-12-05 — Round 8: official MPL ID pages (per-map lineups, gold)
+- Polite fetch of id-mpl.com match pages (robots allows; Frenx approved allowlisting). 688 S9–S18 series linked to
+  Liquipedia, map winners agree 687/688.
+- Lineup changes: no effect (−1.5 pts, z −0.9). Gold-margin Elo: log loss −0.004 n.s., accuracy lower. Player ratings
+  from real lineups: no gain. Individual box-score shares: no help.
+- Lead: old team's gold margin per minute predicts next-season strength better than its win-based strength
+  (CV R² 0.18 vs 0.09, borderline). Next: test as season-start prior in rolling Kalman once PH has gold data
+  (needs a permitted PH source), or with more ID seasons.
+
+## 2026-12-05 — Round 7: new data (MDL, off-season events, other MPL regions)
+- r22 Mac snapshot: 7,552 dated main-stage series incl. extra layer. Fed into player carry several ways
+  (overwrite, blend, rookies-only MDL). No variant improves the 3,492-series rolling test (best +0.0001 log loss).
+- Learned: more results from other events do not add information about MPL seasons. Remaining levers are
+  non-result information: per-map lineups, Frenx's picks.
+
+## 2026-12-05 — Round 6: meta shifts from drafts
+- Data-driven meta-shift detector (JS divergence of hero picks/bans). Favourites keep their edge through meta shifts;
+  a Kalman uncertainty bump on shifts makes predictions worse. Asked the data-expansion thread (Mac updater) to add
+  MDL leagues, off-season/third-party events and stats pages for the season-start prior.
+
+## 2026-12-05 — Round 5: coaches and staff
+- Staff already in the Liquipedia cache (no fetch). Coach history, coach persistence and coach changes show no
+  measurable effect on team strength beyond players. Open: mid-season staff changes with dates (team-page history).
+
+## 2026-12-05 — Round 4: preparation time (Frenx's hypothesis)
+- Tested: rest days (favourite, underdog), league breaks, recent footage of the favourite, post-international slump.
+- Learned: no sign that underdogs catch up after long gaps; if anything favourites do better after 8+ day breaks
+  (not significant). Footage effect was a timing artefact. No post-MSC/M slump. Nothing helps out of sample.
+
+## 2026-12-05 — Round 3: rolling-origin test over 3,492 series; features; live model
+- Frenx asked not to wait for M8: built a rolling-origin backtest (every year 2019–26, 4 leagues).
+- Learned: all rating models land at 65.1–65.6% pooled; only the Elo+EB-Kalman ensemble beats Elo after Holm (log loss),
+  +0.2 pt accuracy. The rating family is saturated on results-only data.
+- Learned: meta/hero, rest, form, experience features add nothing out of sample (3,500 series, Holm).
+- Learned: live after game 1 ≈ 80% everywhere, equal to the game-1-winner rule.
+- Next: new information sources only (lineups, preseason events, MDL rookies, Frenx's picks); candidate to lock:
+  ensemble(Elo, EB-Kalman).
+
+## 2026-12-05 — Round 2: season-start knowledge and lineup sources
+- Learned: players' previous-team strength explains only 16–32% of next-season strength (R² 2023–26). Season start is
+  mostly new information; results-only models cannot know it. Frenx's pick log targets exactly this.
+- Empirical-Bayes Kalman: PH log loss 0.5809 vs Elo 0.5949 (p 0.035, Holm 0.14); MY/SG small gains, ID slightly worse.
+- Lineup sources: Liquipedia has no per-map players; MLBBHub forbids scraping without permission; id-mpl.com allows
+  crawling (needs allowlist); ph-mpl.com disallows.
+- Next: (a) id-mpl.com import if allowlisted; (b) Liquipedia round 3 on Frenx's Mac: off-season/third-party events and
+  MDL development leagues (rookie history) to improve season-start priors; (c) lock EB-Kalman for a prospective test
+  at M8 (starts 2026-12-17) alongside Frenx's picks.
+
+Purpose: keep the long research programme on track across sessions. Each entry: question, what was done, what was
+learned (the why), and what comes next. Details live in the linked research folder; changes for Codex in WORK_LOG.md.
+
+## 2026-12-05 — Round 1: what kind of randomness, and where the missing accuracy is
+Folder: `research/2026-12-05_why_teams_win/` (README has numbers).
+- Learned: given true strength, maps in a series are independent (no day-form factor); strength is nearly constant
+  within a season; PH empirical ceiling 2023–26 ≈ 74% (per season 58–86%); the gap is mostly at season start.
+- Learned: pooled leagues hurt PH because internationals overwrote carried ratings; fix = domestic-only carry (neutral).
+- Learned: strength travels with players ~70%/season, alone or together; no measurable individual "lift" from results.
+- Not significant: Kalman with player priors (PH −0.006 log loss), unusual-lineup effect (−8 pts, z −1.5).
+- Started: Frenx vs model pick log (`picks/`).
+
+### Open questions / next rounds (ranked)
+1. Per-map lineups for more seasons (biggest untested info). PH S17–18 only today; check ph-mpl.com match pages
+   policy, MLBB official stats, MPL ID/MY official sites, VOD-based community sheets. Free sources only.
+2. Season-start priors: hierarchical model of next-season strength from roster continuity + previous strength +
+   offseason international results (separately weighted), fitted on 2019–22, tested 2023–26.
+3. Playoff/Bo5 phase: hindsight is worse than walk-forward late in seasons; test whether regular-season strength
+   misjudges playoff matchups (stakes, preparation, meta shift at playoffs).
+4. Patch dates as regime breaks (variance bump on patch day) once patch assignments exist.
+5. Collect Frenx's picks for ~250 matches; study disagreements by reason tag.
+6. Calibration: series probabilities from independent maps are well-founded (finding 1), so focus on map-level calibration.
+
+## Round 245 (2026-12-07) data check + international key audit
+Nothing new in data. intl_key_merge.py: 6 name-containment candidate pairs, zero shared-player pairs; known M7 duplicates
+missed. Lesson: within-event key duplicates need a hand-checked alias table (to build when M7 tests are needed). Report only.
+
+## Round 246 (2026-12-07) meta-review 9
+0 adopted in R241-R245 (one weak watch item). Queue R247-R254 (grep-checked): R247 MSL Myanmar S4 fresh check of
+live/draft tools, R248 intl alias table + M7 Swiss rerun, R249 lit dive 9 concept drift, R250 data/M8 roster check,
+R251 live model at Bo5/Bo7 playoff states, R252 per-league reliability refresh with hub S18, R253 summary doc refresh,
+R254 meta-review 10.
+
+## Round 247 (2026-12-07) MSL Myanmar/Thailand holdout
+mm_holdout.py: draft signal replicates out of region (-0.0059 LL on 721 MSL maps, CI just touches 0; same size as
+R48). Accuracy flat. No change. Next R248 intl alias table + M7 Swiss rerun.
+
+## Round 248 (2026-12-07) international alias table
+intl_aliases.csv: 6 merges, 2 rejected false alarms (RRQ Akira, Aurora Gaming ID-side roster). M7 Swiss clean (16/8).
+Swiss odds log loss 0.48-0.50 vs 0.69; lower noise slightly better here but n 32; sd 150 kept. Next R249 lit dive 9.
+
+## Round 249 (2026-12-07) lit dive 9 concept drift
+notes/LITERATURE_DRIFT_2026-12.md. Papers' gains small and already covered. Queued R255: per-team two-regime season
+start (carry vs reset mixture updated by early results).
+
+## Round 250 (2026-12-07) data check
+Nothing new (no S19, no M8 teams/matches, no new snapshot). Hub has only 40 Bo5/Bo7 series; R251 uses core layer.
+
+## Round 251 (2026-12-07) Bo5/Bo7 live states
+bo57_live.py: 694 states, slope 0.98, comeback odds honest (Bo5 0-2 10.9 vs 11.2%). Bo7 level-state hint n 47, ignore.
+
+## Round 252 (2026-12-07) hub reliability refresh
+hub_reliability.py: S18 per-league ECE within noise before draft; after-draft slope 1.36 is in-sample (hero stats
+include S18). No drift; clean check remains R151 + prospective M8/S19.
+
+## Round 253 (2026-12-07) summary doc refresh
+Summary doc: "Update, rounds 230-252" added.
+
+## Round 254 (2026-12-07) meta-review 10
+0 adopted R247-R253 (1 replication, 1 data fix). Queue R255-R262: two-regime season start, MSL holdout for stomp/urn,
+intl candidates with aliases, data check, season-phase ensemble weights, inter-league hero-pool overlap (check R164/
+R187), lit dive 10 forecast reconciliation, meta-review 11.
+
+## Round 255 (2026-12-07) two-regime season start
+two_regime.py: null (+0.0003 LL test; training prefers pure carry). Season-start family stays closed.
+
+## Round 256 (2026-12-07) MSL holdout for stomp + Bo3 urn
+Stomp term same sign, n.s. (-0.0006 all; -0.0074 on post-stomp states). Bo3 urn beats independent out of region
+(1.197 vs 1.211). Sweeps 67.5% vs 57.5% urn. No change.
+
+## Round 257 (2026-12-07) intl candidates with aliases
+k_off 8 still -0.0076 n.s., KE -0.003 n.s.; alias fix changes nothing material (7 sides). No change.
+
+## Round 258 (2026-12-07) data check
+Nothing new. Phase tertiles available for R259 (~1,150 series each).
+
+## Round 259 (2026-12-07) season-phase ensemble weights
+Null (+0.0005 per phase, -0.0005 shared n.s.). Ensemble stays Elo+EB-Kalman equal pool.
+
+## Round 260 (2026-12-07) intl league meta gap
+Planned test duplicated R164/R187; league-level JS gap check on 64 series is unstable and worse OOS. Closed.
+
+## Round 261 (2026-12-07) lit dive 10 reconciliation
+notes/LITERATURE_RECONCILE_2026-12.md. Queued: TRPS scoring of m8_sim placements.
+
+## Round 262 (2026-12-07) meta-review 11
+0 adopted R255-R261. Queue R263-R270: TRPS for m8_sim, data check, accuracy drift by year, lit dive 11 new
+entrants, showcase website refresh, data check, M8 pack refresh (or Bo5 exact sheet), meta-review 12.
+
+## Round 263 (2026-12-07) TRPS for m8_sim
+Full-placement TRPS: sd75 = sd150 = 0.1485 vs flat 0.180. sd 150 stays. Use sim_trps.py after M8.
+
+## Round 264 (2026-12-07) data check + per-year accuracy
+Nothing new. Accuracy by year shows no downward drift (2026 69.2%, best since 2020). R265: trend vs season balance.
+
+## Round 265 (2026-12-07) drift by year
+No year trend beyond noise (+0.4 pts/yr, SE 0.3, after balance). Balance explains the swings.
+
+## Round 266 (2026-12-07) lit dive 11 new teams
+notes/LITERATURE_NEWTEAMS_2026-12.md. All practices already tested; no player-value data for MLBB. Nothing queued.

@@ -1,0 +1,724 @@
+{
+ "n_seasons": 58,
+ "corr_ns_acc_same_season": 0.746,
+ "corr_expacc_acc": 0.566,
+ "corr_prev_ns_next_acc": 0.192,
+ "n_pairs": 54,
+ "loo_rmse_prev_ns": 0.0738,
+ "loo_rmse_mean_only": 0.0736,
+ "by_league": {
+  "MPL ID": {
+   "seasons": 16,
+   "mean_acc": 0.654,
+   "mean_ns": 1.661,
+   "mean_exp_acc": 0.657
+  },
+  "MPL MY": {
+   "seasons": 16,
+   "mean_acc": 0.653,
+   "mean_ns": 1.557,
+   "mean_exp_acc": 0.653
+  },
+  "MPL PH": {
+   "seasons": 16,
+   "mean_acc": 0.67,
+   "mean_ns": 1.728,
+   "mean_exp_acc": 0.677
+  },
+  "MPL SG": {
+   "seasons": 10,
+   "mean_acc": 0.63,
+   "mean_ns": 1.404,
+   "mean_exp_acc": 0.674
+  }
+ },
+ "acc_on_ns_and_PH": {
+  "coef_ns": 0.206,
+  "se_ns": 0.025,
+  "coef_PH": -0.013,
+  "se_PH": 0.015
+ },
+ "PH_gap_raw": 0.022,
+ "next_season_band": {
+  "MPL ID": {
+   "last_tournament": "MPL/Indonesia/Season 18",
+   "last_ns": 1.516,
+   "last_acc": 0.613,
+   "expected_acc": 0.654,
+   "band_68": [
+    0.582,
+    0.726
+   ]
+  },
+  "MPL MY": {
+   "last_tournament": "MPL/Malaysia/Season 18",
+   "last_ns": 1.606,
+   "last_acc": 0.766,
+   "expected_acc": 0.659,
+   "band_68": [
+    0.586,
+    0.731
+   ]
+  },
+  "MPL PH": {
+   "last_tournament": "MPL/Philippines/Season 18",
+   "last_ns": 2.189,
+   "last_acc": 0.812,
+   "expected_acc": 0.689,
+   "band_68": [
+    0.617,
+    0.761
+   ]
+  },
+  "MPL SG": {
+   "last_tournament": "MPL/Singapore/Season 12",
+   "last_ns": 1.386,
+   "last_acc": 0.636,
+   "expected_acc": 0.647,
+   "band_68": [
+    0.575,
+    0.719
+   ]
+  }
+ },
+ "seasons": [
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 3",
+   "start": "2019-02-16",
+   "n": 76,
+   "ns": 1.778,
+   "acc": 0.645,
+   "ll": 0.6386,
+   "exp_acc": 0.696,
+   "ns_prev": null
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 4",
+   "start": "2019-08-23",
+   "n": 65,
+   "ns": 1.665,
+   "acc": 0.6,
+   "ll": 0.7214,
+   "exp_acc": 0.678,
+   "ns_prev": 1.778
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 5",
+   "start": "2020-02-07",
+   "n": 63,
+   "ns": 1.534,
+   "acc": 0.619,
+   "ll": 0.6468,
+   "exp_acc": 0.655,
+   "ns_prev": 1.665
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 6",
+   "start": "2020-08-14",
+   "n": 64,
+   "ns": 1.906,
+   "acc": 0.672,
+   "ll": 0.5585,
+   "exp_acc": 0.668,
+   "ns_prev": 1.534
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 7",
+   "start": "2021-02-26",
+   "n": 64,
+   "ns": 1.779,
+   "acc": 0.672,
+   "ll": 0.6011,
+   "exp_acc": 0.668,
+   "ns_prev": 1.906
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 8",
+   "start": "2021-08-13",
+   "n": 64,
+   "ns": 1.827,
+   "acc": 0.734,
+   "ll": 0.5791,
+   "exp_acc": 0.673,
+   "ns_prev": 1.779
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 9",
+   "start": "2022-02-18",
+   "n": 64,
+   "ns": 2.042,
+   "acc": 0.797,
+   "ll": 0.4969,
+   "exp_acc": 0.695,
+   "ns_prev": 1.827
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 10",
+   "start": "2022-08-12",
+   "n": 64,
+   "ns": 1.11,
+   "acc": 0.625,
+   "ll": 0.6826,
+   "exp_acc": 0.645,
+   "ns_prev": 2.042
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 11",
+   "start": "2023-02-17",
+   "n": 64,
+   "ns": 1.861,
+   "acc": 0.641,
+   "ll": 0.5958,
+   "exp_acc": 0.656,
+   "ns_prev": 1.11
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 12",
+   "start": "2023-07-13",
+   "n": 80,
+   "ns": 1.708,
+   "acc": 0.625,
+   "ll": 0.6463,
+   "exp_acc": 0.64,
+   "ns_prev": 1.861
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 13",
+   "start": "2024-03-08",
+   "n": 80,
+   "ns": 1.368,
+   "acc": 0.662,
+   "ll": 0.6771,
+   "exp_acc": 0.625,
+   "ns_prev": 1.708
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 14",
+   "start": "2024-08-09",
+   "n": 80,
+   "ns": 1.836,
+   "acc": 0.662,
+   "ll": 0.6165,
+   "exp_acc": 0.644,
+   "ns_prev": 1.368
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 15",
+   "start": "2025-03-07",
+   "n": 80,
+   "ns": 1.748,
+   "acc": 0.7,
+   "ll": 0.6152,
+   "exp_acc": 0.624,
+   "ns_prev": 1.836
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 16",
+   "start": "2025-08-22",
+   "n": 80,
+   "ns": 1.598,
+   "acc": 0.625,
+   "ll": 0.6471,
+   "exp_acc": 0.65,
+   "ns_prev": 1.748
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 17",
+   "start": "2026-03-27",
+   "n": 80,
+   "ns": 1.295,
+   "acc": 0.575,
+   "ll": 0.6712,
+   "exp_acc": 0.647,
+   "ns_prev": 1.598
+  },
+  {
+   "league": "MPL ID",
+   "tournament": "MPL/Indonesia/Season 18",
+   "start": "2026-08-14",
+   "n": 80,
+   "ns": 1.516,
+   "acc": 0.613,
+   "ll": 0.6939,
+   "exp_acc": 0.651,
+   "ns_prev": 1.295
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/MYSG/Season 3",
+   "start": "2019-03-01",
+   "n": 55,
+   "ns": 1.388,
+   "acc": 0.545,
+   "ll": 0.6764,
+   "exp_acc": 0.648,
+   "ns_prev": null
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/MYSG/Season 4",
+   "start": "2019-08-24",
+   "n": 55,
+   "ns": 1.512,
+   "acc": 0.636,
+   "ll": 0.6344,
+   "exp_acc": 0.617,
+   "ns_prev": 1.388
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/MYSG/Season 5",
+   "start": "2020-02-29",
+   "n": 55,
+   "ns": 1.605,
+   "acc": 0.673,
+   "ll": 0.6218,
+   "exp_acc": 0.627,
+   "ns_prev": 1.512
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/MYSG/Season 6",
+   "start": "2020-08-28",
+   "n": 55,
+   "ns": 1.887,
+   "acc": 0.691,
+   "ll": 0.5572,
+   "exp_acc": 0.654,
+   "ns_prev": 1.605
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 7",
+   "start": "2021-03-12",
+   "n": 75,
+   "ns": 1.462,
+   "acc": 0.627,
+   "ll": 0.651,
+   "exp_acc": 0.632,
+   "ns_prev": 1.887
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 8",
+   "start": "2021-08-13",
+   "n": 75,
+   "ns": 1.424,
+   "acc": 0.6,
+   "ll": 0.668,
+   "exp_acc": 0.643,
+   "ns_prev": 1.462
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 9",
+   "start": "2022-02-18",
+   "n": 75,
+   "ns": 1.285,
+   "acc": 0.613,
+   "ll": 0.6805,
+   "exp_acc": 0.663,
+   "ns_prev": 1.424
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 10",
+   "start": "2022-08-05",
+   "n": 75,
+   "ns": 1.55,
+   "acc": 0.653,
+   "ll": 0.6801,
+   "exp_acc": 0.679,
+   "ns_prev": 1.285
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 11",
+   "start": "2023-03-10",
+   "n": 56,
+   "ns": 1.854,
+   "acc": 0.714,
+   "ll": 0.569,
+   "exp_acc": 0.632,
+   "ns_prev": 1.55
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 12",
+   "start": "2023-08-18",
+   "n": 55,
+   "ns": 1.405,
+   "acc": 0.6,
+   "ll": 0.6473,
+   "exp_acc": 0.643,
+   "ns_prev": 1.854
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 13",
+   "start": "2024-03-29",
+   "n": 53,
+   "ns": 1.575,
+   "acc": 0.585,
+   "ll": 0.6098,
+   "exp_acc": 0.636,
+   "ns_prev": 1.405
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 14",
+   "start": "2024-09-07",
+   "n": 53,
+   "ns": 1.413,
+   "acc": 0.623,
+   "ll": 0.6343,
+   "exp_acc": 0.631,
+   "ns_prev": 1.575
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 15",
+   "start": "2025-04-19",
+   "n": 53,
+   "ns": 1.75,
+   "acc": 0.698,
+   "ll": 0.5421,
+   "exp_acc": 0.652,
+   "ns_prev": 1.413
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 16",
+   "start": "2025-09-13",
+   "n": 53,
+   "ns": 1.419,
+   "acc": 0.698,
+   "ll": 0.5789,
+   "exp_acc": 0.696,
+   "ns_prev": 1.75
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 17",
+   "start": "2026-04-03",
+   "n": 64,
+   "ns": 1.772,
+   "acc": 0.719,
+   "ll": 0.5922,
+   "exp_acc": 0.681,
+   "ns_prev": 1.419
+  },
+  {
+   "league": "MPL MY",
+   "tournament": "MPL/Malaysia/Season 18",
+   "start": "2026-08-14",
+   "n": 64,
+   "ns": 1.606,
+   "acc": 0.766,
+   "ll": 0.6006,
+   "exp_acc": 0.709,
+   "ns_prev": 1.772
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 3",
+   "start": "2019-03-23",
+   "n": 55,
+   "ns": 1.587,
+   "acc": 0.618,
+   "ll": 0.6237,
+   "exp_acc": 0.665,
+   "ns_prev": null
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 4",
+   "start": "2019-08-10",
+   "n": 55,
+   "ns": 1.505,
+   "acc": 0.618,
+   "ll": 0.6644,
+   "exp_acc": 0.633,
+   "ns_prev": 1.587
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 5",
+   "start": "2020-02-28",
+   "n": 55,
+   "ns": 1.862,
+   "acc": 0.818,
+   "ll": 0.4861,
+   "exp_acc": 0.682,
+   "ns_prev": 1.505
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 6",
+   "start": "2020-08-21",
+   "n": 73,
+   "ns": 2.119,
+   "acc": 0.795,
+   "ll": 0.5003,
+   "exp_acc": 0.714,
+   "ns_prev": 1.862
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 7",
+   "start": "2021-03-19",
+   "n": 75,
+   "ns": 1.831,
+   "acc": 0.6,
+   "ll": 0.6176,
+   "exp_acc": 0.69,
+   "ns_prev": 2.119
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 8",
+   "start": "2021-08-27",
+   "n": 64,
+   "ns": 1.449,
+   "acc": 0.594,
+   "ll": 0.6982,
+   "exp_acc": 0.684,
+   "ns_prev": 1.831
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 9",
+   "start": "2022-02-18",
+   "n": 64,
+   "ns": 1.346,
+   "acc": 0.531,
+   "ll": 0.7431,
+   "exp_acc": 0.644,
+   "ns_prev": 1.449
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 10",
+   "start": "2022-08-12",
+   "n": 64,
+   "ns": 1.662,
+   "acc": 0.562,
+   "ll": 0.652,
+   "exp_acc": 0.656,
+   "ns_prev": 1.346
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 11",
+   "start": "2023-02-17",
+   "n": 64,
+   "ns": 1.471,
+   "acc": 0.688,
+   "ll": 0.6464,
+   "exp_acc": 0.643,
+   "ns_prev": 1.662
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 12",
+   "start": "2023-09-08",
+   "n": 64,
+   "ns": 1.079,
+   "acc": 0.547,
+   "ll": 0.6887,
+   "exp_acc": 0.639,
+   "ns_prev": 1.471
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 13",
+   "start": "2024-03-15",
+   "n": 64,
+   "ns": 1.617,
+   "acc": 0.656,
+   "ll": 0.6422,
+   "exp_acc": 0.662,
+   "ns_prev": 1.079
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 14",
+   "start": "2024-08-16",
+   "n": 64,
+   "ns": 2.163,
+   "acc": 0.75,
+   "ll": 0.5572,
+   "exp_acc": 0.665,
+   "ns_prev": 1.617
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 15",
+   "start": "2025-02-28",
+   "n": 64,
+   "ns": 2.147,
+   "acc": 0.75,
+   "ll": 0.4895,
+   "exp_acc": 0.701,
+   "ns_prev": 2.163
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 16",
+   "start": "2025-08-22",
+   "n": 64,
+   "ns": 1.547,
+   "acc": 0.609,
+   "ll": 0.6232,
+   "exp_acc": 0.686,
+   "ns_prev": 2.147
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 17",
+   "start": "2026-03-20",
+   "n": 64,
+   "ns": 2.07,
+   "acc": 0.766,
+   "ll": 0.5309,
+   "exp_acc": 0.701,
+   "ns_prev": 1.547
+  },
+  {
+   "league": "MPL PH",
+   "tournament": "MPL/Philippines/Season 18",
+   "start": "2026-08-21",
+   "n": 64,
+   "ns": 2.189,
+   "acc": 0.812,
+   "ll": 0.4473,
+   "exp_acc": 0.764,
+   "ns_prev": 2.07
+  },
+  {
+   "league": "MPL SG",
+   "tournament": "MPL/Singapore/Season 3",
+   "start": "2022-04-02",
+   "n": 30,
+   "ns": 1.003,
+   "acc": 0.567,
+   "ll": 0.7345,
+   "exp_acc": 0.654,
+   "ns_prev": null
+  },
+  {
+   "league": "MPL SG",
+   "tournament": "MPL/Singapore/Season 4",
+   "start": "2022-09-03",
+   "n": 38,
+   "ns": 1.643,
+   "acc": 0.737,
+   "ll": 0.4841,
+   "exp_acc": 0.705,
+   "ns_prev": 1.003
+  },
+  {
+   "league": "MPL SG",
+   "tournament": "MPL/Singapore/Season 5",
+   "start": "2023-03-11",
+   "n": 38,
+   "ns": 1.407,
+   "acc": 0.658,
+   "ll": 0.6017,
+   "exp_acc": 0.709,
+   "ns_prev": 1.643
+  },
+  {
+   "league": "MPL SG",
+   "tournament": "MPL/Singapore/Season 6",
+   "start": "2023-09-09",
+   "n": 38,
+   "ns": 1.722,
+   "acc": 0.737,
+   "ll": 0.5275,
+   "exp_acc": 0.735,
+   "ns_prev": 1.407
+  },
+  {
+   "league": "MPL SG",
+   "tournament": "MPL/Singapore/Season 7",
+   "start": "2024-05-04",
+   "n": 36,
+   "ns": 1.517,
+   "acc": 0.694,
+   "ll": 0.6097,
+   "exp_acc": 0.678,
+   "ns_prev": 1.722
+  },
+  {
+   "league": "MPL SG",
+   "tournament": "MPL/Singapore/Season 8",
+   "start": "2024-09-07",
+   "n": 36,
+   "ns": 1.453,
+   "acc": 0.583,
+   "ll": 0.6618,
+   "exp_acc": 0.686,
+   "ns_prev": 1.517
+  },
+  {
+   "league": "MPL SG",
+   "tournament": "MPL/Singapore/Season 9",
+   "start": "2025-05-10",
+   "n": 48,
+   "ns": 1.319,
+   "acc": 0.521,
+   "ll": 0.7544,
+   "exp_acc": 0.648,
+   "ns_prev": 1.453
+  },
+  {
+   "league": "MPL SG",
+   "tournament": "MPL/Singapore/Season 10",
+   "start": "2025-10-04",
+   "n": 30,
+   "ns": 1.372,
+   "acc": 0.6,
+   "ll": 0.6433,
+   "exp_acc": 0.661,
+   "ns_prev": 1.319
+  },
+  {
+   "league": "MPL SG",
+   "tournament": "MPL/Singapore/Season 11",
+   "start": "2026-05-09",
+   "n": 30,
+   "ns": 1.216,
+   "acc": 0.567,
+   "ll": 0.6381,
+   "exp_acc": 0.609,
+   "ns_prev": 1.372
+  },
+  {
+   "league": "MPL SG",
+   "tournament": "MPL/Singapore/Season 12",
+   "start": "2026-10-17",
+   "n": 22,
+   "ns": 1.386,
+   "acc": 0.636,
+   "ll": 0.5809,
+   "exp_acc": 0.654,
+   "ns_prev": 1.216
+  }
+ ]
+}

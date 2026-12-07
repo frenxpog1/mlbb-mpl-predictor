@@ -1,0 +1,59 @@
+{
+ "a_strength_change": {
+  "n": 215,
+  "n_changed": 114,
+  "changed": -0.017,
+  "changed_ci": [
+   -0.189,
+   0.157
+  ],
+  "changed_x_prevz": 0.063,
+  "changed_x_prevz_ci": [
+   -0.099,
+   0.253
+  ],
+  "strong_changed_mean_delta": -0.251,
+  "strong_kept_mean_delta": -0.544,
+  "weak_changed_mean_delta": 0.172,
+  "weak_kept_mean_delta": 0.232
+ },
+ "b_first5": {
+  "n": 1068,
+  "changed": {
+   "coef_pts": -1.69,
+   "z": -0.6
+  },
+  "changed_x_prevz": {
+   "coef_pts": 1.78,
+   "z": 1.03
+  },
+  "strong_changed_resid_pts": 2.4,
+  "weak_changed_resid_pts": -0.9
+ },
+ "b_first10": {
+  "n": 2098,
+  "changed": {
+   "coef_pts": -2.28,
+   "z": -1.2
+  },
+  "changed_x_prevz": {
+   "coef_pts": 1.86,
+   "z": 1.51
+  },
+  "strong_changed_resid_pts": 4.0,
+  "weak_changed_resid_pts": -0.1
+ },
+ "c_term": {
+  "coef": [
+   0.001,
+   0.062
+  ],
+  "n_train": 1207,
+  "n_test": 1361,
+  "dLL": -0.00038,
+  "ci95": [
+   -0.00138,
+   0.00064
+  ]
+ }
+}

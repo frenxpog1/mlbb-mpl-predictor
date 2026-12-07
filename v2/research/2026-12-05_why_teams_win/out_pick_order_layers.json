@@ -1,0 +1,204 @@
+{
+ "maps_total": 40930,
+ "summary": {
+  "extra|draft order (likely)": {
+   "tournaments": 2,
+   "maps": 316
+  },
+  "extra|role order": {
+   "tournaments": 35,
+   "maps": 5566
+  },
+  "extra|unclear": {
+   "tournaments": 1,
+   "maps": 179
+  },
+  "more|draft order (likely)": {
+   "tournaments": 17,
+   "maps": 1239
+  },
+  "more|role order": {
+   "tournaments": 205,
+   "maps": 15184
+  },
+  "more|unclear": {
+   "tournaments": 7,
+   "maps": 272
+  }
+ },
+ "maps_by_year": {
+  "2018": {
+   "unclear": 30
+  },
+  "2019": {
+   "unclear": 40
+  },
+  "2020": {
+   "unclear": 179,
+   "role order": 195,
+   "draft order (likely)": 54
+  },
+  "2021": {
+   "role order": 505,
+   "unclear": 147,
+   "draft order (likely)": 290
+  },
+  "2022": {
+   "draft order (likely)": 1101,
+   "role order": 891
+  },
+  "2023": {
+   "role order": 4937,
+   "unclear": 55
+  },
+  "2024": {
+   "role order": 4966
+  },
+  "2025": {
+   "role order": 4871,
+   "draft order (likely)": 110
+  },
+  "2026": {
+   "role order": 4385
+  }
+ },
+ "tournaments_under_30_maps": {
+  "extra": 28,
+  "more": 242
+ },
+ "draft_order_list": [
+  [
+   "extra",
+   "MDL/Indonesia/Season 5",
+   "2022",
+   285,
+   -0.93
+  ],
+  [
+   "extra",
+   "Southeast Asian Games/2021",
+   "2022",
+   31,
+   -0.95
+  ],
+  [
+   "more",
+   "Razer Invitational/SEA/2020",
+   "2020",
+   54,
+   -0.78
+  ],
+  [
+   "more",
+   "Liga Latam/Season 1",
+   "2021",
+   33,
+   -0.89
+  ],
+  [
+   "more",
+   "Piala Presiden/2021",
+   "2021",
+   47,
+   -0.77
+  ],
+  [
+   "more",
+   "Unipin Ladies Series/ID/Season 1",
+   "2021",
+   106,
+   -0.98
+  ],
+  [
+   "more",
+   "Woman Star League/Season 4",
+   "2021",
+   104,
+   -0.95
+  ],
+  [
+   "more",
+   "Bolivia National Cup/Season 1",
+   "2022",
+   38,
+   -0.85
+  ],
+  [
+   "more",
+   "Brazilian Regular League/Season 5",
+   "2022",
+   30,
+   -0.9
+  ],
+  [
+   "more",
+   "Dunia Games WIB/2022",
+   "2022",
+   69,
+   -0.95
+  ],
+  [
+   "more",
+   "Last Victory/Season 5",
+   "2022",
+   55,
+   -0.78
+  ],
+  [
+   "more",
+   "Last Victory/Season 6",
+   "2022",
+   143,
+   -0.92
+  ],
+  [
+   "more",
+   "MLBB Women's Invitational/2022",
+   "2022",
+   35,
+   -0.98
+  ],
+  [
+   "more",
+   "Mobile Legends Upoint Esports Invitational/Season 2",
+   "2022",
+   59,
+   -0.98
+  ],
+  [
+   "more",
+   "Razer Invitational/SEA/2021",
+   "2022",
+   50,
+   -0.94
+  ],
+  [
+   "more",
+   "Unipin Ladies Series/ID/Season 2",
+   "2022",
+   156,
+   -0.88
+  ],
+  [
+   "more",
+   "Woman Star League/Season 5",
+   "2022",
+   103,
+   -0.79
+  ],
+  [
+   "more",
+   "Women Professional Championship/Season 1",
+   "2022",
+   47,
+   -0.84
+  ],
+  [
+   "more",
+   "GMX Lightborn Tournament/2025",
+   "2025",
+   110,
+   -0.88
+  ]
+ ]
+}

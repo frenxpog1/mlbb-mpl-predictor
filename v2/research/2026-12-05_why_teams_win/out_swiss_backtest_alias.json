@@ -1,0 +1,403 @@
+{
+ "events": [
+  {
+   "event": "M6 World Championship",
+   "merged": [
+    [
+     "rrq",
+     "rrq hoshi"
+    ]
+   ],
+   "n_teams": 16,
+   "n_series": 33,
+   "advanced": 8
+  },
+  {
+   "event": "M7 World Championship",
+   "merged": [
+    [
+     "dianfengyaoguai",
+     "dfyg"
+    ],
+    [
+     "onic id",
+     "onic"
+    ],
+    [
+     "srg.og",
+     "selangor red giants"
+    ]
+   ],
+   "n_teams": 16,
+   "n_series": 33,
+   "advanced": 8
+  }
+ ],
+ "naive": {
+  "brier": 0.25,
+  "logloss": 0.6931
+ },
+ "sd0": {
+  "brier": 0.1485,
+  "logloss": 0.4765
+ },
+ "sd75": {
+  "brier": 0.1512,
+  "logloss": 0.479
+ },
+ "sd150": {
+  "brier": 0.1587,
+  "logloss": 0.4954
+ },
+ "sd250": {
+  "brier": 0.1718,
+  "logloss": 0.5278
+ },
+ "calibration_sd150": [
+  {
+   "bin": "<35%",
+   "n": 13,
+   "pred": 0.267,
+   "adv": 0.231
+  },
+  {
+   "bin": "35-65%",
+   "n": 9,
+   "pred": 0.492,
+   "adv": 0.444
+  },
+  {
+   "bin": ">65%",
+   "n": 10,
+   "pred": 0.81,
+   "adv": 0.9
+  }
+ ],
+ "detail": [
+  {
+   "event": "M6 World Championship",
+   "merged": [
+    [
+     "rrq",
+     "rrq hoshi"
+    ]
+   ],
+   "n_teams": 16,
+   "n_series": 33,
+   "advanced": 8,
+   "teams": [
+    {
+     "team": "fnatic onic ph",
+     "rating": 394,
+     "adv": 1,
+     "p_sd0": 0.985,
+     "p_sd75": 0.97,
+     "p_sd150": 0.923,
+     "p_sd250": 0.839
+    },
+    {
+     "team": "aurora gaming ph",
+     "rating": 325,
+     "adv": 0,
+     "p_sd0": 0.952,
+     "p_sd75": 0.928,
+     "p_sd150": 0.862,
+     "p_sd250": 0.774
+    },
+    {
+     "team": "selangor red giants",
+     "rating": 282,
+     "adv": 1,
+     "p_sd0": 0.915,
+     "p_sd75": 0.883,
+     "p_sd150": 0.809,
+     "p_sd250": 0.729
+    },
+    {
+     "team": "team liquid id",
+     "rating": 235,
+     "adv": 1,
+     "p_sd0": 0.847,
+     "p_sd75": 0.817,
+     "p_sd150": 0.742,
+     "p_sd250": 0.678
+    },
+    {
+     "team": "rrq hoshi",
+     "rating": 209,
+     "adv": 1,
+     "p_sd0": 0.791,
+     "p_sd75": 0.761,
+     "p_sd150": 0.706,
+     "p_sd250": 0.641
+    },
+    {
+     "team": "team vamos",
+     "rating": 194,
+     "adv": 1,
+     "p_sd0": 0.764,
+     "p_sd75": 0.728,
+     "p_sd150": 0.677,
+     "p_sd250": 0.617
+    },
+    {
+     "team": "nip flash",
+     "rating": 149,
+     "adv": 1,
+     "p_sd0": 0.65,
+     "p_sd75": 0.619,
+     "p_sd150": 0.584,
+     "p_sd250": 0.566
+    },
+    {
+     "team": "ulfhednar",
+     "rating": 123,
+     "adv": 0,
+     "p_sd0": 0.567,
+     "p_sd75": 0.556,
+     "p_sd150": 0.542,
+     "p_sd250": 0.521
+    },
+    {
+     "team": "falcon esports",
+     "rating": 104,
+     "adv": 1,
+     "p_sd0": 0.517,
+     "p_sd75": 0.511,
+     "p_sd150": 0.499,
+     "p_sd250": 0.504
+    },
+    {
+     "team": "bloodthirstykings",
+     "rating": -1,
+     "adv": 0,
+     "p_sd0": 0.22,
+     "p_sd75": 0.248,
+     "p_sd150": 0.306,
+     "p_sd250": 0.36
+    },
+    {
+     "team": "maycam evolve",
+     "rating": -11,
+     "adv": 0,
+     "p_sd0": 0.198,
+     "p_sd75": 0.229,
+     "p_sd150": 0.287,
+     "p_sd250": 0.343
+    },
+    {
+     "team": "team spirit",
+     "rating": -23,
+     "adv": 1,
+     "p_sd0": 0.174,
+     "p_sd75": 0.208,
+     "p_sd150": 0.264,
+     "p_sd250": 0.331
+    },
+    {
+     "team": "cfu gaming",
+     "rating": -27,
+     "adv": 0,
+     "p_sd0": 0.168,
+     "p_sd75": 0.201,
+     "p_sd150": 0.264,
+     "p_sd250": 0.325
+    },
+    {
+     "team": "s2g esports",
+     "rating": -72,
+     "adv": 0,
+     "p_sd0": 0.1,
+     "p_sd75": 0.13,
+     "p_sd150": 0.194,
+     "p_sd250": 0.269
+    },
+    {
+     "team": "twisted minds",
+     "rating": -89,
+     "adv": 0,
+     "p_sd0": 0.077,
+     "p_sd75": 0.108,
+     "p_sd150": 0.17,
+     "p_sd250": 0.254
+    },
+    {
+     "team": "keepbest gaming",
+     "rating": -91,
+     "adv": 0,
+     "p_sd0": 0.076,
+     "p_sd75": 0.103,
+     "p_sd150": 0.172,
+     "p_sd250": 0.248
+    }
+   ]
+  },
+  {
+   "event": "M7 World Championship",
+   "merged": [
+    [
+     "dianfengyaoguai",
+     "dfyg"
+    ],
+    [
+     "onic id",
+     "onic"
+    ],
+    [
+     "srg.og",
+     "selangor red giants"
+    ]
+   ],
+   "n_teams": 16,
+   "n_series": 33,
+   "advanced": 8,
+   "teams": [
+    {
+     "team": "team liquid ph",
+     "rating": 415,
+     "adv": 1,
+     "p_sd0": 0.985,
+     "p_sd75": 0.972,
+     "p_sd150": 0.918,
+     "p_sd250": 0.832
+    },
+    {
+     "team": "selangor red giants",
+     "rating": 344,
+     "adv": 1,
+     "p_sd0": 0.957,
+     "p_sd75": 0.927,
+     "p_sd150": 0.857,
+     "p_sd250": 0.765
+    },
+    {
+     "team": "aurora gaming ph",
+     "rating": 325,
+     "adv": 1,
+     "p_sd0": 0.941,
+     "p_sd75": 0.906,
+     "p_sd150": 0.833,
+     "p_sd250": 0.742
+    },
+    {
+     "team": "onic",
+     "rating": 278,
+     "adv": 1,
+     "p_sd0": 0.885,
+     "p_sd75": 0.848,
+     "p_sd150": 0.775,
+     "p_sd250": 0.695
+    },
+    {
+     "team": "alter ego",
+     "rating": 172,
+     "adv": 1,
+     "p_sd0": 0.654,
+     "p_sd75": 0.618,
+     "p_sd150": 0.574,
+     "p_sd250": 0.547
+    },
+    {
+     "team": "team spirit",
+     "rating": 159,
+     "adv": 1,
+     "p_sd0": 0.616,
+     "p_sd75": 0.581,
+     "p_sd150": 0.559,
+     "p_sd250": 0.528
+    },
+    {
+     "team": "team zone",
+     "rating": 115,
+     "adv": 0,
+     "p_sd0": 0.472,
+     "p_sd75": 0.46,
+     "p_sd150": 0.463,
+     "p_sd250": 0.472
+    },
+    {
+     "team": "boostgate esports",
+     "rating": 103,
+     "adv": 0,
+     "p_sd0": 0.43,
+     "p_sd75": 0.436,
+     "p_sd150": 0.44,
+     "p_sd250": 0.456
+    },
+    {
+     "team": "cg esports",
+     "rating": 83,
+     "adv": 0,
+     "p_sd0": 0.366,
+     "p_sd75": 0.375,
+     "p_sd150": 0.393,
+     "p_sd250": 0.423
+    },
+    {
+     "team": "cfu gaming",
+     "rating": 71,
+     "adv": 0,
+     "p_sd0": 0.337,
+     "p_sd75": 0.35,
+     "p_sd150": 0.378,
+     "p_sd250": 0.407
+    },
+    {
+     "team": "yangon galacticos",
+     "rating": 47,
+     "adv": 1,
+     "p_sd0": 0.269,
+     "p_sd75": 0.295,
+     "p_sd150": 0.331,
+     "p_sd250": 0.385
+    },
+    {
+     "team": "evil",
+     "rating": 46,
+     "adv": 0,
+     "p_sd0": 0.263,
+     "p_sd75": 0.29,
+     "p_sd150": 0.333,
+     "p_sd250": 0.38
+    },
+    {
+     "team": "aurora gaming",
+     "rating": 43,
+     "adv": 1,
+     "p_sd0": 0.255,
+     "p_sd75": 0.278,
+     "p_sd150": 0.323,
+     "p_sd250": 0.364
+    },
+    {
+     "team": "black sentence esports",
+     "rating": 41,
+     "adv": 0,
+     "p_sd0": 0.25,
+     "p_sd75": 0.277,
+     "p_sd150": 0.318,
+     "p_sd250": 0.369
+    },
+    {
+     "team": "dfyg",
+     "rating": 26,
+     "adv": 0,
+     "p_sd0": 0.211,
+     "p_sd75": 0.247,
+     "p_sd150": 0.292,
+     "p_sd250": 0.354
+    },
+    {
+     "team": "team falcons",
+     "rating": -28,
+     "adv": 0,
+     "p_sd0": 0.109,
+     "p_sd75": 0.141,
+     "p_sd150": 0.212,
+     "p_sd250": 0.281
+    }
+   ]
+  }
+ ],
+ "note": "32 team outcomes from two events: very low power; descriptive check of the M8 Swiss model."
+}

@@ -1,0 +1,33 @@
+{
+ "MPL/Philippines/Season 15": {
+  "model_start": 0.79,
+  "hotspawn": 0.69,
+  "hotspawn+model": 0.76,
+  "first5_favourite_correct": {
+   "hotspawn": "15/21",
+   "model": "15/21"
+  }
+ },
+ "MPL/Philippines/Season 17": {
+  "model_start": 0.6,
+  "hotspawn": 0.57,
+  "hotspawn+model": 0.6,
+  "thegame": 0.69,
+  "thegame+model": 0.68,
+  "first5_favourite_correct": {
+   "hotspawn": "15/21",
+   "thegame": "14/21",
+   "model": "13/21"
+  }
+ },
+ "MPL/Malaysia/Season 17": {
+  "model_start": -0.24,
+  "hotspawn": -0.07,
+  "hotspawn+model": -0.16,
+  "first5_favourite_correct": {
+   "hotspawn": "11/21",
+   "model": "14/21"
+  }
+ },
+ "note": "Spearman = correlation of ranks with the final map-win-share rank (1 = perfect). Whole tournament incl. playoffs."
+}

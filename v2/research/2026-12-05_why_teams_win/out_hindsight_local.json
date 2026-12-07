@@ -1,0 +1,90 @@
+{
+ "MPL PH": {
+  "season": {
+   "n": 512,
+   "accuracy": 0.7383,
+   "log_loss": 0.5624
+  },
+  "tau_60d": {
+   "n": 512,
+   "accuracy": 0.7246,
+   "log_loss": 0.557
+  },
+  "tau_30d": {
+   "n": 512,
+   "accuracy": 0.7129,
+   "log_loss": 0.5588
+  },
+  "tau_14d": {
+   "n": 512,
+   "accuracy": 0.6836,
+   "log_loss": 0.5756
+  }
+ },
+ "MPL ID": {
+  "season": {
+   "n": 624,
+   "accuracy": 0.641,
+   "log_loss": 0.6346
+  },
+  "tau_60d": {
+   "n": 624,
+   "accuracy": 0.6458,
+   "log_loss": 0.6317
+  },
+  "tau_30d": {
+   "n": 624,
+   "accuracy": 0.6394,
+   "log_loss": 0.635
+  },
+  "tau_14d": {
+   "n": 624,
+   "accuracy": 0.6378,
+   "log_loss": 0.6492
+  }
+ },
+ "MPL MY": {
+  "season": {
+   "n": 451,
+   "accuracy": 0.7361,
+   "log_loss": 0.5563
+  },
+  "tau_60d": {
+   "n": 451,
+   "accuracy": 0.7228,
+   "log_loss": 0.5551
+  },
+  "tau_30d": {
+   "n": 451,
+   "accuracy": 0.7162,
+   "log_loss": 0.5585
+  },
+  "tau_14d": {
+   "n": 451,
+   "accuracy": 0.7184,
+   "log_loss": 0.5731
+  }
+ },
+ "MPL SG": {
+  "season": {
+   "n": 278,
+   "accuracy": 0.6727,
+   "log_loss": 0.6632
+  },
+  "tau_60d": {
+   "n": 278,
+   "accuracy": 0.6583,
+   "log_loss": 0.6674
+  },
+  "tau_30d": {
+   "n": 278,
+   "accuracy": 0.6439,
+   "log_loss": 0.6744
+  },
+  "tau_14d": {
+   "n": 278,
+   "accuracy": 0.6187,
+   "log_loss": 0.6951
+  }
+ }
+}

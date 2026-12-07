@@ -1,0 +1,74 @@
+{
+ "intl_maps_with_side": 908,
+ "bo1": {
+  "n": 93,
+  "blue_won": 0.548,
+  "model_expected": 0.517
+ },
+ "bo3plus": {
+  "n": 815,
+  "blue_won": 0.507,
+  "model_expected": 0.505
+ },
+ "bo1_by_event": {
+  "M4 World Championship": {
+   "n": 25,
+   "blue_won": 0.6,
+   "model_expected": 0.538
+  },
+  "M6 World Championship": {
+   "n": 20,
+   "blue_won": 0.5,
+   "model_expected": 0.423
+  },
+  "M7 World Championship": {
+   "n": 20,
+   "blue_won": 0.65,
+   "model_expected": 0.61
+  },
+  "MSC/2024": {
+   "n": 12,
+   "blue_won": 0.333,
+   "model_expected": 0.45
+  },
+  "MSC/2026": {
+   "n": 16,
+   "blue_won": 0.562,
+   "model_expected": 0.537
+  }
+ },
+ "side_x_bo1": {
+  "n": 908,
+  "dLL": 0.00011,
+  "ci": [
+   -0.0012,
+   0.00141
+  ],
+  "full": [
+   0.138
+  ]
+ },
+ "side_x_counter_x_bo1": {
+  "n": 908,
+  "dLL": 0.00014,
+  "ci": [
+   0.0,
+   0.0003
+  ],
+  "full": [
+   0.135
+  ]
+ },
+ "both": {
+  "n": 908,
+  "dLL": 0.00026,
+  "ci": [
+   -0.00108,
+   0.0016
+  ],
+  "full": [
+   0.137,
+   0.114
+  ]
+ }
+}

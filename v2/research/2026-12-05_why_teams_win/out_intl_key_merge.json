@@ -1,0 +1,82 @@
+{
+ "events": 9,
+ "candidate_pairs": 6,
+ "by_evidence": {
+  "name": 6
+ },
+ "pairs": [
+  {
+   "event": "MSC/2024",
+   "a": "bren",
+   "b": "falcons ap.bren",
+   "series_a": 1,
+   "series_b": 5,
+   "players_a": 0,
+   "players_b": 5,
+   "evidence": [
+    "name containment"
+   ]
+  },
+  {
+   "event": "M6 World Championship",
+   "a": "rrq",
+   "b": "rrq akira",
+   "series_a": 1,
+   "series_b": 3,
+   "players_a": 0,
+   "players_b": 5,
+   "evidence": [
+    "name containment"
+   ]
+  },
+  {
+   "event": "M6 World Championship",
+   "a": "rrq",
+   "b": "rrq hoshi",
+   "series_a": 1,
+   "series_b": 5,
+   "players_a": 0,
+   "players_b": 5,
+   "evidence": [
+    "name containment"
+   ]
+  },
+  {
+   "event": "M7 World Championship",
+   "a": "aurora gaming",
+   "b": "aurora gaming ph",
+   "series_a": 7,
+   "series_b": 8,
+   "players_a": 5,
+   "players_b": 5,
+   "evidence": [
+    "name containment"
+   ]
+  },
+  {
+   "event": "M7 World Championship",
+   "a": "onic",
+   "b": "onic id",
+   "series_a": 6,
+   "series_b": 1,
+   "players_a": 5,
+   "players_b": 0,
+   "evidence": [
+    "name containment"
+   ]
+  },
+  {
+   "event": "MSC/2026",
+   "a": "onic",
+   "b": "onic id",
+   "series_a": 5,
+   "series_b": 1,
+   "players_a": 5,
+   "players_b": 0,
+   "evidence": [
+    "name containment"
+   ]
+  }
+ ],
+ "note": "Report only. A pair that never met in the event and shares players is very likely one team split across two keys (page-to-page naming). Fixing it means merging the keys before rating (affects intl tests and m8_score)."
+}

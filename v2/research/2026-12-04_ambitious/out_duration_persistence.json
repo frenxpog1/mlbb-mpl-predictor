@@ -1,0 +1,15 @@
+{
+ "fast_win": {
+  "n": 79,
+  "next_season_corr": 0.293
+ },
+ "avg_win_time": {
+  "n": 79,
+  "next_season_corr": 0.089
+ },
+ "avg_loss_time": {
+  "n": 79,
+  "next_season_corr": -0.119
+ },
+ "avg_win_time_vs_winrate_corr": -0.454
+}

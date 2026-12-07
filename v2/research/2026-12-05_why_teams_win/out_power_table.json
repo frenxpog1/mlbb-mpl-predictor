@@ -1,0 +1,173 @@
+{
+ "assumptions": {
+  "dom_series": 290,
+  "dom_reg_series": 250,
+  "bo3plus_series": 300,
+  "live_maps_after_g1": 530,
+  "dom_maps_2023plus": 700,
+  "intl_series": 60,
+  "intl_maps": 140,
+  "intl_bo1_maps": 30,
+  "hot_underdog_cases": 17,
+  "intl_champ_early_series": 10,
+  "lower_vs_unbeaten": 8
+ },
+ "items": [
+  {
+   "item": "F1 experienced-core index",
+   "source": "R116",
+   "effect": -0.003,
+   "per_unit_sd": 0.0627,
+   "unit": "dom_series",
+   "n_needed": 2704,
+   "n_needed_half_effect": 10817,
+   "expected_new": 290,
+   "power_on_new": 0.2,
+   "seasons_like_s19_m8": 9.3
+  },
+  {
+   "item": "F2 stomp term (live maps)",
+   "source": "R102 (n approx)",
+   "effect": -0.002,
+   "per_unit_sd": 0.0363,
+   "unit": "live_maps_after_g1",
+   "n_needed": 2041,
+   "n_needed_half_effect": 8163,
+   "expected_new": 530,
+   "power_on_new": 0.35,
+   "seasons_like_s19_m8": 3.9
+  },
+  {
+   "item": "F3 team1 intercept",
+   "source": "R109",
+   "effect": -0.0013,
+   "per_unit_sd": 0.037,
+   "unit": "dom_reg_series",
+   "n_needed": 5014,
+   "n_needed_half_effect": 20055,
+   "expected_new": 250,
+   "power_on_new": 0.14,
+   "seasons_like_s19_m8": 20.1
+  },
+  {
+   "item": "F4 newcomer discount",
+   "source": "R100",
+   "effect": -0.0003,
+   "per_unit_sd": 0.0185,
+   "unit": "dom_series",
+   "n_needed": 23537,
+   "n_needed_half_effect": 94148,
+   "expected_new": 290,
+   "power_on_new": 0.09,
+   "seasons_like_s19_m8": 81.2
+  },
+  {
+   "item": "F5 hot underdog (+8 pts)",
+   "source": "R110",
+   "effect": 0.08,
+   "per_unit_sd": 0.4982,
+   "unit": "hot_underdog_cases",
+   "n_needed": 240,
+   "n_needed_half_effect": 959,
+   "expected_new": 17,
+   "power_on_new": 0.16,
+   "seasons_like_s19_m8": 14.1
+  },
+  {
+   "item": "F6 beta exact scores",
+   "source": "R111",
+   "effect": -0.0041,
+   "per_unit_sd": 0.1202,
+   "unit": "bo3plus_series",
+   "n_needed": 5314,
+   "n_needed_half_effect": 21258,
+   "expected_new": 300,
+   "power_on_new": 0.15,
+   "seasons_like_s19_m8": 17.7
+  },
+  {
+   "item": "F7a intl sd75",
+   "source": "R59",
+   "effect": -0.0046,
+   "per_unit_sd": 0.0851,
+   "unit": "intl_series",
+   "n_needed": 2115,
+   "n_needed_half_effect": 8461,
+   "expected_new": 60,
+   "power_on_new": 0.11,
+   "seasons_like_s19_m8": 35.3
+  },
+  {
+   "item": "F7b intl KE32/16+sd75",
+   "source": "R85",
+   "effect": -0.0078,
+   "per_unit_sd": 0.157,
+   "unit": "intl_series",
+   "n_needed": 2505,
+   "n_needed_half_effect": 10020,
+   "expected_new": 60,
+   "power_on_new": 0.1,
+   "seasons_like_s19_m8": 41.8
+  },
+  {
+   "item": "W slot counters",
+   "source": "R171 (n approx)",
+   "effect": -0.0005,
+   "per_unit_sd": 0.0136,
+   "unit": "dom_maps_2023plus",
+   "n_needed": 4564,
+   "n_needed_half_effect": 18258,
+   "expected_new": 700,
+   "power_on_new": 0.25,
+   "seasons_like_s19_m8": 6.5
+  },
+  {
+   "item": "W intl champ early dip (-16 pts)",
+   "source": "R173",
+   "effect": 0.16,
+   "per_unit_sd": 0.457,
+   "unit": "intl_champ_early_series",
+   "n_needed": 50,
+   "n_needed_half_effect": 202,
+   "expected_new": 10,
+   "power_on_new": 0.3,
+   "seasons_like_s19_m8": 5.0
+  },
+  {
+   "item": "W intl re-pick after loss",
+   "source": "R174 (n approx)",
+   "effect": -0.0016,
+   "per_unit_sd": 0.023,
+   "unit": "intl_maps",
+   "n_needed": 1274,
+   "n_needed_half_effect": 5094,
+   "expected_new": 140,
+   "power_on_new": 0.21,
+   "seasons_like_s19_m8": 9.1
+  },
+  {
+   "item": "W lower bracket (+2.9 pts)",
+   "source": "R165",
+   "effect": 0.029,
+   "per_unit_sd": 0.435,
+   "unit": "lower_vs_unbeaten",
+   "n_needed": 1392,
+   "n_needed_half_effect": 5567,
+   "expected_new": 8,
+   "power_on_new": 0.07,
+   "seasons_like_s19_m8": 174.0
+  },
+  {
+   "item": "W intl Bo1 blue (+3.1 pts)",
+   "source": "R179 (sd .5)",
+   "effect": 0.031,
+   "per_unit_sd": 0.5,
+   "unit": "intl_bo1_maps",
+   "n_needed": 1609,
+   "n_needed_half_effect": 6436,
+   "expected_new": 30,
+   "power_on_new": 0.1,
+   "seasons_like_s19_m8": 53.6
+  }
+ ]
+}

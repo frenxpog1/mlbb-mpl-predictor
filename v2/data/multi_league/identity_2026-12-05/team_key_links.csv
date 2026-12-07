@@ -1,0 +1,1720 @@
+tournament,team_key,roster_card,method,candidates
+M1 World Championship,10s gaming plus,10s Gaming Plus,exact,10s Gaming Plus
+M1 World Championship,always team,Always Team,exact,Always Team
+M1 World Championship,axis esports,Axis Esports,exact,Axis Esports
+M1 World Championship,burmese ghouls,Burmese Ghouls,exact,Burmese Ghouls
+M1 World Championship,burn gaming,Burn Gaming,exact,Burn Gaming
+M1 World Championship,candy comeback,Candy Comeback,exact,Candy Comeback
+M1 World Championship,cerberus esports,CERBERUS Esports,exact,CERBERUS Esports
+M1 World Championship,club de boss,Club De Boss,exact,Club De Boss
+M1 World Championship,ddnex,DDNEX,exact,DDNEX
+M1 World Championship,deus vult,Deus Vult,exact,Deus Vult
+M1 World Championship,diversity gaming mvp,Diversity Gaming MVP,exact,Diversity Gaming MVP
+M1 World Championship,dude,Dude,exact,Dude
+M1 World Championship,elz1 esports,ELZ1 eSports,exact,ELZ1 eSports
+M1 World Championship,evil esports,Evil Esports,exact,Evil Esports
+M1 World Championship,evos legends,EVOS Legends,exact,EVOS Legends
+M1 World Championship,evos sg,EVOS Esports SG,normalized,EVOS Esports SG
+M1 World Championship,freedom,Freedom,exact,Freedom
+M1 World Championship,geforce gaming,GeForce Gaming,exact,GeForce Gaming
+M1 World Championship,geo esports,GeO eSports,exact,GeO eSports
+M1 World Championship,idonotsleep,IDONOTSLEEP Esports,normalized,IDONOTSLEEP Esports
+M1 World Championship,idonotsleep2,IDONOTSLEEP 2,prefix_or_initials,IDONOTSLEEP 2
+M1 World Championship,impunity kh,Impunity KH,exact,Impunity KH
+M1 World Championship,katipuneros,Katipuneros,exact,Katipuneros
+M1 World Championship,kingpings,Kingpings,exact,Kingpings
+M1 World Championship,old boys,Old Boys,exact,Old Boys
+M1 World Championship,onic esports ph,ONIC Esports PH,exact,ONIC Esports PH
+M1 World Championship,rainfall,Rainfall,exact,Rainfall
+M1 World Championship,recayo,Recayo,exact,Recayo
+M1 World Championship,revenge,Revenge,exact,Revenge
+M1 World Championship,royal blood,Royal Blood,exact,Royal Blood
+M1 World Championship,rrq,RRQ Hoshi,prefix_or_initials,RRQ Hoshi
+M1 World Championship,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+M1 World Championship,sunsparks,Sunsparks,exact,Sunsparks
+M1 World Championship,team gosu,Team Gosu,exact,Team Gosu
+M1 World Championship,team solid,Team Solid,exact,Team Solid
+M1 World Championship,titanz reborn,Titanz Reborn,exact,Titanz Reborn
+M1 World Championship,todak,TODAK,exact,TODAK
+M1 World Championship,vec fantasy main,VEC Fantasy Main,exact,VEC Fantasy Main
+M1 World Championship,ちょりーす部隊,ちょりーす部隊,exact,ちょりーす部隊
+M2 World Championship,10s gaming frost,10s Gaming Frost,exact,10s Gaming Frost
+M2 World Championship,alter ego,Alter Ego,exact,Alter Ego
+M2 World Championship,bren esports,Bren Esports,exact,Bren Esports
+M2 World Championship,burmese ghouls,Burmese Ghouls,exact,Burmese Ghouls
+M2 World Championship,dreammax e-sports,DreamMax e-Sports,exact,DreamMax e-Sports
+M2 World Championship,evos esports sg,EVOS Esports SG,exact,EVOS Esports SG
+M2 World Championship,impunity kh,Impunity KH,exact,Impunity KH
+M2 World Championship,omega esports,Omega Esports,exact,Omega Esports
+M2 World Championship,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+M2 World Championship,rsg,RSG Singapore,prefix_or_initials,RSG Singapore
+M2 World Championship,todak,Todak,exact,Todak
+M2 World Championship,unique devu,Unique Devu,exact,Unique Devu
+M3 World Championship,BTK,BloodThirstyKings,abbreviation_same_initial,BloodThirstyKings
+M3 World Championship,Bedel,Bedel,exact,Bedel
+M3 World Championship,Blacklist International,Blacklist International,exact,Blacklist International
+M3 World Championship,BloodThirstyKings,BloodThirstyKings,exact,BloodThirstyKings
+M3 World Championship,EVOS SG,EVOS Esports SG,normalized,EVOS Esports SG
+M3 World Championship,EVOS sg,EVOS Esports SG,normalized,EVOS Esports SG
+M3 World Championship,Extraction,Extraction,exact,Extraction
+M3 World Championship,FLY HIGH BOMI,FLY HIGH BOMI,exact,FLY HIGH BOMI
+M3 World Championship,GX Squad,GX Squad,exact,GX Squad
+M3 World Championship,Generation X,Generation X,exact,Generation X
+M3 World Championship,Keyd,Keyd Stars,prefix_or_initials,Keyd Stars
+M3 World Championship,Lethal Esports,Lethal Esports,exact,Lethal Esports
+M3 World Championship,MOE,Moe,exact,Moe
+M3 World Championship,Malvinas Gaming,Malvinas Gaming,exact,Malvinas Gaming
+M3 World Championship,Moe,Moe,exact,Moe
+M3 World Championship,NAVI,Natus Vincere,abbreviation_same_initial,Natus Vincere
+M3 World Championship,NocturnalDragons,NocturnalDragons,exact,NocturnalDragons
+M3 World Championship,ONIC Esports,ONIC Esports,exact,ONIC Esports
+M3 World Championship,ONIC PH,ONIC Philippines,prefix_or_initials,ONIC Philippines
+M3 World Championship,Onic Philippines,ONIC Philippines,exact,ONIC Philippines
+M3 World Championship,Peaky Blinders,Peaky Blinders,exact,Peaky Blinders
+M3 World Championship,RRQ,RRQ Hoshi,prefix_or_initials,RRQ Hoshi
+M3 World Championship,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+M3 World Championship,RSG SG,RSG Singapore,abbreviation_same_initial,RSG Singapore
+M3 World Championship,Red Canids,RED Canids,exact,RED Canids
+M3 World Championship,See You Soon,See You Soon,exact,See You Soon
+M3 World Championship,Team SMG orig,,unmatched,
+M3 World Championship,Todak,Todak,exact,Todak
+M3 World Championship,bedel,Bedel,exact,Bedel
+M3 World Championship,blacklist,Blacklist International,prefix_or_initials,Blacklist International
+M3 World Championship,blacklist international,Blacklist International,exact,Blacklist International
+M3 World Championship,bloodthirstykings,BloodThirstyKings,exact,BloodThirstyKings
+M3 World Championship,canids,RED Canids,starts_at_later_word,RED Canids
+M3 World Championship,evos esports sg,EVOS Esports SG,exact,EVOS Esports SG
+M3 World Championship,gx squad,GX Squad,exact,GX Squad
+M3 World Championship,keyd stars,Keyd Stars,exact,Keyd Stars
+M3 World Championship,malvinas,Malvinas Gaming,normalized,Malvinas Gaming
+M3 World Championship,malvinas gaming,Malvinas Gaming,exact,Malvinas Gaming
+M3 World Championship,navi,Natus Vincere,abbreviation_same_initial,Natus Vincere
+M3 World Championship,onic esports,ONIC Esports,exact,ONIC Esports
+M3 World Championship,onic ph,ONIC Philippines,prefix_or_initials,ONIC Philippines
+M3 World Championship,onic philippines,ONIC Philippines,exact,ONIC Philippines
+M3 World Championship,red canids,RED Canids,exact,RED Canids
+M3 World Championship,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+M3 World Championship,rsg sg,RSG Singapore,abbreviation_same_initial,RSG Singapore
+M3 World Championship,rsg singapore,RSG Singapore,exact,RSG Singapore
+M3 World Championship,see you soon,See You Soon,exact,See You Soon
+M3 World Championship,team smg,Team SMG,exact,Team SMG
+M3 World Championship,todak,Todak,exact,Todak
+M4 World Championship,9K EsportsxMG,9K EsportsxMG,exact,9K EsportsxMG
+M4 World Championship,9K esportsxMG,9K EsportsxMG,exact,9K EsportsxMG
+M4 World Championship,9k esportsxmg,9K EsportsxMG,exact,9K EsportsxMG
+M4 World Championship,Ai Esports,Ai Esports,exact,Ai Esports
+M4 World Championship,Blacklist International,Blacklist International,exact,Blacklist International
+M4 World Championship,Burmese Ghouls,Burmese Ghouls,exact,Burmese Ghouls
+M4 World Championship,Catty Gang,Catty Gang,exact,Catty Gang
+M4 World Championship,Catty gang,Catty Gang,exact,Catty Gang
+M4 World Championship,ECHO,ECHO,exact,ECHO
+M4 World Championship,Falcon Esports,Falcon Esports,exact,Falcon Esports
+M4 World Championship,Fenix Esports,Fenix Esports,exact,Fenix Esports
+M4 World Championship,GUNS,,unmatched,
+M4 World Championship,Galacticos Rising,Galacticos Rising,exact,Galacticos Rising
+M4 World Championship,Genesis Esports,Genesis Esports,exact,Genesis Esports
+M4 World Championship,High ground Defend,,unmatched,
+M4 World Championship,I Love You 3000,I Love You 3000,exact,I Love You 3000
+M4 World Championship,IDoNotSleep,IDoNotSleep,exact,IDoNotSleep
+M4 World Championship,Incendio Supremacy,Incendio Supremacy,exact,Incendio Supremacy
+M4 World Championship,Last Hope Esports,,unmatched,
+M4 World Championship,Last hope esports,,unmatched,
+M4 World Championship,MDH Esports,MDH Esports,exact,MDH Esports
+M4 World Championship,Malvinas Gaming,Malvinas Gaming,exact,Malvinas Gaming
+M4 World Championship,Niightmare Esports,Niightmare Esports,exact,Niightmare Esports
+M4 World Championship,ONIC,ONIC Esports,normalized,ONIC Esports
+M4 World Championship,Occupy Thrones,Occupy Thrones,exact,Occupy Thrones
+M4 World Championship,One Hit Alpha,,unmatched,
+M4 World Championship,Onic Esports,ONIC Esports,exact,ONIC Esports
+M4 World Championship,RM eSports,,unmatched,
+M4 World Championship,RRQ Akira,RRQ Akira,exact,RRQ Akira
+M4 World Championship,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+M4 World Championship,RSG Singapore,RSG Singapore,exact,RSG Singapore
+M4 World Championship,Shwe Zee Kwt,,unmatched,
+M4 World Championship,Study 4 Life,Study 4 Life,exact,Study 4 Life
+M4 World Championship,Team Evo,Team Evo,exact,Team Evo
+M4 World Championship,Team HAQ,Team HAQ,exact,Team HAQ
+M4 World Championship,Team Mahar,,unmatched,
+M4 World Championship,The Valley,The Valley,exact,The Valley
+M4 World Championship,Todak,TODAK,exact,TODAK
+M4 World Championship,Wawa Gaming,Wawa Gaming,exact,Wawa Gaming
+M4 World Championship,XCT Team,XCT Team,exact,XCT Team
+M4 World Championship,blck,Blacklist International,abbreviation_same_initial,Blacklist International
+M4 World Championship,burmese ghouls,Burmese Ghouls,exact,Burmese Ghouls
+M4 World Championship,burn x flash,BURN x FLASH,exact,BURN x FLASH
+M4 World Championship,claw e-sport,,unmatched,
+M4 World Championship,echo,ECHO,exact,ECHO
+M4 World Championship,falcon esports,Falcon Esports,exact,Falcon Esports
+M4 World Championship,fenix esports,Fenix Esports,exact,Fenix Esports
+M4 World Championship,groovy esports,,unmatched,
+M4 World Championship,hydra reborn,,unmatched,
+M4 World Championship,i Love You 3000,I Love You 3000,exact,I Love You 3000
+M4 World Championship,i love you 3000,I Love You 3000,exact,I Love You 3000
+M4 World Championship,incendio supremacy,Incendio Supremacy,exact,Incendio Supremacy
+M4 World Championship,malvinas gaming,Malvinas Gaming,exact,Malvinas Gaming
+M4 World Championship,mdh esports,MDH Esports,exact,MDH Esports
+M4 World Championship,occupy thrones,Occupy Thrones,exact,Occupy Thrones
+M4 World Championship,onic esports,ONIC Esports,exact,ONIC Esports
+M4 World Championship,rio esports,,unmatched,
+M4 World Championship,rm esports,,unmatched,
+M4 World Championship,rrq akira,RRQ Akira,exact,RRQ Akira
+M4 World Championship,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+M4 World Championship,rsg sg,RSG Singapore,abbreviation_same_initial,RSG Singapore
+M4 World Championship,s11 gaming,S11 Gaming,exact,S11 Gaming
+M4 World Championship,team haq,Team HAQ,exact,Team HAQ
+M4 World Championship,the valley,The Valley,exact,The Valley
+M4 World Championship,todak,TODAK,exact,TODAK
+M5 World Championship,4merical esports,4Merical Esports,exact,4Merical Esports
+M5 World Championship,9K EsportsXMG,9K EsportsxMG,exact,9K EsportsxMG
+M5 World Championship,9K EsportsxMG,9K EsportsxMG,exact,9K EsportsxMG
+M5 World Championship,Ai Esports,Ai Esports,exact,Ai Esports
+M5 World Championship,Burmese Ghouls,Burmese Ghouls,exact,Burmese Ghouls
+M5 World Championship,Burmese ghouls,Burmese Ghouls,exact,Burmese Ghouls
+M5 World Championship,Falcon Esports,Falcon Esports,exact,Falcon Esports
+M5 World Championship,Imperio,Imperio,exact,Imperio
+M5 World Championship,Mythic Seal,Mythic Seal,exact,Mythic Seal
+M5 World Championship,NEX Esports,,unmatched,
+M5 World Championship,Niightmare Esports,Niightmare Esports,exact,Niightmare Esports
+M5 World Championship,Old OG,,unmatched,
+M5 World Championship,Team Immuno,,unmatched,
+M5 World Championship,Team Lilgun,Team Lilgun,exact,Team Lilgun
+M5 World Championship,Team Limited,,unmatched,
+M5 World Championship,Team Mahar,Team Mahar,exact,Team Mahar
+M5 World Championship,Team SMG,Team SMG,exact,Team SMG
+M5 World Championship,Wrecking Crew,Wrecking Crew,exact,Wrecking Crew
+M5 World Championship,Zino Esports,Zino Esports,exact,Zino Esports
+M5 World Championship,ap.bren,AP.Bren,exact,AP.Bren
+M5 World Championship,bigetron sons,Bigetron Sons,exact,Bigetron Sons
+M5 World Championship,blck,Blacklist International,abbreviation_same_initial,Blacklist International
+M5 World Championship,burmese ghouls,Burmese Ghouls,exact,Burmese Ghouls
+M5 World Championship,deus vult,Deus Vult,exact,Deus Vult
+M5 World Championship,devu,Deus Vult,abbreviation_same_initial,Deus Vult
+M5 World Championship,falcon esports,Falcon Esports,exact,Falcon Esports
+M5 World Championship,fire flux esports,Fire Flux Esports,exact,Fire Flux Esports
+M5 World Championship,geek fam id,Geek Fam ID,exact,Geek Fam ID
+M5 World Championship,homebois,HomeBois,exact,HomeBois
+M5 World Championship,imperio,Imperio,exact,Imperio
+M5 World Championship,keepbest gaming,KeepBest Gaming,exact,KeepBest Gaming
+M5 World Championship,mythic seal,Mythic Seal,exact,Mythic Seal
+M5 World Championship,niightmare esports,Niightmare Esports,exact,Niightmare Esports
+M5 World Championship,onic,ONIC,exact,ONIC
+M5 World Championship,rrq akira,RRQ Akira,exact,RRQ Akira
+M5 World Championship,see you soon,See You Soon,exact,See You Soon
+M5 World Championship,team falcons,Team Falcons,exact,Team Falcons
+M5 World Championship,team flash,Team Flash,exact,Team Flash
+M5 World Championship,team lilgun,Team Lilgun,exact,Team Lilgun
+M5 World Championship,team smg,Team SMG,exact,Team SMG
+M5 World Championship,theohiobrothers,TheOhioBrothers,exact,TheOhioBrothers
+M5 World Championship,triple esports,Triple Esports,exact,Triple Esports
+M5 World Championship,umbrella squad,Umbrella Squad,exact,Umbrella Squad
+M6 World Championship,AI Esports,Ai Esports,exact,Ai Esports
+M6 World Championship,Actual Esports,Actual Esports,exact,Actual Esports
+M6 World Championship,Ai Esports,Ai Esports,exact,Ai Esports
+M6 World Championship,Art of War,Art Of War,exact,Art Of War
+M6 World Championship,Blade Violet,Blade Violet,exact,Blade Violet
+M6 World Championship,Burmese Ghouls,Burmese Ghouls,exact,Burmese Ghouls
+M6 World Championship,DFYG,DianFengYaoGuai,abbreviation_same_initial,DianFengYaoGuai
+M6 World Championship,Falcon Esports,Falcon Esports,exact,Falcon Esports
+M6 World Championship,Fnatic ONIC PH,Fnatic ONIC PH,exact,Fnatic ONIC PH
+M6 World Championship,GDY,GDY,exact,GDY
+M6 World Championship,Giving Youth Glory,Giving Youth Glory,exact,Giving Youth Glory
+M6 World Championship,Java Plus,Java Plus,exact,Java Plus
+M6 World Championship,KBG,KeepBest Gaming,abbreviation_same_initial,KeepBest Gaming
+M6 World Championship,KeepBest Gaming,KeepBest Gaming,exact,KeepBest Gaming
+M6 World Championship,LOT (Male Team),,unmatched,
+M6 World Championship,Maycam Evolve,Maycam Evolve,exact,Maycam Evolve
+M6 World Championship,Mythic SEAL,Mythic Seal,exact,Mythic Seal
+M6 World Championship,Mythic Seal,Mythic Seal,exact,Mythic Seal
+M6 World Championship,NIP Flash,NIP Flash,exact,NIP Flash
+M6 World Championship,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+M6 World Championship,Rare Atom,Rare Atom,exact,Rare Atom
+M6 World Championship,SAETA,SAETA,exact,SAETA
+M6 World Championship,Selangor Red Giants,Selangor Red Giants,exact,Selangor Red Giants
+M6 World Championship,Team 7,Team 7,exact,Team 7
+M6 World Championship,Team Liquid ID,Team Liquid ID,exact,Team Liquid ID
+M6 World Championship,Team Spirit,Team Spirit,exact,Team Spirit
+M6 World Championship,Team Star Boyz,Team Star Boyz,exact,Team Star Boyz
+M6 World Championship,Team Vamos,Team Vamos,exact,Team Vamos
+M6 World Championship,Tidal Legends Gaming (Male Team),,unmatched,
+M6 World Championship,Twisted Minds,Twisted Minds,exact,Twisted Minds
+M6 World Championship,YBinGame,YBinGame,exact,YBinGame
+M6 World Championship,Zino Esports,Zino Esports,exact,Zino Esports
+M6 World Championship,actual esports,Actual Esports,exact,Actual Esports
+M6 World Championship,aurora gaming ph,Aurora Gaming PH,exact,Aurora Gaming PH
+M6 World Championship,blade violet,Blade Violet,exact,Blade Violet
+M6 World Championship,btk,BloodThirstyKings,abbreviation_same_initial,BloodThirstyKings
+M6 World Championship,cfu gaming,CFU Gaming,exact,CFU Gaming
+M6 World Championship,dfyg,DianFengYaoGuai,abbreviation_same_initial,DianFengYaoGuai
+M6 World Championship,falcon esports,Falcon Esports,exact,Falcon Esports
+M6 World Championship,fnatic onic ph,Fnatic ONIC PH,exact,Fnatic ONIC PH
+M6 World Championship,geekay esports,Geekay Esports,exact,Geekay Esports
+M6 World Championship,insilio,Insilio,exact,Insilio
+M6 World Championship,kbg,KeepBest Gaming,abbreviation_same_initial,KeepBest Gaming
+M6 World Championship,keepbest gaming,KeepBest Gaming,exact,KeepBest Gaming
+M6 World Championship,legion esports (vietnamese team),,unmatched,
+M6 World Championship,maycam evolve,Maycam Evolve,exact,Maycam Evolve
+M6 World Championship,mythic seal,Mythic Seal,exact,Mythic Seal
+M6 World Championship,niightmare esports,Niightmare Esports,exact,Niightmare Esports
+M6 World Championship,nip flash,NIP Flash,exact,NIP Flash
+M6 World Championship,rare atom,Rare Atom,exact,Rare Atom
+M6 World Championship,rrq,,ambiguous,RRQ Akira|RRQ Hoshi
+M6 World Championship,rrq akira,RRQ Akira,exact,RRQ Akira
+M6 World Championship,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+M6 World Championship,s2g esports,S2G Esports,exact,S2G Esports
+M6 World Championship,selangor red giants,Selangor Red Giants,exact,Selangor Red Giants
+M6 World Championship,team 7,Team 7,exact,Team 7
+M6 World Championship,team liquid id,Team Liquid ID,exact,Team Liquid ID
+M6 World Championship,team spirit,Team Spirit,exact,Team Spirit
+M6 World Championship,team vamos,Team Vamos,exact,Team Vamos
+M6 World Championship,the mongolz,The MongolZ,exact,The MongolZ
+M6 World Championship,twisted minds,Twisted Minds,exact,Twisted Minds
+M6 World Championship,ulfhednar,ULFHEDNAR,exact,ULFHEDNAR
+M6 World Championship,zino esports,Zino Esports,exact,Zino Esports
+M7 World Championship,Axe,Axe,exact,Axe
+M7 World Championship,Boostgate Esports,Boostgate Esports,exact,Boostgate Esports
+M7 World Championship,DianFengYaoGuai,,unmatched,
+M7 World Championship,GZG,GZG,exact,GZG
+M7 World Championship,Inari Perfection,Inari Perfection,exact,Inari Perfection
+M7 World Championship,LLG OPEN SESAME,LLG Open Sesame,exact,LLG Open Sesame
+M7 World Championship,Leon Esports,Leon Esports,exact,Leon Esports
+M7 World Championship,RLG SE,RLG SE,exact,RLG SE
+M7 World Championship,Team Zone,Team Zone,exact,Team Zone
+M7 World Championship,U2 Esports,U2 Esports,exact,U2 Esports
+M7 World Championship,Virtus.Pro,Virtus.pro,exact,Virtus.pro
+M7 World Championship,ZETA Division,ZETA DIVISION,exact,ZETA DIVISION
+M7 World Championship,Zeta Division,ZETA DIVISION,exact,ZETA DIVISION
+M7 World Championship,alter ego,Alter Ego,exact,Alter Ego
+M7 World Championship,aurora gaming,Aurora Gaming,exact,Aurora Gaming
+M7 World Championship,aurora gaming ph,Aurora Gaming PH,exact,Aurora Gaming PH
+M7 World Championship,black sentence esports,Black Sentence Esports,exact,Black Sentence Esports
+M7 World Championship,boostgate esports,Boostgate Esports,exact,Boostgate Esports
+M7 World Championship,cfu gaming,CFU Gaming,exact,CFU Gaming
+M7 World Championship,cg esports,CG Esports,exact,CG Esports
+M7 World Championship,dfyg,DFYG,exact,DFYG
+M7 World Championship,evil,Evil,exact,Evil
+M7 World Championship,guangzhou gaming,,unmatched,
+M7 World Championship,onic,ONIC,exact,ONIC
+M7 World Championship,onic id,,unmatched,
+M7 World Championship,selangor red giants,Selangor Red Giants,exact,Selangor Red Giants
+M7 World Championship,srg.og,,unmatched,
+M7 World Championship,team falcons,Team Falcons,exact,Team Falcons
+M7 World Championship,team liquid ph,Team Liquid PH,exact,Team Liquid PH
+M7 World Championship,team spirit,Team Spirit,exact,Team Spirit
+M7 World Championship,team zone,Team Zone,exact,Team Zone
+M7 World Championship,virtus.pro,Virtus.pro,exact,Virtus.pro
+M7 World Championship,yangon galacticos,Yangon Galacticos,exact,Yangon Galacticos
+M7 World Championship,yg,Yangon Galacticos,prefix_or_initials,Yangon Galacticos
+MPL/Indonesia/Season 1,boom.id exotic,BOOM.ID Exotic,exact,BOOM.ID Exotic
+MPL/Indonesia/Season 1,born after death,Born After Death,exact,Born After Death
+MPL/Indonesia/Season 1,btr pk,Bigetron Player Kill,abbreviation_same_initial,Bigetron Player Kill
+MPL/Indonesia/Season 1,celcius squad,Celcius Squad,exact,Celcius Squad
+MPL/Indonesia/Season 1,domino,Domino's Hunters,prefix_or_initials,Domino's Hunters
+MPL/Indonesia/Season 1,e8cr,Elite 8 Critical Reborn,prefix_or_initials,Elite 8 Critical Reborn
+MPL/Indonesia/Season 1,emperor,Emperor,exact,Emperor
+MPL/Indonesia/Season 1,evos,EVOS Esports,normalized,EVOS Esports
+MPL/Indonesia/Season 1,extraordinary,ExtraOrdinary,exact,ExtraOrdinary
+MPL/Indonesia/Season 1,fck team,FcK Team,exact,FcK Team
+MPL/Indonesia/Season 1,golden society fantasy,Golden Society Fantasy,exact,Golden Society Fantasy
+MPL/Indonesia/Season 1,idiot team,IDIOT Team,exact,IDIOT Team
+MPL/Indonesia/Season 1,louvre,Louvre Esports,normalized,Louvre Esports
+MPL/Indonesia/Season 1,nxl,Team NXL,normalized,Team NXL
+MPL/Indonesia/Season 1,pandora esports,Pandora Esports,exact,Pandora Esports
+MPL/Indonesia/Season 1,rev,Team Rev Indo,prefix_or_initials,Team Rev Indo
+MPL/Indonesia/Season 1,rev indo,Team Rev Indo,normalized,Team Rev Indo
+MPL/Indonesia/Season 1,royal one,Royal One,exact,Royal One
+MPL/Indonesia/Season 1,rrq,RRQ.O2,prefix_or_initials,RRQ.O2
+MPL/Indonesia/Season 1,saints indo 2,Saints Indo 2,exact,Saints Indo 2
+MPL/Indonesia/Season 1,si2,Saints Indo 2,prefix_or_initials,Saints Indo 2
+MPL/Indonesia/Season 10,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 10,Aura Fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 10,Bigetron Alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 10,Evos Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 10,Geek Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 10,ONIC Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 10,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 10,Rebellion Zion,Rebellion Zion,exact,Rebellion Zion
+MPL/Indonesia/Season 10,alter ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 10,aura fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 10,bigetron alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 10,evos legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 10,geek fam id,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 10,onic esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 10,rebellion zion,Rebellion Zion,exact,Rebellion Zion
+MPL/Indonesia/Season 10,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 11,AE,Alter Ego,prefix_or_initials,Alter Ego
+MPL/Indonesia/Season 11,BTR,Bigetron Alpha,abbreviation_same_initial,Bigetron Alpha
+MPL/Indonesia/Season 11,ONIC,ONIC,exact,ONIC
+MPL/Indonesia/Season 11,RRQ,Rex Regum Qeon,prefix_or_initials,Rex Regum Qeon
+MPL/Indonesia/Season 11,ae,Alter Ego,prefix_or_initials,Alter Ego
+MPL/Indonesia/Season 11,alter ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 11,aura fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 11,bigetron alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 11,evos legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 11,geek slate,Geek Slate,exact,Geek Slate
+MPL/Indonesia/Season 11,onic,ONIC,exact,ONIC
+MPL/Indonesia/Season 11,onic esports,ONIC,normalized,ONIC
+MPL/Indonesia/Season 11,rebellion zion,Rebellion Zion,exact,Rebellion Zion
+MPL/Indonesia/Season 11,rrq,Rex Regum Qeon,prefix_or_initials,Rex Regum Qeon
+MPL/Indonesia/Season 12,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 12,Aura Fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 12,Bigetron Alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 12,Dewa United,Dewa United Esports,normalized,Dewa United Esports
+MPL/Indonesia/Season 12,Evos Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 12,Evos legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 12,Geek Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 12,ONIC Esports,ONIC,normalized,ONIC
+MPL/Indonesia/Season 12,Onic Esports,ONIC,normalized,ONIC
+MPL/Indonesia/Season 12,RRQ,Rex Regum Qeon,prefix_or_initials,Rex Regum Qeon
+MPL/Indonesia/Season 12,RRQ Hoshi,,unmatched,
+MPL/Indonesia/Season 12,Rebellion Zion,Rebellion Zion,exact,Rebellion Zion
+MPL/Indonesia/Season 12,btr,Bigetron Alpha,abbreviation_same_initial,Bigetron Alpha
+MPL/Indonesia/Season 12,dewa,Dewa United Esports,prefix_or_initials,Dewa United Esports
+MPL/Indonesia/Season 12,geek fam id,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 12,onic,ONIC,exact,ONIC
+MPL/Indonesia/Season 12,onic esports,ONIC,normalized,ONIC
+MPL/Indonesia/Season 12,rebellion zion,Rebellion Zion,exact,Rebellion Zion
+MPL/Indonesia/Season 12,rrq,Rex Regum Qeon,prefix_or_initials,Rex Regum Qeon
+MPL/Indonesia/Season 13,Liquid Aura,Liquid Aura,exact,Liquid Aura
+MPL/Indonesia/Season 13,ae,Alter Ego,prefix_or_initials,Alter Ego
+MPL/Indonesia/Season 13,aura,Liquid Aura,starts_at_later_word,Liquid Aura
+MPL/Indonesia/Season 13,btr,Bigetron Alpha,abbreviation_same_initial,Bigetron Alpha
+MPL/Indonesia/Season 13,dewa,Dewa United Esports,prefix_or_initials,Dewa United Esports
+MPL/Indonesia/Season 13,evos,EVOS Glory,prefix_or_initials,EVOS Glory
+MPL/Indonesia/Season 13,geek fam id,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 13,onic,Fnatic ONIC,starts_at_later_word,Fnatic ONIC
+MPL/Indonesia/Season 13,rebellion esports,Rebellion Esports,exact,Rebellion Esports
+MPL/Indonesia/Season 13,rrq,RRQ Hoshi,prefix_or_initials,RRQ Hoshi
+MPL/Indonesia/Season 14,Team Liquid ID,Team Liquid ID,exact,Team Liquid ID
+MPL/Indonesia/Season 14,ae,Alter Ego,prefix_or_initials,Alter Ego
+MPL/Indonesia/Season 14,btr,Bigetron Alpha,abbreviation_same_initial,Bigetron Alpha
+MPL/Indonesia/Season 14,dewa,Dewa United Esports,prefix_or_initials,Dewa United Esports
+MPL/Indonesia/Season 14,evos,EVOS Glory,prefix_or_initials,EVOS Glory
+MPL/Indonesia/Season 14,fnatic onic,Fnatic ONIC,exact,Fnatic ONIC
+MPL/Indonesia/Season 14,geek fam id,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 14,onic,Fnatic ONIC,starts_at_later_word,Fnatic ONIC
+MPL/Indonesia/Season 14,rebellion esports,Rebellion Esports,exact,Rebellion Esports
+MPL/Indonesia/Season 14,rrq,RRQ Hoshi,prefix_or_initials,RRQ Hoshi
+MPL/Indonesia/Season 14,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 14,team liquid id,Team Liquid ID,exact,Team Liquid ID
+MPL/Indonesia/Season 15,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 15,Bigetron Esports,Bigetron Esports,exact,Bigetron Esports
+MPL/Indonesia/Season 15,Bigetron esports,Bigetron Esports,exact,Bigetron Esports
+MPL/Indonesia/Season 15,Dewa United Esports,Dewa United Esports,exact,Dewa United Esports
+MPL/Indonesia/Season 15,EVOS,EVOS,exact,EVOS
+MPL/Indonesia/Season 15,Geek Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 15,ONIC,ONIC,exact,ONIC
+MPL/Indonesia/Season 15,alter ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 15,geek fam id,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 15,natus vincere,Natus Vincere,exact,Natus Vincere
+MPL/Indonesia/Season 15,onic esports,ONIC,normalized,ONIC
+MPL/Indonesia/Season 15,rrq,RRQ Hoshi,prefix_or_initials,RRQ Hoshi
+MPL/Indonesia/Season 15,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 15,team liquid id,Team Liquid ID,exact,Team Liquid ID
+MPL/Indonesia/Season 16,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 16,Bigetron by Vitality,Bigetron by Vitality,exact,Bigetron by Vitality
+MPL/Indonesia/Season 16,Dewa United Esports,Dewa United Esports,exact,Dewa United Esports
+MPL/Indonesia/Season 16,EVOS,EVOS,exact,EVOS
+MPL/Indonesia/Season 16,Geek Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 16,NAVI,Natus Vincere,abbreviation_same_initial,Natus Vincere
+MPL/Indonesia/Season 16,ONIC,ONIC,exact,ONIC
+MPL/Indonesia/Season 16,natus vincere,Natus Vincere,exact,Natus Vincere
+MPL/Indonesia/Season 16,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 16,team liquid id,Team Liquid ID,exact,Team Liquid ID
+MPL/Indonesia/Season 17,Bigetron by Vitality,Bigetron by Vitality,exact,Bigetron by Vitality
+MPL/Indonesia/Season 17,Dewa United Esports,Dewa United Esports,exact,Dewa United Esports
+MPL/Indonesia/Season 17,EVOS Esports,EVOS,normalized,EVOS
+MPL/Indonesia/Season 17,Geek Fam Indonesia,,unmatched,
+MPL/Indonesia/Season 17,ONIC,ONIC,exact,ONIC
+MPL/Indonesia/Season 17,Team Liquid ID,Team Liquid ID,exact,Team Liquid ID
+MPL/Indonesia/Season 17,alter ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 17,bigetron by vitality,Bigetron by Vitality,exact,Bigetron by Vitality
+MPL/Indonesia/Season 17,dewa united esports,Dewa United Esports,exact,Dewa United Esports
+MPL/Indonesia/Season 17,evos,EVOS,exact,EVOS
+MPL/Indonesia/Season 17,geek fam id,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 17,natus vincere,Natus Vincere,exact,Natus Vincere
+MPL/Indonesia/Season 17,onic,ONIC,exact,ONIC
+MPL/Indonesia/Season 17,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 17,team liquid id,Team Liquid ID,exact,Team Liquid ID
+MPL/Indonesia/Season 18,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 18,Bigetron By Vitality,Bigetron by Vitality,exact,Bigetron by Vitality
+MPL/Indonesia/Season 18,Bigetron by Vitality,Bigetron by Vitality,exact,Bigetron by Vitality
+MPL/Indonesia/Season 18,Dewa United Esports,Dewa United Esports,exact,Dewa United Esports
+MPL/Indonesia/Season 18,EVOS,EVOS,exact,EVOS
+MPL/Indonesia/Season 18,Geek Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 18,Natus Vincere,Natus Vincere,exact,Natus Vincere
+MPL/Indonesia/Season 18,ONIC,ONIC,exact,ONIC
+MPL/Indonesia/Season 18,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 18,Team Liquid ID,Team Liquid ID,exact,Team Liquid ID
+MPL/Indonesia/Season 18,alter ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 18,evos,EVOS,exact,EVOS
+MPL/Indonesia/Season 18,natus vincere,Natus Vincere,exact,Natus Vincere
+MPL/Indonesia/Season 18,onic,ONIC,exact,ONIC
+MPL/Indonesia/Season 18,team liquid id,Team Liquid ID,exact,Team Liquid ID
+MPL/Indonesia/Season 2,aura esports,AURA Esports,exact,AURA Esports
+MPL/Indonesia/Season 2,awr,Aerowolf Roxy,abbreviation_same_initial,Aerowolf Roxy
+MPL/Indonesia/Season 2,bj,BOOM JR,prefix_or_initials,BOOM JR
+MPL/Indonesia/Season 2,boom id,BOOM ID,exact,BOOM ID
+MPL/Indonesia/Season 2,btr,Bigetron Esports,abbreviation_same_initial,Bigetron Esports
+MPL/Indonesia/Season 2,capcorn,Team Capcorn,normalized,Team Capcorn
+MPL/Indonesia/Season 2,chronos agent,Chronos Agent,exact,Chronos Agent
+MPL/Indonesia/Season 2,domino,Domino's Hunters,prefix_or_initials,Domino's Hunters
+MPL/Indonesia/Season 2,evos,EVOS Esports,normalized,EVOS Esports
+MPL/Indonesia/Season 2,louvre,Louvre Esports,normalized,Louvre Esports
+MPL/Indonesia/Season 2,onic,ONIC Esports,normalized,ONIC Esports
+MPL/Indonesia/Season 2,rrq,RRQ.O2,prefix_or_initials,RRQ.O2
+MPL/Indonesia/Season 2,saint,,ambiguous,Saints Indo|Saints Revenge
+MPL/Indonesia/Season 2,saints indo,Saints Indo,exact,Saints Indo
+MPL/Indonesia/Season 2,saints revenge,Saints Revenge,exact,Saints Revenge
+MPL/Indonesia/Season 2,sfi,SFI Esports,normalized,SFI Esports
+MPL/Indonesia/Season 3,ae,,ambiguous,Aerowolf Roxy|Alter Ego
+MPL/Indonesia/Season 3,aura,AURA Esports,normalized,AURA Esports
+MPL/Indonesia/Season 3,aura esports,AURA Esports,exact,AURA Esports
+MPL/Indonesia/Season 3,awr,Aerowolf Roxy,abbreviation_same_initial,Aerowolf Roxy
+MPL/Indonesia/Season 3,btr,Bigetron Esports,abbreviation_same_initial,Bigetron Esports
+MPL/Indonesia/Season 3,capcorn g6,Capcorn G6,exact,Capcorn G6
+MPL/Indonesia/Season 3,evos,EVOS Esports,normalized,EVOS Esports
+MPL/Indonesia/Season 3,executioners,Executioners,exact,Executioners
+MPL/Indonesia/Season 3,louvre,Louvre Esports,normalized,Louvre Esports
+MPL/Indonesia/Season 3,onic,ONIC Esports,normalized,ONIC Esports
+MPL/Indonesia/Season 3,psg.rrq,PSG.RRQ,exact,PSG.RRQ
+MPL/Indonesia/Season 3,revo,Revo,exact,Revo
+MPL/Indonesia/Season 3,rrq,,ambiguous,PSG.RRQ
+MPL/Indonesia/Season 3,s8,,unmatched,
+MPL/Indonesia/Season 3,saint,Saints Indo,prefix_or_initials,Saints Indo
+MPL/Indonesia/Season 3,sfcr,SFI Critical,abbreviation_same_initial,SFI Critical
+MPL/Indonesia/Season 3,star8,Star8 Esports,normalized,Star8 Esports
+MPL/Indonesia/Season 3,tp,,unmatched,
+MPL/Indonesia/Season 3,vins esport,Vins Esport,exact,Vins Esport
+MPL/Indonesia/Season 4,Aerowolf Pro Team,Aerowolf Pro Team,exact,Aerowolf Pro Team
+MPL/Indonesia/Season 4,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 4,Aura,AURA Fire,prefix_or_initials,AURA Fire
+MPL/Indonesia/Season 4,EVOS Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 4,Geek Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 4,Geek fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 4,ONIC Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 4,Onic Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 4,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 4,aura fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 4,bigetron esports,Bigetron Esports,exact,Bigetron Esports
+MPL/Indonesia/Season 4,btr,Bigetron Esports,abbreviation_same_initial,Bigetron Esports
+MPL/Indonesia/Season 5,Aerowolf Pro Team,Aerowolf Pro Team,exact,Aerowolf Pro Team
+MPL/Indonesia/Season 5,Aerowolf pro team,Aerowolf Pro Team,exact,Aerowolf Pro Team
+MPL/Indonesia/Season 5,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 5,Aura Fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 5,Bigetron Alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 5,EVOS Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 5,EVOS legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 5,Evos Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 5,GEEK Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 5,Geek Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 5,ONIC Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 5,Onic Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 5,Onic esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 5,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 5,RRQ hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 6,Aerowolf Pro Team,Aerowolf Pro Team,exact,Aerowolf Pro Team
+MPL/Indonesia/Season 6,Aerowolf pro Team,Aerowolf Pro Team,exact,Aerowolf Pro Team
+MPL/Indonesia/Season 6,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 6,Aura Fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 6,Bigetron ALpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 6,Bigetron Alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 6,EVOS Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 6,Evos Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 6,Geek Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 6,ONIC Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 6,Onic Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 6,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 6,RRQ hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 6,alter ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 6,onic esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 7,Aerowolf Pro Team,Aerowolf Pro Team,exact,Aerowolf Pro Team
+MPL/Indonesia/Season 7,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 7,Aura Fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 7,Bigetron Alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 7,EVOS Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 7,Evos Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 7,Geek Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 7,ONIC Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 7,Onic Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 7,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 7,aerowolf,Aerowolf Pro Team,normalized,Aerowolf Pro Team
+MPL/Indonesia/Season 7,bigetron alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 8,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 8,Aura Fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 8,Bigetron Alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 8,Evos Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 8,Onic Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 8,RRQ,RRQ Hoshi,prefix_or_initials,RRQ Hoshi
+MPL/Indonesia/Season 8,ae,Alter Ego,prefix_or_initials,Alter Ego
+MPL/Indonesia/Season 8,aura,AURA Fire,prefix_or_initials,AURA Fire
+MPL/Indonesia/Season 8,bigetron alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 8,evos,EVOS Legends,prefix_or_initials,EVOS Legends
+MPL/Indonesia/Season 8,gf id,Geek Fam ID,abbreviation_same_initial,Geek Fam ID
+MPL/Indonesia/Season 8,onic,ONIC Esports,normalized,ONIC Esports
+MPL/Indonesia/Season 8,rebellion,Rebellion Esports,normalized,Rebellion Esports
+MPL/Indonesia/Season 8,rrq,RRQ Hoshi,prefix_or_initials,RRQ Hoshi
+MPL/Indonesia/Season 9,ALter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 9,Alter Ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 9,Aura Fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 9,Bigetron Alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 9,EVOS Esports,EVOS Legends,prefix_or_initials,EVOS Legends
+MPL/Indonesia/Season 9,EVOS Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 9,Evos Legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 9,Geek Fam ID,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 9,Geek Fam Id,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 9,Geek Fam id,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 9,ONIC Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 9,Onic Esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 9,RRQ,RRQ Hoshi,prefix_or_initials,RRQ Hoshi
+MPL/Indonesia/Season 9,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/Indonesia/Season 9,Rebellion Esports,Rebellion Zion,prefix_or_initials,Rebellion Zion
+MPL/Indonesia/Season 9,Rebellion Zion,Rebellion Zion,exact,Rebellion Zion
+MPL/Indonesia/Season 9,alter ego,Alter Ego,exact,Alter Ego
+MPL/Indonesia/Season 9,aura fire,AURA Fire,exact,AURA Fire
+MPL/Indonesia/Season 9,bigetron alpha,Bigetron Alpha,exact,Bigetron Alpha
+MPL/Indonesia/Season 9,evos legends,EVOS Legends,exact,EVOS Legends
+MPL/Indonesia/Season 9,geek fam id,Geek Fam ID,exact,Geek Fam ID
+MPL/Indonesia/Season 9,onic esports,ONIC Esports,exact,ONIC Esports
+MPL/Indonesia/Season 9,rebellion zion,Rebellion Zion,exact,Rebellion Zion
+MPL/Indonesia/Season 9,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MPL/MYSG/Season 1,airs,,unmatched,
+MPL/MYSG/Season 1,aod,AoD,exact,AoD
+MPL/MYSG/Season 1,eksdi,Team Eksdi,normalized,Team Eksdi
+MPL/MYSG/Season 1,eq,Equalizer,prefix_or_initials,Equalizer
+MPL/MYSG/Season 1,equalizer,Equalizer,exact,Equalizer
+MPL/MYSG/Season 1,evil 1,Evil 1,exact,Evil 1
+MPL/MYSG/Season 1,f7,,unmatched,
+MPL/MYSG/Season 1,falcon7,Falcon7,exact,Falcon7
+MPL/MYSG/Season 1,idns sg,IDNS SG,exact,IDNS SG
+MPL/MYSG/Season 1,louvre sg,Louvre SG,exact,Louvre SG
+MPL/MYSG/Season 1,ma3,Mysterious Assassin 3,prefix_or_initials,Mysterious Assassin 3
+MPL/MYSG/Season 1,mya,,ambiguous,Mysterious Assassin|Mysterious Assassin 3
+MPL/MYSG/Season 1,myb,Mystic Burden,abbreviation_same_initial,Mystic Burden
+MPL/MYSG/Season 1,team eksdi,Team Eksdi,exact,Team Eksdi
+MPL/MYSG/Season 1,team saiyan,Team Saiyan,exact,Team Saiyan
+MPL/MYSG/Season 1,tyrants,Tyrants,exact,Tyrants
+MPL/MYSG/Season 2,FV Mysterious Assassins,FV Mysterious Assassins,exact,FV Mysterious Assassins
+MPL/MYSG/Season 2,airs,,unmatched,
+MPL/MYSG/Season 2,bdfv,Borneo Dragon FV,abbreviation_same_initial,Borneo Dragon FV
+MPL/MYSG/Season 2,bigetron baby,,unmatched,
+MPL/MYSG/Season 2,btr sg,Bigetron Singapore,abbreviation_same_initial,Bigetron Singapore
+MPL/MYSG/Season 2,evos sg,EVOS SG,exact,EVOS SG
+MPL/MYSG/Season 2,flash,Flash Tyrants,prefix_or_initials,Flash Tyrants
+MPL/MYSG/Season 2,flash tyrants,Flash Tyrants,exact,Flash Tyrants
+MPL/MYSG/Season 2,fv mysterious assassins,FV Mysterious Assassins,exact,FV Mysterious Assassins
+MPL/MYSG/Season 2,gfi,Geek Fam ICON,prefix_or_initials,Geek Fam ICON
+MPL/MYSG/Season 2,gfm,Geek Fam Mystic,prefix_or_initials,Geek Fam Mystic
+MPL/MYSG/Season 2,idns sg,,unmatched,
+MPL/MYSG/Season 2,intrepide,Intrepide,exact,Intrepide
+MPL/MYSG/Season 2,mysterious assassins jr,,unmatched,
+MPL/MYSG/Season 2,no surrender elite,No Surrender Elite,exact,No Surrender Elite
+MPL/MYSG/Season 2,saints sg,,unmatched,
+MPL/MYSG/Season 2,sr,Saiyan Reborn,prefix_or_initials,Saiyan Reborn
+MPL/MYSG/Season 2,traitor,Traitor,exact,Traitor
+MPL/MYSG/Season 2,wow,We Own World,prefix_or_initials,We Own World
+MPL/MYSG/Season 3,Infamous (Singapore Team),,unmatched,
+MPL/MYSG/Season 3,bkg,Bosskurr Gaming,abbreviation_same_initial,Bosskurr Gaming
+MPL/MYSG/Season 3,bosskurr gaming,Bosskurr Gaming,exact,Bosskurr Gaming
+MPL/MYSG/Season 3,btr sg,Bigetron Singapore,abbreviation_same_initial,Bigetron Singapore
+MPL/MYSG/Season 3,edg project,,unmatched,
+MPL/MYSG/Season 3,evos sg,EVOS SG,exact,EVOS SG
+MPL/MYSG/Season 3,gf,Geek Fam,prefix_or_initials,Geek Fam
+MPL/MYSG/Season 3,icon (malaysian team),,unmatched,
+MPL/MYSG/Season 3,jasper & friends,,unmatched,
+MPL/MYSG/Season 3,mya,Mysterious Assassin,abbreviation_same_initial,Mysterious Assassin
+MPL/MYSG/Season 3,nara sg,NARA Esports SG,normalized,NARA Esports SG
+MPL/MYSG/Season 3,new era,,unmatched,
+MPL/MYSG/Season 3,reborn,Reborn,exact,Reborn
+MPL/MYSG/Season 3,resurgence,Resurgence,exact,Resurgence
+MPL/MYSG/Season 3,xpx,XPAX X-ASSINS,abbreviation_same_initial,XPAX X-ASSINS
+MPL/MYSG/Season 4,axis,Axis Esports,normalized,Axis Esports
+MPL/MYSG/Season 4,evos sg,EVOS SG,exact,EVOS SG
+MPL/MYSG/Season 4,gf,Geek Fam,prefix_or_initials,Geek Fam
+MPL/MYSG/Season 4,louvre sg,Louvre SG,exact,Louvre SG
+MPL/MYSG/Season 4,nv,Notorious Villians,prefix_or_initials,Notorious Villians
+MPL/MYSG/Season 4,resurgence,Resurgence,exact,Resurgence
+MPL/MYSG/Season 4,stop,SABAH Top Player,abbreviation_same_initial,SABAH Top Player
+MPL/MYSG/Season 4,tb,,unmatched,
+MPL/MYSG/Season 4,todak,TODAK,exact,TODAK
+MPL/MYSG/Season 4,xpx,XPAX X-ASSINS,abbreviation_same_initial,XPAX X-ASSINS
+MPL/MYSG/Season 5,axis,Axis Esports,normalized,Axis Esports
+MPL/MYSG/Season 5,dark horse,Dark Horse,exact,Dark Horse
+MPL/MYSG/Season 5,evos sg,EVOS SG,exact,EVOS SG
+MPL/MYSG/Season 5,gf,Geek Fam,prefix_or_initials,Geek Fam
+MPL/MYSG/Season 5,honey juana clan,Honey Juana Clan,exact,Honey Juana Clan
+MPL/MYSG/Season 5,makan cendol,Makan Cendol,exact,Makan Cendol
+MPL/MYSG/Season 5,nv,Notorious Villians,prefix_or_initials,Notorious Villians
+MPL/MYSG/Season 5,oer,Orange Esports Reborn,abbreviation_same_initial,Orange Esports Reborn
+MPL/MYSG/Season 5,osiris (singaporean team),,unmatched,
+MPL/MYSG/Season 5,rsg,Resurgence,abbreviation_same_initial,Resurgence
+MPL/MYSG/Season 5,siren,Siren Clan,prefix_or_initials,Siren Clan
+MPL/MYSG/Season 5,smg,Team SMG,normalized,Team SMG
+MPL/MYSG/Season 5,tb,,unmatched,
+MPL/MYSG/Season 5,todak,TODAK,exact,TODAK
+MPL/MYSG/Season 6,125+1,125+1,exact,125+1
+MPL/MYSG/Season 6,dvt,Divinity eSports,abbreviation_same_initial,Divinity eSports
+MPL/MYSG/Season 6,evos sg,EVOS Esports SG,normalized,EVOS Esports SG
+MPL/MYSG/Season 6,ezzy esports,Ezzy Esports,exact,Ezzy Esports
+MPL/MYSG/Season 6,for,Forsaken,prefix_or_initials,Forsaken
+MPL/MYSG/Season 6,forsaken,Forsaken,exact,Forsaken
+MPL/MYSG/Season 6,gf,Geek Fam,prefix_or_initials,Geek Fam
+MPL/MYSG/Season 6,icon (malaysian team),,unmatched,
+MPL/MYSG/Season 6,ole,,ambiguous,OS Gentlemen|Orange Louvre Esports
+MPL/MYSG/Season 6,os gentlemen,OS Gentlemen,exact,OS Gentlemen
+MPL/MYSG/Season 6,red esports my,,unmatched,
+MPL/MYSG/Season 6,red reborn,RED Reborn,exact,RED Reborn
+MPL/MYSG/Season 6,rr,RED Reborn,prefix_or_initials,RED Reborn
+MPL/MYSG/Season 6,rsg,RSG,exact,RSG
+MPL/MYSG/Season 6,smg,Team SMG,normalized,Team SMG
+MPL/MYSG/Season 6,tb,,unmatched,
+MPL/MYSG/Season 6,todak,TODAK,exact,TODAK
+MPL/Malaysia/Season 10,Pasukan Rahasia,Pasukan Rahasia,exact,Pasukan Rahasia
+MPL/Malaysia/Season 10,RSG MY,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 10,Team SMG,Team SMG,exact,Team SMG
+MPL/Malaysia/Season 10,axis esports,Axis Esports,exact,Axis Esports
+MPL/Malaysia/Season 10,geek fam,Geek Fam MY,prefix_or_initials,Geek Fam MY
+MPL/Malaysia/Season 10,homebois,Homebois,exact,Homebois
+MPL/Malaysia/Season 10,limit prodigy,Limit Prodigy,exact,Limit Prodigy
+MPL/Malaysia/Season 10,mab esports,MAB Esports,exact,MAB Esports
+MPL/Malaysia/Season 10,monster vicious,Monster Vicious,exact,Monster Vicious
+MPL/Malaysia/Season 10,orange esports,Orange Esports,exact,Orange Esports
+MPL/Malaysia/Season 10,red esports,RED Esports MY,prefix_or_initials,RED Esports MY
+MPL/Malaysia/Season 10,red esports my,RED Esports MY,exact,RED Esports MY
+MPL/Malaysia/Season 10,rsg my,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 10,suhaz,Suhaz Esports,normalized,Suhaz Esports
+MPL/Malaysia/Season 10,suhaz esports,Suhaz Esports,exact,Suhaz Esports
+MPL/Malaysia/Season 10,team caracal,Team Caracal,exact,Team Caracal
+MPL/Malaysia/Season 10,team haq,Team HAQ,exact,Team HAQ
+MPL/Malaysia/Season 10,team lemah,Team Lemah,exact,Team Lemah
+MPL/Malaysia/Season 10,team lunatix,Team Lunatix,exact,Team Lunatix
+MPL/Malaysia/Season 10,team smg,Team SMG,exact,Team SMG
+MPL/Malaysia/Season 10,todak,TODAK,exact,TODAK
+MPL/Malaysia/Season 11,Aryaa Gaming,Aryaa Gaming,exact,Aryaa Gaming
+MPL/Malaysia/Season 11,Dininja,DININJA,exact,DININJA
+MPL/Malaysia/Season 11,ELX Esports,ELX Esports,exact,ELX Esports
+MPL/Malaysia/Season 11,Homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 11,Jerung Merah,Jerung Merah,exact,Jerung Merah
+MPL/Malaysia/Season 11,K-Force Esports,K-Force Esports,exact,K-Force Esports
+MPL/Malaysia/Season 11,Madness Esports,Madness Esports,exact,Madness Esports
+MPL/Malaysia/Season 11,Miracle Gaming,Miracle Gaming,exact,Miracle Gaming
+MPL/Malaysia/Season 11,RED Esports,,ambiguous,RED Esports MY|Red Giants Esports
+MPL/Malaysia/Season 11,RSG Slate MY,RSG Slate MY,exact,RSG Slate MY
+MPL/Malaysia/Season 11,Red Esports MY,RED Esports MY,exact,RED Esports MY
+MPL/Malaysia/Season 11,Red Giants Esports,Red Giants Esports,exact,Red Giants Esports
+MPL/Malaysia/Season 11,Red Giants esports,Red Giants Esports,exact,Red Giants Esports
+MPL/Malaysia/Season 11,TEAM MAXDSN,Team MAXDSN,exact,Team MAXDSN
+MPL/Malaysia/Season 11,TODAK,TODAK,exact,TODAK
+MPL/Malaysia/Season 11,Team HAQ,Team HAQ,exact,Team HAQ
+MPL/Malaysia/Season 11,Team Lunatix,Team Lunatix,exact,Team Lunatix
+MPL/Malaysia/Season 11,Team SMG,Team SMG,exact,Team SMG
+MPL/Malaysia/Season 11,Team Secret,Team Secret,exact,Team Secret
+MPL/Malaysia/Season 11,Todak,TODAK,exact,TODAK
+MPL/Malaysia/Season 11,Tupai Esports Z,Tupai Esports Z,exact,Tupai Esports Z
+MPL/Malaysia/Season 11,homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 11,madness Esports,Madness Esports,exact,Madness Esports
+MPL/Malaysia/Season 11,red esports my,RED Esports MY,exact,RED Esports MY
+MPL/Malaysia/Season 11,team lunatix,Team Lunatix,exact,Team Lunatix
+MPL/Malaysia/Season 11,team smg,Team SMG,exact,Team SMG
+MPL/Malaysia/Season 11,todak,TODAK,exact,TODAK
+MPL/Malaysia/Season 12,Cicaraga,,unmatched,
+MPL/Malaysia/Season 12,Gamesmy Kespoc,Gamesmy Kespoc,exact,Gamesmy Kespoc
+MPL/Malaysia/Season 12,HomeBois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 12,Homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 12,MPX NSEA,MPX NSEA,exact,MPX NSEA
+MPL/Malaysia/Season 12,Monster Vicious,,unmatched,
+MPL/Malaysia/Season 12,Monster Vicious Originz,,unmatched,
+MPL/Malaysia/Season 12,Mustang Biru,Mustang Biru,exact,Mustang Biru
+MPL/Malaysia/Season 12,Papi Esport,,unmatched,
+MPL/Malaysia/Season 12,RSG MY,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 12,RSG Malaysia,RSG Malaysia,exact,RSG Malaysia
+MPL/Malaysia/Season 12,Red Esports,,ambiguous,RED Esports MY|Red Giants Esports
+MPL/Malaysia/Season 12,Red Giants Esports,Red Giants Esports,exact,Red Giants Esports
+MPL/Malaysia/Season 12,TODAK,TODAK,exact,TODAK
+MPL/Malaysia/Season 12,Team HAQ,Team HAQ,exact,Team HAQ
+MPL/Malaysia/Season 12,Team Lunatix,Team Lunatix,exact,Team Lunatix
+MPL/Malaysia/Season 12,Team SMG,Team SMG,exact,Team SMG
+MPL/Malaysia/Season 12,Team Secret,Team Secret,exact,Team Secret
+MPL/Malaysia/Season 12,Todak,TODAK,exact,TODAK
+MPL/Malaysia/Season 12,Zuto Esport,,unmatched,
+MPL/Malaysia/Season 12,homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 12,red esports,,ambiguous,RED Esports MY|Red Giants Esports
+MPL/Malaysia/Season 12,red giants esports,Red Giants Esports,exact,Red Giants Esports
+MPL/Malaysia/Season 12,team lunatix,Team Lunatix,exact,Team Lunatix
+MPL/Malaysia/Season 12,team smg,Team SMG,exact,Team SMG
+MPL/Malaysia/Season 13,Bountee Esports,Bountee Esports,exact,Bountee Esports
+MPL/Malaysia/Season 13,Gijob sunggas,,unmatched,
+MPL/Malaysia/Season 13,HomeBois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 13,Homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 13,King Empire,King Empire,exact,King Empire
+MPL/Malaysia/Season 13,MV Moonchild,,unmatched,
+MPL/Malaysia/Season 13,Madfox Gaming,,unmatched,
+MPL/Malaysia/Season 13,Mamak Gaming,Mamak Gaming,exact,Mamak Gaming
+MPL/Malaysia/Season 13,Monster Vicious,Monster Vicious,exact,Monster Vicious
+MPL/Malaysia/Season 13,RSG MY,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 13,Red Giants Esports,,unmatched,
+MPL/Malaysia/Season 13,Team Secret,Team Secret,exact,Team Secret
+MPL/Malaysia/Season 13,Team bosskur,,unmatched,
+MPL/Malaysia/Season 13,barracuda esports,Barracuda Esports,exact,Barracuda Esports
+MPL/Malaysia/Season 13,bountee esports,Bountee Esports,exact,Bountee Esports
+MPL/Malaysia/Season 13,hb,,unmatched,
+MPL/Malaysia/Season 13,homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 13,king empire,King Empire,exact,King Empire
+MPL/Malaysia/Season 13,mamak gaming,Mamak Gaming,exact,Mamak Gaming
+MPL/Malaysia/Season 13,monster vicious,Monster Vicious,exact,Monster Vicious
+MPL/Malaysia/Season 13,niners,NINERS,exact,NINERS
+MPL/Malaysia/Season 13,red giants esports,,unmatched,
+MPL/Malaysia/Season 13,rsg malaysia,RSG Malaysia,exact,RSG Malaysia
+MPL/Malaysia/Season 13,rsg my,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 13,team haq,Team HAQ,exact,Team HAQ
+MPL/Malaysia/Season 13,team secret,Team Secret,exact,Team Secret
+MPL/Malaysia/Season 13,todak,TODAK,exact,TODAK
+MPL/Malaysia/Season 14,DX Originz,DX Originz,exact,DX Originz
+MPL/Malaysia/Season 14,Selangor Red Giants,Selangor Red Giants,exact,Selangor Red Giants
+MPL/Malaysia/Season 14,barracuda esports,Barracuda Esports,exact,Barracuda Esports
+MPL/Malaysia/Season 14,hb,,unmatched,
+MPL/Malaysia/Season 14,jp niners,JP NINERS,exact,JP NINERS
+MPL/Malaysia/Season 14,monster vicious,Monster Vicious,exact,Monster Vicious
+MPL/Malaysia/Season 14,red esports,RED Esports MY,prefix_or_initials,RED Esports MY
+MPL/Malaysia/Season 14,red esports my,RED Esports MY,exact,RED Esports MY
+MPL/Malaysia/Season 14,rsg my,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 14,selangor red giants,Selangor Red Giants,exact,Selangor Red Giants
+MPL/Malaysia/Season 14,team haq,Team HAQ,exact,Team HAQ
+MPL/Malaysia/Season 14,team rey,Team Rey,exact,Team Rey
+MPL/Malaysia/Season 14,team vamos,Team Vamos,exact,Team Vamos
+MPL/Malaysia/Season 14,todak,TODAK,exact,TODAK
+MPL/Malaysia/Season 15,Aero Esports,Aero Esports,exact,Aero Esports
+MPL/Malaysia/Season 15,DXSoul Esports,DXSoul Esports,exact,DXSoul Esports
+MPL/Malaysia/Season 15,Monster Vicious,Monster Vicious,exact,Monster Vicious
+MPL/Malaysia/Season 15,Team Vamos,Team Vamos,exact,Team Vamos
+MPL/Malaysia/Season 15,aero esports,Aero Esports,exact,Aero Esports
+MPL/Malaysia/Season 15,dxsoul esports,DXSoul Esports,exact,DXSoul Esports
+MPL/Malaysia/Season 15,hb,,unmatched,
+MPL/Malaysia/Season 15,homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 15,jp niners,JP NINERS,exact,JP NINERS
+MPL/Malaysia/Season 15,monster vicious,Monster Vicious,exact,Monster Vicious
+MPL/Malaysia/Season 15,ocean black,Ocean Black,exact,Ocean Black
+MPL/Malaysia/Season 15,selangor red giants,,unmatched,
+MPL/Malaysia/Season 15,srg.og,SRG.OG,exact,SRG.OG
+MPL/Malaysia/Season 15,team haq,Team HAQ,exact,Team HAQ
+MPL/Malaysia/Season 15,team rey,Team Rey,exact,Team Rey
+MPL/Malaysia/Season 15,team vamos,Team Vamos,exact,Team Vamos
+MPL/Malaysia/Season 15,todak,TODAK,exact,TODAK
+MPL/Malaysia/Season 15,young & dangerous,Young & Dangerous,exact,Young & Dangerous
+MPL/Malaysia/Season 16,Aero Esports,Aero Esports,exact,Aero Esports
+MPL/Malaysia/Season 16,CG Esports,CG Esports,exact,CG Esports
+MPL/Malaysia/Season 16,GamesMY Kelantan,GamesMY Kelantan,exact,GamesMY Kelantan
+MPL/Malaysia/Season 16,Homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 16,JP niners,JP Niners,exact,JP Niners
+MPL/Malaysia/Season 16,Monster Vicious,Monster Vicious,exact,Monster Vicious
+MPL/Malaysia/Season 16,SRG.OG,SRG.OG,exact,SRG.OG
+MPL/Malaysia/Season 16,Team Vamos,Team Vamos,exact,Team Vamos
+MPL/Malaysia/Season 16,aero esports,Aero Esports,exact,Aero Esports
+MPL/Malaysia/Season 16,cg esports,CG Esports,exact,CG Esports
+MPL/Malaysia/Season 16,gamesmy kelantan,GamesMY Kelantan,exact,GamesMY Kelantan
+MPL/Malaysia/Season 16,homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 16,monster vicious,Monster Vicious,exact,Monster Vicious
+MPL/Malaysia/Season 16,srg.og,SRG.OG,exact,SRG.OG
+MPL/Malaysia/Season 16,team rey,Team Rey,exact,Team Rey
+MPL/Malaysia/Season 16,team vamos,Team Vamos,exact,Team Vamos
+MPL/Malaysia/Season 16,todak,Todak,exact,Todak
+MPL/Malaysia/Season 16,untitled esports,Untitled Esports,exact,Untitled Esports
+MPL/Malaysia/Season 17,AC Esports,AC Esports,exact,AC Esports
+MPL/Malaysia/Season 17,Bigetron MY by VIT,Bigetron MY by VIT,exact,Bigetron MY by VIT
+MPL/Malaysia/Season 17,Bigetron MY by Vit,Bigetron MY by VIT,exact,Bigetron MY by VIT
+MPL/Malaysia/Season 17,Bigetron My by Vit,Bigetron MY by VIT,exact,Bigetron MY by VIT
+MPL/Malaysia/Season 17,Invictus Gaming,Invictus Gaming,exact,Invictus Gaming
+MPL/Malaysia/Season 17,RRQ Tora,RRQ Tora,exact,RRQ Tora
+MPL/Malaysia/Season 17,Selangor Red Giants,Selangor Red Giants,exact,Selangor Red Giants
+MPL/Malaysia/Season 17,Team Flash,Team Flash,exact,Team Flash
+MPL/Malaysia/Season 17,Team Rey,Team Rey,exact,Team Rey
+MPL/Malaysia/Season 17,Team Vamos,Team Vamos,exact,Team Vamos
+MPL/Malaysia/Season 17,bigetron my by vit,Bigetron MY by VIT,exact,Bigetron MY by VIT
+MPL/Malaysia/Season 17,invictus gaming,Invictus Gaming,exact,Invictus Gaming
+MPL/Malaysia/Season 17,rrq tora,RRQ Tora,exact,RRQ Tora
+MPL/Malaysia/Season 17,team vamos,Team Vamos,exact,Team Vamos
+MPL/Malaysia/Season 18,AC Esports,AC Esports,exact,AC Esports
+MPL/Malaysia/Season 18,Bigetron MY by VIT,Bigetron MY by VIT,exact,Bigetron MY by VIT
+MPL/Malaysia/Season 18,Bigetron my By Vit,Bigetron MY by VIT,exact,Bigetron MY by VIT
+MPL/Malaysia/Season 18,IG,,unmatched,
+MPL/Malaysia/Season 18,RRQ Tora,RRQ Tora,exact,RRQ Tora
+MPL/Malaysia/Season 18,Selangor Red Giants,Selangor Red Giants,exact,Selangor Red Giants
+MPL/Malaysia/Season 18,Team Flash,Team Flash,exact,Team Flash
+MPL/Malaysia/Season 18,Team Rey,Team Rey,exact,Team Rey
+MPL/Malaysia/Season 18,Team Vamos,Team Vamos,exact,Team Vamos
+MPL/Malaysia/Season 7,academy,Academy,exact,Academy
+MPL/Malaysia/Season 7,gf,Geek Fam,prefix_or_initials,Geek Fam
+MPL/Malaysia/Season 7,hb,,unmatched,
+MPL/Malaysia/Season 7,homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 7,orange,Orange Esports,normalized,Orange Esports
+MPL/Malaysia/Season 7,purge pika,Purge Pika,exact,Purge Pika
+MPL/Malaysia/Season 7,reborn,Reborn Esports,normalized,Reborn Esports
+MPL/Malaysia/Season 7,red,RED Esports MY,prefix_or_initials,RED Esports MY
+MPL/Malaysia/Season 7,red esports my,RED Esports MY,exact,RED Esports MY
+MPL/Malaysia/Season 7,rsg my,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 7,smg,Team SMG,normalized,Team SMG
+MPL/Malaysia/Season 7,suhaz,Suhaz EVOS,prefix_or_initials,Suhaz EVOS
+MPL/Malaysia/Season 7,tb,,unmatched,
+MPL/Malaysia/Season 7,todak,Todak,exact,Todak
+MPL/Malaysia/Season 8,geek fam,Geek Fam,exact,Geek Fam
+MPL/Malaysia/Season 8,geek fam my,,unmatched,
+MPL/Malaysia/Season 8,homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 8,madness esports,Madness Esports,exact,Madness Esports
+MPL/Malaysia/Season 8,orange,Orange Esports,normalized,Orange Esports
+MPL/Malaysia/Season 8,orange esports,Orange Esports,exact,Orange Esports
+MPL/Malaysia/Season 8,purge esports,Purge Esports,exact,Purge Esports
+MPL/Malaysia/Season 8,red esports my,RED Esports MY,exact,RED Esports MY
+MPL/Malaysia/Season 8,rsg my,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 8,sdgr ea eblz,SDGR EA EBLZ,exact,SDGR EA EBLZ
+MPL/Malaysia/Season 8,smg,Team SMG,normalized,Team SMG
+MPL/Malaysia/Season 8,suhaz esports,Suhaz Esports,exact,Suhaz Esports
+MPL/Malaysia/Season 8,tb,,unmatched,
+MPL/Malaysia/Season 8,team bosskurr,Team Bosskurr,exact,Team Bosskurr
+MPL/Malaysia/Season 8,team smg,Team SMG,exact,Team SMG
+MPL/Malaysia/Season 8,todak,Todak,exact,Todak
+MPL/Malaysia/Season 9,Geek Fam,Geek Fam,exact,Geek Fam
+MPL/Malaysia/Season 9,Geek fam,Geek Fam,exact,Geek Fam
+MPL/Malaysia/Season 9,Homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 9,MAB Esports,MAB Esports,exact,MAB Esports
+MPL/Malaysia/Season 9,Orange Esports,Orange Esports,exact,Orange Esports
+MPL/Malaysia/Season 9,RSG MY,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 9,Red,RED Esports MY,prefix_or_initials,RED Esports MY
+MPL/Malaysia/Season 9,Red Esports,RED Esports MY,prefix_or_initials,RED Esports MY
+MPL/Malaysia/Season 9,Rsg MY,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 9,Suhaz Esports,Suhaz Esports,exact,Suhaz Esports
+MPL/Malaysia/Season 9,Team Caracal,Team Caracal,exact,Team Caracal
+MPL/Malaysia/Season 9,Team SMG,Team SMG,exact,Team SMG
+MPL/Malaysia/Season 9,Todak,TODAK,exact,TODAK
+MPL/Malaysia/Season 9,geek fam,Geek Fam,exact,Geek Fam
+MPL/Malaysia/Season 9,homebois,HomeBois,exact,HomeBois
+MPL/Malaysia/Season 9,mikey,Mikey,exact,Mikey
+MPL/Malaysia/Season 9,orange esports,Orange Esports,exact,Orange Esports
+MPL/Malaysia/Season 9,red esports,RED Esports MY,prefix_or_initials,RED Esports MY
+MPL/Malaysia/Season 9,red esports my,RED Esports MY,exact,RED Esports MY
+MPL/Malaysia/Season 9,rsg my,RSG Malaysia,abbreviation_same_initial,RSG Malaysia
+MPL/Malaysia/Season 9,suhaz esports,Suhaz Esports,exact,Suhaz Esports
+MPL/Malaysia/Season 9,team caracal,Team Caracal,exact,Team Caracal
+MPL/Malaysia/Season 9,team lemah,Team Lemah,exact,Team Lemah
+MPL/Malaysia/Season 9,team smg,Team SMG,exact,Team SMG
+MPL/Malaysia/Season 9,thq academy,THQ Academy,exact,THQ Academy
+MPL/Malaysia/Season 9,todak,TODAK,exact,TODAK
+MPL/Philippines/Season 1,advici esports,,unmatched,
+MPL/Philippines/Season 1,ae main,Aether Main,abbreviation_same_initial,Aether Main
+MPL/Philippines/Season 1,ae valk,Aether Valkyrie,abbreviation_same_initial,Aether Valkyrie
+MPL/Philippines/Season 1,aether main,Aether Main,exact,Aether Main
+MPL/Philippines/Season 1,aether valkyrie,Aether Valkyrie,exact,Aether Valkyrie
+MPL/Philippines/Season 1,dd dk,Digital Devils Demon Kings,prefix_or_initials,Digital Devils Demon Kings
+MPL/Philippines/Season 1,dd nl,Digital Devils No Limit,prefix_or_initials,Digital Devils No Limit
+MPL/Philippines/Season 1,dd pro,Digital Devils Pro,prefix_or_initials,Digital Devils Pro
+MPL/Philippines/Season 1,digital devils demon kings,Digital Devils Demon Kings,exact,Digital Devils Demon Kings
+MPL/Philippines/Season 1,digital devils no limit,Digital Devils No Limit,exact,Digital Devils No Limit
+MPL/Philippines/Season 1,digital devils pro,Digital Devils Pro,exact,Digital Devils Pro
+MPL/Philippines/Season 1,godz awesome,,unmatched,
+MPL/Philippines/Season 1,invictus,Invictus Godz,prefix_or_initials,Invictus Godz
+MPL/Philippines/Season 1,invictus godz,Invictus Godz,exact,Invictus Godz
+MPL/Philippines/Season 1,nimbus gaming,,unmatched,
+MPL/Philippines/Season 1,obs,,ambiguous,Obsidian Gaming|Obsidian Raven|Obsidian Vanity
+MPL/Philippines/Season 1,obsidian exodus,,unmatched,
+MPL/Philippines/Season 1,obsidian gaming,Obsidian Gaming,exact,Obsidian Gaming
+MPL/Philippines/Season 1,obsidian pegasus,,unmatched,
+MPL/Philippines/Season 1,obsidian vanity,Obsidian Vanity,exact,Obsidian Vanity
+MPL/Philippines/Season 1,obsr,Obsidian Raven,abbreviation_same_initial,Obsidian Raven
+MPL/Philippines/Season 1,pentakill gaming,,unmatched,
+MPL/Philippines/Season 1,solid gaming omega,,unmatched,
+MPL/Philippines/Season 1,unity gods,,unmatched,
+MPL/Philippines/Season 1,vd,Vicious & Delicious,prefix_or_initials,Vicious & Delicious
+MPL/Philippines/Season 1,white rascals,White Rascals,exact,White Rascals
+MPL/Philippines/Season 1,wil imbalance,,unmatched,
+MPL/Philippines/Season 1,wrs,White Rascals,abbreviation_same_initial,White Rascals
+MPL/Philippines/Season 10,Blacklist International,Blacklist International,exact,Blacklist International
+MPL/Philippines/Season 10,Bren Esports,Bren Esports,exact,Bren Esports
+MPL/Philippines/Season 10,Echo,ECHO,exact,ECHO
+MPL/Philippines/Season 10,ONIC PH,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 10,Omega Esports,Omega Esports,exact,Omega Esports
+MPL/Philippines/Season 10,RSG PH,RSG Philippines,prefix_or_initials,RSG Philippines
+MPL/Philippines/Season 10,TNC Pro Team,TNC Pro Team,exact,TNC Pro Team
+MPL/Philippines/Season 10,blacklist,Blacklist International,prefix_or_initials,Blacklist International
+MPL/Philippines/Season 10,blck,Blacklist International,abbreviation_same_initial,Blacklist International
+MPL/Philippines/Season 10,bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 10,echo,ECHO,exact,ECHO
+MPL/Philippines/Season 10,nexplay evos,Nexplay EVOS,exact,Nexplay EVOS
+MPL/Philippines/Season 10,nxpe,Nexplay EVOS,abbreviation_same_initial,Nexplay EVOS
+MPL/Philippines/Season 10,omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 10,onic ph,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 10,rsg ph,RSG Philippines,prefix_or_initials,RSG Philippines
+MPL/Philippines/Season 10,tnc,TNC Pro Team,normalized,TNC Pro Team
+MPL/Philippines/Season 11,BLCK,Blacklist International,abbreviation_same_initial,Blacklist International
+MPL/Philippines/Season 11,Bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 11,ECHO,ECHO,exact,ECHO
+MPL/Philippines/Season 11,ONIC PH,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 11,Omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 11,RSG Slate PH,RSG Slate PH,exact,RSG Slate PH
+MPL/Philippines/Season 11,blck,Blacklist International,abbreviation_same_initial,Blacklist International
+MPL/Philippines/Season 11,bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 11,echo,ECHO,exact,ECHO
+MPL/Philippines/Season 11,nxpe,Nexplay EVOS,abbreviation_same_initial,Nexplay EVOS
+MPL/Philippines/Season 11,omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 11,onic ph,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 11,rsg ph,RSG Slate PH,abbreviation_same_initial,RSG Slate PH
+MPL/Philippines/Season 11,rsg slate ph,RSG Slate PH,exact,RSG Slate PH
+MPL/Philippines/Season 11,tnc,TNC Pro Team,normalized,TNC Pro Team
+MPL/Philippines/Season 12,AP.Bren,AP.Bren,exact,AP.Bren
+MPL/Philippines/Season 12,BLCK,Blacklist International,abbreviation_same_initial,Blacklist International
+MPL/Philippines/Season 12,Black,Blacklist International,prefix_or_initials,Blacklist International
+MPL/Philippines/Season 12,Blck,Blacklist International,abbreviation_same_initial,Blacklist International
+MPL/Philippines/Season 12,ECHO,ECHO,exact,ECHO
+MPL/Philippines/Season 12,Minana EVOS,Minana EVOS,exact,Minana EVOS
+MPL/Philippines/Season 12,Omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 12,Onic PH,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 12,RSG PH,RSG Philippines,prefix_or_initials,RSG Philippines
+MPL/Philippines/Season 12,TNC,TNC Pro Team,normalized,TNC Pro Team
+MPL/Philippines/Season 12,ap.bren,AP.Bren,exact,AP.Bren
+MPL/Philippines/Season 12,blck,Blacklist International,abbreviation_same_initial,Blacklist International
+MPL/Philippines/Season 12,echo,ECHO,exact,ECHO
+MPL/Philippines/Season 12,minana evos,Minana EVOS,exact,Minana EVOS
+MPL/Philippines/Season 12,omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 12,onic ph,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 12,rsg ph,RSG Philippines,prefix_or_initials,RSG Philippines
+MPL/Philippines/Season 12,tnc,TNC Pro Team,normalized,TNC Pro Team
+MPL/Philippines/Season 13,Liquid Echo,Liquid Echo,exact,Liquid Echo
+MPL/Philippines/Season 13,ap.bren,Falcons AP.Bren,starts_at_later_word,Falcons AP.Bren
+MPL/Philippines/Season 13,blck,Blacklist International,abbreviation_same_initial,Blacklist International
+MPL/Philippines/Season 13,echo,Liquid Echo,starts_at_later_word,Liquid Echo
+MPL/Philippines/Season 13,liquid echo,Liquid Echo,exact,Liquid Echo
+MPL/Philippines/Season 13,minana evos,Minana EVOS,exact,Minana EVOS
+MPL/Philippines/Season 13,omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 13,onic ph,FNATIC Onic PH,starts_at_later_word,FNATIC Onic PH
+MPL/Philippines/Season 13,rsg ph,RSG Philippines,prefix_or_initials,RSG Philippines
+MPL/Philippines/Season 13,tnc,TNC Pro Team,normalized,TNC Pro Team
+MPL/Philippines/Season 14,ap.bren,Falcons AP.Bren,starts_at_later_word,Falcons AP.Bren
+MPL/Philippines/Season 14,aurora gaming ph,Aurora Gaming PH,exact,Aurora Gaming PH
+MPL/Philippines/Season 14,blacklist international,Blacklist International,exact,Blacklist International
+MPL/Philippines/Season 14,blck,Blacklist International,abbreviation_same_initial,Blacklist International
+MPL/Philippines/Season 14,falcons ap.bren,Falcons AP.Bren,exact,Falcons AP.Bren
+MPL/Philippines/Season 14,fnatic onic ph,Fnatic ONIC PH,exact,Fnatic ONIC PH
+MPL/Philippines/Season 14,omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 14,omega esports,Omega Esports,exact,Omega Esports
+MPL/Philippines/Season 14,rsg ph,RSG Philippines,prefix_or_initials,RSG Philippines
+MPL/Philippines/Season 14,team liquid ph,Team Liquid PH,exact,Team Liquid PH
+MPL/Philippines/Season 14,tnc,TNC Pro Team,normalized,TNC Pro Team
+MPL/Philippines/Season 14,tnc pro team,TNC Pro Team,exact,TNC Pro Team
+MPL/Philippines/Season 15,ONIC PH,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 15,Omega Esports,Omega Esports,exact,Omega Esports
+MPL/Philippines/Season 15,TNC Pro Team,TNC Pro Team,exact,TNC Pro Team
+MPL/Philippines/Season 15,Team Falcons PH,Team Falcons PH,exact,Team Falcons PH
+MPL/Philippines/Season 15,Team Liquid PH,Team Liquid PH,exact,Team Liquid PH
+MPL/Philippines/Season 15,Twisted Minds PH,Twisted Minds PH,exact,Twisted Minds PH
+MPL/Philippines/Season 15,ap.bren,AP.Bren,exact,AP.Bren
+MPL/Philippines/Season 15,aurora gaming ph,Aurora Gaming PH,exact,Aurora Gaming PH
+MPL/Philippines/Season 15,tnc pro team,TNC Pro Team,exact,TNC Pro Team
+MPL/Philippines/Season 16,Aurora Gaming PH,Aurora Gaming PH,exact,Aurora Gaming PH
+MPL/Philippines/Season 16,ONIC PH,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 16,Omega Esports,Omega Esports,exact,Omega Esports
+MPL/Philippines/Season 16,Team Falcons PH,Team Falcons PH,exact,Team Falcons PH
+MPL/Philippines/Season 16,Team liquid PH,Team Liquid PH,exact,Team Liquid PH
+MPL/Philippines/Season 16,Twisted Minds PH,Twisted Minds PH,exact,Twisted Minds PH
+MPL/Philippines/Season 16,ap.bren,AP.Bren,exact,AP.Bren
+MPL/Philippines/Season 16,aurora gaming ph,Aurora Gaming PH,exact,Aurora Gaming PH
+MPL/Philippines/Season 16,omega esports,Omega Esports,exact,Omega Esports
+MPL/Philippines/Season 16,onic PH,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 16,onic ph,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 16,onic philippines,ONIC Philippines,exact,ONIC Philippines
+MPL/Philippines/Season 16,team falcons ph,Team Falcons PH,exact,Team Falcons PH
+MPL/Philippines/Season 16,team liquid ph,Team Liquid PH,exact,Team Liquid PH
+MPL/Philippines/Season 16,tnc pro team,TNC Pro Team,exact,TNC Pro Team
+MPL/Philippines/Season 16,twisted minds ph,Twisted Minds PH,exact,Twisted Minds PH
+MPL/Philippines/Season 17,AP.Bren,AP.Bren,exact,AP.Bren
+MPL/Philippines/Season 17,Aurora Gaming PH,Aurora Gaming PH,exact,Aurora Gaming PH
+MPL/Philippines/Season 17,ONIC Philippines,ONIC Philippines,exact,ONIC Philippines
+MPL/Philippines/Season 17,Omega Esports,Omega Esports,exact,Omega Esports
+MPL/Philippines/Season 17,TNC Pro Team,TNC Pro Team,exact,TNC Pro Team
+MPL/Philippines/Season 17,Team Falcons PH,Team Falcons PH,exact,Team Falcons PH
+MPL/Philippines/Season 17,Team Liquid PH,Team Liquid PH,exact,Team Liquid PH
+MPL/Philippines/Season 17,Twisted Minds PH,Twisted Minds PH,exact,Twisted Minds PH
+MPL/Philippines/Season 18,AP.Bren,AP.Bren,exact,AP.Bren
+MPL/Philippines/Season 18,Ap.Bren,AP.Bren,exact,AP.Bren
+MPL/Philippines/Season 18,Ap.bren,AP.Bren,exact,AP.Bren
+MPL/Philippines/Season 18,Aurora PH,Aurora Gaming PH,normalized,Aurora Gaming PH
+MPL/Philippines/Season 18,ONIC Philippines,ONIC Philippines,exact,ONIC Philippines
+MPL/Philippines/Season 18,Omega Esports,Omega Esports,exact,Omega Esports
+MPL/Philippines/Season 18,Onic PH,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 18,TEam Falcons PH,Team Falcons PH,exact,Team Falcons PH
+MPL/Philippines/Season 18,TNC Pro Team,TNC Pro Team,exact,TNC Pro Team
+MPL/Philippines/Season 18,Team Falcons PH,Team Falcons PH,exact,Team Falcons PH
+MPL/Philippines/Season 18,Team Liquid PH,Team Liquid PH,exact,Team Liquid PH
+MPL/Philippines/Season 18,Twisted Minds PH,Twisted Minds PH,exact,Twisted Minds PH
+MPL/Philippines/Season 18,aurora gaming ph,Aurora Gaming PH,exact,Aurora Gaming PH
+MPL/Philippines/Season 18,omega esports,Omega Esports,exact,Omega Esports
+MPL/Philippines/Season 18,onic philippines,ONIC Philippines,exact,ONIC Philippines
+MPL/Philippines/Season 18,team falcons ph,Team Falcons PH,exact,Team Falcons PH
+MPL/Philippines/Season 18,team liquid ph,Team Liquid PH,exact,Team Liquid PH
+MPL/Philippines/Season 18,tnc pro team,TNC Pro Team,exact,TNC Pro Team
+MPL/Philippines/Season 2,aao,ArkAngel Ownage,abbreviation_same_initial,ArkAngel Ownage
+MPL/Philippines/Season 2,aawm,ArkAngel Wicked Minds,abbreviation_same_initial,ArkAngel Wicked Minds
+MPL/Philippines/Season 2,ae main,Aether Main,abbreviation_same_initial,Aether Main
+MPL/Philippines/Season 2,auxiliarus,,unmatched,
+MPL/Philippines/Season 2,barrackx ig,Barrackx IG,exact,Barrackx IG
+MPL/Philippines/Season 2,barracx dk,BarracX DK,exact,BarracX DK
+MPL/Philippines/Season 2,bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 2,cignal,Cignal Ultra,prefix_or_initials,Cignal Ultra
+MPL/Philippines/Season 2,deux foix,,unmatched,
+MPL/Philippines/Season 2,durog gaming,,unmatched,
+MPL/Philippines/Season 2,exe,Execration,prefix_or_initials,Execration
+MPL/Philippines/Season 2,fins,Finesse Solid,abbreviation_same_initial,Finesse Solid
+MPL/Philippines/Season 2,hf,,unmatched,
+MPL/Philippines/Season 2,imbalance,Imbalance,exact,Imbalance
+MPL/Philippines/Season 2,milo everyday,,unmatched,
+MPL/Philippines/Season 2,nl,,unmatched,
+MPL/Philippines/Season 2,obsidian vanity,,unmatched,
+MPL/Philippines/Season 2,solid gaming,,unmatched,
+MPL/Philippines/Season 2,sxc imba,SxC Imbalance,prefix_or_initials,SxC Imbalance
+MPL/Philippines/Season 2,the dragon,,unmatched,
+MPL/Philippines/Season 2,umeda wr,,unmatched,
+MPL/Philippines/Season 2,white rascals spades,,unmatched,
+MPL/Philippines/Season 2,wil esports,,unmatched,
+MPL/Philippines/Season 2,wrs,White Rascals,abbreviation_same_initial,White Rascals
+MPL/Philippines/Season 2,xgaming,,unmatched,
+MPL/Philippines/Season 3,ae atlas,Aether Atlas,abbreviation_same_initial,Aether Atlas
+MPL/Philippines/Season 3,arkangel,ArkAngel,exact,ArkAngel
+MPL/Philippines/Season 3,bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 3,cignal,Cignal Ultra,prefix_or_initials,Cignal Ultra
+MPL/Philippines/Season 3,cignal ultra,Cignal Ultra,exact,Cignal Ultra
+MPL/Philippines/Season 3,evos ph,EVOS Esports PH,normalized,EVOS Esports PH
+MPL/Philippines/Season 3,exe,Execration,prefix_or_initials,Execration
+MPL/Philippines/Season 3,finp,Finesse Phoenix,abbreviation_same_initial,Finesse Phoenix
+MPL/Philippines/Season 3,nl,No Limit,prefix_or_initials,No Limit
+MPL/Philippines/Season 3,owange,,unmatched,
+MPL/Philippines/Season 3,ownage,Ownage,exact,Ownage
+MPL/Philippines/Season 3,sgdo,SGD Omega,prefix_or_initials,SGD Omega
+MPL/Philippines/Season 4,arkangel,ArkAngel,exact,ArkAngel
+MPL/Philippines/Season 4,bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 4,cignal,Cignal Ultra,prefix_or_initials,Cignal Ultra
+MPL/Philippines/Season 4,evos ph,EVOS Esports PH,normalized,EVOS Esports PH
+MPL/Philippines/Season 4,exe,Execration,prefix_or_initials,Execration
+MPL/Philippines/Season 4,gf ph,Geek Fam PH,abbreviation_same_initial,Geek Fam PH
+MPL/Philippines/Season 4,onic ph,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 4,ownage,Ownage,exact,Ownage
+MPL/Philippines/Season 4,sgdo,SGD Omega,prefix_or_initials,SGD Omega
+MPL/Philippines/Season 4,sunsparks,Sunsparks,exact,Sunsparks
+MPL/Philippines/Season 5,BOOM Esports (Filipino team),,unmatched,
+MPL/Philippines/Season 5,aether chix,Aether Chix,exact,Aether Chix
+MPL/Philippines/Season 5,blacklist,Blacklist International,prefix_or_initials,Blacklist International
+MPL/Philippines/Season 5,blacklist international,Blacklist International,exact,Blacklist International
+MPL/Philippines/Season 5,bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 5,bsb,BSB,exact,BSB
+MPL/Philippines/Season 5,cignal,Cignal Ultra,prefix_or_initials,Cignal Ultra
+MPL/Philippines/Season 5,exe,Execration,prefix_or_initials,Execration
+MPL/Philippines/Season 5,execration,Execration,exact,Execration
+MPL/Philippines/Season 5,gf ph,Geek Fam PH,abbreviation_same_initial,Geek Fam PH
+MPL/Philippines/Season 5,gosu (philippines team),,unmatched,
+MPL/Philippines/Season 5,ignite esports,Ignite Esports,exact,Ignite Esports
+MPL/Philippines/Season 5,nxp,Nexplay Predator,abbreviation_same_initial,Nexplay Predator
+MPL/Philippines/Season 5,onic ph,ONIC Esports PH,normalized,ONIC Esports PH
+MPL/Philippines/Season 5,sgdo,SGD Omega,prefix_or_initials,SGD Omega
+MPL/Philippines/Season 5,sti,STI e-Olympians,prefix_or_initials,STI e-Olympians
+MPL/Philippines/Season 5,sunsparks,Sunsparks,exact,Sunsparks
+MPL/Philippines/Season 5,ulvl,ULVL,exact,ULVL
+MPL/Philippines/Season 5,white rascals ultima,White Rascals Ultima,exact,White Rascals Ultima
+MPL/Philippines/Season 6,arkangel,ArkAngel,exact,ArkAngel
+MPL/Philippines/Season 6,aura ph,Aura PH,exact,Aura PH
+MPL/Philippines/Season 6,blacklist,Blacklist International,prefix_or_initials,Blacklist International
+MPL/Philippines/Season 6,blu fire,BnK Blufire,abbreviation_same_initial,BnK Blufire
+MPL/Philippines/Season 6,breakpoint,Breakpoint,exact,Breakpoint
+MPL/Philippines/Season 6,bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 6,bsb,BSB,exact,BSB
+MPL/Philippines/Season 6,cignal,Cignal Ultra,prefix_or_initials,Cignal Ultra
+MPL/Philippines/Season 6,exe,Execration,prefix_or_initials,Execration
+MPL/Philippines/Season 6,hakdog,Hakdog,exact,Hakdog
+MPL/Philippines/Season 6,iphios esports,Iphios Esports,exact,Iphios Esports
+MPL/Philippines/Season 6,nexplay solid,Nexplay Solid,exact,Nexplay Solid
+MPL/Philippines/Season 6,nxps,Nexplay Solid,abbreviation_same_initial,Nexplay Solid
+MPL/Philippines/Season 6,omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 6,onic ph,Onic Philippines,prefix_or_initials,Onic Philippines
+MPL/Philippines/Season 6,sinag pilipinas,Sinag Pilipinas,exact,Sinag Pilipinas
+MPL/Philippines/Season 6,team chik,Team Chik,exact,Team Chik
+MPL/Philippines/Season 7,arkangel,ArkAngel,exact,ArkAngel
+MPL/Philippines/Season 7,aura ph,Aura PH,exact,Aura PH
+MPL/Philippines/Season 7,blacklist,Blacklist International,prefix_or_initials,Blacklist International
+MPL/Philippines/Season 7,bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 7,cignal,Cignal Ultra,prefix_or_initials,Cignal Ultra
+MPL/Philippines/Season 7,exe,Execration,prefix_or_initials,Execration
+MPL/Philippines/Season 7,grey esports,Grey Esports,exact,Grey Esports
+MPL/Philippines/Season 7,limit breakers,Limit Breakers,exact,Limit Breakers
+MPL/Philippines/Season 7,lpe,,ambiguous,ONIC Philippines
+MPL/Philippines/Season 7,nexplay solid,Nexplay Solid,exact,Nexplay Solid
+MPL/Philippines/Season 7,nxps,Nexplay Solid,abbreviation_same_initial,Nexplay Solid
+MPL/Philippines/Season 7,omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 7,onic ph,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MPL/Philippines/Season 7,p4nd4 gaming,P4nd4 Gaming,exact,P4nd4 Gaming
+MPL/Philippines/Season 7,pve,PVE,exact,PVE
+MPL/Philippines/Season 7,team sv,Team SV,exact,Team SV
+MPL/Philippines/Season 7,team sv (filipino team),,unmatched,
+MPL/Philippines/Season 7,waf,Work-Auster Force,prefix_or_initials,Work-Auster Force
+MPL/Philippines/Season 8,Blacklist International,Blacklist International,exact,Blacklist International
+MPL/Philippines/Season 8,Echo,ECHO,exact,ECHO
+MPL/Philippines/Season 8,Nexplay EVOS,Nexplay EVOS,exact,Nexplay EVOS
+MPL/Philippines/Season 8,Omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 8,Onic Philippines,Onic Philippines,exact,Onic Philippines
+MPL/Philippines/Season 8,RSG Philippines,RSG Philippines,exact,RSG Philippines
+MPL/Philippines/Season 8,blacklist,Blacklist International,prefix_or_initials,Blacklist International
+MPL/Philippines/Season 8,bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 8,echo,ECHO,exact,ECHO
+MPL/Philippines/Season 8,nxpe,Nexplay EVOS,abbreviation_same_initial,Nexplay EVOS
+MPL/Philippines/Season 8,omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 8,onic ph,Onic Philippines,prefix_or_initials,Onic Philippines
+MPL/Philippines/Season 8,rsg ph,RSG Philippines,prefix_or_initials,RSG Philippines
+MPL/Philippines/Season 8,tnc,TNC Pro Team,normalized,TNC Pro Team
+MPL/Philippines/Season 9,blck,Blacklist International,abbreviation_same_initial,Blacklist International
+MPL/Philippines/Season 9,bren,Bren Esports,normalized,Bren Esports
+MPL/Philippines/Season 9,echo,ECHO,exact,ECHO
+MPL/Philippines/Season 9,nxpe,Nexplay EVOS,abbreviation_same_initial,Nexplay EVOS
+MPL/Philippines/Season 9,omega,Omega Esports,normalized,Omega Esports
+MPL/Philippines/Season 9,onic ph,Onic Philippines,prefix_or_initials,Onic Philippines
+MPL/Philippines/Season 9,rsg ph,RSG Philippines,prefix_or_initials,RSG Philippines
+MPL/Philippines/Season 9,tnc,TNC Pro Team,normalized,TNC Pro Team
+MPL/Singapore/Season 1,almghty,ALMGHTY,exact,ALMGHTY
+MPL/Singapore/Season 1,evos sg,EVOS Esports SG,normalized,EVOS Esports SG
+MPL/Singapore/Season 1,for,Forsaken,prefix_or_initials,Forsaken
+MPL/Singapore/Season 1,imp sg,Impunity SG,abbreviation_same_initial,Impunity SG
+MPL/Singapore/Season 1,kingsmen,Kingsmen,exact,Kingsmen
+MPL/Singapore/Season 1,nv,Notorious Villains,prefix_or_initials,Notorious Villains
+MPL/Singapore/Season 1,rsg,RSG Singapore,prefix_or_initials,RSG Singapore
+MPL/Singapore/Season 1,xpsg,,ambiguous,Explorer SG
+MPL/Singapore/Season 10,Absolute Zero,Absolute Zero,exact,Absolute Zero
+MPL/Singapore/Season 10,Evil,Evil,exact,Evil
+MPL/Singapore/Season 10,IGNITE Gaming,IGNITE Gaming,exact,IGNITE Gaming
+MPL/Singapore/Season 10,Ignite Gaming,IGNITE Gaming,exact,IGNITE Gaming
+MPL/Singapore/Season 10,Insomniacs,Insomniacs,exact,Insomniacs
+MPL/Singapore/Season 10,Kingdom Esports,Kingdom Esports,exact,Kingdom Esports
+MPL/Singapore/Season 10,Kings SG,Kings SG,exact,Kings SG
+MPL/Singapore/Season 10,Mayhem Gaming Team,Mayhem Gaming Team,exact,Mayhem Gaming Team
+MPL/Singapore/Season 10,RSG,RSG Singapore,prefix_or_initials,RSG Singapore
+MPL/Singapore/Season 10,Team Flash,Team Flash,exact,Team Flash
+MPL/Singapore/Season 10,Team Stallion SG,Team Stallion SG,exact,Team Stallion SG
+MPL/Singapore/Season 11,Absolute Zero,Absolute Zero,exact,Absolute Zero
+MPL/Singapore/Season 11,Aurora Australis,Aurora Australis,exact,Aurora Australis
+MPL/Singapore/Season 11,Clarity Gaming,Clarity Gaming,exact,Clarity Gaming
+MPL/Singapore/Season 11,Dinosaur Esports,Dinosaur Esports,exact,Dinosaur Esports
+MPL/Singapore/Season 11,Evil,Evil,exact,Evil
+MPL/Singapore/Season 11,IGNITE Gaming,Ignite Gaming,exact,Ignite Gaming
+MPL/Singapore/Season 11,Ignite Gaming,Ignite Gaming,exact,Ignite Gaming
+MPL/Singapore/Season 11,Kingdom Esports,Kingdom Esports,exact,Kingdom Esports
+MPL/Singapore/Season 11,Liquidity,Liquidity,exact,Liquidity
+MPL/Singapore/Season 11,Selkie Uprising,Selkie Uprising,exact,Selkie Uprising
+MPL/Singapore/Season 11,Sindicate Esports,Sindicate Esports,exact,Sindicate Esports
+MPL/Singapore/Season 11,clarity gaming,Clarity Gaming,exact,Clarity Gaming
+MPL/Singapore/Season 11,evil,Evil,exact,Evil
+MPL/Singapore/Season 11,sindicate esports,Sindicate Esports,exact,Sindicate Esports
+MPL/Singapore/Season 12,Absolute Zero,Absolute Zero,exact,Absolute Zero
+MPL/Singapore/Season 12,EVIL,Evil,exact,Evil
+MPL/Singapore/Season 12,EX FACTOR,EX FACTOR,exact,EX FACTOR
+MPL/Singapore/Season 12,EX Factor,EX FACTOR,exact,EX FACTOR
+MPL/Singapore/Season 12,Evergarden,EverGarden,exact,EverGarden
+MPL/Singapore/Season 12,Evil,Evil,exact,Evil
+MPL/Singapore/Season 12,IGNITE Gaming,Ignite Gaming,exact,Ignite Gaming
+MPL/Singapore/Season 12,Ignite Gaming,Ignite Gaming,exact,Ignite Gaming
+MPL/Singapore/Season 12,Kingdom Esports,Kingdom Esports,exact,Kingdom Esports
+MPL/Singapore/Season 12,Lefaucheux Esports,Lefaucheux Esports,exact,Lefaucheux Esports
+MPL/Singapore/Season 12,Nexora,Nexora,exact,Nexora
+MPL/Singapore/Season 12,Sindicate Esports,Sindicate Esports,exact,Sindicate Esports
+MPL/Singapore/Season 12,Wisp Inc,Wisp Inc,exact,Wisp Inc
+MPL/Singapore/Season 2,almghty,ALMGHTY,exact,ALMGHTY
+MPL/Singapore/Season 2,amt,ALMGHTY,abbreviation_same_initial,ALMGHTY
+MPL/Singapore/Season 2,evos sg,EVOS Esports SG,normalized,EVOS Esports SG
+MPL/Singapore/Season 2,explorer sg,Explorer SG,exact,Explorer SG
+MPL/Singapore/Season 2,flash,Team Flash,normalized,Team Flash
+MPL/Singapore/Season 2,imp sg,Impunity SG,abbreviation_same_initial,Impunity SG
+MPL/Singapore/Season 2,kingsmen,Kingsmen,exact,Kingsmen
+MPL/Singapore/Season 2,nv,Notorious Villains,prefix_or_initials,Notorious Villains
+MPL/Singapore/Season 2,rsg,RSG Singapore,prefix_or_initials,RSG Singapore
+MPL/Singapore/Season 2,rsg sg,RSG Singapore,abbreviation_same_initial,RSG Singapore
+MPL/Singapore/Season 2,team flash,Team Flash,exact,Team Flash
+MPL/Singapore/Season 2,xpsg,,ambiguous,Explorer SG
+MPL/Singapore/Season 3,Evil,Evil,exact,Evil
+MPL/Singapore/Season 3,Forsaken,Forsaken,exact,Forsaken
+MPL/Singapore/Season 3,Notorious Vikings,Notorious Vikings,exact,Notorious Vikings
+MPL/Singapore/Season 3,Scythe SG,Scythe SG,exact,Scythe SG
+MPL/Singapore/Season 3,Team SMG SG,Team SMG SG,exact,Team SMG SG
+MPL/Singapore/Season 3,Zion Esports,Zion Esports,exact,Zion Esports
+MPL/Singapore/Season 3,almghty,ALMGHTY,exact,ALMGHTY
+MPL/Singapore/Season 3,amt,ALMGHTY,abbreviation_same_initial,ALMGHTY
+MPL/Singapore/Season 3,evos sg,EVOS SG,exact,EVOS SG
+MPL/Singapore/Season 3,flash,Team Flash,normalized,Team Flash
+MPL/Singapore/Season 3,rsg sg,RSG SG,exact,RSG SG
+MPL/Singapore/Season 3,team smg sg,Team SMG SG,exact,Team SMG SG
+MPL/Singapore/Season 4,AlchemySG,,unmatched,
+MPL/Singapore/Season 4,CryBabies,,unmatched,
+MPL/Singapore/Season 4,Evil,Evil,exact,Evil
+MPL/Singapore/Season 4,FaDe Away,,unmatched,
+MPL/Singapore/Season 4,FyR EFC,,unmatched,
+MPL/Singapore/Season 4,FyR VG,,unmatched,
+MPL/Singapore/Season 4,Grayback Esports,,unmatched,
+MPL/Singapore/Season 4,HypeCult Esports,,unmatched,
+MPL/Singapore/Season 4,M42 Tyrants,,unmatched,
+MPL/Singapore/Season 4,NHT,,unmatched,
+MPL/Singapore/Season 4,Nemesiz,,unmatched,
+MPL/Singapore/Season 4,PlagueSG,,unmatched,
+MPL/Singapore/Season 4,Play for fun,,unmatched,
+MPL/Singapore/Season 4,Revival,Revival,exact,Revival
+MPL/Singapore/Season 4,Rsg sg,RSG Singapore,abbreviation_same_initial,RSG Singapore
+MPL/Singapore/Season 4,Slate Esports,Slate Esports,exact,Slate Esports
+MPL/Singapore/Season 4,Stellark SG,Stellark SG,exact,Stellark SG
+MPL/Singapore/Season 4,Team Flash,Team Flash,exact,Team Flash
+MPL/Singapore/Season 4,Team Oldman,,unmatched,
+MPL/Singapore/Season 4,Team Rising Sun,,unmatched,
+MPL/Singapore/Season 4,Team SMG SG,Team SMG SG,exact,Team SMG SG
+MPL/Singapore/Season 4,XCLOVER,,unmatched,
+MPL/Singapore/Season 4,Zion Esports,Zion Esports,exact,Zion Esports
+MPL/Singapore/Season 4,flash,Team Flash,normalized,Team Flash
+MPL/Singapore/Season 4,revival,Revival,exact,Revival
+MPL/Singapore/Season 4,rsg sg,RSG Singapore,abbreviation_same_initial,RSG Singapore
+MPL/Singapore/Season 4,slate esports,Slate Esports,exact,Slate Esports
+MPL/Singapore/Season 4,smg sg,Team SMG SG,normalized,Team SMG SG
+MPL/Singapore/Season 4,stellark sg,Stellark SG,exact,Stellark SG
+MPL/Singapore/Season 4,team flash,Team Flash,exact,Team Flash
+MPL/Singapore/Season 4,team smg sg,Team SMG SG,exact,Team SMG SG
+MPL/Singapore/Season 4,zion esports,Zion Esports,exact,Zion Esports
+MPL/Singapore/Season 5,Alchemy SG,Alchemy SG,exact,Alchemy SG
+MPL/Singapore/Season 5,Bleed Esports,Bleed Esports,exact,Bleed Esports
+MPL/Singapore/Season 5,Evil,Evil,exact,Evil
+MPL/Singapore/Season 5,RSG SLate SG,RSG Slate SG,exact,RSG Slate SG
+MPL/Singapore/Season 5,RSG Slate SG,RSG Slate SG,exact,RSG Slate SG
+MPL/Singapore/Season 5,Revival,Revival,exact,Revival
+MPL/Singapore/Season 5,SMG SG,Team SMG SG,normalized,Team SMG SG
+MPL/Singapore/Season 5,Stellark SG,Stellark SG,exact,Stellark SG
+MPL/Singapore/Season 5,Team Flash,Team Flash,exact,Team Flash
+MPL/Singapore/Season 5,Team SMG SG,Team SMG SG,exact,Team SMG SG
+MPL/Singapore/Season 5,absolute sg,Absolute SG,exact,Absolute SG
+MPL/Singapore/Season 5,alchemy sg,Alchemy SG,exact,Alchemy SG
+MPL/Singapore/Season 5,bleed esports,Bleed Esports,exact,Bleed Esports
+MPL/Singapore/Season 5,ffe prime,FFE Prime,exact,FFE Prime
+MPL/Singapore/Season 5,grayback esports,Grayback Esports,exact,Grayback Esports
+MPL/Singapore/Season 5,rsg slate sg,RSG Slate SG,exact,RSG Slate SG
+MPL/Singapore/Season 5,team banana,Team Banana,exact,Team Banana
+MPL/Singapore/Season 5,team flash,Team Flash,exact,Team Flash
+MPL/Singapore/Season 5,the backyardigans,The Backyardigans,exact,The Backyardigans
+MPL/Singapore/Season 5,the zone,The Zone,exact,The Zone
+MPL/Singapore/Season 6,Alchemy SG,Alchemy SG,exact,Alchemy SG
+MPL/Singapore/Season 6,Aspects,Aspects,exact,Aspects
+MPL/Singapore/Season 6,Bleed Esports,Bleed Esports,exact,Bleed Esports
+MPL/Singapore/Season 6,Blue Mustang,Blue Mustang,exact,Blue Mustang
+MPL/Singapore/Season 6,Divine SG,Divine SG,exact,Divine SG
+MPL/Singapore/Season 6,Evil,Evil,exact,Evil
+MPL/Singapore/Season 6,FFE Dunamis,FFE Dunamis,exact,FFE Dunamis
+MPL/Singapore/Season 6,Homebois SG,Homebois SG,exact,Homebois SG
+MPL/Singapore/Season 6,Kingdom Egoist,Kingdom Egoist,exact,Kingdom Egoist
+MPL/Singapore/Season 6,REKT Esports,Rekt Esports,exact,Rekt Esports
+MPL/Singapore/Season 6,RSG Singapore,RSG Singapore,exact,RSG Singapore
+MPL/Singapore/Season 6,Rekt Esports,Rekt Esports,exact,Rekt Esports
+MPL/Singapore/Season 6,Stellark SG,Stellark SG,exact,Stellark SG
+MPL/Singapore/Season 6,Team Flash,Team Flash,exact,Team Flash
+MPL/Singapore/Season 6,Vanguard Esports,Vanguard Esports,exact,Vanguard Esports
+MPL/Singapore/Season 6,alchemy sg,Alchemy SG,exact,Alchemy SG
+MPL/Singapore/Season 6,bleed esports,Bleed Esports,exact,Bleed Esports
+MPL/Singapore/Season 6,evil,Evil,exact,Evil
+MPL/Singapore/Season 6,homebois sg,Homebois SG,exact,Homebois SG
+MPL/Singapore/Season 6,rsg singapore,RSG Singapore,exact,RSG Singapore
+MPL/Singapore/Season 6,stellark sg,Stellark SG,exact,Stellark SG
+MPL/Singapore/Season 6,team flash,Team Flash,exact,Team Flash
+MPL/Singapore/Season 6,vanguard esports,Vanguard Esports,exact,Vanguard Esports
+MPL/Singapore/Season 7,Asteris,Asteris,exact,Asteris
+MPL/Singapore/Season 7,Bleed Esports,Bleed Esports,exact,Bleed Esports
+MPL/Singapore/Season 7,NIP Flash,NIP Flash,exact,NIP Flash
+MPL/Singapore/Season 7,RSG SG,RSG Singapore,abbreviation_same_initial,RSG Singapore
+MPL/Singapore/Season 7,Team Flash,,unmatched,
+MPL/Singapore/Season 7,Vanguard Esports,Vanguard Esports,exact,Vanguard Esports
+MPL/Singapore/Season 7,aspects,Aspects,exact,Aspects
+MPL/Singapore/Season 7,asteris,Asteris,exact,Asteris
+MPL/Singapore/Season 7,banana brawlers,Banana Brawlers,exact,Banana Brawlers
+MPL/Singapore/Season 7,bleed esports,Bleed Esports,exact,Bleed Esports
+MPL/Singapore/Season 7,evil,Evil,exact,Evil
+MPL/Singapore/Season 7,exco esports,Exco Esports,exact,Exco Esports
+MPL/Singapore/Season 7,homebois sg,HomeBois SG,exact,HomeBois SG
+MPL/Singapore/Season 7,insomniacs,Insomniacs,exact,Insomniacs
+MPL/Singapore/Season 7,nip flash,NIP Flash,exact,NIP Flash
+MPL/Singapore/Season 7,relegate,Relegate,exact,Relegate
+MPL/Singapore/Season 7,rsg sg,RSG Singapore,abbreviation_same_initial,RSG Singapore
+MPL/Singapore/Season 7,rsg singapore,RSG Singapore,exact,RSG Singapore
+MPL/Singapore/Season 7,synergy sg,Synergy SG,exact,Synergy SG
+MPL/Singapore/Season 7,team flash,,unmatched,
+MPL/Singapore/Season 7,telebubbies,Telebubbies,exact,Telebubbies
+MPL/Singapore/Season 7,vanguard esports,Vanguard Esports,exact,Vanguard Esports
+MPL/Singapore/Season 8,Evil,Evil,exact,Evil
+MPL/Singapore/Season 8,FRONTYARDIGANS,Frontyardigans,exact,Frontyardigans
+MPL/Singapore/Season 8,Frontyardigans,Frontyardigans,exact,Frontyardigans
+MPL/Singapore/Season 8,NIP Flash,NIP Flash,exact,NIP Flash
+MPL/Singapore/Season 8,RSG Singapore,RSG Singapore,exact,RSG Singapore
+MPL/Singapore/Season 8,Rift Esports,Rift Esports,exact,Rift Esports
+MPL/Singapore/Season 8,bleed esports,Bleed Esports,exact,Bleed Esports
+MPL/Singapore/Season 8,evil,Evil,exact,Evil
+MPL/Singapore/Season 8,frontyardigans,Frontyardigans,exact,Frontyardigans
+MPL/Singapore/Season 8,homebois sg,HomeBois SG,exact,HomeBois SG
+MPL/Singapore/Season 8,nip flash,NIP Flash,exact,NIP Flash
+MPL/Singapore/Season 8,rift esports,Rift Esports,exact,Rift Esports
+MPL/Singapore/Season 8,rsg,RSG Singapore,prefix_or_initials,RSG Singapore
+MPL/Singapore/Season 8,rsg sg,RSG Singapore,abbreviation_same_initial,RSG Singapore
+MPL/Singapore/Season 8,team flash,,unmatched,
+MPL/Singapore/Season 8,vanguard esports,Vanguard Esports,exact,Vanguard Esports
+MPL/Singapore/Season 9,Absolute Zero,Absolute Zero,exact,Absolute Zero
+MPL/Singapore/Season 9,EVIL,Evil,exact,Evil
+MPL/Singapore/Season 9,Everlasting Luv,Everlasting Luv,exact,Everlasting Luv
+MPL/Singapore/Season 9,Evil,Evil,exact,Evil
+MPL/Singapore/Season 9,IGNITE Gaming,IGNITE Gaming,exact,IGNITE Gaming
+MPL/Singapore/Season 9,Kingdom Esports,Kingdom Esports,exact,Kingdom Esports
+MPL/Singapore/Season 9,Kings Vanguard,Kings Vanguard,exact,Kings Vanguard
+MPL/Singapore/Season 9,Kings vanguard,Kings Vanguard,exact,Kings Vanguard
+MPL/Singapore/Season 9,RSG,RSG Singapore,prefix_or_initials,RSG Singapore
+MPL/Singapore/Season 9,RSG SG,RSG Singapore,abbreviation_same_initial,RSG Singapore
+MPL/Singapore/Season 9,RSG sg,RSG Singapore,abbreviation_same_initial,RSG Singapore
+MPL/Singapore/Season 9,Sovereign SG,Sovereign SG,exact,Sovereign SG
+MPL/Singapore/Season 9,Team Flash,Team Flash,exact,Team Flash
+MPL/Singapore/Season 9,Team flash,Team Flash,exact,Team Flash
+MPL/Singapore/Season 9,absolute zero,Absolute Zero,exact,Absolute Zero
+MPL/Singapore/Season 9,everlasting luv,Everlasting Luv,exact,Everlasting Luv
+MPL/Singapore/Season 9,evil,Evil,exact,Evil
+MPL/Singapore/Season 9,ignite gaming,IGNITE Gaming,exact,IGNITE Gaming
+MPL/Singapore/Season 9,kingdom esports,Kingdom Esports,exact,Kingdom Esports
+MPL/Singapore/Season 9,kings vanguard,Kings Vanguard,exact,Kings Vanguard
+MPL/Singapore/Season 9,nightwind,Nightwind,exact,Nightwind
+MPL/Singapore/Season 9,passionfruits,Passionfruits,exact,Passionfruits
+MPL/Singapore/Season 9,sovereign sg,Sovereign SG,exact,Sovereign SG
+MPL/Singapore/Season 9,team flash,Team Flash,exact,Team Flash
+MSC/2017,IDONOTSLEEP 2,,unmatched,
+MSC/2017,absolute pro 3,,unmatched,
+MSC/2017,axis 1,,unmatched,
+MSC/2017,elite8 esports,Elite8 Esports,exact,Elite8 Esports
+MSC/2017,idns,IDONOTSLEEP Esports,abbreviation_same_initial,IDONOTSLEEP Esports
+MSC/2017,imp sg,,unmatched,
+MSC/2017,impunity,Impunity,exact,Impunity
+MSC/2017,lord indo,Lord Indo,exact,Lord Indo
+MSC/2017,mysterious assassins jr,,unmatched,
+MSC/2017,oxygen,Oxygen,exact,Oxygen
+MSC/2017,saints indo,Saints Indo,exact,Saints Indo
+MSC/2017,saiyan one,,unmatched,
+MSC/2017,salty salad,Salty Salad,exact,Salty Salad
+MSC/2017,solid gaming,Solid Gaming,exact,Solid Gaming
+MSC/2017,solid omega,,unmatched,
+MSC/2017,stid,Saints Indo,abbreviation_same_initial,Saints Indo
+MSC/2017,team saiyan,Team Saiyan,exact,Team Saiyan
+MSC/2017,team tricks,,unmatched,
+MSC/2017,thailand fc,Thailand FC,exact,Thailand FC
+MSC/2017,wawa gaming,Wawa Gaming,exact,Wawa Gaming
+MSC/2017,x-pg,,unmatched,
+MSC/2017,zhong yi,,unmatched,
+MSC/2018,ae main,Aether Main,abbreviation_same_initial,Aether Main
+MSC/2018,airs,,unmatched,
+MSC/2018,antibiotic,,unmatched,
+MSC/2018,awr,Aerowolf Roxy,abbreviation_same_initial,Aerowolf Roxy
+MSC/2018,bg,Burmese Ghouls,prefix_or_initials,Burmese Ghouls
+MSC/2018,btr sg,Bigetron Singapore,abbreviation_same_initial,Bigetron Singapore
+MSC/2018,bướm,,unmatched,
+MSC/2018,dd pro,Digital Devils Pro,prefix_or_initials,Digital Devils Pro
+MSC/2018,em và tôi,,unmatched,
+MSC/2018,evos,EVOS Esports,normalized,EVOS Esports
+MSC/2018,falcon union,,unmatched,
+MSC/2018,fantastic,,unmatched,
+MSC/2018,fantasy main,Fantasy Main,exact,Fantasy Main
+MSC/2018,fm,Fantasy Main,prefix_or_initials,Fantasy Main
+MSC/2018,idns,IDONOTSLEEP Esports,abbreviation_same_initial,IDONOTSLEEP Esports
+MSC/2018,jocelyn jocelyn,,unmatched,
+MSC/2018,rrq,RRQ.O2,prefix_or_initials,RRQ.O2
+MSC/2018,storm,,unmatched,
+MSC/2019,ArkAngel,ArkAngel,exact,ArkAngel
+MSC/2019,Bren Esports,Bren Esports,exact,Bren Esports
+MSC/2019,Burmese Ghouls,Burmese Ghouls,exact,Burmese Ghouls
+MSC/2019,Diversity Helheim,Diversity Helheim,exact,Diversity Helheim
+MSC/2019,Evos sg,EVOS SG,exact,EVOS SG
+MSC/2019,Geek fam,Geek Fam,exact,Geek Fam
+MSC/2019,HELHEIM Esports,HELHEIM Esports,exact,HELHEIM Esports
+MSC/2019,Helheim Esports,HELHEIM Esports,exact,HELHEIM Esports
+MSC/2019,Hydrogen,Hydrogen,exact,Hydrogen
+MSC/2019,Idns,IDONOTSLEEP Esports,abbreviation_same_initial,IDONOTSLEEP Esports
+MSC/2019,Louvre,Louvre Esports,normalized,Louvre Esports
+MSC/2019,Onic,ONIC Esports,normalized,ONIC Esports
+MSC/2019,Overclockers,OverClockers,exact,OverClockers
+MSC/2019,Team Resolution,Team Resolution,exact,Team Resolution
+MSC/2019,Wawa Gaming,Wawa Gaming,exact,Wawa Gaming
+MSC/2019,ZombieReborn,ZombieReborn,exact,ZombieReborn
+MSC/2019,arkangel,ArkAngel,exact,ArkAngel
+MSC/2019,bren,Bren Esports,normalized,Bren Esports
+MSC/2019,burmese ghouls,Burmese Ghouls,exact,Burmese Ghouls
+MSC/2019,diversity helheim,Diversity Helheim,exact,Diversity Helheim
+MSC/2019,evos sg,EVOS SG,exact,EVOS SG
+MSC/2019,geek fam,Geek Fam,exact,Geek Fam
+MSC/2019,idns,IDONOTSLEEP Esports,abbreviation_same_initial,IDONOTSLEEP Esports
+MSC/2019,louvre,Louvre Esports,normalized,Louvre Esports
+MSC/2019,onic,ONIC Esports,normalized,ONIC Esports
+MSC/2019,overclockers,OverClockers,exact,OverClockers
+MSC/2019,team Resolution,Team Resolution,exact,Team Resolution
+MSC/2019,wawa gaming,Wawa Gaming,exact,Wawa Gaming
+MSC/2021,bigetron alpha,Bigetron Alpha,exact,Bigetron Alpha
+MSC/2021,blck,Blacklist International,abbreviation_same_initial,Blacklist International
+MSC/2021,btr,,ambiguous,Bigetron Alpha|Blacklist International
+MSC/2021,cyber exe,Cyber EXE,exact,Cyber EXE
+MSC/2021,evos,,ambiguous,EVOS Legends|Evos SG
+MSC/2021,evos legends,EVOS Legends,exact,EVOS Legends
+MSC/2021,evos sg,Evos SG,exact,Evos SG
+MSC/2021,exe,Execration,prefix_or_initials,Execration
+MSC/2021,execration,Execration,exact,Execration
+MSC/2021,idns,IDONOTSLEEP Esports,abbreviation_same_initial,IDONOTSLEEP Esports
+MSC/2021,imp kh,Impunity KH,abbreviation_same_initial,Impunity KH
+MSC/2021,impunity kh,Impunity KH,exact,Impunity KH
+MSC/2021,niightmare esports,Niightmare Esports,exact,Niightmare Esports
+MSC/2021,rsg my,RSG MY,exact,RSG MY
+MSC/2021,rsg sg,RSG SG,exact,RSG SG
+MSC/2021,todak,Todak,exact,Todak
+MSC/2022,Burmese Ghouls,Burmese Ghouls,exact,Burmese Ghouls
+MSC/2022,Catty Gang,Catty Gang,exact,Catty Gang
+MSC/2022,EVOS SG,EVOS SG,exact,EVOS SG
+MSC/2022,Falcon Esports,Falcon Esports,exact,Falcon Esports
+MSC/2022,Genesis Esports,Genesis Esports,exact,Genesis Esports
+MSC/2022,I-Plus Esports,I-Plus Esports,exact,I-Plus Esports
+MSC/2022,IDNS Prince,IDNS Prince,exact,IDNS Prince
+MSC/2022,IDoNotSleep,IDONOTSLEEP Esports,normalized,IDONOTSLEEP Esports
+MSC/2022,Idonotsleep,IDONOTSLEEP Esports,normalized,IDONOTSLEEP Esports
+MSC/2022,Impunity KH,Impunity KH,exact,Impunity KH
+MSC/2022,Nextplay Esports,NextPlay Esports,exact,NextPlay Esports
+MSC/2022,Niightmare Esports,Niightmare Esports,exact,Niightmare Esports
+MSC/2022,ONIC Esports,ONIC Esports,exact,ONIC Esports
+MSC/2022,Omega Esports,Omega Esports,exact,Omega Esports
+MSC/2022,Orange Esports,Orange Esports,exact,Orange Esports
+MSC/2022,RM Esports,RM Esports,exact,RM Esports
+MSC/2022,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MSC/2022,RSG PH,RSG PH,exact,RSG PH
+MSC/2022,RSG SG,RSG SG,exact,RSG SG
+MSC/2022,See You Soon,See You Soon,exact,See You Soon
+MSC/2022,Starry Hope,Starry Hope,exact,Starry Hope
+MSC/2022,Todak,TODAK,exact,TODAK
+MSC/2022,Trend Esports,Trend Esports,exact,Trend Esports
+MSC/2022,Undying Esport,Undying Esport,exact,Undying Esport
+MSC/2022,Vietnam,Vietnam,exact,Vietnam
+MSC/2022,evos sg,EVOS SG,exact,EVOS SG
+MSC/2022,falcon esports,Falcon Esports,exact,Falcon Esports
+MSC/2022,omega,Omega Esports,normalized,Omega Esports
+MSC/2022,omega esports,Omega Esports,exact,Omega Esports
+MSC/2022,orange esports,Orange Esports,exact,Orange Esports
+MSC/2022,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MSC/2022,rsg ph,RSG PH,exact,RSG PH
+MSC/2022,rsg sg,RSG SG,exact,RSG SG
+MSC/2022,todak,TODAK,exact,TODAK
+MSC/2022,trend esports,Trend Esports,exact,Trend Esports
+MSC/2023,1Goal,,unmatched,
+MSC/2023,AI Esports,Ai Esports,exact,Ai Esports
+MSC/2023,AV Gaming TH,AV Gaming TH,exact,AV Gaming TH
+MSC/2023,Ai Esports,Ai Esports,exact,Ai Esports
+MSC/2023,Basic Esparto,Basic Esparto,exact,Basic Esparto
+MSC/2023,Big bananas,,unmatched,
+MSC/2023,Burmese Ghouls,Burmese Ghouls,exact,Burmese Ghouls
+MSC/2023,ChangsLonely,ChangsLonely,exact,ChangsLonely
+MSC/2023,Dr Evolution TH,Dr Evolution TH,exact,Dr Evolution TH
+MSC/2023,Falcon Esports,Falcon Esports,exact,Falcon Esports
+MSC/2023,Fenix Esports,Fenix Esports,exact,Fenix Esports
+MSC/2023,Fight For Success,,unmatched,
+MSC/2023,Niightmare Esports,Niightmare Esports,exact,Niightmare Esports
+MSC/2023,RM Esports,RM Esports,exact,RM Esports
+MSC/2023,Raging Serpents,,unmatched,
+MSC/2023,Team Evo,Team EVO,exact,Team EVO|Team Evo
+MSC/2023,Team Mahar,Team Mahar,exact,Team Mahar
+MSC/2023,The SixStar Octagarm,The SixStar Octagarm,exact,The SixStar Octagarm
+MSC/2023,Wawa Gaming,Wawa Gaming,exact,Wawa Gaming
+MSC/2023,Zino Alpha,Zino Alpha,exact,Zino Alpha
+MSC/2023,blck,Blacklist International,abbreviation_same_initial,Blacklist International
+MSC/2023,burn x flash,BURN x FLASH,exact,BURN x FLASH
+MSC/2023,echo,ECHO,exact,ECHO
+MSC/2023,evos,EVOS Legends,prefix_or_initials,EVOS Legends
+MSC/2023,fenix esports,Fenix Esports,exact,Fenix Esports
+MSC/2023,fire flux impunity,Fire Flux Impunity,exact,Fire Flux Impunity
+MSC/2023,idns,IDONOTSLEEP Esports,abbreviation_same_initial,IDONOTSLEEP Esports
+MSC/2023,level,Level,exact,Level
+MSC/2023,mdh esports,MDH Esports,exact,MDH Esports
+MSC/2023,niightmare esports,Niightmare Esports,exact,Niightmare Esports
+MSC/2023,onic,ONIC,exact,ONIC
+MSC/2023,outplay,Outplay,exact,Outplay
+MSC/2023,rsg slate sg,RSG Slate SG,exact,RSG Slate SG
+MSC/2023,spr esports,SPR Esports,exact,SPR Esports
+MSC/2023,team brunei legacy,Team Brunei Legacy,exact,Team Brunei Legacy
+MSC/2023,team evo,Team EVO,exact,Team EVO|Team Evo
+MSC/2023,team occupy,Team Occupy,exact,Team Occupy
+MSC/2023,the sixstar octagarm,The SixStar Octagarm,exact,The SixStar Octagarm
+MSC/2023,todak,TODAK,exact,TODAK
+MSC/2023,wawa gaming,Wawa Gaming,exact,Wawa Gaming
+MSC/2023,wawa gaming th,Wawa Gaming TH,exact,Wawa Gaming TH
+MSC/2024,AgFox,AgFox,exact,AgFox
+MSC/2024,Art of War,Art of War,exact,Art of War
+MSC/2024,Blaze Esport,Blaze Esport,exact,Blaze Esport
+MSC/2024,Brute Force,Brute Force,exact,Brute Force
+MSC/2024,Burmese Ghouls,Burmese Ghouls,exact,Burmese Ghouls
+MSC/2024,Entity7,Entity7,exact,Entity7
+MSC/2024,Falcon Esports,Falcon Esports,exact,Falcon Esports
+MSC/2024,Hello There MP,Hello There MP,exact,Hello There MP
+MSC/2024,HomeBois,HomeBois,exact,HomeBois
+MSC/2024,Homebois,HomeBois,exact,HomeBois
+MSC/2024,IHC Esports,IHC Esports,exact,IHC Esports
+MSC/2024,JD Gaming,JD Gaming,exact,JD Gaming
+MSC/2024,Java Plus,Java Plus,exact,Java Plus
+MSC/2024,KBG,KeepBest Gaming,abbreviation_same_initial,KeepBest Gaming
+MSC/2024,KeepBest Gaming,KeepBest Gaming,exact,KeepBest Gaming
+MSC/2024,KgKgLay Esports,KgKgLay Esports,exact,KgKgLay Esports
+MSC/2024,MXG,MXG,exact,MXG
+MSC/2024,Mi Ya Gaming,Mi Ya Gaming,exact,Mi Ya Gaming
+MSC/2024,Net Space,,unmatched,
+MSC/2024,Newbies,,unmatched,
+MSC/2024,Nova Esports,Nova Esports,exact,Nova Esports
+MSC/2024,Phoe Thu Taw,,unmatched,
+MSC/2024,Rare Atom,Rare Atom,exact,Rare Atom
+MSC/2024,S2G Esports,S2G Esports,exact,S2G Esports
+MSC/2024,Team 7,Team 7,exact,Team 7
+MSC/2024,Team Sama,,unmatched,
+MSC/2024,Team Shiki,,unmatched,
+MSC/2024,Team Spirit,Team Spirit,exact,Team Spirit
+MSC/2024,Trained to Kill,Trained to Kill,exact,Trained to Kill
+MSC/2024,Trained to kill,Trained to Kill,exact,Trained to Kill
+MSC/2024,XYG,Xianyou Gaming,abbreviation_same_initial,Xianyou Gaming
+MSC/2024,Xianyou Gaming,Xianyou Gaming,exact,Xianyou Gaming
+MSC/2024,YBINGAME,YBINGAME,exact,YBINGAME
+MSC/2024,Zino Zenith,Zino Zenith,exact,Zino Zenith
+MSC/2024,ai esports,Ai Esports,exact,Ai Esports
+MSC/2024,ap.bren,Falcons AP.Bren,starts_at_later_word,Falcons AP.Bren
+MSC/2024,aquile,Aquile,exact,Aquile
+MSC/2024,blaze esport,Blaze Esport,exact,Blaze Esport
+MSC/2024,bren,,ambiguous,Falcons AP.Bren
+MSC/2024,burmese ghouls,Burmese Ghouls,exact,Burmese Ghouls
+MSC/2024,cloud9,Cloud9,exact,Cloud9
+MSC/2024,erfo shiki,ERFO Shiki,exact,ERFO Shiki
+MSC/2024,evos,EVOS Glory,prefix_or_initials,EVOS Glory
+MSC/2024,falcon esports,Falcon Esports,exact,Falcon Esports
+MSC/2024,final epilogue,Final Epilogue,exact,Final Epilogue
+MSC/2024,fire flux esports,Fire Flux Esports,exact,Fire Flux Esports
+MSC/2024,hello there mp,Hello There MP,exact,Hello There MP
+MSC/2024,homebois,HomeBois,exact,HomeBois
+MSC/2024,ihc esports,IHC Esports,exact,IHC Esports
+MSC/2024,impostors,Impostors,exact,Impostors
+MSC/2024,java plus,Java Plus,exact,Java Plus
+MSC/2024,kgkglay esports,KgKgLay Esports,exact,KgKgLay Esports
+MSC/2024,liquid echo,Liquid Echo,exact,Liquid Echo
+MSC/2024,mxg,MXG,exact,MXG
+MSC/2024,mythic seal,Mythic Seal,exact,Mythic Seal
+MSC/2024,nip flash,NIP Flash,exact,NIP Flash
+MSC/2024,onic,Fnatic ONIC,starts_at_later_word,Fnatic ONIC
+MSC/2024,red giants esports,,unmatched,
+MSC/2024,rrq akira,RRQ Akira,exact,RRQ Akira
+MSC/2024,see you soon,See You Soon,exact,See You Soon
+MSC/2024,selangor red giants,Selangor Red Giants,exact,Selangor Red Giants
+MSC/2024,so close,So Close,exact,So Close
+MSC/2024,team 7,Team 7,exact,Team 7
+MSC/2024,team falcons,Team Falcons,exact,Team Falcons
+MSC/2024,team flash,,unmatched,
+MSC/2024,team spirit,Team Spirit,exact,Team Spirit
+MSC/2024,team star boyz,Team Star Boyz,exact,Team Star Boyz
+MSC/2024,the mongolz,The MongolZ,exact,The MongolZ
+MSC/2024,twisted minds,Twisted Minds,exact,Twisted Minds
+MSC/2024,xyg,Xianyou Gaming,abbreviation_same_initial,Xianyou Gaming
+MSC/2024,zino esports,Zino Esports,exact,Zino Esports
+MSC/2025,1 team,1 Team,exact,1 Team
+MSC/2025,Area 77,AREA 77,exact,AREA 77
+MSC/2025,Aurora Türkiye,,unmatched,
+MSC/2025,CFU Gaming,CFU Gaming,exact,CFU Gaming
+MSC/2025,Corinthians,Corinthians,exact,Corinthians
+MSC/2025,DFYG,DianFengYaoGuai,abbreviation_same_initial,DianFengYaoGuai
+MSC/2025,DianFengYaoGuai,DianFengYaoGuai,exact,DianFengYaoGuai
+MSC/2025,GDY,GDY,exact,GDY
+MSC/2025,HomeBois,HomeBois,exact,HomeBois
+MSC/2025,INFLUENCE RAGE,INFLUENCE RAGE,exact,INFLUENCE RAGE
+MSC/2025,KeepBest Gaming,KeepBest Gaming,exact,KeepBest Gaming
+MSC/2025,Kingdom of Magic,Kingdom of Magic,exact,Kingdom of Magic
+MSC/2025,Legion Esports (Vietnamese Team),Legion Esports (Vietnamese team),exact,Legion Esports (Vietnamese team)
+MSC/2025,Mythic Seal,Mythic SEAL,exact,Mythic SEAL
+MSC/2025,Niightmare Esports,Niightmare Esports,exact,Niightmare Esports
+MSC/2025,Nimbus Gaming,Nimbus Gaming,exact,Nimbus Gaming
+MSC/2025,ONIC Esports,ONIC,normalized,ONIC
+MSC/2025,ONIC Philippines,ONIC Philippines,exact,ONIC Philippines
+MSC/2025,RA,,ambiguous,Radiance Legend Gaming|Rare Atom
+MSC/2025,REJECT,REJECT,exact,REJECT
+MSC/2025,RRQ Hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MSC/2025,Radiance Legend Gaming,Radiance Legend Gaming,exact,Radiance Legend Gaming
+MSC/2025,Radiance legend gaming,Radiance Legend Gaming,exact,Radiance Legend Gaming
+MSC/2025,Rare Atom,Rare Atom,exact,Rare Atom
+MSC/2025,SRG.OG,SRG.OG,exact,SRG.OG
+MSC/2025,TLG,Tidal Legends Gaming,abbreviation_same_initial,Tidal Legends Gaming
+MSC/2025,TYG,The Young Gaming,abbreviation_same_initial,The Young Gaming
+MSC/2025,Team Falcons,Team Falcons,exact,Team Falcons
+MSC/2025,Team Flash,Team Flash,exact,Team Flash
+MSC/2025,Team Liquid PH,Team Liquid PH,exact,Team Liquid PH
+MSC/2025,Team Spirit,Team Spirit,exact,Team Spirit
+MSC/2025,The MongolZ,The MongolZ,exact,The MongolZ
+MSC/2025,Ultra Legends,Ultra Legends,exact,Ultra Legends
+MSC/2025,Virtus.pro,Virtus.pro,exact,Virtus.pro
+MSC/2025,XTY,XTY,exact,XTY
+MSC/2025,YBINGAME,YBINGAME,exact,YBINGAME
+MSC/2025,YG (Chinese Team),,unmatched,
+MSC/2025,YJN,Ying Jiang Nan,prefix_or_initials,Ying Jiang Nan
+MSC/2025,ZETA DIVISION,ZETA DIVISION,exact,ZETA DIVISION
+MSC/2025,ZETA Division,ZETA DIVISION,exact,ZETA DIVISION
+MSC/2025,area 77,AREA 77,exact,AREA 77
+MSC/2025,aurora turkiye,,unmatched,
+MSC/2025,aurora türkiye,,unmatched,
+MSC/2025,bosuul,Bosuul,exact,Bosuul
+MSC/2025,cfu gaming,CFU Gaming,exact,CFU Gaming
+MSC/2025,corinthians,Corinthians,exact,Corinthians
+MSC/2025,dfyg,DianFengYaoGuai,abbreviation_same_initial,DianFengYaoGuai
+MSC/2025,gdy,GDY,exact,GDY
+MSC/2025,homebois,HomeBois,exact,HomeBois
+MSC/2025,hyperworld,HyperWorld,exact,HyperWorld
+MSC/2025,ig,,unmatched,
+MSC/2025,ihc esports,IHC Esports,exact,IHC Esports
+MSC/2025,influence rage,INFLUENCE RAGE,exact,INFLUENCE RAGE
+MSC/2025,kbg,KeepBest Gaming,abbreviation_same_initial,KeepBest Gaming
+MSC/2025,last chance,Last Chance,exact,Last Chance
+MSC/2025,legion esports (Vietnamese team),Legion Esports (Vietnamese team),exact,Legion Esports (Vietnamese team)
+MSC/2025,mythic seal,Mythic SEAL,exact,Mythic SEAL
+MSC/2025,onic,ONIC,exact,ONIC
+MSC/2025,onic esports,ONIC,normalized,ONIC
+MSC/2025,onic ph,ONIC Philippines,prefix_or_initials,ONIC Philippines
+MSC/2025,onic philippines,ONIC Philippines,exact,ONIC Philippines
+MSC/2025,rare atom,Rare Atom,exact,Rare Atom
+MSC/2025,reject,REJECT,exact,REJECT
+MSC/2025,rrq hoshi,RRQ Hoshi,exact,RRQ Hoshi
+MSC/2025,selcouth,Selcouth,exact,Selcouth
+MSC/2025,srg.og,SRG.OG,exact,SRG.OG
+MSC/2025,team flash,Team Flash,exact,Team Flash
+MSC/2025,team liquid ph,Team Liquid PH,exact,Team Liquid PH
+MSC/2025,team spirit,Team Spirit,exact,Team Spirit
+MSC/2025,the mongolz,The MongolZ,exact,The MongolZ
+MSC/2025,ultra legends,Ultra Legends,exact,Ultra Legends
+MSC/2025,unselfish,Unselfish,exact,Unselfish
+MSC/2025,virtus.pro,Virtus.pro,exact,Virtus.pro
+MSC/2025,xty,XTY,exact,XTY
+MSC/2025,ybingame,YBINGAME,exact,YBINGAME
+MSC/2025,zeta division,ZETA DIVISION,exact,ZETA DIVISION
+MSC/2026,Alpha7 North,Alpha7 North,exact,Alpha7 North
+MSC/2026,Aurora Gaming,Aurora Gaming,exact,Aurora Gaming
+MSC/2026,Bigetron by Vitality,Bigetron by Vitality,exact,Bigetron by Vitality
+MSC/2026,Entity7,Entity7,exact,Entity7
+MSC/2026,FUT Esports,FUT Esports (Male team),prefix_or_initials,FUT Esports (Male team)
+MSC/2026,FUT Esports (Male team),FUT Esports (Male team),exact,FUT Esports (Male team)
+MSC/2026,GZG,Guangzhou Gaming,abbreviation_same_initial,Guangzhou Gaming
+MSC/2026,Geekay Esports,geekay esports,exact,geekay esports
+MSC/2026,Guangzhou Gaming,Guangzhou Gaming,exact,Guangzhou Gaming
+MSC/2026,IGNITE Gaming,Ignite Gaming,exact,Ignite Gaming
+MSC/2026,King of Gamers Club,King of Gamers Club,exact,King of Gamers Club
+MSC/2026,Niightmare Esports,niightmare esports,exact,niightmare esports
+MSC/2026,ONIC,ONIC,exact,ONIC
+MSC/2026,ONIC Esports,ONIC,normalized,ONIC
+MSC/2026,ONIC ID,,unmatched,
+MSC/2026,PRO Esports,pro esports,exact,pro esports
+MSC/2026,Selangor Red Giants,Selangor Red Giants,exact,Selangor Red Giants
+MSC/2026,Sunset Ravens,sunset ravens,exact,sunset ravens
+MSC/2026,Team Falcons,team falcons,exact,team falcons
+MSC/2026,Team Falcons PH,Team Falcons PH,exact,Team Falcons PH
+MSC/2026,Team Liquid PH,Team Liquid PH,exact,Team Liquid PH
+MSC/2026,Team Spirit,team spirit,exact,team spirit
+MSC/2026,Team Vamos,Team Vamos,exact,Team Vamos
+MSC/2026,The Huns Esports,the huns esports,exact,the huns esports
+MSC/2026,The MongolZ,The Mongolz,exact,The Mongolz
+MSC/2026,True Rippers Esports,true rippers esports,exact,true rippers esports
+MSC/2026,Victory Song Gamers,Victory Song Gamers,exact,Victory Song Gamers
+MSC/2026,Yangon Galacticos,yangon galacticos,exact,yangon galacticos
+MSC/2026,alpha7 north,Alpha7 North,exact,Alpha7 North
+MSC/2026,geekay esports,geekay esports,exact,geekay esports
+MSC/2026,kog,King of Gamers Club,prefix_or_initials,King of Gamers Club
+MSC/2026,the mongolz,The Mongolz,exact,The Mongolz
+MSC/2026,yangon galacticos,yangon galacticos,exact,yangon galacticos

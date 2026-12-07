@@ -1,0 +1,89 @@
+{
+ "links": [
+  [
+   "MSC/2018|airs",
+   "MPL/MYSG/Season 1|airs",
+   159.2
+  ],
+  [
+   "MSC/2021|evos",
+   "MPL/Malaysia/Season 7|suhaz evos",
+   119.6
+  ],
+  [
+   "M3 World Championship|team smg orig",
+   "MPL/Malaysia/Season 8|team smg",
+   233.1
+  ],
+  [
+   "MSC/2024|team flash",
+   "MPL/Singapore/Season 7|team flash",
+   143.4
+  ],
+  [
+   "MSC/2024|red giants esports",
+   "MPL/Malaysia/Season 13|red giants esports",
+   281.5
+  ],
+  [
+   "MSC/2024|bren",
+   "MPL/Philippines/Season 13|falcons ap.bren",
+   155.0
+  ],
+  [
+   "M6 World Championship|rrq",
+   "MPL/Indonesia/Season 14|rrq hoshi",
+   173.6
+  ],
+  [
+   "M7 World Championship|srg.og",
+   "MPL/Malaysia/Season 16|srg.og",
+   371.7
+  ],
+  [
+   "M7 World Championship|dianfengyaoguai",
+   "MSC/2025|dianfengyaoguai",
+   -24.8
+  ],
+  [
+   "M7 World Championship|onic id",
+   "MPL/Indonesia/Season 16|onic",
+   234.1
+  ],
+  [
+   "MSC/2026|onic id",
+   "MPL/Indonesia/Season 17|onic",
+   193.4
+  ]
+ ],
+ "all": {
+  "n": 592,
+  "ll_base": 0.60652,
+  "ll_new": 0.60395,
+  "dLL": -0.00257,
+  "ci": [
+   -0.01041,
+   0.00478
+  ],
+  "acc": [
+   0.6807,
+   0.6841
+  ],
+  "changed": 564
+ },
+ "2022_26": {
+  "n": 394,
+  "ll_base": 0.61943,
+  "ll_new": 0.61526,
+  "dLL": -0.00417,
+  "ci": [
+   -0.01472,
+   0.00551
+  ],
+  "acc": [
+   0.6599,
+   0.6802
+  ],
+  "changed": 389
+ }
+}

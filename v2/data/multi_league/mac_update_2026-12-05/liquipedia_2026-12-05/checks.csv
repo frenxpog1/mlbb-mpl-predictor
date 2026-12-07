@@ -1,0 +1,649 @@
+check,scope,status,detail
+timezone_unambiguous,M1 World Championship/North America M1World1NA:r1m1 rainfall v ddnex,FLAG,ambiguous_tz_PST
+timezone_unambiguous,M1 World Championship/North America M1World1NA:r1m2 team gosu v katipuneros,FLAG,ambiguous_tz_PST
+timezone_unambiguous,M1 World Championship/North America M1World1NA:r2m1 ddnex v team gosu,FLAG,ambiguous_tz_PST
+timezone_unambiguous,M1 World Championship/North America M1World1NA:rxmtp rainfall v katipuneros,FLAG,ambiguous_tz_PST
+winner_reached_majority,M1 World Championship/Thailand & Laos M1World1TH:r2m1 idonotsleep v candy comeback,FLAG,bo5 1-2
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m1 KBG v Tidal Legends Gaming (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m2 LOT (Male Team) v YBinGame,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m3 Tidal Legends Gaming (Male Team) v YBinGame,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m4 KBG v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m5 Tidal Legends Gaming (Male Team) v LOT (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m6 Art of War v YBinGame,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m7 KBG v YBinGame,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m8 Art of War v LOT (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m9 KBG v LOT (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m10 Tidal Legends Gaming (Male Team) v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m1 DFYG v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m2 Giving Youth Glory v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m3 DFYG v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m4 Giving Youth Glory v SAETA,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m5 Giving Youth Glory v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m6 SAETA v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m7 DFYG v SAETA,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m8 Rare Atom v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m9 SAETA v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m10 DFYG v Giving Youth Glory,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m1 YBinGame v Giving Youth Glory,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m2 Tidal Legends Gaming (Male Team) v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m3 Art of War v DFYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m4 KBG v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m5 Giving Youth Glory v Tidal Legends Gaming (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m6 Art of War v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r2m1 YBinGame v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r2m2 DFYG v KeepBest Gaming,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r2m3 Rare Atom v Tidal Legends Gaming (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r2m4 DFYG v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r4m1 YBinGame v KBG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r3m1 rare atom v DFYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r4m2 YBinGame v DFYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r5m1 KeepBest Gaming v DFYG,FLAG,ambiguous_tz_CST
+winner_reached_majority,MPL/Brazil/Season 2/Qualifier m3J3Z79E8A:r1m1 MooM E-Sports v Omegha E-sports,FLAG,bo3 0-1
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m1 Map Esports v Clover Dragon,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m2 A Nata v Free Agent,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m3 Team Zeus E-sports v Snow E-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m4 Cyber e-Sports v King Gaming,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m5 Got E-Sports v Plaaycup E-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m6 No Mercy E-Sports v Rampage E-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m7 Sei lá Qualquer coisa v Majin Delta e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m8 Cyber X v Cakez e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r2m1 MAP eSports v FREE AGENT,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r2m2 Team Zeus e-Sports v Cyber e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r2m3 Got e-Sports v No Mercy e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r2m4 Sei lá Qualquer coisa v Cakez e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r4m1 FREE AGENT v Cyber e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r4m2 Got e-Sports v Cakez e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m9 A Nata v Clover Dragon,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m10 King Gaming v Snow e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m11 Rampage e-Sports v PlaayCup e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r1m12 Cyber X v Majin Delta e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r2m5 Sei lá Qualquer coisa v A nata,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r2m6 No Mercy e-Sports v King Gaming,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r2m7 Team Zeus e-Sports v PlaayCup e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r2m8 MAP eSports v Cyber X,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r3m1 A nata v No Mercy e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r3m2 Team Zeus e-Sports v Map eSports,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r4m3 Cyber e-Sports v A nata,FLAG,no_date
+date_readable,MPL/Brazil/Season 3/Qualifier wmvwfXld7Y:r4m4 Cakez e-Sports v Team Zeus e-Sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 5/Qualifier raNb0HKNAu:r1m1 randoms esports v sencey gaming,FLAG,no_date
+date_readable,MPL/Brazil/Season 5/Qualifier raNb0HKNAu:r1m2 team orion v made in brazil,FLAG,no_date
+date_readable,MPL/Brazil/Season 5/Qualifier raNb0HKNAu:r1m3 influence chemin v moom e-sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 5/Qualifier raNb0HKNAu:r1m4 king gaming v Paulista Azul Monte,FLAG,no_date
+date_readable,MPL/Brazil/Season 5/Qualifier raNb0HKNAu:r2m1 randoms esports v team orion,FLAG,no_date
+date_readable,MPL/Brazil/Season 5/Qualifier raNb0HKNAu:r2m2 influence chemin v king gaming,FLAG,no_date
+date_readable,MPL/Brazil/Season 5/Qualifier raNb0HKNAu:r1m5 made in brazil v sencey gaming,FLAG,no_date
+date_readable,MPL/Brazil/Season 5/Qualifier raNb0HKNAu:r1m6 Paulista Azul Monte v moom e-sports,FLAG,no_date
+date_readable,MPL/Brazil/Season 5/Qualifier raNb0HKNAu:r2m3 king gaming v made in brazil,FLAG,no_date
+date_readable,MPL/Brazil/Season 5/Qualifier raNb0HKNAu:r2m4 randoms esports v Paulista Azul Monte,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r1m1 RavenZ E-sport v Dandelions,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r1m2 Prime Esports v ohmygod,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r1m3 Sekiro v Requiem 123,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r1m4 Cositas v NewCastle United,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r1m5 RavenZ E-Sport v ohmygod,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r1m6 sekiro v Cositas,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r2m1 Dandelions v Prime Esports,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r2m2 Requiem 123 v Newcastle United,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r2m3 Newcastle United v RavenZ E-Sport,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r2m4 Dandelions v Cositas,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r3m1 Ravenz E-Sport v Dandelions,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r4m1 Prime Esports v Requiem 123,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r4m2 Requiem 123 v Ravenz E-Sport,FLAG,no_date
+date_readable,MPL/LATAM/Season 1/Closed Qualifier Kz9ibZbDNn:r5m1 Prime Esports v Ravenz E-Sport,FLAG,no_date
+winner_reached_majority,MPL/LATAM/Season 3/Playoffs MPLLTMS3PL:r4m2 corinthians v 9z team,FLAG,bo5 4-0
+winner_reached_majority,MPL/LATAM/Season 3/Regular Season MPLLAS2RD5:m1 Influence Rage v Infinity,FLAG,bo3 3-1
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r1m1 Hydra v Clear Vision,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r1m2 XANDRA Squad v Xivie Squad,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r1m3 Dominators v New Era,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r1m4 Thrones Esport v Nawash,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r2m1 Hydra v Xandra Squad,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r2m2 New Era v Thrones Esport,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r4m1 Hydra v Thrones Esport,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r1m5 Xivie Squad v Clear Vision,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r1m6 Nawash v Dominators,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r2m3 New Era v Xivie Squad,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r2m4 XANDRA Squad v Dominators,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r3m1 New Era v Dominators,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Egypt Server oqNTmybamt:r4m2 hydra v Dominators,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r1m1 Unique Synergy v Diggie's Gang,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r1m2 EAZY v Scavengers Esports,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r1m3 Aogiri Fam v 2ez4us,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r1m4 Invictus(Mena Team) v Aces,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r2m1 Unique Synergy v EAZY,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r2m2 Aogiri Fam v Aces,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r4m1 Unique Synergy v Aogiri Fam,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r1m5 Scavengers Esports v Diggie's Gang,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r1m6 Invictus(Mena Team) v 2ez4us,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r2m3 Aces v Scavengers Esports,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r2m4 EAZY v Invictus(Mena Team),FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r3m1 Scavengers Esports v EAZY,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/European Server gY3Q7afzDc:r4m2 Unique Synergy v Scavengers Esports,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Gulf Server 8RzGZioEZV:r1m1 Axe v KMZ Squad,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Gulf Server 8RzGZioEZV:r1m2 World Domination v Dominance,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Gulf Server 8RzGZioEZV:r1m3 Rapplz v WildAxe,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Gulf Server 8RzGZioEZV:r1m4 Squademon v Nonstop,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Gulf Server 8RzGZioEZV:r2m1 Axe v Dominance,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Gulf Server 8RzGZioEZV:r2m2 Rapplz v Squademon,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Gulf Server 8RzGZioEZV:r1m5 World Domination v KMZ Squad,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Gulf Server 8RzGZioEZV:r1m6 Nonstop v WildAxe,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Gulf Server 8RzGZioEZV:r2m3 Rapplz v World Domination,FLAG,no_date
+date_readable,MPL/MENA/2022/Fall/Qualifier/Gulf Server 8RzGZioEZV:r2m4 Dominance v Nonstop,FLAG,no_date
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW1:m1 rapplz v dominance,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW1:m2 thrones esports v hydra,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW1:m3 aogiri family v unique synergy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW1:m4 squademon v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW2:m1 hydra v squademon,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW2:m2 dominance v unique synergy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW2:m3 thrones esports v aogiri family,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW2:m4 axe v rapplz,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW3:m1 aogiri family v squademon,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW3:m2 dominance v thrones esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW3:m3 unique synergy v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW3:m4 rapplz v hydra,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW4:m1 unique synergy v hydra,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW4:m2 axe v dominance,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW4:m3 aogiri family v rapplz,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW4:m4 squademon v thrones esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW5:m1 thrones esports v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW5:m2 rapplz v squademon,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW5:m3 dominance v hydra,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW5:m4 unique synergy v thrones esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW6:m1 squademon v unique synergy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW6:m2 hydra v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW6:m3 thrones esports v rapplz,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW6:m4 aogiri family v dominance,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW7:m1 hydra v aogiri family,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW7:m2 unique synergy v rapplz,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW7:m3 axe v aogiri family,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2022/Fall/Regular Season MPLARFALW7:m4 dominance v squademon,FLAG,ambiguous_tz_AST
+date_readable,MPL/MENA/2023/Fall/Qualifier/Egypt Server hUQrDRzOE4:r1m1 Geekay Esports v Unity E-sports,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Egypt Server hUQrDRzOE4:r1m2 Ultra Legends v Royal Kings,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Egypt Server hUQrDRzOE4:r2m1 Geekay Esports v Ultra Legends,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Egypt Server hUQrDRzOE4:r1m3 Royal Kings v Unity e-sports,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Egypt Server hUQrDRzOE4:r2m2 Geekay Esports v Royal Kings,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Egypt Server hUQrDRzOE4:r3m1 Ultra Legends v Geekay Esports,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server KrQbcG2ggc:r1m1 Curse Squad v Arcadia(Mena Team),FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server KrQbcG2ggc:r1m2 Reality v Clear Vision,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server KrQbcG2ggc:r2m1 Curse Squad v Reality,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server KrQbcG2ggc:r1m3 Arcadia(Mena Team) v Clear Vision,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server KrQbcG2ggc:r2m2 Curse Squad v Clear Vision,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server KrQbcG2ggc:r3m1 Reality v Curse Squad,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server 1MParpPW3C:r1m1 Suicide Squad v GANTZZ,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server 1MParpPW3C:r1m2 World Domination v Twisted Minds,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server 1MParpPW3C:r2m1 GANTZZ v Twisted Minds,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server 1MParpPW3C:r1m3 Suicide Squad v World Domination,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server 1MParpPW3C:r2m2 GANTZZ v World Domination,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/Gulf Server 1MParpPW3C:r3m1 Twisted Minds v GANTZZ,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server x1oB808okB:r1m1 Triple Esports v Dark Shadow,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server x1oB808okB:r1m2 BB. Treatment v Memento Mori,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server x1oB808okB:r2m1 Triple Esports v Memento Mori,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server x1oB808okB:r1m3 BB. Treatment v Dark Shadow,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server x1oB808okB:r2m2 Memento Mori v BB. treatment,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server x1oB808okB:r3m1 Triple Esports v Memento Mori,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server qBwre6PDLo:r1m1 Team SEN v Government,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server qBwre6PDLo:r1m2 GX Squad v Nuclear,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server qBwre6PDLo:r2m1 Team SEN v GX Squad,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server qBwre6PDLo:r1m3 Nuclear v Government,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server qBwre6PDLo:r2m2 Team SEN v Government,FLAG,no_date
+date_readable,MPL/MENA/2023/Fall/Qualifier/KSA Server qBwre6PDLo:r3m1 GX Squad v Team SEN,FLAG,no_date
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW1:m1 team falcons v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW1:m2 okami esports v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW1:m3 triple esports v curse squad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW1:m4 team sen v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW2:m1 team falcons v team sen,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW2:m2 team occupy v curse squad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW2:m3 twisted minds v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW2:m4 okami esports v triple esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW2:m5 curse squad v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW2:m6 geekay esports v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW3:m1 team sen v okami esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW3:m2 triple esports v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW3:m3 axe v team sen,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW3:m4 twisted minds v triple esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW3:m5 team falcons v okami esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW3:m6 geekay esports v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW4:m1 team occupy v okami esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW4:m2 triple esports v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW4:m3 team sen v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW4:m4 geekay esports v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW4:m5 triple esports v team sen,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW4:m6 twisted minds v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW5:m1 okami esports v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW5:m2 team falcons v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW5:m3 team occupy v team sen,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW5:m4 twisted minds v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW5:m5 axe v okami esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/2023/Fall/Regular Season MPME23FAW5:m6 geekay esports v triple esports,FLAG,ambiguous_tz_AST
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r1m1 Thrones Esports v Cobra Esports,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r1m2 Ruthless v Unity,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r1m3 Synapse v Egoist Squad,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r1m4 Royal Kings v Okami Esports,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r2m1 Thrones Esports v Ruthless,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r2m2 Synapse v Royal Kings,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r4m1 Thrones Esports v Royal Kings,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r1m5 Unity v Cobra Esports,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r1m6 Okami Esports v Egoist Squad,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r2m3 Synapse v Unity,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r2m4 Ruthless v Okami Esports,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r3m1 Synapse v Okami Esports,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Egypt Server qTdNX3R9Gg:r4m2 Thrones Esports v Okami Esports,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Gulf Server ySaq6IeOXU:r1m1 Curse Squad v World Domination,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Gulf Server ySaq6IeOXU:r1m2 Squademon v GANTTZ,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Gulf Server ySaq6IeOXU:r2m1 Curse Squad v Squademon,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Gulf Server ySaq6IeOXU:r1m3 GANTTZ v World Domination,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Gulf Server ySaq6IeOXU:r2m2 Squademon v World Domination,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Gulf Server EnSGezz3zO:r1m1 Colossi v Aogiri Fam,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Gulf Server EnSGezz3zO:r1m2 Royals Esports v Wildaxe,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Gulf Server EnSGezz3zO:r2m1 Aogiri Fam v Royals Esports,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Gulf Server EnSGezz3zO:r1m3 Wildaxe v Colossi,FLAG,no_date
+date_readable,MPL/MENA/2023/Spring/Qualifier/Gulf Server EnSGezz3zO:r2m2 Aogiri Fam v Wildaxe,FLAG,no_date
+timezone_unambiguous,MPL/MENA/Season 10/Playoffs MPLMNS10PL:r1m1 Team Falcons v GS Team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Playoffs MPLMNS10PL:r1m2 Twisted Minds v XProjekt Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Playoffs MPLMNS10PL:r2m1 Geekay Esports v Team Falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Playoffs MPLMNS10PL:r2m2 Titan Esports Club AR v XProjekt Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Playoffs MPLMNS10PL:r2m3 Geekay Esports v XProjekt Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Playoffs MPLMNS10PL:r3m1 Team Falcons v Titan Esports Club AR,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Playoffs MPLMNS10PL:r3m2 Team Falcons v XProjekt Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Playoffs MPLMNS10PL:r4m1 Titan Esports Club AR v Team Falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W1:m1 team falcons v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W1:m2 axe okami v will of d,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W1:m3 xprojekt esports v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W1:m4 team falcons v titan esports club ar,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W1:m5 twisted minds v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W1:m6 axe okami v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W1:m7 will of d v titan esports club ar,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W1:m8 team falcons v axe okami,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W2:m1 Will of D v GS Team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W2:m2 Team Falcons v XProjekt Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W2:m3 Twisted Minds v Axe Okami,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W2:m4 Axe Okami v GS Team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W2:m5 Geekay Esports v Titan Esports Club AR,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W2:m6 Team Falcons v Will of D,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W2:m7 Axe Okami v Titan Esports Club AR,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W2:m8 Team Falcons v GS Team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W3:m1 Team Falcons v Geekay Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W3:m2 GS Team v XProjekt Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W3:m3 Will of D v Twisted Minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W3:m4 Will of D v Geekay Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W3:m5 Twisted Minds v GS Team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W3:m6 XProjekt Esports v Titan Esports Club AR,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W4:m1 Axe Okami v Xprojekt Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W4:m2 Twisted Minds v Titan Esports Club AR,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W4:m3 Geekay Esports v GS Team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W4:m4 GS Team v Titan Esports Club AR,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W4:m5 Twisted Minds v Geekay Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 10/Regular Season MPLMNS10W4:m6 Will of D v XProjekt Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Playoffs MPLMENS5PL:r1m1 team falcons v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Playoffs MPLMENS5PL:r1m2 geekay esports v okami esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Playoffs MPLMENS5PL:r2m1 twisted minds v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Playoffs MPLMENS5PL:r2m2 r8 esports v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Playoffs MPLMENS5PL:r3m1 twisted minds v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Playoffs MPLMENS5PL:r2m3 team falcons v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Playoffs MPLMENS5PL:r3m2 geekay esports v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Playoffs MPLMENS5PL:r4m1 twisted minds v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W1:m1 Okami Esports v Team Occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W1:m2 R8 Esports v 3BL Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W1:m3 Clear Vision v The Vicious,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W1:m4 Team Occupy v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W1:m5 3bl esports v the vicious,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W1:m6 okami esports v clear vision,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W1:m7 axe v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W1:m8 team falcons v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W2:m1 Geekay esports v 3bl esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W2:m2 team falcons v the vicious,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W2:m3 clear vision v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W2:m4 3bl esports v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W2:m5 okami esports v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W2:m6 twisted minds v the vicious,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W2:m7 team occupy v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W2:m8 twisted minds v clear vision,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W3:m1 geekay esports v clear vision,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W3:m2 team occupy v 3bl esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W3:m3 team falcons v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W3:m4 twisted minds v okami esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W3:m5 team falcons v 3bl esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W3:m6 the vicious v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W3:m7 geekay esports v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W3:m8 axe v clear vision,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W4:m1 clear vision v 3bl esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W4:m2 r8 esports v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W4:m3 team falcons v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W4:m4 twisted minds v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W4:m5 okami esports v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W4:m6 team occupy v the vicious,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W4:m7 r8 esports v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W5:m1 r8 esports v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W5:m2 axe v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W5:m3 okami esports v 3bl esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W5:m4 team falcons v clear vision,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W5:m5 okami esports v the vicious,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W5:m6 r8 esports v the vicious,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W5:m7 3bl esports v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W6:m1 axe v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W6:m2 geekay esports v okami esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W6:m3 r8 esports v clear vision,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W6:m4 team occupy v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W6:m5 geekay esports v the vicious,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W6:m6 team occupy v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 5/Regular Season MPLMENS5W6:m7 okami esports v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Playoffs MPLMENS6PL:r1m1 R8 Esports v RA'AD,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Playoffs MPLMENS6PL:r1m2 Team Falcons v Team Occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Playoffs MPLMENS6PL:r2m1 Geekay Esports v R8 Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Playoffs MPLMENS6PL:r2m2 Twisted Minds v Team Falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Playoffs MPLMENS6PL:r3m1 Geekay Esports v Team Falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Playoffs MPLMENS6PL:r2m3 R8 Esports v Twisted Minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Playoffs MPLMENS6PL:r3m2 Team Falcons v Twisted Minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Playoffs MPLMENS6PL:r4m1 Geekay Esports v Twisted Minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W1:m1 twisted minds v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W1:m2 team occupy v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W1:m3 ra'ad v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W1:m4 gs team v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W1:m5 geekay esports v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W1:m6 team occupy v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W2:m1 r8 esports v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W2:m2 geekay esports v ra'ad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W2:m4 twisted minds v ra'ad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W2:m5 geekay esports v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W2:m6 axe v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W3:m1 r8 esports v ra'ad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W3:m2 twisted minds v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W3:m3 geekay esports v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W3:m4 geekay esports v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W3:m5 gs team v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W3:m6 axe v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W4:m1 r8 esports v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W4:m2 team falcons v ra'ad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W4:m3 geekay esports v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W4:m4 team falcons v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W4:m5 axe v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W4:m6 gs team v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W5:m1 team falcons v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W5:m2 ra'ad v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W5:m3 geekay esports v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 6/Regular Season MPLMENS6W5:m4 ra'ad v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Playoffs MPLMENS7PL:r1m1 r8 v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Playoffs MPLMENS7PL:r1m2 twisted minds v ra'ad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Playoffs MPLMENS7PL:r2m1 team falcons v r8,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Playoffs MPLMENS7PL:r2m2 ultra legends v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Playoffs MPLMENS7PL:r3m1 team falcons v ultra legends,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Playoffs MPLMENS7PL:r2m3 r8 v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Playoffs MPLMENS7PL:r3m2 ultra legends v Twisted Minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Playoffs MPLMENS7PL:r4m1 team falcons v ultra legends,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W1:m1 twisted minds v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W1:m2 ultra legends v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W1:m3 team occupy v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W1:m4 team falcons v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W1:m5 team occupy v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W1:m6 r8 esports v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W2:m1 team falcons v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W2:m2 twisted minds v ultra legends,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W2:m3 ra'ad v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W2:m4 ra'ad v ultra legends,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W2:m5 twisted minds v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W2:m6 team falcons v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W3:m1 team falcons v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W3:m2 geekay esports v ultra legends,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W3:m3 team occupy v ra'ad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W3:m4 geekay esports v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W3:m5 team falcons v ultra legends,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W3:m6 twisted minds v ra'ad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W4:m1 geekay esports v ra'ad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W4:m2 twisted minds v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W4:m3 team occupy v ultra legends,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W4:m4 team falcons v ra'ad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W4:m5 r8 esports v axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W4:m6 team occupy v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W5:m1 twisted minds v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W5:m2 r8 esports v ultra legends,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W5:m3 r8 esports v ra'ad,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 7/Regular Season MPLMENS7W5:m4 team falcons v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Playoffs MPLMENS8PL:r1m1 Twisted Minds v XProjekt Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Playoffs MPLMENS8PL:r1m2 Geekay Esports v Team Occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Playoffs MPLMENS8PL:r2m1 Axe v Twisted Minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Playoffs MPLMENS8PL:r2m2 Team Falcons v Team Occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Playoffs MPLMENS8PL:r3m1 Twisted Minds v Team Falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Playoffs MPLMENS8PL:r2m3 Axe v Team Occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Playoffs MPLMENS8PL:r3m2 Twisted Minds v Axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Playoffs MPLMENS8PL:r4m1 Team Falcons v Axe,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W1:m1 axe v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W1:m2 twisted minds v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W1:m3 team occupy v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W1:m4 twisted minds v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W1:m5 geekay esports v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W1:m6 gs team v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W2:m1 axe v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W2:m2 twisted minds v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W2:m3 geekay esports v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W2:m4 team falcons v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W2:m5 twisted minds v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W2:m6 geekay esports v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W3:m1 twisted minds v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W3:m2 team occupy v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W3:m3 gs team v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W3:m4 axe v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W3:m5 r8 esports v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W3:m6 gs team v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W4:m1 team falcons v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W4:m2 axe v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W4:m3 geekay esports v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W4:m4 axe v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W4:m5 team falcons v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W4:m6 r8 esports v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W5:m1 axe v r8 esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W5:m2 team falcons v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W5:m3 axe v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 8/Regular Season MPLMENS8W5:m4 team falcons v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Playoffs MPLMENS9PL:r1m1 GAMAX Esports v GS Team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Playoffs MPLMENS9PL:r1m2 Team Falcons v Team Occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Playoffs MPLMENS9PL:r2m1 Axe Okami v GAMAX Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Playoffs MPLMENS9PL:r2m2 Geekay Esports v Team Falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Playoffs MPLMENS9PL:r3m1 gamax esports v team falcons,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Playoffs MPLMENS9PL:r2m3 axe okami v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Playoffs MPLMENS9PL:r3m2 gamax esports v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Playoffs MPLMENS9PL:r4m1 team falcons v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W1:m1 team falcons v axe okami,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W1:m2 gs team v gamax esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W1:m3 geekay esports v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W1:m4 team falcons v gamax esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W1:m5 axe okami v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W1:m6 geekay esports v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W2:m1 axe okami v gamax esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W2:m2 twisted minds v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W2:m3 team falcons v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W2:m4 gs team v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W2:m5 gamax esports v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W2:m6 axe okami v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W3:m1 geekay esports v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W3:m2 gamax esports v team occupy,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W3:m3 axe okami v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W3:m4 geekay esports v gamax esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W3:m5 team falcons v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W3:m6 gs team v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W3:m7 geekay esports v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W3:m8 axe okami v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W4:m1 axe okami v geekay esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W4:m2 team occupy v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W4:m3 team falcons v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W4:m4 gamax esports v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W4:m5 team occupy v gs team,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W4:m6 team falcons v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W4:m7 team occupy v xprojekt esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MPL/MENA/Season 9/Regular Season MPLMENS9W4:m8 team falcons v geekay esports,FLAG,ambiguous_tz_AST
+opponent_score_equals_map_wins,MPL/MYSG/Season 6/Regular Season MPLMSS6MD4:m2 red esports my v ole,FLAG,maps 1-2 vs score 2-1
+opponent_score_equals_map_wins,MPL/Singapore/Season 1/Regular Season MPLSGS1MD2:m8 kingsmen v evos sg,FLAG,maps 1-2 vs score 2-1
+date_readable,MPL/Singapore/Season 3/Qualifier ohsz0ojR03:r3m1 Evil v Scythe SG,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m1 REKT Esports v Divine SG,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m2 Vanguard Esports v FFE Dunamis,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m3 Aspects v Alchemy SG,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m4 Blue Mustang v Kingdom Egoist,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r2m1 Rekt Esports v Vanguard Esports,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r2m2 Alchemy SG v Blue Mustang,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r4m1 Vanguard Esports v Blue Mustang,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m5 FFE Dunamis v Divine SG,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m6 Kingdom Egoist v Aspects,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r2m3 Alchemy SG v FFE Dunamis,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r2m4 Rekt Esports v Kingdom Egoist,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r3m1 Alchemy SG v Kingdom Egoist,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r4m2 Blue Mustang v Alchemy SG,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m1 asteris v synergy sg,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m2 banana brawlers v relegate,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m3 exco esports v insomniacs,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m4 aspects v telebubbies,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m5 synergy sg v banana brawlers,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m6 aspects v insomniacs,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r2m1 asteris v relegate,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r2m2 exco esports v telebubbies,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r2m3 exco esports v synergy sg,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r2m4 relegate v insomniacs,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r3m1 exco esports v relegate,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r4m1 asteris v telebubbies,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r4m2 telebubbies v exco esports,FLAG,no_date
+date_readable,MSC/2019/Cambodia amUyE6SbQb:r1m1 HELHEIM Esports v Hydrogen,FLAG,no_date
+date_readable,MSC/2019/Cambodia amUyE6SbQb:r1m2 Diversity Helheim v ZombieReborn,FLAG,no_date
+date_readable,MSC/2019/Cambodia amUyE6SbQb:r2m1 Helheim Esports v Diversity Helheim,FLAG,no_date
+date_readable,MSC/2023/Myanmar/Qualifier Stage MSC23MMQQA:r1m1 Zino Alpha v 1Goal,FLAG,no_date
+date_readable,MSC/2023/Myanmar/Qualifier Stage MSC23MMQQB:r1m1 Raging Serpents v Team Mahar,FLAG,no_date
+date_readable,MSC/2023/Myanmar/Qualifier Stage MSC23MMQQC:r1m1 RM Esports v Big bananas,FLAG,no_date
+date_readable,MSC/2023/Myanmar/Qualifier Stage MSC23MMQQD:r1m1 Fight For Success v Basic Esparto,FLAG,no_date
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m1 Mi Ya Gaming v Nova Esports,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m2 MXG v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m3 Nova Esports v AgFox,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m4 Mi Ya Gaming v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m5 MXG v AgFox,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m6 Art of War v AgFox,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m7 Nova Esports v MXG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m8 Mi Ya Gaming v AgFox,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m9 Nova Esports v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m10 Mi Ya Gaming v MXG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m1 XYG v KBG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m2 XYG v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m3 JD Gaming v YBINGAME,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m4 Rare Atom v YBINGAME,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m5 JD Gaming v KBG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m6 KBG v YBINGAME,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m7 JD Gaming v XYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m8 KBG v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m9 JD Gaming v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m10 XYG v YBINGAME,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m1 team flash v fire flux esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m2 evos v rrq akira,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m3 rrq akira v fire flux esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m4 evos v nip flash,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m5 rrq akira v nip flash,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m6 fire flux esports v evos,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m1 onic v team falcons,FLAG,ambiguous_tz_AST
+opponent_score_equals_map_wins,MSC/2024/Group Stage bVnq7IklqT:m2 see you soon v red giants esports,FLAG,maps 1-1 vs score 0-2
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m2 see you soon v red giants esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m3 team falcons v red giants esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m4 onic v see you soon,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m5 team falcons v see you soon,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m6 red giants esports v onic,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m1 liquid echo v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m2 Team Spirit v HomeBois,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m3 twisted minds v HomeBois,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m4 liquid echo v team spirit,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m5 twisted minds v team spirit,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m6 HomeBois v liquid echo,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m1 ap.bren v xyg,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m2 cloud9 v falcon esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m3 xyg v falcon esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m4 ap.bren v cloud9,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m5 xyg v cloud9,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m6 falcon esports v ap.bren,FLAG,ambiguous_tz_AST
+date_readable,MSC/2024/Myanmar/Qualifier MSC24MMQQA:r1m1 Phoe Thu Taw v Team Shiki,FLAG,no_date
+date_readable,MSC/2024/Myanmar/Qualifier MSC24MMQQB:r1m1 Net Space v Team 7,FLAG,no_date
+winner_reached_majority,MSC/2024/Myanmar/Qualifier MSC24MMQQC:r1m1 Team Sama v Java Plus,FLAG,bo5 1-2
+date_readable,MSC/2024/Myanmar/Qualifier MSC24MMQQC:r1m1 Team Sama v Java Plus,FLAG,no_date
+date_readable,MSC/2024/Myanmar/Qualifier MSC24MMQQD:r1m1 KgKgLay Esports v Newbies,FLAG,no_date
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r1m1 liquid echo v falcon esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r1m2 ap.bren v see you soon,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r1m3 selangor red giants v fire flux esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r1m4 nip flash v homebois,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r2m1 liquid echo v ap.bren,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r2m2 selangor red giants v nip flash,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r3m1 bren v selangor red giants,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m1 KeepBest Gaming v S2G Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m2 Entity7 v Zino Zenith,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m3 S2G Esports v Zino Zenith,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m4 Entity7 v KeepBest Gaming,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m5 Zino Zenith v KeepBest Gaming,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m6 S2G Esports v Entity7,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m1 IHC Esports v Homebois,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m2 Brute Force v Trained to Kill,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m3 Homebois v Trained to kill,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m4 Brute Force v IHC Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m5 Trained to Kill v IHC Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m6 Homebois v Brute Force,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard MSC2024WCD:r1m1 Entity7 v Homebois,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRA:r1m1 YJN v TLG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRA:r2m1 DFYG v YJN,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRA:r2m2 YJN v TLG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRB:r1m1 YG (Chinese Team) v TYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRB:r2m1 RA v TYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRB:r2m2 RA v YG (Chinese Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRC:r1m1 GDY v XTY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRC:r2m1 YBINGAME v gdy,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRC:r2m2 gdy v xty,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRD:r1m1 ig v kbg,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRD:r2m1 Radiance legend gaming v kbg,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRD:r2m2 Radiance legend gaming v ig,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m1 DFYG v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m2 YBINGAME v Radiance Legend Gaming,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m3 KeepBest Gaming v XTY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m4 TYG v TLG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r2m1 DFYG v YBINGAME,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r2m2 KeepBest Gaming v TYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m5 Rare Atom v Radiance Legend Gaming,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m6 XTY v TLG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r2m3 KeepBest Gaming v RA,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r2m4 YBINGAME v XTY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r3m1 rare atom v ybingame,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r4m1 DFYG v TYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r4m2 TYG v rare atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r5m1 DFYG v rare atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m1 Team Liquid PH v Ultra Legends,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m2 ONIC Esports v CFU Gaming,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m3 SRG.OG v Virtus.pro,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m4 Mythic Seal v Corinthians,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r2m1 team liquid ph v onic esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r2m2 srg.og v mythic seal,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m5 ultra legends v cfu gaming,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m6 virtus.pro v corinthians,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r2m3 srg.og v cfu gaming,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r2m4 onic esports v virtus.pro,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m1 HomeBois v Team Flash,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m2 Team Spirit v DianFengYaoGuai,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m3 RRQ Hoshi v Area 77,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m4 ONIC Philippines v Aurora Türkiye,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r2m1 homebois v team spirit,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r2m2 rrq hoshi v aurora türkiye,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m5 team flash v dfyg,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m6 area 77 v onic philippines,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r2m3 aurora türkiye v team flash,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r2m4 homebois v onic philippines,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r1m1 team liquid ph v aurora turkiye,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r1m2 mythic seal v onic,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r1m3 rrq hoshi v srg.og,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r1m4 team spirit v onic ph,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r2m1 team liquid ph v onic,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r2m2 srg.og v onic ph,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:rxmtp onic v onic ph,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r3m1 team liquid ph v srg.og,FLAG,ambiguous_tz_AST
+pages_outside_scope_with_matches,all,pass,ESL/Snapdragon Pro Series/2025/Masters/Group Stage|ESL/Snapdragon Pro Series/2025/Masters/Playoffs|ESL/Snapdragon Pro Series/Season 1/Indonesia/Qualifier 1|ESL/Snapdragon Pro Series/Season 1/Indonesia/Qualifier 2|ESL/Snapdragon Pro Series/Season 1/MYSG/Qualifier 1|ESL/Snapdragon Pro Series/Season 1/MYSG/Qualifier 2|ESL/Snapdragon Pro Series/Season 1/Philippines/Qualifier 1|ESL/Snapdragon Pro Series/Season 1/Philippines/Qualifier 2|ESL/Snapdragon Pro Series/Season 1/SEA/Challenge Final|ESL/Snapdragon Pro Series/Season 1/SEA/Challenge Final/Showmatch|ESL/Snapdragon Pro Series/Season 1/SEA/Challenge Season|ESL/Snapdragon Pro Series/Season 1/SEA/Open Finals|ESL/Snapdragon Pro Series/Season 1/TVKL/Qualifier 1|ESL/Snapdragon Pro Series/Season 1/TVKL/Qualifier 2|ESL/Snapdragon Pro Series/Season 3/Indonesia/Qualifier 1|ESL/Snapdragon Pro Series/Season 3/Indonesia/Qualifier 2|ESL/Snapdragon Pro Series/Season 3/MYSG/Qualifier 1|ESL/Snapdragon Pro Series/Season 3/MYSG/Qualifier 2|ESL/Snapdragon Pro Series/Season 3/Philippines/Qualifier 1|ESL/Snapdragon Pro Series/Season 3/Philippines/Qualifier 2|ESL/Snapdragon Pro Series/Season 3/SEA/Challenge Finals/Group Stage|ESL/Snapdragon Pro Series/Season 3/SEA/Challenge Finals/Playoffs|ESL/Snapdragon Pro Series/Season 3/SEA/Challenge Season|ESL/Snapdragon Pro Series/Season 3/SEA/Open Finals/Swiss System|ESL/Snapdragon Pro Series/Season 3/TVKL/Qualifier 1|ESL/Snapdragon Pro Series/Season 3/TVKL/Qualifier 2|ESL/Snapdragon Pro Series/Season 5/APAC/Challenge Finals/Group Stage|ESL/Snapdragon Pro Series/Season 5/APAC/Challenge Finals/Playoffs|ESL/Snapdragon Pro Series/Season 5/APAC/Challenge Season|ESL/Snapdragon Pro Series/Season 5/APAC/Open Finals/Swiss System|ESL/Snapdragon Pro Series/Season 5/Brazil/Open Finals|ESL/Snapdragon Pro Series/Season 5/Brazil/Qualifier 1|ESL/Snapdragon Pro Series/Season 5/Brazil/Qualifier 2|ESL/Snapdragon Pro Series/Season 5/Brazil/Qualifier 3|ESL/Snapdragon Pro Series/Season 5/Brazil/Qualifier 4|ESL/Snapdragon Pro Series/Season 5/EMEA/Challenge Finals|ESL/Snapdragon Pro Series/Season 5/EU & MENA/Open Finals|ESL/Snapdragon Pro Series/Season 5/EU & MENA/Qualifier 1|ESL/Snapdragon Pro Series/Season 5/EU & MENA/Qualifier 2|ESL/Snapdragon Pro Series/Season 5/EU & MENA/Qualifier 3|ESL/Snapdragon Pro Series/Season 5/EU & MENA/Qualifier 4|ESL/Snapdragon Pro Series/Season 5/Indonesia/Qualifier 1|ESL/Snapdragon Pro Series/Season 5/Indonesia/Qualifier 2|ESL/Snapdragon Pro Series/Season 5/LAN/Open Finals|ESL/Snapdragon Pro Series/Season 5/LAN/Qualifier 1|ESL/Snapdragon Pro Series/Season 5/LAN/Qualifier 2|ESL/Snapdragon Pro Series/Season 5/LAN/Qualifier 3|ESL/Snapdragon Pro Series/Season 5/LAN/Qualifier 4|ESL/Snapdragon Pro Series/Season 5/LAS/Open Finals|ESL/Snapdragon Pro Series/Season 5/LAS/Qualifier 1|ESL/Snapdragon Pro Series/Season 5/LAS/Qualifier 2|ESL/Snapdragon Pro Series/Season 5/LAS/Qualifier 3|ESL/Snapdragon Pro Series/Season 5/LAS/Qualifier 4|ESL/Snapdragon Pro Series/Season 5/LATAM/Challenge Finals|ESL/Snapdragon Pro Series/Season 5/LATAM/Challenge Season|ESL/Snapdragon Pro Series/Season 5/MYSG/Qualifier 1|ESL/Snapdragon Pro Series/Season 5/MYSG/Qualifier 2|ESL/Snapdragon Pro Series/Season 5/Philippines/Qualifier 1|ESL/Snapdragon Pro Series/Season 5/Philippines/Qualifier 2|ESL/Snapdragon Pro Series/Season 5/TVCLM/Qualifier 1|ESL/Snapdragon Pro Series/Season 5/TVCLM/Qualifier 2|ESL/Snapdragon Pro Series/Season 5/Turkey/Open Finals|ESL/Snapdragon Pro Series/Season 5/Turkey/Qualifier 1|ESL/Snapdragon Pro Series/Season 5/Turkey/Qualifier 2|ESL/Snapdragon Pro Series/Season 5/Turkey/Qualifier 3|ESL/Snapdragon Pro Series/Season 5/Turkey/Qualifier 4|ESL/Snapdragon Pro Series/Season 6/APAC/Challenge Finals/Group Stage|ESL/Snapdragon Pro Series/Season 6/APAC/Challenge Finals/Playoffs|ESL/Snapdragon Pro Series/Season 6/APAC/Challenge Season|ESL/Snapdragon Pro Series/Season 6/APAC/Open Finals/Swiss System|ESL/Snapdragon Pro Series/Season 6/Brazil/Open Finals|ESL/Snapdragon Pro Series/Season 6/Brazil/Qualifier 1|ESL/Snapdragon Pro Series/Season 6/Brazil/Qualifier 2|ESL/Snapdragon Pro Series/Season 6/Brazil/Qualifier 3|ESL/Snapdragon Pro Series/Season 6/Brazil/Qualifier 4|ESL/Snapdragon Pro Series/Season 6/EMEA/Challenge Finals|ESL/Snapdragon Pro Series/Season 6/EMEA/Challenge Season|ESL/Snapdragon Pro Series/Season 6/EU & MENA/Open Finals|ESL/Snapdragon Pro Series/Season 6/EU & MENA/Qualifier 1|ESL/Snapdragon Pro Series/Season 6/EU & MENA/Qualifier 2|ESL/Snapdragon Pro Series/Season 6/EU & MENA/Qualifier 3|ESL/Snapdragon Pro Series/Season 6/EU & MENA/Qualifier 4|ESL/Snapdragon Pro Series/Season 6/Indonesia/Qualifier 1|ESL/Snapdragon Pro Series/Season 6/Indonesia/Qualifier 2|ESL/Snapdragon Pro Series/Season 6/LAN/Open Finals|ESL/Snapdragon Pro Series/Season 6/LAN/Qualifier 1|ESL/Snapdragon Pro Series/Season 6/LAN/Qualifier 2|ESL/Snapdragon Pro Series/Season 6/LAN/Qualifier 3|ESL/Snapdragon Pro Series/Season 6/LAN/Qualifier 4|ESL/Snapdragon Pro Series/Season 6/LAS/Open Finals|ESL/Snapdragon Pro Series/Season 6/LAS/Qualifier 1|ESL/Snapdragon Pro Series/Season 6/LAS/Qualifier 2|ESL/Snapdragon Pro Series/Season 6/LAS/Qualifier 3|ESL/Snapdragon Pro Series/Season 6/LAS/Qualifier 4|ESL/Snapdragon Pro Series/Season 6/LATAM/Challenge Finals|ESL/Snapdragon Pro Series/Season 6/LATAM/Challenge Season|ESL/Snapdragon Pro Series/Season 6/MYSG/Qualifier 1|ESL/Snapdragon Pro Series/Season 6/MYSG/Qualifier 2|ESL/Snapdragon Pro Series/Season 6/Philippines/Qualifier 1|ESL/Snapdragon Pro Series/Season 6/Philippines/Qualifier 2|ESL/Snapdragon Pro Series/Season 6/TVCLM/Qualifier 1|ESL/Snapdragon Pro Series/Season 6/TVCLM/Qualifier 2|ESL/Snapdragon Pro Series/Season 6/Turkey/Open Finals|ESL/Snapdragon Pro Series/Season 6/Turkey/Qualifier 1|ESL/Snapdragon Pro Series/Season 6/Turkey/Qualifier 2|ESL/Snapdragon Pro Series/Season 6/Turkey/Qualifier 3|ESL/Snapdragon Pro Series/Season 6/Turkey/Qualifier 4|ESL/Women/Snapdragon Pro Series/Challenge Finals|ESL/Women/Snapdragon Pro Series/Open Finals|ESL/Women/Snapdragon Pro Series/Open Qualifier|MCT/2026/Americas/Split 1/Playoffs|MCT/2026/Americas/Split 1/Swiss Stage|MCT/2026/Americas/Split 2/Playoffs|MCT/2026/Americas/Split 2/Swiss Stage|MCT/2026/East Asia/Split 1|MCT/2026/East Asia/Split 1/Japan|MCT/2026/East Asia/Split 1/South Korea/Playoffs|MCT/2026/East Asia/Split 1/South Korea/Preliminary Round|MCT/2026/East Asia/Split 2/Group Stage|MCT/2026/East Asia/Split 2/Japan|MCT/2026/East Asia/Split 2/Knockout Stage|MCT/2026/East Asia/Split 2/South Korea/Playoffs|MCT/2026/East Asia/Split 2/South Korea/Preliminary Round|MCT/2026/Southeast Asia/Group Stage|MCT/2026/Southeast Asia/Knockout Stage|MCT/2026/Southeast Asia/Laos|MCT/2026/Southeast Asia/Last Chance Qualifier|MDL/Indonesia/Season 1/Playoffs|MDL/Indonesia/Season 1/Qualifier|MDL/Indonesia/Season 1/Regular Season|MDL/Indonesia/Season 10/Group Stage|MDL/Indonesia/Season 10/Playoffs|MDL/Indonesia/Season 10/Swiss Round|MDL/Indonesia/Season 11/Group Stage|MDL/Indonesia/Season 11/Playoffs|MDL/Indonesia/Season 11/Swiss Round|MDL/Indonesia/Season 12/Group Stage|MDL/Indonesia/Season 12/Playoffs|MDL/Indonesia/Season 12/Swiss Round|MDL/Indonesia/Season 13/Playoffs|MDL/Indonesia/Season 13/Regular Season|MDL/Indonesia/Season 14/Playoffs|MDL/Indonesia/Season 14/Regular Season|MDL/Indonesia/Season 2/Playoffs|MDL/Indonesia/Season 2/Regular Season|MDL/Indonesia/Season 3/Playoffs|MDL/Indonesia/Season 3/Regular Season|MDL/Indonesia/Season 4/Play-in|MDL/Indonesia/Season 4/Playoffs|MDL/Indonesia/Season 4/Regular Season|MDL/Indonesia/Season 5/Play-in|MDL/Indonesia/Season 5/Playoffs|MDL/Indonesia/Season 5/Regular Season|MDL/Indonesia/Season 6/Play-in|MDL/Indonesia/Season 6/Playoffs|MDL/Indonesia/Season 6/Regular Season/Week 1-3|MDL/Indonesia/Season 6/Regular Season/Week 4-6|MDL/Indonesia/Season 7/Play-in|MDL/Indonesia/Season 7/Playoffs|MDL/Indonesia/Season 7/Regular Season/Week 1-4|MDL/Indonesia/Season 7/Regular Season/Week 5-7|MDL/Indonesia/Season 8/Play-in|MDL/Indonesia/Season 8/Playoffs|MDL/Indonesia/Season 8/Regular Season/Week 1-5|MDL/Indonesia/Season 8/Regular Season/Week 6-9|MDL/Indonesia/Season 9/Group Stage|MDL/Indonesia/Season 9/Playoffs|MDL/Indonesia/Season 9/Swiss Round|MDL/LATAM/Season 1|MDL/LATAM/Season 1/Closed Invitational|MDL/Philippines/Season 1/Playoffs|MDL/Philippines/Season 1/Regular Season|MDL/Philippines/Season 2/Playoffs|MDL/Philippines/Season 2/Regular Season|MDL/Philippines/Season 3/Playoffs|MDL/Philippines/Season 3/Regular Season|MDL/Philippines/Season 4/Playoffs|MDL/Philippines/Season 4/Regular Season|MDL/Philippines/Season 5/Group Stage|MDL/Philippines/Season 5/Playins|MDL/Philippines/Season 5/Playoffs|MDL/Philippines/Season 5/Seeding Rounds|MDL/Philippines/Season 6/Group Stage|MDL/Philippines/Season 6/Playins|MDL/Philippines/Season 6/Playoffs|MDL/Philippines/Season 6/Seeding Rounds|MDL/Philippines/Season 7/Group Stage|MDL/Philippines/Season 7/Last Chance|MDL/Philippines/Season 7/Playins|MDL/Philippines/Season 7/Playoffs|MDL/Philippines/Season 7/Qualifier Finals|MDL/Philippines/Season 8/Group Stage|MDL/Philippines/Season 8/Last Chance|MDL/Philippines/Season 8/Playins|MDL/Philippines/Season 8/Playoffs|MDL/Philippines/Season 8/Qualifier Finals|Malaysian Esports Selection/2022|PVP Esports/Open/Season 3|SIBOL National Team Selection/Asian Games 2026|SIBOL National Team Selection/Asian Games 2026/2025 Qualifiers|SIBOL National Team Selection/Esports Nations Cup/2026|SIBOL National Team Selection/SEA Games 2025/Men/Final Stage|SIBOL National Team Selection/SEA Games 2025/Men/Group Stage|SIBOL National Team Selection/SEA Games 2025/Women/Final Stage|SIBOL National Team Selection/SEA Games 2025/Women/Group Stage|Southeast Asian Games/2019/Playoffs|Southeast Asian Games/2021/Final Stage|Southeast Asian Games/2021/Group Stage|Southeast Asian Games/2021/Laos Qualifier|Southeast Asian Games/2021/Vietnam Qualifier|Southeast Asian Games/2023/Men/Final Stage|Southeast Asian Games/2023/Men/Group Stage|Southeast Asian Games/2023/Men/Vietnam Qualifier|Southeast Asian Games/2023/Women/Final Stage|Southeast Asian Games/2023/Women/Group Stage|Southeast Asian Games/2023/Women/Vietnam Qualifier|Southeast Asian Games/2025/Men/Group Stage|Southeast Asian Games/2025/Men/Knockout Stage|Southeast Asian Games/2025/Women/Group Stage|Southeast Asian Games/2025/Women/Knockout Stage
+no_duplicate_series,M4 World Championship 2022-10-02,FLAG,lp5382-bNMpK1De4i-m2|lp5382-nyRX17Cs5T-m2
+no_duplicate_series,MPL/Philippines/Season 5 2020-02-16,FLAG,lp1884-Azy7WE6L99-r2m1|lp1884-Azy7WE6L99-r3m1
+no_duplicate_series,MPL/Philippines/Season 6 2020-07-25,FLAG,lp1885-Azy7WE6123-r2m1|lp1885-Azy7WE6123-r3m1
+no_duplicate_series,MPL/Philippines/Season 6 2020-07-26,FLAG,lp1886-Azy7WE6456-r2m1|lp1886-Azy7WE6456-r3m1
+no_duplicate_series,all played dated series,FLAG,4 duplicate groups
+ph_matches_official,MPL PH S6,FLAG,"official 73, liquipedia 73 (0 undated), matched 72+0 one-side-unmapped+1 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S7,pass,"official 75, liquipedia 75 (0 undated), matched 75+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S8,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S9,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S10,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S11,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S12,FLAG,"official 64, liquipedia 64 (0 undated), matched 62+0 one-side-unmapped+2 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S13,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S14,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S15,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S16,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S17,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S18,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"

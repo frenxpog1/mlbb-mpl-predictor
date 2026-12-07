@@ -1,0 +1,82 @@
+{
+ "n_team_seasons": 79,
+ "seasons": [
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "results": {
+  "base (old team strength + new share)": {
+   "cv_r2": 0.086,
+   "coefs": [
+    0.023,
+    0.548,
+    -0.258
+   ]
+  },
+  "+ old team gold margin": {
+   "cv_r2": 0.167,
+   "coefs": [
+    0.082,
+    -0.246,
+    0.002,
+    -0.304
+   ],
+   "r2_gain_vs_base_ci95": [
+    -0.05,
+    0.195
+   ]
+  },
+  "+ individual shares (kp, deaths, dmg, gold)": {
+   "cv_r2": 0.079,
+   "coefs": [
+    -0.817,
+    0.492,
+    -0.293,
+    2.743,
+    -3.942,
+    -7.417,
+    6.426
+   ],
+   "r2_gain_vs_base_ci95": [
+    -0.08,
+    0.047
+   ]
+  },
+  "margin only (old team gold margin + new share)": {
+   "cv_r2": 0.18,
+   "coefs": [
+    0.053,
+    0.002,
+    -0.271
+   ],
+   "r2_gain_vs_base_ci95": [
+    -0.003,
+    0.185
+   ]
+  },
+  "all": {
+   "cv_r2": 0.134,
+   "coefs": [
+    0.103,
+    -0.211,
+    0.002,
+    1.687,
+    -2.618,
+    -5.46,
+    2.336,
+    -0.316
+   ],
+   "r2_gain_vs_base_ci95": [
+    -0.114,
+    0.182
+   ]
+  }
+ }
+}

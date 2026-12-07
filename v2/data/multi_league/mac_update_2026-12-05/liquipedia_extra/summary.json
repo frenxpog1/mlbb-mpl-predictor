@@ -1,0 +1,45 @@
+{
+ "created": "2026-12-05",
+ "source": "Liquipedia api.php (CC BY-SA 3.0), fetched on Frenx's Mac",
+ "pages_in_scope": 265,
+ "series_rows": 3386,
+ "played": 3340,
+ "maps": 6977,
+ "roster_rows": 9301,
+ "by_kind": {
+  "circuit": {
+   "series": 207,
+   "played": 182,
+   "tournaments": 13
+  },
+  "development": {
+   "series": 1779,
+   "played": 1774,
+   "tournaments": 23
+  },
+  "national": {
+   "series": 233,
+   "played": 228,
+   "tournaments": 15
+  },
+  "third_party": {
+   "series": 1167,
+   "played": 1156,
+   "tournaments": 99
+  }
+ },
+ "checks": {
+  "date_readable:FLAG": 513,
+  "date_readable:pass": 2827,
+  "draft_complete_when_present:pass": 12980,
+  "every_match_in_a_container:pass": 265,
+  "game_numbers_contiguous:pass": 2711,
+  "no_duplicate_series:FLAG": 7,
+  "opponent_score_equals_map_wins:FLAG": 4,
+  "opponent_score_equals_map_wins:pass": 54,
+  "timezone_unambiguous:FLAG": 9,
+  "winner_reached_majority:FLAG": 7,
+  "winner_reached_majority:pass": 1964
+ },
+ "admitted_to_training": false
+}

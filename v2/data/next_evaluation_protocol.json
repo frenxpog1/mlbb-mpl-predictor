@@ -1,0 +1,23 @@
+{
+  "recorded_at_utc": "2026-11-28T21:59:42.887713+00:00",
+  "status": "future_evaluation_declaration_not_retrospective_preregistration",
+  "scope": "Future sourced MPL Philippines completed series with forecasts created before the event; no imaginary fixtures or backdated forecasts.",
+  "primary_target": "series_winner",
+  "primary_model": "fixed_standardized_mirrored_logistic_elo_only_C_0.2",
+  "reference": "fixed_Elo_rule",
+  "primary_metric": "paired_log_loss",
+  "secondary_metrics": [
+    "Brier",
+    "accuracy",
+    "calibration"
+  ],
+  "information_boundary": "Before event start; actual post-event drafts, rosters and stats are excluded from pre-series inputs.",
+  "archive_policy": "Immutable forecast rows keyed by UUID; outcomes appended separately with sources; preserve all attempted forecasts including failures.",
+  "comparison_rule": "No model/weight selection on future evaluation results; version any later protocol changes before their affected forecasts.",
+  "evidence_requirements": [
+    "Attributable fixture source and explicit timezone",
+    "Exact patch and roster claims require separate source verification",
+    "Missing inputs stay unknown"
+  ],
+  "collection_status": "No automatic collection scheduled; no prospective forecast recorded during this task."
+}

@@ -1,0 +1,51 @@
+{
+ "models_pick_different_team=False": {
+  "n": 478,
+  "mean_ll_delta": 0.0033,
+  "total_ll_delta": 1.56,
+  "own_acc": 0.701,
+  "pooled_acc": 0.701
+ },
+ "models_pick_different_team=True": {
+  "n": 34,
+  "mean_ll_delta": 0.0221,
+  "total_ll_delta": 0.75,
+  "own_acc": 0.618,
+  "pooled_acc": 0.382
+ },
+ "phase=first_third": {
+  "n": 176,
+  "mean_ll_delta": 0.0064,
+  "total_ll_delta": 1.12,
+  "own_acc": 0.705,
+  "pooled_acc": 0.682
+ },
+ "phase=last_third": {
+  "n": 168,
+  "mean_ll_delta": -0.0044,
+  "total_ll_delta": -0.74,
+  "own_acc": 0.673,
+  "pooled_acc": 0.667
+ },
+ "phase=middle_third": {
+  "n": 168,
+  "mean_ll_delta": 0.0115,
+  "total_ll_delta": 1.93,
+  "own_acc": 0.708,
+  "pooled_acc": 0.69
+ },
+ "team_has_players_back_from_international_or_other_league=False": {
+  "n": 118,
+  "mean_ll_delta": 0.002,
+  "total_ll_delta": 0.23,
+  "own_acc": 0.61,
+  "pooled_acc": 0.602
+ },
+ "team_has_players_back_from_international_or_other_league=True": {
+  "n": 394,
+  "mean_ll_delta": 0.0053,
+  "total_ll_delta": 2.08,
+  "own_acc": 0.721,
+  "pooled_acc": 0.703
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "hub_series_in_overlap": 352,
+ "aliases": 25,
+ "counts": {
+  "matched": 348,
+  "score_agree": 347,
+  "no_match": 4,
+  "score_differ": 1
+ },
+ "problems": [
+  [
+   "id",
+   "17",
+   "2026-06-12",
+   "GEEK",
+   "ONIC",
+   0,
+   3
+  ],
+  [
+   "id",
+   "17",
+   "2026-06-10",
+   "DEWA",
+   "GEEK",
+   0,
+   3
+  ],
+  [
+   "id",
+   "17",
+   "2026-06-11",
+   "TLID",
+   "GEEK",
+   1,
+   3
+  ],
+  [
+   "id",
+   "17",
+   "2026-06-13",
+   "GEEK",
+   "BTR",
+   1,
+   4
+  ],
+  [
+   "my",
+   "18",
+   "2026-10-17",
+   "BIGETRON MY BY VIT",
+   "TEAM FLASH",
+   1,
+   2,
+   "team flash",
+   "ig",
+   0,
+   2
+  ]
+ ],
+ "games_by_region_season": {
+  "id S17": 205,
+  "id S18": 215,
+  "my S18": 170,
+  "ph S17": 169,
+  "ph S18": 172
+ },
+ "new_fields": {
+  "per_map_players_and_heroes": "all 931 games (PH S17-18, ID S17-18, MY S18); new for MY S18 (PH S17-18 and ID were already available)",
+  "per_player_kda_gold_damage": "all games",
+  "team_gold_lord_turtle_towers": "PH S17-18 only",
+  "durations": "ID S17-18, MY S18",
+  "pick_order": "NOT available (picks in wiki slot order)"
+ }
+}

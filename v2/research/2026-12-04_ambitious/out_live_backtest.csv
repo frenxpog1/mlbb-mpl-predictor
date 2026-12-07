@@ -1,0 +1,10 @@
+window,model,live_states,series_accuracy,series_logloss,next_map_accuracy,next_map_logloss
+S12-17,A pre-series ratings only,629,0.7536,0.4927,0.6041,0.6656
+S12-17,B ratings updated each map,629,0.7552,0.4867,0.6089,0.6592
+S12-17,C updated + momentum,629,0.7583,0.4876,0.6105,0.6611
+S15-18 (config chosen before S15),A pre-series ratings only,435,0.7425,0.4986,0.6299,0.6363
+S15-18 (config chosen before S15),B ratings updated each map,435,0.7379,0.499,0.6345,0.6376
+S15-18 (config chosen before S15),C updated + momentum,435,0.7425,0.4998,0.6299,0.6396
+S18,A pre-series ratings only,108,0.7593,0.5074,0.6852,0.5919
+S18,B ratings updated each map,108,0.75,0.5095,0.6759,0.5966
+S18,C updated + momentum,108,0.75,0.5092,0.6759,0.596

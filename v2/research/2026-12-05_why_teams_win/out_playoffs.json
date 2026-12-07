@@ -1,0 +1,101 @@
+{
+ "model": "ensemble",
+ "by_phase": {
+  "regular": {
+   "n": 2963,
+   "acc": 0.6531,
+   "ll": 0.6224,
+   "mean_conf": 0.667,
+   "slope": 0.87,
+   "slope_ci95": [
+    0.77,
+    0.98
+   ]
+  },
+  "playoff": {
+   "n": 529,
+   "acc": 0.6635,
+   "ll": 0.6107,
+   "mean_conf": 0.6432,
+   "slope": 1.16,
+   "slope_ci95": [
+    0.87,
+    1.49
+   ]
+  }
+ },
+ "by_league": {
+  "MPL ID regular": {
+   "n": 1018,
+   "acc": 0.6483,
+   "slope": 0.84
+  },
+  "MPL MY regular": {
+   "n": 823,
+   "acc": 0.6598,
+   "slope": 0.92
+  },
+  "MPL PH regular": {
+   "n": 881,
+   "acc": 0.6629,
+   "slope": 0.92
+  },
+  "MPL SG regular": {
+   "n": 241,
+   "acc": 0.6141,
+   "slope": 0.69
+  },
+  "MPL ID playoff": {
+   "n": 130,
+   "acc": 0.6846,
+   "slope": 1.2
+  },
+  "MPL MY playoff": {
+   "n": 148,
+   "acc": 0.6014,
+   "slope": 0.93
+  },
+  "MPL PH playoff": {
+   "n": 146,
+   "acc": 0.6918,
+   "slope": 1.32
+  },
+  "MPL SG playoff": {
+   "n": 105,
+   "acc": 0.6857,
+   "slope": 1.22
+  }
+ },
+ "playoff_scale_oos": {
+  "n": 461,
+  "d_ll": 0.0012,
+  "ci95": [
+   -0.0043,
+   0.0072
+  ]
+ },
+ "scale_oos_one_scale": {
+  "n": 3121,
+  "d_ll": 0.0023,
+  "ci95": [
+   -0.0005,
+   0.0055
+  ],
+  "d_acc_pts": 0.0
+ },
+ "scale_oos_per_cell": {
+  "n": 3121,
+  "d_ll": 0.0023,
+  "ci95": [
+   -0.001,
+   0.0058
+  ],
+  "d_acc_pts": 0.0
+ },
+ "slope_by_cell": {
+  "playoff": 1.16,
+  "regular_early": 0.95,
+  "regular_late": 0.79,
+  "regular_mid": 0.87
+ }
+}

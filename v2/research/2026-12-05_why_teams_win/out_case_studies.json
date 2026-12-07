@@ -1,0 +1,181 @@
+{
+ "page:Kelra": [
+  {
+   "tournament": "MPL/Philippines/Season 7",
+   "team": "execration",
+   "strength": 0.36,
+   "rank": "3/10",
+   "maps": "32-27"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 8",
+   "team": "omega esports",
+   "strength": 0.06,
+   "rank": "3/8",
+   "maps": "22-26"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 9",
+   "team": "omega esports",
+   "strength": 0.09,
+   "rank": "4/8",
+   "maps": "27-27"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 10",
+   "team": "omega esports",
+   "strength": 0.07,
+   "rank": "5/8",
+   "maps": "20-19"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 11",
+   "team": "omega esports",
+   "strength": -0.31,
+   "rank": "6/8",
+   "maps": "15-22"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 12",
+   "team": "omega esports",
+   "strength": -0.22,
+   "rank": "7/8",
+   "maps": "15-20"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 13",
+   "team": "fnatic onic ph",
+   "strength": 0.39,
+   "rank": "3/8",
+   "maps": "20-13"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 14",
+   "team": "fnatic onic ph",
+   "strength": 1.32,
+   "rank": "1/8",
+   "maps": "37-11"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 15",
+   "team": "onic philippines",
+   "strength": 0.9,
+   "rank": "2/8",
+   "maps": "36-18"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 16",
+   "team": "onic philippines",
+   "strength": 0.28,
+   "rank": "3/8",
+   "maps": "24-19"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 17",
+   "team": "onic",
+   "strength": 1.02,
+   "rank": "1/10",
+   "maps": "36-13"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 18",
+   "team": "onic",
+   "strength": -0.15,
+   "rank": "6/9",
+   "maps": "20-24"
+  }
+ ],
+ "page:Kairi": [
+  {
+   "tournament": "MPL/Philippines/Season 6",
+   "team": "blacklist international",
+   "strength": 0.22,
+   "rank": "6/10",
+   "maps": "19-17"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 7",
+   "team": "onic philippines",
+   "strength": -0.07,
+   "rank": "7/10",
+   "maps": "17-19"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 8",
+   "team": "onic philippines",
+   "strength": 0.6,
+   "rank": "2/8",
+   "maps": "28-17"
+  },
+  {
+   "tournament": "MPL/Philippines/Season 9",
+   "team": "onic philippines",
+   "strength": -0.2,
+   "rank": "5/8",
+   "maps": "21-27"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 10",
+   "team": "onic esports",
+   "strength": 0.65,
+   "rank": "1/8",
+   "maps": "36-18"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 11",
+   "team": "onic",
+   "strength": 1.35,
+   "rank": "1/8",
+   "maps": "37-8"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 12",
+   "team": "onic",
+   "strength": 0.84,
+   "rank": "2/10",
+   "maps": "37-15"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 13",
+   "team": "fnatic onic",
+   "strength": 0.51,
+   "rank": "2/9",
+   "maps": "35-20"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 14",
+   "team": "fnatic onic",
+   "strength": 0.12,
+   "rank": "4/9",
+   "maps": "23-20"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 15",
+   "team": "onic",
+   "strength": 0.6,
+   "rank": "2/9",
+   "maps": "37-23"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 16",
+   "team": "onic",
+   "strength": 1.19,
+   "rank": "1/9",
+   "maps": "39-12"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 17",
+   "team": "onic",
+   "strength": 1.02,
+   "rank": "1/10",
+   "maps": "36-13"
+  },
+  {
+   "tournament": "MPL/Indonesia/Season 18",
+   "team": "onic",
+   "strength": -0.15,
+   "rank": "6/9",
+   "maps": "20-24"
+  }
+ ]
+}

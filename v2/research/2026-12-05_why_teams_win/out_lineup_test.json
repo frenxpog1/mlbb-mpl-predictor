@@ -1,0 +1,23 @@
+{
+ "players_outside_usual_five=0": {
+  "maps": 482,
+  "won": 250,
+  "expected": 247.5,
+  "excess_pts": 0.5,
+  "z": 0.24
+ },
+ "players_outside_usual_five=1": {
+  "maps": 70,
+  "won": 25,
+  "expected": 30.9,
+  "excess_pts": -8.4,
+  "z": -1.49
+ },
+ "players_outside_usual_five=2+": {
+  "maps": 15,
+  "won": 8,
+  "expected": 7.0,
+  "excess_pts": 6.5,
+  "z": 0.51
+ }
+}

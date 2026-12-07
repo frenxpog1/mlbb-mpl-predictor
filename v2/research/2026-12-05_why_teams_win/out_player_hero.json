@@ -1,0 +1,70 @@
+{
+ "id_maps_with_player_rows": 1734,
+ "eval_maps": 1484,
+ "test_maps": 1191,
+ "models": {
+  "base+draft": {
+   "ll": 0.6694,
+   "acc": 0.5919
+  },
+  "+player-hero win rate": {
+   "ll": 0.6703,
+   "acc": 0.5936,
+   "d_ll": 0.0009,
+   "ci95": [
+    -0.001,
+    0.0027
+   ]
+  },
+  "+hero depth": {
+   "ll": 0.6727,
+   "acc": 0.5903,
+   "d_ll": 0.0033,
+   "ci95": [
+    -0.0012,
+    0.0078
+   ]
+  },
+  "+first-time heroes": {
+   "ll": 0.6707,
+   "acc": 0.5861,
+   "d_ll": 0.0012,
+   "ci95": [
+    -0.0002,
+    0.003
+   ]
+  },
+  "+all three": {
+   "ll": 0.6741,
+   "acc": 0.5903,
+   "d_ll": 0.0047,
+   "ci95": [
+    -0.0001,
+    0.0097
+   ]
+  }
+ },
+ "first_time_check": {
+  "0 first-time": {
+   "n": 1027,
+   "won": 0.503,
+   "predicted": 0.508,
+   "excess_pts": -0.4,
+   "z": -0.28
+  },
+  "1 first-time": {
+   "n": 797,
+   "won": 0.504,
+   "predicted": 0.498,
+   "excess_pts": 0.7,
+   "z": 0.39
+  },
+  "2+ first-time": {
+   "n": 558,
+   "won": 0.487,
+   "predicted": 0.489,
+   "excess_pts": -0.2,
+   "z": -0.08
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "n_maps": 1301,
+ "by_mode": {
+  "Broken Walls": {
+   "n": 293,
+   "fav_acc": 0.597,
+   "fav_won_minus_pred": -0.004
+  },
+  "Dangerous Grass": {
+   "n": 261,
+   "fav_acc": 0.556,
+   "fav_won_minus_pred": -0.05
+  },
+  "Expanding Rivers": {
+   "n": 277,
+   "fav_acc": 0.599,
+   "fav_won_minus_pred": -0.0
+  },
+  "Flying Cloud": {
+   "n": 299,
+   "fav_acc": 0.632,
+   "fav_won_minus_pred": 0.024
+  },
+  "Golden Turret": {
+   "n": 42,
+   "fav_acc": 0.571,
+   "fav_won_minus_pred": -0.017
+  },
+  "Healing Turtle": {
+   "n": 70,
+   "fav_acc": 0.629,
+   "fav_won_minus_pred": 0.025
+  },
+  "Revealing Wisps": {
+   "n": 59,
+   "fav_acc": 0.661,
+   "fav_won_minus_pred": 0.063
+  }
+ },
+ "trait": {
+  "n_train": 445,
+  "n_test": 856,
+  "b": 0.63,
+  "d_ll": 0.0022,
+  "ci95": [
+   -0.0006,
+   0.0049
+  ]
+ }
+}

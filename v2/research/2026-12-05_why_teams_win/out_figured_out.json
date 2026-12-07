@@ -1,0 +1,22 @@
+{
+ "n_team_seasons": 490,
+ "corr_first_vs_second": -0.01,
+ "ci95": [
+  -0.098,
+  0.084
+ ],
+ "top_quarter": {
+  "n": 123,
+  "first_half": 0.24,
+  "second_half": -0.024,
+  "ci95": [
+   -0.055,
+   0.007
+  ]
+ },
+ "bottom_quarter": {
+  "n": 123,
+  "first_half": -0.255,
+  "second_half": -0.019
+ }
+}

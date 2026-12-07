@@ -1,0 +1,92 @@
+{
+ "Season 1": {
+  "series": 43,
+  "hindsight": 0.86,
+  "walk_forward": 0.837
+ },
+ "Season 2": {
+  "series": 55,
+  "hindsight": 0.673,
+  "walk_forward": 0.618
+ },
+ "Season 3": {
+  "series": 55,
+  "hindsight": 0.709,
+  "walk_forward": 0.655
+ },
+ "Season 4": {
+  "series": 55,
+  "hindsight": 0.691,
+  "walk_forward": 0.618
+ },
+ "Season 5": {
+  "series": 55,
+  "hindsight": 0.855,
+  "walk_forward": 0.818
+ },
+ "Season 6": {
+  "series": 73,
+  "hindsight": 0.753,
+  "walk_forward": 0.795
+ },
+ "Season 7": {
+  "series": 75,
+  "hindsight": 0.653,
+  "walk_forward": 0.653
+ },
+ "Season 8": {
+  "series": 64,
+  "hindsight": 0.703,
+  "walk_forward": 0.562
+ },
+ "Season 9": {
+  "series": 64,
+  "hindsight": 0.609,
+  "walk_forward": 0.5
+ },
+ "Season 10": {
+  "series": 64,
+  "hindsight": 0.656,
+  "walk_forward": 0.531
+ },
+ "Season 11": {
+  "series": 64,
+  "hindsight": 0.75,
+  "walk_forward": 0.703
+ },
+ "Season 12": {
+  "series": 64,
+  "hindsight": 0.578,
+  "walk_forward": 0.547
+ },
+ "Season 13": {
+  "series": 64,
+  "hindsight": 0.672,
+  "walk_forward": 0.672
+ },
+ "Season 14": {
+  "series": 64,
+  "hindsight": 0.812,
+  "walk_forward": 0.734
+ },
+ "Season 15": {
+  "series": 64,
+  "hindsight": 0.781,
+  "walk_forward": 0.734
+ },
+ "Season 16": {
+  "series": 64,
+  "hindsight": 0.625,
+  "walk_forward": 0.625
+ },
+ "Season 17": {
+  "series": 64,
+  "hindsight": 0.844,
+  "walk_forward": 0.75
+ },
+ "Season 18": {
+  "series": 64,
+  "hindsight": 0.844,
+  "walk_forward": 0.797
+ }
+}

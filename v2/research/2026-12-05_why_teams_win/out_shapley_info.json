@@ -1,0 +1,163 @@
+{
+ "pooled_2023_26": {
+  "n": 4606,
+  "ll_full": 0.6433,
+  "gain_vs_coin": 0.0499,
+  "shapley": {
+   "strength": 0.0343,
+   "score": 0.0016,
+   "side": -0.0,
+   "draft": 0.0084,
+   "stomp": 0.0038
+  },
+  "share": {
+   "strength": 0.687,
+   "score": 0.031,
+   "side": -0.0,
+   "draft": 0.168,
+   "stomp": 0.076
+  },
+  "alone": {
+   "strength": 0.0397,
+   "score": 0.0062,
+   "side": 0.0019,
+   "draft": 0.0108,
+   "stomp": 0.0083
+  }
+ },
+ "MPL ID": {
+  "n": 1628,
+  "ll_full": 0.6611,
+  "gain_vs_coin": 0.0321,
+  "shapley": {
+   "strength": 0.0202,
+   "score": -0.0008,
+   "side": -0.0005,
+   "draft": 0.0089,
+   "stomp": 0.0035
+  },
+  "share": {
+   "strength": 0.63,
+   "score": -0.025,
+   "side": -0.017,
+   "draft": 0.278,
+   "stomp": 0.108
+  },
+  "alone": {
+   "strength": 0.0221,
+   "score": 0.0009,
+   "side": 0.0004,
+   "draft": 0.0098,
+   "stomp": 0.0059
+  }
+ },
+ "MPL MY": {
+  "n": 1089,
+  "ll_full": 0.6378,
+  "gain_vs_coin": 0.0554,
+  "shapley": {
+   "strength": 0.0421,
+   "score": 0.0021,
+   "side": -0.002,
+   "draft": 0.0064,
+   "stomp": 0.0024
+  },
+  "share": {
+   "strength": 0.761,
+   "score": 0.039,
+   "side": -0.036,
+   "draft": 0.115,
+   "stomp": 0.044
+  },
+  "alone": {
+   "strength": 0.0504,
+   "score": 0.0101,
+   "side": 0.0024,
+   "draft": 0.0111,
+   "stomp": 0.0095
+  }
+ },
+ "MPL PH": {
+  "n": 1350,
+  "ll_full": 0.6327,
+  "gain_vs_coin": 0.0605,
+  "shapley": {
+   "strength": 0.0445,
+   "score": 0.0036,
+   "side": 0.0013,
+   "draft": 0.0072,
+   "stomp": 0.0033
+  },
+  "share": {
+   "strength": 0.736,
+   "score": 0.059,
+   "side": 0.021,
+   "draft": 0.12,
+   "stomp": 0.054
+  },
+  "alone": {
+   "strength": 0.0504,
+   "score": 0.0076,
+   "side": 0.0019,
+   "draft": 0.0092,
+   "stomp": 0.0067
+  }
+ },
+ "MPL SG": {
+  "n": 539,
+  "ll_full": 0.6274,
+  "gain_vs_coin": 0.0658,
+  "shapley": {
+   "strength": 0.0352,
+   "score": 0.0025,
+   "side": 0.0023,
+   "draft": 0.0136,
+   "stomp": 0.0089
+  },
+  "share": {
+   "strength": 0.535,
+   "score": 0.037,
+   "side": 0.035,
+   "draft": 0.207,
+   "stomp": 0.135
+  },
+  "alone": {
+   "strength": 0.0445,
+   "score": 0.011,
+   "side": 0.0055,
+   "draft": 0.0176,
+   "stomp": 0.0176
+  }
+ },
+ "internationals_2022_26": {
+  "n": 815,
+  "ll_full": 0.6341,
+  "gain_vs_coin": 0.059,
+  "shapley": {
+   "strength": 0.0328,
+   "score": 0.0038,
+   "side": 0.0004,
+   "draft": 0.0103,
+   "stomp": 0.0046
+  },
+  "share": {
+   "strength": 0.556,
+   "score": 0.065,
+   "side": 0.006,
+   "draft": 0.175,
+   "stomp": 0.079
+  },
+  "alone": {
+   "strength": 0.0439,
+   "score": 0.0147,
+   "side": 0.0065,
+   "draft": 0.0182,
+   "stomp": 0.014
+  }
+ },
+ "oracle_headroom_LL": {
+  "oracle_strength": 0.0032,
+  "oracle_heroes": 0.0018,
+  "oracle_both": 0.0046
+ }
+}

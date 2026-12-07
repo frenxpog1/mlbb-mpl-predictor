@@ -1,0 +1,74 @@
+check,scope,status,detail
+page_has_transfer_rows,Player Transfers/2026/January,pass,71 rows
+page_has_transfer_rows,Player Transfers/2025/November,pass,49 rows
+page_has_transfer_rows,Player Transfers/2024/4th Quarter,pass,195 rows
+page_has_transfer_rows,Player Transfers/2024/July,pass,174 rows
+page_has_transfer_rows,Player Transfers/2022/1st Quarter,pass,283 rows
+page_has_transfer_rows,Player Transfers/2023/2nd Quarter,pass,286 rows
+page_has_transfer_rows,Player Transfers/2021/3rd Quarter,pass,215 rows
+page_has_transfer_rows,Player Transfers/2019/2nd Quarter,pass,35 rows
+page_has_transfer_rows,Player Transfers/2026/August,pass,345 rows
+page_has_transfer_rows,Player Transfers/2023/August,pass,258 rows
+page_has_transfer_rows,Player Transfers/2025/3rd Quarter,FLAG,0 rows
+page_has_transfer_rows,Player Transfers/2024/September,pass,130 rows
+page_has_transfer_rows,Player Transfers/2022/September,pass,52 rows
+page_has_transfer_rows,Player Transfers/2025/4th Quarter,FLAG,0 rows
+page_has_transfer_rows,Player Transfers/2018/2nd Quarter,pass,32 rows
+page_has_transfer_rows,Player Transfers/2019/4th Quarter,pass,37 rows
+page_has_transfer_rows,Player Transfers/2020/4th Quarter,pass,82 rows
+page_has_transfer_rows,Player Transfers/2024/August,pass,309 rows
+page_has_transfer_rows,Player Transfers/2025/December,pass,85 rows
+page_has_transfer_rows,Player Transfers/2020/1st Quarter,pass,110 rows
+page_has_transfer_rows,Player Transfers/2025/February,pass,230 rows
+page_has_transfer_rows,Player Transfers/2023/February,pass,194 rows
+page_has_transfer_rows,Player Transfers/2025/June,pass,84 rows
+page_has_transfer_rows,Player Transfers/2024/January,pass,164 rows
+page_has_transfer_rows,Player Transfers/2026/May,pass,159 rows
+page_has_transfer_rows,Player Transfers/2019/3rd Quarter,pass,70 rows
+page_has_transfer_rows,Player Transfers/2023/January,pass,136 rows
+page_has_transfer_rows,Player Transfers/2025/August,pass,268 rows
+page_has_transfer_rows,Player Transfers/2026/July,pass,130 rows
+page_has_transfer_rows,Player Transfers/2023/September,pass,98 rows
+page_has_transfer_rows,Player Transfers/2025/October,pass,108 rows
+page_has_transfer_rows,Player Transfers/2018/3rd Quarter,pass,39 rows
+page_has_transfer_rows,Player Transfers/2025/September,pass,293 rows
+page_has_transfer_rows,Player Transfers/2017/2nd Quarter,FLAG,0 rows
+page_has_transfer_rows,Player Transfers/2023/4th Quarter,pass,184 rows
+page_has_transfer_rows,Player Transfers/2016/3rd Quarter,FLAG,0 rows
+page_has_transfer_rows,Player Transfers/2023/July,pass,104 rows
+page_has_transfer_rows,Player Transfers/2019/1st Quarter,pass,64 rows
+page_has_transfer_rows,Player Transfers/2017/3rd Quarter,pass,5 rows
+page_has_transfer_rows,Player Transfers/2026/November,pass,74 rows
+page_has_transfer_rows,Player Transfers/2025/March,pass,220 rows
+page_has_transfer_rows,Player Transfers/2025/May,pass,134 rows
+page_has_transfer_rows,Player Transfers/2022/July,pass,176 rows
+page_has_transfer_rows,Player Transfers/2020/3rd Quarter,pass,122 rows
+page_has_transfer_rows,Player Transfers/2025/January,pass,84 rows
+page_has_transfer_rows,Player Transfers/2017/4th Quarter,pass,19 rows
+page_has_transfer_rows,Player Transfers/2021/2nd Quarter,pass,78 rows
+page_has_transfer_rows,Player Transfers/2026/September,pass,198 rows
+page_has_transfer_rows,Player Transfers/2025/April,pass,162 rows
+page_has_transfer_rows,Player Transfers/2023/March,pass,139 rows
+page_has_transfer_rows,Player Transfers/2026/March,pass,306 rows
+page_has_transfer_rows,Player Transfers/2022/2nd Quarter,pass,154 rows
+page_has_transfer_rows,Player Transfers/2025/July,pass,77 rows
+page_has_transfer_rows,Player Transfers/2026/April,pass,349 rows
+page_has_transfer_rows,Player Transfers/2016/4th Quarter,FLAG,0 rows
+page_has_transfer_rows,Player Transfers/2026/February,pass,158 rows
+page_has_transfer_rows,Player Transfers/2021/4th Quarter,pass,89 rows
+page_has_transfer_rows,Player Transfers/2021/1st Quarter,pass,137 rows
+page_has_transfer_rows,Player Transfers/2018/1st Quarter,pass,6 rows
+page_has_transfer_rows,Player Transfers/2020/2nd Quarter,pass,78 rows
+page_has_transfer_rows,Player Transfers/2017/1st Quarter,FLAG,0 rows
+page_has_transfer_rows,Player Transfers/2026/June,pass,92 rows
+page_has_transfer_rows,Player Transfers/2024/March,pass,161 rows
+page_has_transfer_rows,Player Transfers/2018/4th Quarter,pass,44 rows
+page_has_transfer_rows,Player Transfers/2024/2nd Quarter,pass,244 rows
+page_has_transfer_rows,Player Transfers/2022/4th Quarter,pass,137 rows
+page_has_transfer_rows,Player Transfers/2022/August,pass,128 rows
+page_has_transfer_rows,Player Transfers/2024/February,pass,188 rows
+page_has_transfer_rows,Player Transfers/2026/October,pass,106 rows
+page_has_transfer_rows,Player Transfers/2026/December,pass,12 rows
+row_has_date,all rows,FLAG,1 of 8950 rows missing
+row_has_player,all rows,FLAG,1 of 8950 rows missing
+row_has_a_team,all rows,FLAG,1 of 8950 rows missing

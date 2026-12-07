@@ -1,0 +1,11 @@
+{
+ "players_with_2plus_arrivals": 220,
+ "corr_first_vs_second_arrival": 0.056,
+ "perm_p": 0.426,
+ "coefs": [
+  0.713,
+  0.735,
+  0.582,
+  -0.102
+ ]
+}

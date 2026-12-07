@@ -1,0 +1,92 @@
+{
+ "created": "2026-12-05",
+ "evaluation": "PH main-stage Bo3/Bo5/Bo7 series with codes and rosters for both teams",
+ "events": 4514,
+ "results": {
+  "A_team_elo_ph_only": {
+   "settings": {
+    "k": 16,
+    "regress": 0.75
+   },
+   "tune_S8_S11": {
+    "n": 169,
+    "accuracy": 0.6095,
+    "log_loss": 0.6542
+   },
+   "test_S12_S17": {
+    "n": 384,
+    "accuracy": 0.6823,
+    "log_loss": 0.5866
+   },
+   "S18": {
+    "n": 64,
+    "accuracy": 0.8281,
+    "log_loss": 0.4693
+   }
+  },
+  "B_player_elo_ph_only": {
+   "settings": {
+    "k": 12
+   },
+   "tune_S8_S11": {
+    "n": 169,
+    "accuracy": 0.6036,
+    "log_loss": 0.6503
+   },
+   "test_S12_S17": {
+    "n": 384,
+    "accuracy": 0.6693,
+    "log_loss": 0.596
+   },
+   "S18": {
+    "n": 64,
+    "accuracy": 0.8125,
+    "log_loss": 0.4888
+   }
+  },
+  "C_player_elo_all_leagues": {
+   "settings": {
+    "k": 12,
+    "k_off": 64,
+    "ph_only": false
+   },
+   "tune_S8_S11": {
+    "n": 169,
+    "accuracy": 0.6272,
+    "log_loss": 0.6481
+   },
+   "test_S12_S17": {
+    "n": 384,
+    "accuracy": 0.6667,
+    "log_loss": 0.5982
+   },
+   "S18": {
+    "n": 64,
+    "accuracy": 0.8125,
+    "log_loss": 0.4689
+   }
+  }
+ },
+ "paired_test_S12_S17": {
+  "n": 384,
+  "vs_A": {
+   "B_player_elo_ph_only": {
+    "delta_log_loss_vs_A": 0.0094,
+    "ci95": [
+     -0.0075,
+     0.0254
+    ],
+    "acc_delta_vs_A": -0.013
+   },
+   "C_player_elo_all_leagues": {
+    "delta_log_loss_vs_A": 0.0116,
+    "ci95": [
+     -0.01,
+     0.0312
+    ],
+    "acc_delta_vs_A": -0.0156
+   }
+  }
+ },
+ "note": "Retrospective; S12-S17 and S18 were used by earlier PH research. Settings tuned on S8-S11 only."
+}

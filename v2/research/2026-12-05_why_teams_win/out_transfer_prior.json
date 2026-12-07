@@ -1,0 +1,77 @@
+{
+ "player_key_sample": [
+  "page:2ez4Jepv",
+  "page:Kuja",
+  "page:Fredo (Malaysian Player)"
+ ],
+ "filled_teams": 48,
+ "filled_examples": [
+  [
+   "MPL/Indonesia/Season 3|bigetron esports",
+   [
+    2,
+    1
+   ]
+  ],
+  [
+   "MSC/2019|burmese ghouls",
+   [
+    2,
+    1
+   ]
+  ],
+  [
+   "MSC/2019|idonotsleep esports",
+   [
+    2,
+    1
+   ]
+  ],
+  [
+   "MPL/Indonesia/Season 4|alter ego",
+   [
+    2,
+    1
+   ]
+  ],
+  [
+   "MPL/Philippines/Season 5|execration",
+   [
+    2,
+    2
+   ]
+  ],
+  [
+   "MPL/Indonesia/Season 6|geek fam id",
+   [
+    2,
+    1
+   ]
+  ],
+  [
+   "MPL/Indonesia/Season 6|aura fire",
+   [
+    2,
+    1
+   ]
+  ],
+  [
+   "M2 World Championship|dreammax e-sports",
+   [
+    1,
+    2
+   ]
+  ]
+ ],
+ "n_series_team": 145,
+ "base_ll": 0.6267,
+ "new_ll": 0.5886,
+ "base_acc": 0.669,
+ "new_acc": 0.7103,
+ "dLL": -0.03806,
+ "ci": [
+  -0.08818,
+  0.0052
+ ],
+ "dLL_2022_26": -0.04021
+}

@@ -1,0 +1,133 @@
+{
+ "A_core": {
+  "n": 3492,
+  "acc": 0.6512,
+  "ll": 0.6231,
+  "by_league": {
+   "MPL PH": {
+    "acc": 0.6514,
+    "ll": 0.6063
+   },
+   "MPL ID": {
+    "acc": 0.6542,
+    "ll": 0.6333
+   },
+   "MPL MY": {
+    "acc": 0.6478,
+    "ll": 0.6267
+   },
+   "MPL SG": {
+    "acc": 0.6503,
+    "ll": 0.6289
+   }
+  }
+ },
+ "B_plus_other_mpl": {
+  "n": 3492,
+  "acc": 0.6506,
+  "ll": 0.6232,
+  "by_league": {
+   "MPL PH": {
+    "acc": 0.6504,
+    "ll": 0.606
+   },
+   "MPL ID": {
+    "acc": 0.6533,
+    "ll": 0.6328
+   },
+   "MPL MY": {
+    "acc": 0.6468,
+    "ll": 0.6267
+   },
+   "MPL SG": {
+    "acc": 0.6532,
+    "ll": 0.6326
+   }
+  },
+  "vs_A": {
+   "d_ll": 0.0001,
+   "ci95": [
+    -0.0007,
+    0.0008
+   ],
+   "p": 0.87,
+   "p_holm": 1
+  }
+ },
+ "C_plus_offseason_events": {
+  "n": 3492,
+  "acc": 0.6515,
+  "ll": 0.6235,
+  "by_league": {
+   "MPL PH": {
+    "acc": 0.6592,
+    "ll": 0.606
+   },
+   "MPL ID": {
+    "acc": 0.6498,
+    "ll": 0.6336
+   },
+   "MPL MY": {
+    "acc": 0.6488,
+    "ll": 0.6267
+   },
+   "MPL SG": {
+    "acc": 0.6416,
+    "ll": 0.6329
+   }
+  },
+  "vs_A": {
+   "d_ll": 0.0004,
+   "ci95": [
+    -0.0015,
+    0.0023
+   ],
+   "p": 0.676,
+   "p_holm": 1
+  }
+ },
+ "D_plus_mdl": {
+  "n": 3492,
+  "acc": 0.6475,
+  "ll": 0.6242,
+  "by_league": {
+   "MPL PH": {
+    "acc": 0.6621,
+    "ll": 0.6063
+   },
+   "MPL ID": {
+    "acc": 0.6481,
+    "ll": 0.6349
+   },
+   "MPL MY": {
+    "acc": 0.6416,
+    "ll": 0.6259
+   },
+   "MPL SG": {
+    "acc": 0.6185,
+    "ll": 0.6372
+   }
+  },
+  "vs_A": {
+   "d_ll": 0.0011,
+   "ci95": [
+    -0.0013,
+    0.0036
+   ],
+   "p": 0.352,
+   "p_holm": 1
+  }
+ },
+ "early_season_acc": {
+  "A_core": 0.6338,
+  "B_plus_other_mpl": 0.6321,
+  "C_plus_offseason_events": 0.6338,
+  "D_plus_mdl": 0.6236
+ },
+ "early_season_ll": {
+  "A_core": 0.6398,
+  "B_plus_other_mpl": 0.6403,
+  "C_plus_offseason_events": 0.639,
+  "D_plus_mdl": 0.6406
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "maps_k2plus": 549,
+ "team_maps_with_sub": 14,
+ "any_sub": {
+  "n": 10,
+  "vs_expected_pts": 14.7,
+  "ci_pts": [
+   -7.9,
+   35.5
+  ],
+  "expected_win": 0.553
+ },
+ "reactive_after_loss": {
+  "n": 8,
+  "vs_expected_pts": 10.2,
+  "ci_pts": [
+   -19.5,
+   36.9
+  ],
+  "expected_win": 0.523
+ },
+ "after_win": {
+  "n": 2,
+  "vs_expected_pts": 32.7,
+  "ci_pts": [
+   25.0,
+   40.4
+  ],
+  "expected_win": 0.673
+ },
+ "regular_in": {
+  "n": 6,
+  "vs_expected_pts": 27.5,
+  "ci_pts": [
+   4.7,
+   46.6
+  ],
+  "expected_win": 0.558
+ },
+ "outsider_in": {
+  "n": 4,
+  "vs_expected_pts": -4.5,
+  "ci_pts": [
+   -45.9,
+   36.9
+  ],
+  "expected_win": 0.545
+ },
+ "by_region": {
+  "ph": {
+   "n": 204,
+   "subs": 1
+  },
+  "id": {
+   "n": 247,
+   "subs": 5
+  },
+  "my": {
+   "n": 98,
+   "subs": 8
+  }
+ },
+ "note": "pts = subbing team result minus live-model expectation (opponent not subbing on that map); CI series bootstrap 95%."
+}

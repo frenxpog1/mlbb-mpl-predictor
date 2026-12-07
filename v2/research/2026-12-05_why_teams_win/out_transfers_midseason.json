@@ -1,0 +1,47 @@
+{
+ "transfer_rows": 8929,
+ "rows_matched_midseason": 622,
+ "teams_with_moves": 258,
+ "by_kind": {
+  "player": 591,
+  "staff": 187
+ },
+ "player_after_move": {
+  "n_team_seasons": 162,
+  "resid_before": -0.043,
+  "resid_next5": -0.003,
+  "ci95_next5": [
+   -0.035,
+   0.03
+  ]
+ },
+ "staff_after_move": {
+  "n_team_seasons": 76,
+  "resid_before": -0.042,
+  "resid_next5": 0.003,
+  "ci95_next5": [
+   -0.049,
+   0.052
+  ]
+ },
+ "offset_recent21_player": {
+  "n": 3492,
+  "n_nonzero": 879,
+  "b_all": -0.026,
+  "d_ll": 0.0007,
+  "ci95": [
+   -0.001,
+   0.0022
+  ]
+ },
+ "offset_recent21_staff": {
+  "n": 3492,
+  "n_nonzero": 433,
+  "b_all": 0.028,
+  "d_ll": 0.0018,
+  "ci95": [
+   0.0002,
+   0.0039
+  ]
+ }
+}

@@ -1,0 +1,2 @@
+logged_at_utc,event,picker,pick,model_title_prob,model_favourite,model_favourite_prob,model_source,notes
+2026-12-06T21:26:31Z,M8 World Championship,Frenx,Team Falcons PH,0.109,Team Spirit,0.22,"m8_sim.csv (sd 150, real split, 2026-12-06)","Frenx's title pick, logged before the event (starts 2026-12-17). Scored after the final on 2027-01-23: hit or miss, plus model log score for the actual champion."

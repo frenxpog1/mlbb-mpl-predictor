@@ -1,0 +1,32 @@
+{
+ "maps": 3311,
+ "tournaments": 32,
+ "ll_single_counter": 0.6879,
+ "ll_split": 0.6877,
+ "delta": -0.0002,
+ "ci": [
+  -0.0012,
+  0.0009
+ ],
+ "coef_single_counter_per25": 2.017,
+ "coef_per_pair_mean": {
+  "R5_last": 0.988,
+  "B4B5_vs_first4": 0.269,
+  "other": 0.711
+ },
+ "coef_ci90": {
+  "R5_last": [
+   0.594,
+   1.552
+  ],
+  "B4B5_vs_first4": [
+   -0.589,
+   1.286
+  ],
+  "other": [
+   -0.153,
+   1.766
+  ]
+ },
+ "note": "per-pair-mean coefs: a part with n pairs equals single counter (sum/25) when coef = n/25 * single coef; equal per-pair value means coef ratio 5:8:12."
+}

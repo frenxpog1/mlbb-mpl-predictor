@@ -1,0 +1,96 @@
+{
+ "n_series": 1865,
+ "coverage_curve": {
+  "50%+": {
+   "share": 100.0,
+   "n": 1865,
+   "acc": 66.3
+  },
+  "55%+": {
+   "share": 80.1,
+   "n": 1494,
+   "acc": 69.8
+  },
+  "60%+": {
+   "share": 64.4,
+   "n": 1201,
+   "acc": 71.7
+  },
+  "65%+": {
+   "share": 48.8,
+   "n": 910,
+   "acc": 74.8
+  },
+  "70%+": {
+   "share": 35.3,
+   "n": 658,
+   "acc": 79.2
+  },
+  "75%+": {
+   "share": 23.5,
+   "n": 438,
+   "acc": 81.1
+  },
+  "80%+": {
+   "share": 13.6,
+   "n": 254,
+   "acc": 83.5
+  }
+ },
+ "kelly": {
+  "vs_elo_market": {
+   "mean_log_growth": 0.004,
+   "ci": [
+    0.00016,
+    0.0081
+   ],
+   "growth_per_100_series_pct": 49.2
+  },
+  "vs_coinflip_market": {
+   "mean_log_growth": 0.05444,
+   "ci": [
+    0.04295,
+    0.06607
+   ],
+   "growth_per_100_series_pct": 23041.4
+  },
+  "elo_vs_ensemble_market (reverse)": {
+   "mean_log_growth": -0.00427,
+   "ci": [
+    -0.00886,
+    -0.00021
+   ],
+   "growth_per_100_series_pct": -34.8
+  }
+ },
+ "after_game1": {
+  "50%+": {
+   "share": 100.0,
+   "model": 79.4,
+   "g1_winner": 79.1,
+   "disagree": 72
+  },
+  "65%+": {
+   "share": 82.0,
+   "model": 83.4,
+   "g1_winner": 83.1,
+   "disagree": 11
+  },
+  "75%+": {
+   "share": 61.8,
+   "model": 86.2,
+   "g1_winner": 86.1,
+   "disagree": 1
+  },
+  "85%+": {
+   "share": 30.7,
+   "model": 89.5,
+   "g1_winner": 89.3,
+   "disagree": 1
+  }
+ },
+ "after_game1_when_model_backs_g1_loser": {
+  "n": 72,
+  "model_right": 54.2
+ }
+}

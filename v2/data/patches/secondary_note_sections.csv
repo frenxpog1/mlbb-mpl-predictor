@@ -1,0 +1,2117 @@
+patch_version,title,text,source_url,verification,mode
+2.2.23,,"This page contains patch notes released on the Official Server.   
+
+  
+An update for   Mobile Legends: Bang Bang   has been released on the Original Server for the month of November, year 2026. This includes the revamped hero           Popol and Kupa   , along with hero adjustments, equipment changes, and the introduction of the Card Brawl mode.
+  The update was released on 11 November 2026, 00:00  server time .",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23,secondary_archive_text_not_developer_verified,unclassified
+2.2.23,From The Designers,"In this patch, we've made adjustments to some overly strong heroes and optimized a few underused heroes.
+  We've also made changes in response to a growing trend in high-rank matches, where Fighters take the Gold Lane and Roaming Tanks take the EXP Lane. These changes aim to help the traditional heroes in both lanes reclaim their positions. We'll continue to monitor the impact of these changes.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23,secondary_archive_text_not_developer_verified,unclassified
+2.2.23,I. Revamped Hero,"1. Revamped Hero: Popol and Kupa, the Icefield Companions  
+  Hero Feature:  A marksman who fights alongside Kupa and uses traps to control the battlefield.
+  With this revamp, we aim to address the following issues and improve Popol and Kupa's overall gameplay experience:
+  Popol and Kupa previously lacked mobility and had limited skill combo potential. To address this, we've enhanced their coordinated attacks and enabled Popol to ride Kupa to pursue enemies or retreat.
+  Previously, Popol had to fight without his companion for too long after Kupa was defeated. To address this, we've enhanced Kupa's scaling and HP Regen.
+  We've enhanced the traps' area denial and utility, enabling them to reduce enemies' Physical Defense. We've also increased the maximum number of traps that can be active at the same time.
+   Passive -           We Are Friends    
+ 
+  Kupa's HP scales with Popol's level, and it inherits Popol's other attributes and equipment effects. 
+ Kupa continuously recovers HP while out of combat. If Kupa falls, Popol can pray to bring Kupa back to the battlefield. Kupa deals extra True Damage to creeps.  
+  Skill 1 -           Bite 'em, Kupa!    
+ 
+  Popol throws a spear at the target enemy, dealing damage, and commands Kupa to lunge at the target and bite them, greatly slowing them. 
+ In Alpha Wolf Form, Kupa strikes the target area, knocking nearby enemies airborne and dealing increased damage.  
+  Skill 2 -           Kupa, Help!    
+ 
+  Popol calls Kupa back to his side, gaining a shield. He can then ride Kupa to move rapidly, during which Kupa continuously recovers HP. 
+ In Alpha Wolf Form, Popol gains a stronger shield, and Kupa recovers to full HP while mounted.  
+  Skill 3 -           Popol's Surprise    
+ 
+  Popol sets a trap at the target location that briefly immobilizes the enemy who steps on it. It then explodes and creates a frost zone that slows enemies within.  
+  Ultimate -           We Are Angry!    
+ 
+  Popol and Kupa enter the Enraged state for 9s. 
+ Kupa immediately recovers to full HP and transforms into Alpha Wolf Form, gaining extra Max HP and enhancing his other skills.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23,secondary_archive_text_not_developer_verified,unclassified
+2.2.23,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23,secondary_archive_text_not_developer_verified,unclassified
+2.2.23,III. Battlefield Adjustments,"A. Equipment  
+       Chastise Pauldron   NERF ↓ 
+ 
+  This equipment was too effective at countering Attack Speed-based heroes.  
+   Unique Passive - Chastise  NERF ↓  
+  Reduces the attacker's Attack Speed and Attack Speed cap to 75% → 80%.    
+       Antique Cuirass   BUFF ↑ 
+ 
+  This equipment underperformed compared to Chastise Pauldron.  
+   Unique Passive - Deter  BUFF ↑  
+  Reduces the attacker's Physical Damage by 6% → 8%.    
+  B. Talents  
+       Concussive Blast   ADJUST ~   
+ 
+  We found that an increasing number of roaming tank heroes are moving to the Exp Lane. In the early-to-mid game, they have stronger control and durability than most fighters, while dealing nearly as much damage. 
+ We're reducing certain tank heroes' minion-clearing ability to bring fighters back to the Exp Lane.  
+  Damage: 100 (+7% Total HP) → 100 (+8% Total HP) (deals 50% less damage to minions)  
+  C. Battle Spells  
+           Sprint     BUFF ↑ 
+ 
+  Cooldown: 100s → 75s  
+  D. Mythical Honor Battlefield  
+  [Gold Lane Siege Minion]  BUFF ↑  
+ 
+  We've noticed that fighters have been taking over the Gold Lane in both high-tier Ranked and professional matches. To help marksmen farm faster, we've increased the Gold provided by the Gold Lane in the early game.  
+  Extra Gold: 40% → 60%  
+  E. Battlefield Effects  
+  [Golden Turret]  ADJUST ~  
+ 
+  We've noticed that teams that are behind have difficulty making a comeback with this battlefield effect. We've adjusted some values while preserving its unique features.  
+  Base Turret's HP Increase: 1,000 → 2,000 
+ Team Gold provided by the Outer Turret: 100 → 90 
+ Team Gold provided by the Inner Turret: 140 → 120  
+  [Healing Turtle]  ADJUST ~  
+ 
+  We've noticed that the income from killing the Turtle in a lane was significantly lower than that from a minion wave, leaving the defending team at an additional economic disadvantage. Therefore, we've significantly increased the Gold and EXP from killing an enemy Turtle. This income is shared among allied heroes within range and now roughly matches that of a minion wave.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23,secondary_archive_text_not_developer_verified,unclassified
+2.2.23,IV. System Adjustments,"A. Auction House Optimizations  
+  Added an Auction House Item Sources entry to the Auction House screen, showing a list of Auction House items available from the Bang Bang Card event.  
+  B. New Mode Selection Screen Available  
+  To make it easier to enjoy Arcade mode, we've optimized the mode selection screen. The new interface still lets you quickly access standard modes, as well as easily find the Arcade mode you want to play.  
+  C. Tablet Support  
+  Optimized interface layouts on tablet devices.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23,secondary_archive_text_not_developer_verified,unclassified
+2.2.23,V. Game Modes/Mode Adjustments,"A. Card Brawl  
+  [Guide] 
+Welcome to Card Brawl! In Necrokeep, choose from randomly offered cards at specific hero levels, up to five times. Combine cards to power up, shape your playstyle, and pull off exciting plays! Card Brawl also lets you complete activity tasks, earn Bangbang Cards, and increase your StarLight level!
+   [Available Time] 
+ 
+  11/20 00:00:00 - 12/15 00:00:00 (Server Time)  
+  B. Brawl  
+  [Hero Balance Adjustments] 
+ 
+  Based on recent Brawl hero win and pick rates, we've made the following balance adjustments:  
+           Bruno     NERF ↓ 
+ 
+  DMG -10% → -12%; (New) DMG Taken +4%  
+           Edith     NERF ↓ 
+ 
+  DMG Taken +4% → +8%  
+           Phoveus     NERF ↓ 
+ 
+  DMG Taken +6% → +10%  
+           Aulus     NERF ↓ 
+ 
+  DMG Taken +4% → +8%  
+           Cyclops     NERF ↓ 
+ 
+  DMG Taken +6% → +10%  
+           Lukas     NERF ↓ 
+ 
+  DMG -2% → -6%  
+           Terizla     NERF ↓ 
+ 
+  DMG Taken +14% → +18%  
+           Cici     NERF ↓ 
+ 
+  DMG Taken -8% → -4%  
+           Martis     NERF ↓ 
+ 
+  DMG +6% → +4%  
+           Yu Zhong     NERF ↓ 
+ 
+  DMG Taken -4% → -2%  
+           Rafaela     NERF ↓ 
+ 
+  DMG Taken +10% → +12%  
+           Natan     NERF ↓ 
+ 
+  DMG Taken +8% → +10%  
+           Barats     NERF ↓ 
+ 
+  (New) DMG -2%  
+           Minotaur     NERF ↓ 
+ 
+  DMG Taken +8% → +4%; (New) Healing -6%  
+           Hilda     NERF ↓ 
+ 
+  DMG Taken -8% → -6%  
+           Brody     NERF ↓ 
+ 
+  (New) DMG Taken +2%  
+           Valir     NERF ↓ 
+ 
+  (New) DMG Taken +2%  
+           Roger     NERF ↓ 
+ 
+  DMG Taken -6% → -4%  
+           Popol and Kupa     NERF ↓ 
+ 
+  (New) DMG Taken +2%  
+           Lunox     BUFF ↑ 
+ 
+  (New) DMG Taken -2%  
+           Melissa     BUFF ↑ 
+ 
+  DMG -12% → -10%  
+           Gatotkaca     BUFF ↑ 
+ 
+  DMG Taken +10% → +8%  
+           Helcurt     BUFF ↑ 
+ 
+  DMG +10% → +12%  
+           Joy     BUFF ↑ 
+ 
+  DMG +10% → +12%  
+           Lancelot     BUFF ↑ 
+ 
+  DMG Taken -4% → -6%  
+           Aamon     BUFF ↑ 
+ 
+  (New) DMG Taken -2%  
+           Luo Yi     BUFF ↑ 
+ 
+  DMG Taken -2% → -4%  
+           Chip     BUFF ↑ 
+ 
+  DMG +6% → +8%  
+           Yi Sun-shin     BUFF ↑ 
+ 
+  (New) DMG Taken -4%  
+           Zhuxin     BUFF ↑ 
+ 
+  DMG +16% → +20%  
+           Franco     BUFF ↑ 
+ 
+  Skill DMG +10%  
+           Masha     BUFF ↑ 
+ 
+  (New) DMG Taken -4%  
+           Nolan     BUFF ↑ 
+ 
+  Reduced the Energy Cost of Skills 1 and 2  
+
+  
+ 
+―Mobile Legends: Bang Bang",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23,secondary_archive_text_not_developer_verified,unclassified
+2.2.23,Undocumented changes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23,secondary_archive_text_not_developer_verified,unclassified
+2.2.23,References,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.23,secondary_archive_text_not_developer_verified,unclassified
+2.2.16a,,"Highlights of patch 2.2.16a: 
+  Hero Adjustments",https://liquipedia.net/mobilelegends/Patch_2.2.16a,secondary_archive_text_not_developer_verified,unclassified
+2.2.16a,I. Hero Adjustments,,https://liquipedia.net/mobilelegends/Patch_2.2.16a,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,,"This page contains patch notes released on the Official Server.   
+
+  
+An update for   Mobile Legends: Bang Bang   has been released on the Original Server for the month of September, year 2026. This includes the revamped heroes           Masha    and           Bruno   , along with adjustments, battlefield changes and in-game events.
+  The update was released on 16 September 2026, 00:00  server time .",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,From The Designers,"In this patch, we've improved several underperforming Jungler and Exp Lane heroes to help them perform better.
+  To celebrate MLBB's 10th anniversary, this patch also features a comprehensive art overhaul for several iconic heroes from different regions, including           Masha   ,           Bruno   ,           Paquito   ,           Kadita   ,           Clint   ,           Luo Yi   ,           Brody   , and           Badang   . We've also revamped and optimized the skill mechanics for           Masha    and           Bruno   .",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,I. Revamped Hero,"1. 10th Anniversary Revamped Hero: Masha, the Wild-oats Fist  
+  Hero Feature:  A Berserker who enters the Feral state by breaking the enemy's wound. Masha's core gameplay has been revamped. We want her to thrive as a high-skill ceiling Berserker capable of sustained combat, rather than an Assassin limited to split-pushing or burst damage.
+   Passive -           Primal Pact    
+Masha has 3 HP bars and dies only when the last one is depleted. Masha gains Feral when dealing damage to heroes or creeps. Feral converts to HP when out of combat. Masha leaves a Wound on the enemy when dealing skill damage to them. Attacking again with a Basic Attack from the direction of the Wound will break it, putting Masha into the Feral state. While in the Feral state, her next 3 Basic Attacks become wide-range claw strikes, and she gains massive Resilience, Attack Speed, and Movement Speed.
+   Skill 1 -           Feral Swipe    
+Masha releases energy forward, dealing Physical Damage to enemies in its path and slowing enemy heroes.
+   Skill 2 -           Claw Strike    
+Masha dashes in the target direction, unleashing a wide-range claw strike upon reaching max range or colliding with a non-minion enemy unit. This skill's cooldown resets each time she loses a life.
+   Ultimate -           Savage Maul    
+Masha charges toward the target hero, dealing Physical Damage and stunning them, while knocking back nearby enemies.
+ 
+    2. 10th Anniversary Revamped Hero: Bruno, The Protector  
+  Hero Feature:  A Marksman who deals massive damage to enemies by continuously kicking powerballs.
+  We've made several optimizations to Bruno. While preserving his core identity, we've improved his controls and made adjustments across his kit. These changes make him a more agile and formidable striker.
+   Skill 1 -           Volley Shot     ADJUST ~  
+We believe the original Volley Shot placed too much burden on players. In the current environment, players might fail to pick up the Powerball even after planning their movement and positioning correctly. Therefore, we've optimized it.
+   [Controls Optimizations] 
+ 
+  a. The landing distance of Powerball now scales with Bruno's Movement Speed. 
+ b. The Movement Speed boost is now granted when kicking the Powerball instead of upon dealing damage. 
+ c. The Movement Speed boost now decays over time. 
+ d. The landing position of Powerball will no longer cross walls. 
+ e. Powerball can now be cast even when affected by control effects (except Silence). 
+ f. Powerball now remains on the ground for 3s, up from 2s. Multiple Powerballs can now be retrieved separately. 
+ g. Fixed an issue where Bruno would occasionally lose a Powerball while performing his two-Powerball combo. 
+ h. Now casting the skill no longer interrupts Basic Attacks.  
+  [Stat Adjustments] 
+ 
+  Base Damage: 100-225 → 75-150 
+ Mana Cost: 60-85 → 50-75  
+  Skill 2 -           Slide     BUFF ↑  
+We believe the original skill effect might lead players into relatively dangerous positions. Therefore, we've redesigned the skill to focus more on assisting players with pursuit or escape.
+   [Controls Optimizations] 
+ 
+  a. Adjusted the default direction of dash effects to the joystick's direction. 
+ b. Now, when Bruno's Powerball begins to bounce back after dealing damage while he is sliding with Flying Tackle, it will tend to land near his dash destination instead of his starting position.  
+  [Mechanics Optimizations] 
+Removed Powerball's pullback effect. Bruno now gains a Powerball when his slide ends.
+   [Stat Adjustments] 
+ 
+  Removed the damage effect. 
+ Stun Duration: 0.5s → 0.1s 
+ Cooldown: 7s at all levels → 9-7s 
+ Mana Cost: 60 → 90  
+  Ultimate -           Worldie     BUFF ↑  
+We believe the original skill had too many effects, making it difficult to understand and use correctly. Therefore, we've redesigned the skill to focus on initiating team fights from a distance and rapidly gaining Passive stacks.
+   [Mechanics Optimizations] 
+ 
+  a. It now applies a brief stun and a massive decaying slow effect on the first target hit, and no longer reduces Physical Defense. 
+ b. Optimized the knockback effect on the first target hit. The target will now be knocked back to Bruno's maximum attack range. Knockback & Stun Duration: 0.1s → 0.5s 
+ c. Energy Ball now prioritizes enemy heroes when bouncing between enemy units.  
+  [Stat Adjustments] 
+ 
+  Cast Range: 5.6 → 6 
+ First Hit Damage (Base Damage): 250-450 (+ 83% Total Physical Attack) → 200-400 (+80% Total Physical Attack) 
+ Bounce Damage (Extra Damage): 150-270 (+50% Total Physical Attack) → 100-200 (+40% Total Physical Attack)",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,III. Battlefield Adjustments,"A. In-Match Economy  
+ We've found that matches in the current patch are too fast-paced, making it difficult for teams that fall behind to make a comeback. To address this, we've adjusted battlefield gold income and comeback mechanics for disadvantaged teams.
+   [Creep]  NERF ↓  
+ 
+  Reduced the Base Gold of the Horned Lizard, Fire Beetle, and Lava Golem by 13%  
+  [Team Bounty]  ADJUST ~  
+ 
+  Gold Deficit Required to Gain Bonus Gold from Enemy Hero Kills: 2,000 → 1,500  
+  [Minions]  NERF ↓  
+ 
+  Slightly reduced minions' Gold reward growth over time.  
+  B. Mythical Honor Battlefield  
+           Edith     NERF ↓ 
+ 
+  Reverted skill values to match those outside the Mythical Honor Battlefield.  
+           Tigreal     BUFF ↑ 
+ 
+       Skill 2       Skill 2     BUFF ↑   
+  Cooldown: 16-13s → 13-10s  
+  C. Map Changes Update  
+ The 2026 Annual Map Change officially begins on September 28 (Server Time). This update introduces [Revealing Wisps], [Healing Turtle], and [Golden Turret], along with [Flying Cloud], which now features an upgraded art visual effect. Once this goes live, you can check out the full details in the in-game Battlefield Overview tab. Here's a quick overview:
+   [Revealing Wisps] 
+Pickable Vision Wisps are available across the map. Upon picking one up, the wisp circles around the hero for several seconds. If there are hidden enemy heroes within a large range, the wisp will move to their location and reveal them for several seconds.
+   [Healing Turtle] 
+Defeating the Turtle no longer grants a shield. Instead, an allied Turtle will spawn on the enemy's strongest lane to help push it. Allied heroes near the allied Turtle will recover HP rapidly and gain Turtle companions to help push turrets.
+   [Golden Turret] 
+Greatly increased the Gold shared to the entire team when any Turret is destroyed. Inner Turret and Base Turret HP are also increased.
+ 
+  D. Adjusted Turret Interactions for Enhanced Basic Attacks  
+  [Hero Enhanced Basic Attacks] 
+ 
+  1. All heroes' Enhanced Basic Attacks triggered by their own skills can now hit Turrets and apply their HP Regen effects. 
+ 2. Any exceptions will be clearly noted in the corresponding skill description. 
+ 3. Enhanced Basic Attacks from           Sun   ,           Argus   ,           Gusion   ,           Thamuz   ,           Dyrroth   , and           Masha    can now trigger HP Regen effects when attacking Turrets.  
+  [Other Enhanced Basic Attacks] 
+ 
+  1. Enhanced Basic Attack effects from Emblems, Battle Spells, and Equipment cannot trigger when attacking Turrets.  
+  [Quantum Charge] 
+ 
+  1. Cannot trigger when attacking Turrets. 
+ 2. When using Inspire to attack Turrets, the Attack Speed boost and defense-ignoring effect still apply, but the HP Regen effect will not trigger.  
+  E. Control Settings Update  
+ We are now factoring in the attacker's Penetration along with the target's Defense and HP to prioritize locking onto the target that is actually the easiest to kill, rather than just the one with the lowest HP.
+  As a result, in the Targeting Priority options, ""Lowest HP"" has been optimized to ""Lowest Effective HP"".
+  Special Note: Since a large portion of           Karina   ,           Karrie   ,           Lesley   , and           Thamuz   's damage is True Damage, they will continue to use the ""Lowest HP"" targeting rule even when ""Lowest Effective HP"" is selected.
+  The original ""Closest Target"" and ""Lowest HP Percent"" options remain unchanged. Heroes using these options will not be affected.
+ 
+  F. Basic Attack Targeting Optimizations  
+ We've optimized the targeting mechanics for Basic Attack pursuit, reducing cases where ranged heroes repeatedly switch targets between minions and enemy heroes when pursuing enemies outside their Basic Attack range.
+  After a Basic Attack hits a hero, tapping the Basic Attack button repeatedly within a short time will now prioritize pursuing and re-attacking that same target, unless a higher-priority enemy hero is within Basic Attack range.
+ 
+  G. Movement Control Optimizations  
+ Added a landing indicator for all dash skills passing through obstacles.
+ 
+  H. Sanctum Island Map Updates  
+ We've fully revamped the art assets for Sanctum Island's scene, lord, and base. The new map now offers better visuals while keeping performance nearly on par with the original. This update takes effect immediately, so please make sure all resources are downloaded before entering the game for the complete experience.
+ 
+  I. Simplified Hero Skill Descriptions  
+ To reduce the length of hero skill descriptions and improve readability, we've replaced some commonly used attributes (Attack, Defense, and Max HP) with simple and intuitive icons.
+ 
+  J. Other  
+  1. Optimized           Minsitthar   's Skill 1 description. 
+ 2. Fixed an issue where           Nana   's Skill 2 sometimes dealt abnormal damage. 
+ 3. Fixed an issue where the control duration in           Gloo   's Skill 1 description was incorrect. 
+ 4. Adjusted the camera height after           Layla    upgrades her Ultimate, improving visibility at the bottom of the screen. 
+ 5. Fixed an issue where, in certain situations,           Lieh   's Hybrid Defense bonus would not trigger after killing an enemy within his domain.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,IV. System Adjustments,"A. New Custom Setups  
+ To better accommodate player preferences, we've added custom layouts for medium and large buttons in the Custom UI.
+ 
+  B. Career Achievements  
+ Added the [Claim All] feature, allowing you to claim multiple achievement rewards at once.
+ 
+  C. Collection - The MLabel Skin Label  
+  1. The brand-new TheMLabel skin label is officially launched. 
+ 2. The Aspirants series is officially added to TheMLabel. 
+ 3. Complete the full collection achievement to unlock multiple special privileges and showcase your collector status. 
+ 4. You can also switch to the series' customization item overview to plan your collection. 
+ 5. Added the label story feature, allowing you to learn the lore behind the skin series.  
+  D. Adjusted Mode Unlock Condition  
+ We've adjusted the unlock conditions for the following three modes:
+ 
+  1. [VS A.I. & Custom]: The unlock condition has been adjusted to reaching Elite rank. 
+ 2. [Magic Chess]: The unlock condition has been adjusted to reaching Lv.12. 
+ 3. [1 VS 1]: The unlock condition has been adjusted to reaching Lv.25.  
+  E. Multiplayer Training Camp  
+ Added the Multiplayer Training Camp feature. Access it via [Mode] - [VS A.I. & Custom] - [Multiplayer Training Camp].
+ 
+  F. Ranked Mode Season Settlement  
+  1. S41 will end at 21:59:59 on September 15 (Server Time). 
+ 2. S42 will start from 00:00:00 on September 16 (Server Time). Complete Ranked matches to claim rewards, including S42 Seasonal Skin:           Popol and Kupa    ""Flamehide Thane"" and S42 Avatar Border ""Starward Decade"".  
+ We hope you enjoy the game and wish you the best in your ranked matches!
+ 
+  G. Auction House  
+  1. Added a display status for items marked ""Temporarily Sold Out"" in the Auction House. 
+ 2. Added the Sale Reminder feature. Add an item to your reminder list, and you'll be notified as soon as it becomes available again, provided you're online and not in a match. 
+ 3. Adjusted how owned items are prioritized in the Auction House and updated the related purchasing and usage rules. 
+ 4. Optimized how the Auction House list refreshes after a purchase.  
+  H. Mail Optimizations  
+  1. Optimized the red dot notification for unread mail. The red dot will now appear only when you have unread important mail or unread mail with attachments. 
+ 2. Optimized the display of important system notifications, battlefield reports, and report feedback mail. 
+ 3. Optimized the visuals for mail with attachments.  
+  I. Namecard Feature Revamp  
+ The Namecard feature has been revamped, giving you more ways to express yourself. Check it out to see what's new!
+  Tap any player's avatar to view their Namecard and explore its new features.
+ 
+  1.  Model / Portrait Display:  The new Namecard lets you showcase a 3D model or portrait. 3D models feature an entrance animation that showcases your hero in all their glory. Make your Namecard truly yours! 
+ 2.  ID Card Customization:  Equip multiple ID cards, such as Mythic Medal, Collector, Achievement Hall, Season Info, Live Legend, and personalized info cards. Arrange them freely to show off your best side! 
+ 3.  Namecard Highlights:  Memorable in-game moments—such as earning Legendary or Savage, unlocking skins, and winning tournaments—are automatically added to your Highlights. Other players can give each Highlight a Like or Super Like, and each has its own like count. Show off your best moments! 
+ 4.  Album Namecard Display:  The Album module now supports Namecard display. New content is automatically tagged, so your best moments get seen by other players right away!  
+  J. Super Like  
+ To improve the Like experience, we've made comprehensive upgrades to the Like feature:
+ 
+  1.  Super Like:  Show your friends some extra appreciation with effects that shine brighter than a standard like! 
+ 2.  Like Records:  Added a new page to your Profile where you can view all your like records in one place. You can also like someone back with a single tap. 
+ 3.  Like Shop:  Earning Super Likes lets you build up currency to redeem skins and exclusive banners in the Super Like Shop!  
+  K. Highlights Notification Feature  
+  1. Added a new Highlights Notification area, along with exclusive Highlights Notifications that showcase your own unique highlights. 
+ 2. We've also added several new Highlights Notifications to replace some existing ones, along with new hero-exclusive Highlights Notifications. Check them out in your next match!  
+  L. In-Match Likes  
+  1. We've improved the in-match like experience: the like button now shows which player you're liking, with enhanced notification effects as likes accumulate. 
+ 2. When you trigger certain Highlight Notifications with an ally, you can like each other to activate a series of new teamwork notifications.  
+  M. Battle Achievement Interface  
+  1. Added a new match result screen showcasing your team's honor. It is currently only shown in Ranked, Classic, and MLBB Rising Open. 
+ 2. We've added a new Supreme Medal to reward players with outstanding in-match performance. 
+ 3. Earning MVP will also grant the corresponding Supreme MVP Medal. To balance this, we've also adjusted the requirements for earning other medals accordingly. 
+ 4. We also improved the feedback for likes on the match result screen, making it quicker to like back players who liked you.  
+  N. 10-Player Match Result Screen  
+  1. We now display Highlights Notifications triggered by players during a match, with each displayed icon counting toward the match score. 
+ 2. If there are too many icons, they'll be grouped under a single icon showing the total count. Tap it to view all triggers from the match.  
+  O. Protection Points and Star-raising Points  
+ We've added exclusive Protection Point and Star-raising Point rewards for Supreme Medals. To balance this change, we've adjusted the Star-raising Points and Protection Points for other medals.
+ 
+  P. Season Achievements  
+ We've added Season Achievement rewards. You can now equip them from the Honor Badge screen, or share your Season Achievement level in the lobby and other screens. Starting next season, you'll be able to carry over Season Achievement rewards from the previous season, including Style Plates, Namecards, and Honor Badges, until the end of the current season. We've added new Season Achievement tasks and adjusted the completion requirements for certain levels and tasks, making it easier to progress.
+ 
+  Q. Announcement System Adjustments  
+  [Tab and Content Adjustments] 
+The ""Announcements"" tab will be removed. Important announcements, including patch notes, monthly events, and balance adjustments, will now be moved to the ""News"" tab.
+   [Announcement Notification Update] 
+Announcements will no longer use red dot badges, including those carried over to other menu icons.
+Announcements requiring special attention will instead be marked with a flame icon.
+   [Read Announcement Sorting Update] 
+Once read, an announcement will automatically move to the bottom of the ""News"" tab, making unread announcements easier to find.
+   [Security Announcement Display Update] 
+Security announcements and related content will be temporarily removed. We plan to make them available through other systems in a future patch.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,V. Game Modes/Mode Adjustments,"A. Brawl  
+ Based on recent Brawl hero win and pick rates, we've made balance adjustments.
+   [Hero Balance Adjustments] 
+            Dyrroth     NERF ↓ 
+ 
+  DMG +14% → +8%, DMG Taken -10% → -6%  
+           Barats     NERF ↓ 
+ 
+  DMG Taken +2% → +10%  
+           Sora     NERF ↓ 
+ 
+  DMG Taken +6% → +12%  
+           Hanabi     NERF ↓ 
+ 
+  DMG Taken +18% → +20%  
+           Martis     NERF ↓ 
+ 
+  (New) DMG Taken +6%  
+           Guinevere     NERF ↓ 
+ 
+  DMG Taken -20% → -14%  
+           Beatrix     NERF ↓ 
+ 
+  (New) DMG -6%  
+           Aldous     NERF ↓ 
+ 
+  DMG Taken -16% → -12%  
+           Minotaur     NERF ↓ 
+ 
+  DMG Taken +4% → +8%  
+           Miya     NERF ↓ 
+ 
+  (New) DMG Taken +4%  
+           Marcel     NERF ↓ 
+ 
+  (New) DMG Taken +4%  
+           Edith     NERF ↓ 
+ 
+  DMG Taken +2% → +4%  
+           Irithel     NERF ↓ 
+ 
+  (New) DMG Taken +4%  
+           Esmeralda     NERF ↓ 
+ 
+  (New) DMG -4%  
+           Grock     NERF ↓ 
+ 
+  DMG Taken -20% → -16%  
+           Karrie     NERF ↓ 
+ 
+  (New) DMG -4%  
+           Chip     BUFF ↑ 
+ 
+  DMG +4% → +6%  
+           Granger     BUFF ↑ 
+ 
+  DMG -4% → -2%, DMG Taken -8% → -10%  
+           X.Borg     BUFF ↑ 
+ 
+  (New) DMG Taken -4%  
+           Pharsa     BUFF ↑ 
+ 
+  DMG -6% → -2%  
+           Kaja     BUFF ↑ 
+ 
+  DMG +10% → +12%, DMG Taken -10% → -12%  
+           Joy     BUFF ↑ 
+ 
+  DMG +8% >> +10%, DMG Taken -8% → -12%  
+           Nolan     BUFF ↑ 
+ 
+  DMG Taken -16% → -20%  
+           Harley     BUFF ↑ 
+ 
+  DMG Taken -6% → -14%  
+           Uranus     BUFF ↑ 
+ 
+  DMG Taken +20% → +10%  
+           Kalea     BUFF ↑ 
+ 
+  DMG +14% → +18%, DMG Taken -8% → -12%  
+           Hirara     BUFF ↑ 
+ 
+  DMG Taken -6% → -14%  
+           Valentina     BUFF ↑ 
+ 
+  (New) DMG Taken -10%  
+           Zhuxin     BUFF ↑ 
+ 
+  DMG +10% → +16%, DMG Taken -12% → -16%  
+           Franco     BUFF ↑ 
+ 
+  Greatly reduced skill cooldowns.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,VI. Other,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,VII. Bug Fixes,"Fixed an issue that caused abnormal camera behavior for enemies hit when           Yin    cast or recast his Ultimate.  
+―Mobile Legends: Bang Bang",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,Undocumented changes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.2.16,References,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.2.16,secondary_archive_text_not_developer_verified,unclassified
+2.1.95a,,"Highlights of patch 2.1.95a: 
+  Hero Adjustments  Battlefield Adjustments",https://liquipedia.net/mobilelegends/Patch_2.1.95a,secondary_archive_text_not_developer_verified,unclassified
+2.1.95a,From The Designers,"Hero adjustments have been made based on recent Ranked and professional matches. More adjustments will arrive in the next patch. 
+ Good luck ranking up on the battlefield!",https://liquipedia.net/mobilelegends/Patch_2.1.95a,secondary_archive_text_not_developer_verified,unclassified
+2.1.95a,I. Hero Adjustments,,https://liquipedia.net/mobilelegends/Patch_2.1.95a,secondary_archive_text_not_developer_verified,unclassified
+2.1.95a,II. Battlefield Adjustments,"Equipment Adjustments 
+  Thunderbelt   ▼ Nerf  
+ We've noticed that some Assassins were benefiting too much from Thunder Belt, so we've added the Assassin role to the item's role restrictions. 
+ Effect Adjustment: 50% Effect for Marksman/Mage → 50% Effect for Marksman/Mage/Assassin",https://liquipedia.net/mobilelegends/Patch_2.1.95a,secondary_archive_text_not_developer_verified,unclassified
+2.1.95,,"Highlights of patch 2.1.95: 
+  Revamped Hero Kaja, Nazar King. A highly mobile control Support who masters Primal Lightning to soar freely across the battlefield.  Hero Adjustments  Battlefield Adjustments  System Adjustments  Mode Adjustments",https://liquipedia.net/mobilelegends/Patch_2.1.95,secondary_archive_text_not_developer_verified,unclassified
+2.1.95,From The Designers,"In this patch, we focused on adjusting the strength of some heroes in Brawl to balance their performance in this mode. 
+ Additionally, the long-awaited Chaos Clash returns in a revamped form. We've fully upgraded its map, core mechanics, and buff system. Jump in and check it out! 
+ In the next patch, we will make balance adjustments based on hero performance in mid-to-late-season ranked matches and pick rates from the recently concluded MSC. 
+ Good luck climbing the ranks!",https://liquipedia.net/mobilelegends/Patch_2.1.95,secondary_archive_text_not_developer_verified,unclassified
+2.1.95,I. Revamped Hero,,https://liquipedia.net/mobilelegends/Patch_2.1.95,secondary_archive_text_not_developer_verified,unclassified
+2.1.95,II. Hero Adjustments,,https://liquipedia.net/mobilelegends/Patch_2.1.95,secondary_archive_text_not_developer_verified,unclassified
+2.1.95,III. Hero Adjustments,"Bug Fixes 
+ Fixed an issue where using Purify would grant immunity to Clint's skill 1 damage in certain situations.",https://liquipedia.net/mobilelegends/Patch_2.1.95,secondary_archive_text_not_developer_verified,unclassified
+2.1.95,IV. System Adjustments,"A. Highlight Icons 
+ When more than 3 match result icons are obtained, they will be collapsed, and only the amount will be displayed. 
+ B. Season Achievements 
+ Added the [Claim All] feature, allowing you to claim multiple task rewards at once. 
+ C. Battle Achievement Interface 
+ Battle Achievements will now be categorized. When multiple Highlight achievements of the same type are obtained, the one with the highest level will be displayed by default. 
+ We've added some new match results achievements and adjusted their requirements accordingly. 
+ C. Main Interface Clarity Optimizations 
+ 1. To make the main interface cleaner and more intuitive, we have made the following optimizations. 
+ 2. Simplified the status information in the main interface's friend list. 
+ 3. Simplified the display of the resource bar at the top of the main interface: 
+ a. Tickets are no longer displayed. They can now be viewed in the Shop. 
+ b. When the amount of Gold and the number of owned heroes reach their respective thresholds, the Gold display is collapsed by default but can be expanded manually.",https://liquipedia.net/mobilelegends/Patch_2.1.95,secondary_archive_text_not_developer_verified,unclassified
+2.1.90,,"An update for   Mobile Legends: Bang Bang   has been released on the Original Server for the month of July, year 2026. This includes adjustments, battlefield changes, and in-game events.
+  The update was released on 8 July 2026, 00:00  server time .",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.90,secondary_archive_text_not_developer_verified,unclassified
+2.1.90,I. From the Designers,"We've noticed that the jungle area changes in the new patch have benefited some Tank Junglers too much. Therefore, we're reducing their jungling speed while boosting some underpicked Exp Lane and Jungling heroes.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.90,secondary_archive_text_not_developer_verified,unclassified
+2.1.90,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.90,secondary_archive_text_not_developer_verified,unclassified
+2.1.90,III. Battlefield Adjustments,"A. Jungle Area  
+  Creeps   BUFF ↑ 
+ 
+  Slightly increased the early-to-mid game Gold from Jungle Area resources. 
+ Increased the Base Gold reward of the Thunder Fenrir and Molten Fiend by 20%. 
+ Increased the Base Gold reward of the Horned Lizard, Fire Beetle, and Lava Golem by 15%.  
+  B. Mythical Honor Battlefield  
+
+           Melissa     BUFF ↑ 
+ 
+   Skill 1   BUFF ↑   
+  Cooldown: 4.5-3s → 4-2.5s",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.90,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,,"This page contains patch notes released on the Official Server.   
+
+  
+An update for   Mobile Legends: Bang Bang   has been released on the Original Server for the month of June, year 2026. This includes the new hero           Hirara   , along with hero adjustments, battlefield changes, equipment adjustments and the start of Season 41.
+  The update was released on 17 June 2026, 00:00  server time .",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,From the Designers,"In this patch, we've boosted most traditional Roaming heroes (including Tanks and backline Supports) to help them perform better in the new season. We've also adjusted the early-game pacing in the jungle. Junglers on the leading team now have more flexible farming routes, while Junglers who are behind have more room to maneuver when their jungle is invaded.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,I. New Hero,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,III. Battlefield Adjustments,"A. Control Optimizations  
+  Added the Avatar Quick Cast feature in the skill settings. Under [Lock-on Targeting], you can now drag directional skills directly to a hero's avatar for a quick cast. 
+ Optimized targeting logic in [Lock-on Targeting] mode: Within 3s of losing a hero lock, if no new targets are acquired, the previous lock will be restored. 
+ Optimized the locking status display in [Lock-on Targeting] mode: Casting a skill on a locked enemy hero will no longer change the current hero lock status. 
+ We've optimized the skill caching logic. The enhanced Basic Attacks of the following heroes will now be cached and no longer be interrupted by skills:           Saber   ,           Alucard   ,           Karina   ,           Bane   ,           Clint   ,           Zilong   ,           Lolita   ,           Natalia   ,           Chou   ,           Estes   ,           Hilda   ,           Lapu-Lapu   ,           Gatotkaca   ,           Grock   ,           Argus   ,           Odette   ,           Hylos   ,           Lesley   ,           Gusion   ,           Kaja   ,           Selena   ,           Aldous   ,           Belerick   ,           Thamuz   ,           Harith   ,           Badang   ,           Khufra   ,           Guinevere   ,           Ling   ,           Dyrroth   ,           Masha   ,           Yu Zhong   ,           Khaleed   ,           Mathilda   ,           Phoveus   ,           Aulus   ,           Aamon   ,           Edith   ,           Yin   ,           Julian   ,           Fredrinn   ,           Nolan   ,           Chip   ,           Lukas   , and           Kalea   . 
+ We've optimized the skill buffering mechanic: when your hero is controlled, quickly releasing the skill will stop it from being buffered, preventing accidental casts when the control effect ends.
+  If you release a skill within 0.3s after a control effect is applied to your hero, the skill will not be buffered. 
+ If you release it after 0.3s, the skill will be buffered and cast automatically when the control effect ends.    
+  B. Skill Wheel Aiming Optimizations  
+  Added [Skill Wheel Size] to [Skill Settings], allowing you to adjust the skill wheel size and improve aiming. 
+ Added [Cast Slip Protection] to [Skill Settings], allowing you to adjust the slip protection area size of the skill joystick. Releasing inside the protection area triggers auto-cast. Releasing outside triggers a manual cast.  
+  C. Custom UI Settings Optimizations  
+  Custom UI settings are now supported during matches and take effect immediately after modification.  
+  D. Equipment Adjustments  
+  [Roaming Blessings]  BUFF ↑  
+ 
+  To improve the flexibility of Roaming Blessings, all Roaming Blessings can now gain EXP and Gold by dealing damage, revealing vision, and sharing income from minions and creeps, but the income gained each time has been reduced. 
+ We acknowledge that damage-oriented Roamers can generate Gold for the team by harassing enemies. However, we do not encourage the playstyle of boosting themselves by taking gold from minions and creeps killed by their allies. Therefore, we have extended the duration during which heroes with Roaming Blessings receive reduced Gold from minions and creeps when alone.
+  Duration of Reduced Gold from Minions and Creeps When Alone: 5 min → 8 min 
+ Solo Income from Minions and Creeps in the First 8 Minutes: 50% → 30%    
+  [Roaming Blessing - Dire Hit]  ADJUST ~  (Revamped) 
+ 
+  Gains Force while moving, gradually increasing Movement Speed (up to 40 stacks). Upon reaching 20 stacks, the next skill or Basic Attack consumes all stacks, dealing extra damage based on the number of stacks.  
+  [Roaming Blessing - Conceal]  BUFF ↑  
+ 
+  Cooldown: 80s → 60s  
+  [Rapid Boots]  ADJUST ~  
+ 
+  In the current fast-paced meta, combats occur more frequently, leaving less time to be out of combat. Therefore, we've removed the out-of-combat Movement Speed boost and increased the base Movement Speed.  
+  Movement Speed: 65 → 55 
+ Unique Passive - Side Effect:  Removed   
+  [Berserker's Fury]  BUFF ↑  
+ 
+  We've noticed that Crit-based heroes were struggling to see play, as their damage against frontline heroes fell far behind that of Attack Speed and Effect heroes. To address this, we've given Crit-based heroes more ways to damage frontline heroes, while keeping their damage against the backline unchanged.  
+  Physical Attack: 65 → 60 
+ Crit Damage: 40% → 30% 
+ Unique Passive - Doom (Revamped): When Basic Attacks Crit, they deal extra True Damage equal to 12% of the damage before reduction.  
+  E. Jungle Adjustment  
+  [Retribution]  BUFF ↑  
+ 
+  To alleviate Jungler heroes' weakness when invaded by multiple enemies in the early game, we've made some optimizations and provided more possible jungle routes.  
+  Basic Retribution Damage: 520 (+ 80 × Hero Level) → 750 (+ 150 × Hero Level) 
+ Advanced Retribution Damage: 780 (+ 120 × Hero Level) → 750 (+ 150 × Hero Level)  
+  [Creeps]  ADJUST ~  
+ 
+  Reduced the base EXP of Thunder Fenrir and Molten Fiend, and increased the base EXP of other creeps, while keeping the total EXP needed to reach Lv. 4 by killing 5 creeps unchanged. 
+ Killing the Horned Lizard, Fire Beetle, and Lava Golem will immediately level you up to Lv. 2, and their first respawn time has been moved up to 25s. 
+ Increased the base HP of the Horned Lizard, Fire Beetle, Lava Golem, and Thunder Fenrir, and reduced the base HP of the Molten Fiend. 
+ Slightly increased the late-game Gold rewards provided by the Horned Lizard, Fire Beetle, Lava Golem, Thunder Fenrir, and Molten Fiend.  
+  F. Other Adjustments  
+  [UI Optimizations for Resplendent Skins in the Hero Selection Screen] 
+ 
+  Optimized the UI for Resplendent Skins in the Hero Selection Screen. During the Pick & Ban phase, once a player confirms a Resplendent Skin, all players in the match will immediately see its visual effects. Different dragonshard colors correspond to exclusive visual effects.  
+  [Ultimate Visual Effect Adjustments for Certain Heroes] 
+Added and improved the visual effect indicators for the Ultimate of certain heroes:
+ 
+            Pharsa   : Added a visual effect indicator on the Ultimate button after using the Ultimate. 
+           Harith   : Added a visual effect indicator on the Skill 2 button after using the Ultimate. 
+           Ixia   : Added a visual effect indicator on the Enhanced Basic Attack button after using the Ultimate.  
+  G. Mythical Honor Battlefield  
+  As MLBB's player base and hero roster grow, we are testing a new balancing approach: applying hero stat adjustments specifically to the Mythical Honor Battlefield. Our goal is to promote hero diversity in high-rank and tournament matches without affecting the experience in other ranks.  
+           Alpha     BUFF ↑ 
+ 
+       Ultimate       Ultimate     BUFF ↑   
+  Cooldown: 20-16s → 16-12s  
+           Edith     BUFF ↑ 
+ 
+       Skill 2       Skill 2     BUFF ↑   
+  Cooldown: 10-8s → 8.5-6.5s  
+           Dyrroth     BUFF ↑ 
+ 
+       Skill 2       Skill 2     BUFF ↑   
+  Abyss Enhanced reduces the target's Physical Defense by: 60% → 75%  
+           Melissa     BUFF ↑ 
+ 
+       Skill 1       Skill 1     BUFF ↑   
+  Cooldown: 5-3.5s → 4.5-3s  
+           Cecilion     BUFF ↑ 
+ 
+       Passive       Passive     BUFF ↑   
+  Max Mana Increase and Mana Regen Upon Skill Hit: 10 → 12  
+
+  
+ 
+  H. Bush Vision Optimizations  
+  Optimized the delayed vision loss logic when entering or leaving bushes: The vision delay now only applies when both sides are visible to each other, ensuring a more consistent experience during bush encounters.  
+  [Entering a Bush] 
+ 
+  When entering a bush with an enemy hero nearby, the player will enter the Conceal state after a 330ms delay → When entering a bush with an enemy hero nearby and both sides are visible to each other, the player will enter the Conceal state after a 330ms delay  
+  [Leaving a Bush] 
+ 
+   New Effect:  When a player leaves a bush, enemy heroes inside the bush remain visible for 330ms.  
+  I. Layla Skill Description Optimization  
+  Optimized the descriptions of           Layla   's Skill 2 and Passive to better match the actual effects and make them easier to understand.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,IV. System Adjustments,"A. Ranked  
+  S40 will end at 21:59:59 on 06/16 (Server Time). 
+ S41 will start from 00:00:00 on 06/17 (Server Time). Complete Ranked matches to claim rewards, including S41 Seasonal Skin:           Zhask    ""Icespawn Scourge"" and S41 Avatar Border ""Scarlet Embers"".  
+  We wish you an enjoyable gaming experience and smooth rank progression!  
+  B. Highlights  
+  [Feature Overview] 
+ 
+  After a match, players with outstanding performance will have the option to generate Highlights. Once confirmed, the cloud will automatically create the Highlights for the match without affecting game performance. When the Highlights are ready, players can download and save them, or tap [Share] to post them on social media.  
+  [Rules] 
+ 
+  Highlights are currently only available in Classic and Ranked modes. 
+ Supports two Highlight generation methods: [Use Template] and [Without Template]. Template Highlights include built-in music and cinematic effects. You can switch between these methods before each generation. 
+ Tap the prompt on the post-match screen to create the video. Once it's ready, you can view it via Live > My Videos. 
+ If you miss the prompt on the post-match screen, you can also create it via Live > My Videos > Match Replays.  
+  C. Other Adjustments  
+  [Hero Difficulty Rating Update] 
+ 
+  To provide more accurate hero roles and in-match difficulty references, we've re-evaluated and updated the difficulty ratings for most heroes on the Official Server. The new ratings will better reflect the current match environment. 
+ The specific changes have been synced to each hero's details screen. Please feel free to check them out.  
+  [Twilight Coin Sacred Statue Updates] 
+ 
+            Kimmy    ""Sky Blazer"" Sacred Statue will be available soon—estimated 06/17. Stay tuned.  
+  [Auction House Optimizations] 
+ 
+  Added a Recent Sale Price display to the [Buy] and [Sell] screens. Tap to view the item's last 20 sale prices.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,V. Game Modes/Mode Adjustments,"A. Brawl  
+  [Map Visual Updates] 
+ 
+  The new Necrokeep-themed Brawl map is here! The Land of Dawn faces an unprecedented crisis. Upon the walkways of Necrokeep, invaders driven by greed attempt to completely unleash the Mist. In response, Queen Vexana has chosen to awaken her defender army of the Mist's seal to stand ready. On this narrow path, a fight to the death is inevitable! Every warrior must hold the line and keep the curse of the Mist sealed. For the future of the Land of Dawn, let the Brawl begin!  
+  [Map Mechanics Adjustments] 
+ 
+  Equipment can still be purchased for 5s after leaving the Base, but this will end early upon entering combat. 
+ Added a new showcase skill. Use it to display your Recall animations and visual effects. This skill provides no actual effects. 
+ Extended the barrel's duration to 30s. It can be picked up again 60s after the initial pickup. The pickup cooldown is tied to each hero, allowing multiple players to pick up barrels at the same time. 
+ Added Flying Clouds near the Base, allowing players to quickly reach the battlefield. Its cooldown will reset upon respawn.  
+  [Hero Pool Updates] 
+ 
+  New Hero Added to the Brawl Random Hero Pool:           Faramis   .  
+  [Hero Balance Adjustments] 
+ 
+  Based on recent Brawl hero win and pick rates, we've made balance adjustments.  
+           Aulus     NERF ↓ 
+ 
+  (New) DMG Dealt -4%; (Removed) DMG Taken -8%  
+           Sun     NERF ↓ 
+ 
+  DMG Taken: -6% → +2%  
+           Gloo     NERF ↓ 
+ 
+  DMG Taken: -10% → -2%  
+           Lapu-Lapu     NERF ↓ 
+ 
+  (New) DMG Dealt -6%  
+           Leomord     NERF ↓ 
+ 
+  DMG Taken: -4% → +2%  
+           Alice     NERF ↓ 
+ 
+  (New) DMG Dealt -6%  
+           X.Borg     BUFF ↑ 
+ 
+  (New) DMG Dealt +4%  
+           Granger     BUFF ↑ 
+ 
+  DMG Taken: -4% → -8%  
+           Franco     BUFF ↑ 
+ 
+  (Removed) DMG Dealt +8%; DMG Taken: -24% → -20%; (New) Reduces Skill 1 and Ultimate cooldown in Brawl.  
+
+  
+ [Mechanics Balance Adjustments] 
+ 
+  To optimize the mid-to-late game pacing in Brawl and improve minions' pushing ability against Magic heroes, we've adjusted the attributes of enhanced minions after 12 minutes.  
+   [Enhanced Melee Minion]  BUFF ↑  
+  Base Magic Defense: 30 → 40   
+  [Enhanced Siege Minion]  BUFF ↑  
+  Base Magic Defense: 30 → 50; Magic Defense Growth: 5 → 6",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,VI. Other,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,VII. Bug Fixes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,Undocumented changes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.88,References,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.88,secondary_archive_text_not_developer_verified,unclassified
+2.1.67a,,"Highlights of patch 2.1.67a: 
+  Hero Adjustments",https://liquipedia.net/mobilelegends/Patch_2.1.67a,secondary_archive_text_not_developer_verified,unclassified
+2.1.67a,From The Designers,We have adjusted some heroes based on the data from the New Patch. We also aim to increase the survivability of a few roaming Tanks and will make further adjustments to more Roamers in future patches.,https://liquipedia.net/mobilelegends/Patch_2.1.67a,secondary_archive_text_not_developer_verified,unclassified
+2.1.67a,I. Hero Adjustments,,https://liquipedia.net/mobilelegends/Patch_2.1.67a,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,,"This page contains patch notes released on the Official Server.   
+
+  
+An update for   Mobile Legends: Bang Bang   has been released on the Original Server for the month of April, year 2026. This includes the revamp hero           Aulus   , along with adjustments, battlefield changes and in-game events.
+  The update was released on 21 April 2026, 00:00  server time .",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,From The Designers,"In this patch, we've adjusted the durability attributes of Gold Lane Marksmen based on their early-game laning strength and late-game power. Those with strong early-game laning capabilities have lower base durability, while those with high late-game mobility or long range have lower durability growth. We've also adjusted their base Movement Speed attribute based on their mobility. We've also adjusted Mana Costs for most Gold Lane Marksmen so they are closer to the average Mana Costs of Marksmen.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,I. New Hero,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,III. Battlefield Adjustments,"A. Lane Adjustment  
+            Badang     
+  Lane: Exp Lane/Roaming → Roaming/Exp Lane  
+            Gloo     
+  Lane: Exp Lane / Roaming → Roaming / Exp Lane  
+            Harith     
+  Lane: Gold Lane/Mid Lane → Gold Lane/Jungling  
+  B. Equipment Adjustment  
+        Dominance Ice   BUFF ↑   
+  [Unique Passive - Fortress Shield]  BUFF ↑  
+ Effect Range: 3.5 → 5 
+ [Unique Passive - Lifebane]  BUFF ↑  
+ Effect Range: 3.5 → 5  
+        Starlium Scythe   ADJUST ~   
+  Reverted the passive's cooldown, while reducing its damage and slow effect per instance. We also optimized the build path, allowing heroes like Harith to gain Cooldown Reduction from this equipment more quickly. 
+ [Unique Passive - Crisis]  ADJUST ~  
+ Cooldown: 5s → 1.5s 
+ Damage: 100 (+100% Total Magic Power) → 90 (+60% Total Magic Power) 
+ Slow Effect: 40% → 15% 
+ [Build Path]  ADJUST ~  
+ Azure Blade + Mystic Container + Magic Wand → Azure Blade + Book of Sages + Magic Wand  
+        War Axe   ADJUST ~   
+  Updated the icon for War Axe. 
+ Carrying on Aulus' spirit, the War Axe has been reforged in rage with a brand new look.  
+  C. Emblem Adjustments  
+            Marksman Emblem     BUFF ↑   
+  Adaptive Penetration: 5% → 10%  
+  D. Tidal Gold Rush Gameplay  
+  Complete matches in Classic, Ranked, or MLBB Rising Open to get extra Tidal Bounty Chests and Treasure Hunt Coins, which can be exchanged for event rewards. For more details, please refer to the in-game event screen. 
+ [Available Time]
+  04/30- 06/28 (Server Time)   
+ [How to Obtain Treasure Hunt Coins]  
+  [Team Rewards]: Treasure Hunt Coin amount varies by action
+  Each time your team kills the Turtle. 
+ Each time your team kills the Lord (starting from the 2nd kill). 
+ Each time your team destroys a Turret. 
+ When your team picks up Treasure Hunt Coins dropped on the map. 
+ For every 5,000 Gold increase in your team's total Gold.   
+ [Individual Rewards]: Treasure Hunt Coin amount varies by action
+  Each time you kill an enemy hero. 
+ Each time you get an assist. 
+ Each time you trigger an in-match Highlight Notification.   
+ [Winning the match]: Winning the match grants 100% of the Treasure Hunt Coins, while losing grants only 50%**]
+  [How to Obtain Chests]
+  When your team kills the Lord for the first time, all team members get 1 Chest, regardless of the match result.   
+ [Match Drop Limits]
+  Up to 3 Chests per day. 
+ Up to 300 Treasure Hunt Coins per match, and up to 600 Treasure Hunt Coins per day (excluding those obtained from Chests).      
+  E. Art Asset Adjustments  
+  Adjusted the visual display for Bane ""Castle Master"", Bane ""Warlord"", Bane ""Underworld Outlaw"", Bane ""Soul Defiler"", Bane ""Lord of Scalding Seas"", Bane ""Lord of Night's Gloom"", Bane ""Lord of Nether Fire"", Roger ""Dr Beast"", Balmond ""Bioroid"", Chou ""Dragon Boy"", Yi Sun-shin ""Apocalypse Agent"", Akai ""Monk"", Akai ""Kung Fu Monk"", Akai ""Stream Recluse"", Karina ""Black Pearl"", Grock ""V.Ε.Ν.Ο.Μ. Monitor Lizard"", and Baxia ""Ba-rista"".  
+  F. Text Adjustments  
+  Adjusted the descriptions of some texts. 
+ Temporarily removed some voice lines. They will be adjusted and brought back in future patches.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,IV. System Adjustments,"[Surprise Flip]  
+  [New Rewards & Item Adjustments]
+  Surprise Flip will grant special rewards for a limited time during the ALLSTAR event. Check out the reward preview once the event begins for more details.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,V. Mode Adjustment,"Frozen Sea Showdown  
+  [Guide]
+  Welcome to [Frozen Sea Showdown]! This is a fast-paced 4VS4 Franco match. The first team to reach 30 kills wins. Every player has a longer Iron Hook, which can pull allies to safety and drag enemies back on the return! Destroy Chests to grant passives to your whole team, or kill Crabs to gain a special skill from the Frozen Sea! Each kill on an enemy hero increases your level, making your chains longer, your hooks larger, and your Movement Speed faster. Watch your positioning, land your hooks, and become the new Frozen King!   
+ [Available Time]
+  Available from 04/23 to 05/06 (Server Time).    
+  Tide Siege  
+  [Guide]
+  In Tide Siege, 3 players team up to choose a lineup from a specific pool of heroes and defend the Base against waves of monsters. The strength of attacking monsters increases with each wave, and a boss joins the battle every 6 waves. However, heroes will also gradually gain powerful buffs and massive attribute boosts. 
+ Tide Siege includes Standard Mode and Endless Mode. Standard Mode features 18 waves of monsters, while Endless Mode adds 42 extra waves of random monster attacks.   
+ [Available Time]
+  Standard Mode is expected to open on 05/07, and Endless Mode on 05/08. Additionally, Alpha will be available on 05/12 and Cecilion on 05/15.    
+  Brawl  
+  Based on recent Brawl hero win and pick rates, we've made the following balance adjustments.
+  [Hero Balance Adjustments]    
+            Argus     NERF ↓   
+  New: Damage Dealt -4%  
+            Chip     BUFF ↑   
+  New: Damage Dealt +4%  
+            Estes     NERF ↓   
+  Healing Effect: -30% → -40%  
+            Fanny     BUFF ↑   
+  Damage Taken: -16% → -24%  
+            Freya     NERF ↓   
+  Damage Taken: -14% → -8%  
+            Gatotkaca     BUFF ↑   
+  Damage Taken: +14% → +10%  
+            Gloo     NERF ↓   
+  Damage Taken: -16% → -10%  
+            Granger     BUFF ↑   
+  New: Damage Taken -4%  
+            Hanabi     NERF ↓   
+  Damage Taken: +10% → +16%  
+            Hanzo     BUFF ↑   
+  Damage Dealt: +16% → +20%, Damage Taken: -12% → -14%  
+            Kadita     NERF ↓   
+  Damage Dealt: +12% → +8%  
+            Lancelot     BUFF ↑   
+  New: Damage Taken -4%  
+            Leomord     NERF ↓   
+  Damage Taken: -10% → -4%  
+            Natan     NERF ↓   
+  Damage Dealt: -8% → -10%; New: Damage Taken +8%  
+            Sun     NERF ↓   
+  Damage Taken: -10% → -6%  
+            Uranus     NERF ↓   
+  New: Healing Effect -8%  
+            Wanwan     BUFF ↑   
+  Damage Dealt: +4% → +8%  
+            Zhuxin     BUFF ↑   
+  Damage Taken: -12% → -16%",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,VI. Event Adjustment,"ALLSTAR Events
+ 
+  The [Tidal Treasure Hunt] event will be available from 04/30 to 06/28 (Server Time). The event features limited drops of rare rewards, such as real gold jewelry and in-game Diamonds. You can also get the new exclusive skin Yu Zhong ""Tidescale Sealord"" and the painted skin Yu Zhong ""Fathomless Sealord"". Spawn effects, battle emotes, a limited-time new vehicle, and limited-time banners are also up for grabs. 
+ The [Tide Clash 5vs5] event will be available from 05/08 to 06/16 (Server Time). It supports both Team Mode and Solo Mode. Participate once to get a guaranteed Bait. 
+ The [Tidal Boost] event will be available from 05/08 to 06/16 (Server Time). Multiple spending tiers have been added, allowing you to get more Treasure Hunt Coins for the Tidal Treasure Hunt event. 
+ The [Tidal Fishing] mini-game will be available from 05/15 to 06/28 (Server Time). Complete the Fish Collection to unlock achievements. Collect 5 Legendary Fish to get an extra exclusive battle emote.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,VII. Bug Fixes,"-
+ 
+―Mobile Legends: Bang Bang",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,Undocumented changes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.67,References,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.67,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,,"This page contains patch notes released on the Official Server.   
+
+  
+An update for   Mobile Legends: Bang Bang   has been released on the Original Server for the month of March, year 2026. This includes the new hero           Marcel   , along with adjustments, battlefield changes and in-game events.
+  The update was released on 11 March 2026, 00:00  server time .",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,From The Designers,"In this patch, we have adjusted the attributes and Mana Costs of most Mid Lane Mages to bring them closer to the average level. We have also made specific adjustments to certain strong and weak Mages. We hope to see more heroes picked in the Mid Lane.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,I. New Hero,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,III. Battlefield Adjustments,"A. Equipment Adjustment  
+       Concentrated Energy   BUFF ↑ 
+ 
+  Slightly increased its Magic Power bonus.  
+  [Attribute]  BUFF ↑   
+  Magic Power: 70 → 75  
+
+  
+      Dominance Ice   ADJUST ~ 
+ 
+  Increased the range of the equipment's Healing Reduction effect, and reduced the Hybrid Defense range to match it.  
+  [Unique Passive - Fortress Shield]  NERF ↓   
+  Trigger Range: 5 units → 3.5 units  
+  [Unique Passive - Lifebane]  BUFF ↑   
+  Reduces attacker's HP Regen when taking damage → Reduces HP Regen of enemies within 3.5 units  
+
+  
+      Enchanted Talisman   BUFF ↑ 
+ 
+  For Mages with Cooldown Reduction builds, equipping 10% Cooldown Reduction from Talents and purchasing Enchanted Talisman often leads to a 5% excess in Cooldown Reduction. Therefore, we have reduced the Cooldown Reduction while significantly increasing Magic Power, to ensure that Mages using this equipment do not lose too much damage.  
+  [Attributes]  ADJUST ~   
+  Magic Power: 50 → 75 
+ Max HP: 250 → 300 
+ Cooldown Reduction: 20% → 15%  
+  [Price]  NERF ↓   
+  1870 → 2070  
+  [Build Path]  ADJUST ~   
+  Tome of Evil + Magic Necklace + Book of Sages → Tome of Evil + Magic Necklace + Magic Wand  
+
+  
+      Feather of Heaven   BUFF ↑ 
+ 
+  Slightly increased its Magic Power bonus.  
+  [Attributes]  BUFF ↑   
+  Magic Power: 55 → 60  
+
+  
+      Glowing Wand   BUFF ↑ 
+ 
+  Slightly increased its Magic Power bonus and reduced its HP bonus. 
+ Adjusted price to align with the Sea Halberd.  
+  [Attributes]  ADJUST ~   
+  Magic Power: 50 → 60 
+ Max HP: 400 → 300  
+  [Price]  BUFF ↑   
+  2150 → 2050  
+
+  
+      Guardian Helmet   BUFF ↑ 
+ 
+  Improved survivability against burst damage.  
+  [Unique Passive - Defender]  BUFF ↑   
+  HP Regen from Excess Damage: 20% → 30%  
+
+  
+      Holy Crystal   NERF ↓ 
+ 
+  The Magic Power provided by this equipment far exceeds its price. We have reduced its Magic Power and reallocated some of it to other Mage equipment.  
+  [Attribute]  NERF ↓   
+  Magic Power: 185 → 165  
+
+  
+      Ice Queen Wand   ADJUST ~ 
+ 
+  Increased the control effects and reduced its Magic Power bonus.  
+  [Attribute]  NERF ↓   
+  Magic Power: 75 → 60  
+  [Unique Passive - Ice Bound]  BUFF ↑   
+  Internal Cooldown per Stack: 1s → 0.4s  
+
+  
+      Oracle   NERF ↓ 
+ 
+  Slightly reduced the equipment's shield and HP Regen effect.  
+  [Unique Passive - Bless]  NERF ↓   
+  Increased Shield and HP Regen Effect: 30% → 25%  
+
+  
+      Starlium Scythe   BUFF ↑ 
+ 
+  Slightly increased its Magic Power bonus.  
+  [Attribute]  BUFF ↑   
+  Magic Power: 70 → 75  
+
+  
+      Tome of Evil   ADJUST ~ 
+ 
+  Adjusted its attributes and build path for smoother Mana Regen growth.  
+  [Attributes]  ADJUST ~   
+  Magic Power: 35 → 30 
+ Cooldown Reduction: 8% → 10% 
+ Mana Regen: 4 → 2  
+  [Build Path]  ADJUST ~  
+ Mystery Codex + Book of Sages → Magic Necklace + Book of Sages  
+
+  
+ 
+  B. Emblem Adjustments  
+           Fighter Emblem     NERF ↓ 
+ 
+  The Fighter Emblem was too versatile, so we've slightly reduced its Attack bonus.  
+  [Attribute]  NERF ↓   
+  Adaptive Attack: 22 → 16  
+
+  
+          Marksman Emblem     ADJUST ~ 
+ 
+  To improve the uniqueness of the Marksman Emblem, we've changed the Lifesteal attribute to Adaptive Penetration.  
+  [Attribute]  ADJUST ~   
+  5% Lifesteal → 5% Adaptive Penetration  
+
+  
+ 
+  C. Battlefield Attribute Adjustment  
+ [Ranged Minion]
+ 
+  Slightly increased the lane clearing speed of Mid Lane mage minions.  
+  Base HP: 1288 >> 1188  
+  D. Other Adjustment  
+ [In-Match System Optimizations]
+ 
+  Scoreboard: Tap the Team Gold area at the top to send a signal showing the Gold difference. 
+ Scoreboard: Tap the Bounty area on a hero's avatar to send the hero's Bounty amount. 
+ When your team is behind in Gold and the enemy has a hero with a high Bounty, the system will automatically send a chat message regarding that hero.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,IV. System Adjustments,"A. Ranked Mode  
+ S39 will end at 21:59:59 on 03/10 (Server Time).
+  S40 will start from 00:00:00 on 03/11 (Server Time). Complete Ranked matches to claim rewards, including S40 Seasonal Skin: Chip ""Player One"" and S40 Avatar Border ""Decisive Moment"".
+  We wish you an enjoyable gaming experience and smooth rank progression!
+ 
+
+  
+ 
+  B. Battle Loading Adjustments  
+  To bring you a better gaming experience, we have optimized the battle loading interface experience and revamped the art style.  
+
+  
+ 
+  [New Chat System]  
+  During battle loading, you can chat with teammates to discuss tactics in real-time and send Battle Emotes visible to all players. You can also cast fun Interactive Effects on allies and enemies (only available on high-performance devices).  
+
+  
+ 
+  [Customizable Honor Badges]  
+  During battle loading, you can customize and select multiple Honor Badges to display, showing off your various honors.  
+
+  
+ 
+  [Supreme Sacred Statue Portrait Display]  
+  Supreme Sacred Statues have been fully upgraded. After obtaining such a statue, you can enable the Portrait Rotation feature in [Preparation], allowing it to alternate with your hero skin portrait during battle loading.  
+
+  
+ 
+  [New Interface Style]  
+  The art style of the battle loading interface has been fully revamped, with cool visual effects bringing a fresh battle experience.  
+
+  
+ 
+  [Beginner Experience Optimization]  
+  Optimized the tip tutorials during battle loading: The new tips system will customize gameplay recommendations and strategies based on your hero and combat habits.  
+
+  
+ 
+  [Restriction]  
+  To ensure a smooth gaming experience, this optimization is only available on devices with more than 2 GB of RAM.  
+
+  
+ 
+  C. MLBB Rising Open New Season Available  
+  The new season of MLBB Rising Open begins on 03/09 at 00:00:00. Top honorary titles and massive Diamond rewards await! 
+ Added Season and Division displays to the MLBB Rising Open bracket.  
+
+  
+ 
+  D. Other System Optimizations  
+  Added an ""In Practice"" online status to the Friend List for friends who are in Practice mode. 
+ Optimized some interaction experiences for Season Achievements.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,V. Mode Adjustments,"Mayhem Mode Returns 
+ [Available Time]  
+  To meet the passionate expectations of our players, [Mayhem] mode will return for a limited time with some new heroes!
+  Available: 03/27/2026 - 04/22/2026    
+  [Guide]  
+  In [Mayhem] mode, players can freely choose their favorite heroes from owned heroes, mode-specific free heroes, and heroes unlocked by Trial Cards. 
+ Heroes will receive tailored super skill enhancements. Heroes start at Lv.4 with faster Gold gain and reduced Arrival cooldown. Let the mayhem begin!  
+  [New Heroes]  
+  New available heroes: Freya, Eudora, Granger, Alpha, Layla, Yu Zhong, Cici, Leomord, Belerick, Badang, X.Borg, Nolan, Zetian, Obsidia, and Sora.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,VI. Event Adjustment,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,VII. Bug Fixes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,Undocumented changes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.61,References,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.61,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,,"This page contains patch notes released on the Official Server.   
+
+  
+An update for   Mobile Legends: Bang Bang   has been released on the Original Server for the month of January, year 2026. This includes the revamp hero           Eudora   , along with adjustments, battlefield changes and in-game events.
+  The update was released on 28 January 2026, 00:00  server time .",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,From The Designers,"In this patch, we have adjusted some heroes based on their performance in the M7 and the new season's Ranked matches. As the M Championship has just concluded, more hero adjustments will undergo testing on the Advanced Server and be released in the next patch. Good luck ranking up on the battlefield!",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,I. New Hero,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,III. Battlefield Adjustments,"A. Lane Adjustment  
+  Recommended Lane & Equipment Optimization  
+  To adapt to the current laning meta, we have optimized the recommended lane and recommended equipment for certain heroes based on the latest match data and player feedback.  
+
+  
+ 
+  B. Equipment Adjustment  
+       Demon Hunter Sword   NERF ↓ 
+ 
+  Slightly nerfed the equipment's HP recovery potential.  
+  [Unique Passive - Devour]  NERF ↓  
+ HP Regen: 20 (+ 4* Hero Level) → 10 (+ 4* Hero Level)  
+
+  
+ 
+  C. Emblem Adjustments  
+ -
+ 
+
+  
+ 
+  E. Art Asset Adjustments  
+           Angela   
+ 
+  Enriched the animations and visual effects of her puppet while attached.  
+
+  
+ 
+  F. Text Adjustments  
+ -",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,IV. System Adjustments,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,V. Mode Adjustment,"Overdrive Mode Returns  
+ To meet Summoners' expectations, Overdrive Mode will return soon with new heroes.
+ 
+  Available Time: Limited full-day access starting 02/08/2026.  
+  [Guide]  
+  In the Overdrive Mode, the system will randomly assign two heroes to players. They are selected from owned heroes, mode-specific free heroes, and heroes unlocked by trial cards. Heroes will be significantly enhanced, gaining high Cooldown Reduction, unlimited Mana and Energy Regen, 3 additional equipment slots, and a maximum level increase to 100! Unleash insane attack speed and limitless play!  
+  [New Heroes]  
+  Added new random heroes: Alice, Bane, Yi Sun-shin, Hilda, Lapu-Lapu, Karrie, Harley, Grock, Diggie, Zhask, Valir, Uranus, Kaja, Selena, Lunox, Kimmy, Minsitthar, Kadita, Faramis, Khufra, Terizla, Lylia, Baxia, Masha, Gloo, Aulus, Aamon, Valentina, Fredrinn, Joy, Arlott, Ixia, Nolan, Chip, Kalea, and Obsidia.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,VI. Event Adjustment,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,VII. Bug Fixes,"Atlas   
+ 
+  Fixed the abnormal Movement Speed Bonus gained by Atlas when casting Skill 2 in the Base.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,Undocumented changes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.47,References,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.47,secondary_archive_text_not_developer_verified,unclassified
+2.1.40a,,"Highlights of patch 2.1.40a: 
+  Hero Adjustments  Battlefield Adjustments  Equipment Adjustments",https://liquipedia.net/mobilelegends/Patch_2.1.40a,secondary_archive_text_not_developer_verified,unclassified
+2.1.40a,I. Hero Adjustments,,https://liquipedia.net/mobilelegends/Patch_2.1.40a,secondary_archive_text_not_developer_verified,unclassified
+2.1.40a,II. Battlefield Adjustments,"Creeps 
+ Reduced Gold rewards from legend creeps in the early and mid game to provide more room for growth for late-game lineups. 
+ Lord 
+ Base Gold Reward: 80 → 50 
+ Gold Reward Increase Per Minute: 8 → 10 
+ Minions 
+ Increased the farming speed of Mid Lane heroes in the early to mid game to provide more viability for damage Mages. 
+ Minions 
+ Ranged Minion Base Gold Reward: 21 → 25 
+ Turtle 
+ Base Gold Reward: 40 → 30",https://liquipedia.net/mobilelegends/Patch_2.1.40a,secondary_archive_text_not_developer_verified,unclassified
+2.1.40a,III. Equipment Adjustments,"Genius Wand   ▲ Buff  
+  The late-game Magic Defense of some heroes has increased in recent patches, so we've increased this equipment's Magic Defense reduction effect in the late game.  
+  Unique Passive - Magic  -  ▲ Buff  Magic Defense Reduction per Stack: 3 + (0.3*Hero Level) → 2.5 + (0.5*Hero Level) 
+  Glowing Wand   ▼ Nerf  
+  It is a bit too well-rounded as a utility Magic equipment, so we've reduced its damage capability.  
+  Attribute  -  ▼ Nerf  Magic Power: 75 → 50 
+  Lightning Truncheon   ▲ Buff  
+  Compared to Wishing Lantern, Lightning Truncheon deals lower damage most of the time. Therefore, we've increased its damage in the early to mid game.  
+  Unique Passive - Magic  -  ▲ Buff  Base Damage: 170 → 255 
+  War Axe   ▼ Nerf  
+  War Axe was too well-rounded, providing Attack, HP, Cooldown Reduction, extra damage, and sustainability. Therefore, we've reduced its sustainability.  
+  Attributes   ▼ Nerf  12% Spell Vamp → 8% Spell Vamp 
+  Wishing Lantern   ▼ Nerf  
+  Reduced damage potential against low HP heroes.  
+  Unique Passive - Magic]   ▼ Nerf  Damage required to trigger Butterfly Goddess: 800 → 900",https://liquipedia.net/mobilelegends/Patch_2.1.40a,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,,"This page contains patch notes released on the Official Server.   
+
+  
+An update for   Mobile Legends: Bang Bang   has been released on the Original Server for the month of December, year 2025. This includes the new hero           Sora   , along with adjustments, battlefield changes and in-game events.
+  The update was released on 18 December 2025, 00:00  server time .",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,From The Designers,"In this patch, we continue to optimize the experience for Roaming heroes, including some less-used ones and various Roaming Blessings. We hope every Roaming hero can show their unique strengths. Good luck ranking up on the battlefield!",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,I. New Hero,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,III. Battlefield Adjustments,"A. Lane Adjustment  
+  Recommended Lane & Equipment Optimization  
+  To adapt to the current laning meta, we have optimized the recommended lane and recommended equipment for certain heroes based on the latest match data and player feedback.  
+
+  
+ 
+  B. Equipment Adjustment  
+ [Roaming Blessings]
+ 
+  Different types of Roaming heroes have different playstyles, so we've reworked how some Roaming Blessings gain extra Gold and EXP. 
+ As match time increases, Gold from minions and creeps rises, while vision reveals and damage opportunities for roamers decrease in the late game. Therefore, we've adjusted the reward values for Roaming heroes' different actions to balance the Gold income of different Roaming styles.  
+ [All Blessings]  BUFF ↑ 
+ 
+  Gold Gained from Vision Reveal: 30 → 30 (+ 1* Hero Level) 
+ EXP Gained from Vision Reveal: 30 in first 2 min, 60 after 2 min → 25 + (5* Hero Level) 
+ Gold Gained Every 5s After 8 Min: 9 → 10 
+ EXP Gained Every 5s After 8 Min: 18 → 20  
+
+  
+          Active - Conceal    &           Passive - Dire Hit     ADJUST ~ 
+ 
+  No longer gains income from minions and creeps killed by nearby allies.  
+  New Effect: Gain (30 + 2* Hero Level) Gold and (20 + 8* Hero Level) EXP after dealing damage to enemy heroes. Cooldown: 15s.  
+
+  
+          Passive - Encourage    &           Passive - Favor     NERF ↓ 
+ 
+  Income from Minions and Creeps Killed by Nearby Allies: 40% → 35%  
+           Passive - Encourage     ADJUST ~ 
+ 
+  Grants nearby allied heroes 20 Hybrid Defense.  
+
+  
+      Demon Hunter Sword   BUFF ↑ 
+ 
+  Enhanced hero's sustainability provided by the three-piece Attack Speed equipment set.  
+       Attributes       Attributes     NERF ↓   
+  Removed 8% Lifesteal.  
+  [Unique Passive - Devour] (Rework)  
+  Basic Attacks grant 2% Lifesteal → Each Basic Attack recovers (20+4* Hero Level) HP, and counts as an Attack Effect  
+
+  
+      Rose Gold Meteor   ADJUST ~ 
+ 
+  Adjusted the equipment scaling to make it easier to reach the max Hybrid Defense from equipment. Removed the dependency on Lifesteal from Basic Attacks to improve flexibility, and slightly reduced Physical Attack for balance.  
+       Attributes       Attributes     NERF ↓   
+ Physical Attack: 40 → 30
+ 
+  [Unique Passive - Dragon Scale]  BUFF ↑   
+  Every 1% Lifesteal increases Hybrid Defense by 1 → Every 4 extra Physical Attack increases Hybrid Defense by 1  
+  [Unique Passive - Lifeline]  BUFF ↑   
+  This effect now requires taking damage from enemy heroes to trigger.  
+
+  
+      Queen's Wings   BUFF ↑ 
+ 
+  Optimized Queen's Wings' Passive - Demonize. This effect now requires taking damage from enemy heroes to trigger.  
+
+  
+      Demon Hunter Sword   NERF ↓ 
+ 
+  Slightly nerfed the equipment's HP recovery potential.  
+  [Unique Passive - Devour]  NERF ↓   
+  HP Regen: 20 (+ 4* Hero Level) → 10 (+ 4* Hero Level)  
+
+  
+ 
+  C. Emblem Adjustments  
+ -
+ 
+
+  
+ 
+  D. Battle Spell Adjustment  
+           Ice     NERF ↓ 
+ 
+  Slightly reduced Ice Retribution's control and kiting potential.  
+  Movement Speed Stolen: 70 (+2* Hero Level) → 50 (+2* Hero Level)  
+           Vengeance     NERF ↓ 
+ 
+  We found that some offensive Fighters using Vengeance posed too great a threat to the backline, so we've reduced its damage to the attacker.  
+  Damage: 35% of damage taken (before reduction) >> 25% of damage taken (before reduction)  
+
+  
+ 
+  E. Art Asset Adjustments  
+ -
+ 
+
+  
+ 
+  F. Text Adjustments  
+ -
+ 
+
+  
+ 
+  G. Other Adjustments  
+ [In-match Quick Communication]
+ 
+  Optimized signal trigger timing and added 4 new signals: Enemy No Ultimate, Enemy Invading Jungle, Enemy No Battle Spell, and Enemy No Active Equipment.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,IV. System Adjustments,"Ranked  
+ S38 will end at 21:59:59 on 12/17 (Server Time).
+S39 will start from 00:00:00 on 12/18 (Server Time). Complete Ranked matches to claim rewards, including S39 Seasonal Skin: Balmond ""Ironhide Berserker"" and S39 Avatar Border ""Cloudrise"".
+We wish you an enjoyable gaming experience and smooth rank progression!
+ 
+
+  
+ 
+  Surprise Flip Rewards Update  
+ The following rewards are exclusive to Surprise Flip:
+Added 4 Aurora-themed Battle Emotes and an Aurora-themed Avatar Border.
+ 
+
+  
+ 
+  MLBB Rising Open Optimizations  
+ You can now gain Hero Power in the MLBB Rising Open system. As your MRO level increases, the Hero Power bonus also increases.
+You can now view your MLBB Rising Open stats in Profile - Battlefield - Statistics.
+You can now preview Pack items and the guaranteed draw count directly in the MLBB Rising Open Shop.
+ 
+
+  
+ 
+  New Free Recording  
+ You can enable this feature in Settings - Free Recording to view and share your recorded videos. Once enabled, a draggable floating recording button will appear in matches, allowing you to quickly record gameplay highlights (due to performance considerations, this feature is disabled on some low-performance devices).
+ 
+
+  
+ 
+  Battle Achievement Video Sharing  
+ You can tap to record the full animation on the Battle Achievement screen. The recorded video can be shared on social platforms or saved locally (due to performance considerations, this feature is disabled on some low-performance devices).
+ 
+
+  
+ 
+  Highlights Notification Optimizations  
+ Added ""Clutch Control"" highlight. Trigger condition: Perform Clutch Control in team fights and assist allies in killing key enemy heroes.
+Added ""Superb AOE / Brilliant AOE / Flawless AOE"" highlights. Trigger condition: Hit multiple enemies with an AOE skill, deal massive damage, and secure kills.
+ 
+
+  
+ 
+  Result Screen Optimization  
+ On the Result Screen, tap another player's avatar to view their Namecard. You can also view the basic info and skill info of the hero they played in this match within the Namecard.
+ 
+
+  
+ 
+  Other  
+ To avoid confusion regarding the seasonal squad verification badges, we have optimized the display of the squad verification badge for the Top 20 squads of each season.",https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,V. Mode Adjustment,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,VI. Event Adjustment,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,VII. Bug Fixes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,Undocumented changes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+2.1.40,References,,https://mobilelegends.fandom.com/wiki/Patch_Notes_2.1.40,secondary_archive_text_not_developer_verified,unclassified
+1.9.47,,"This article is not finished yet, it's going to continue to be updated with more information to be added. Please stay tuned.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.47,secondary_archive_text_not_developer_verified,unclassified
+1.9.47,From the Designers,"In this patch, we've optimized some underused heroes to give them more opportunities to shine. This includes Hanzo, who has long been overlooked and is now getting a revamp. We've also slighty toned down some overly popular heroes. We hope these adjustments, along with optimizations to certain equipment, will create a more diverse and dynamic ranked environment.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.47,secondary_archive_text_not_developer_verified,unclassified
+1.9.47,I. New & Revamped Heroes,"Revamped Hero: Akuma Ninja - Hanzo  
+   Hero Feature:  A ninja who combines Ninjutsu with Demon Blood, able to transform into Hanekage to reap enemies from afar before returning to safety.  
+ Hanzo's Ninjutsu has been refined. Even without his Ultimate, Hanzo's base form now has some combat capabilities.
+  Hanzo no longer needs to accumulate Demon Blood to cast his Ultimate. Now Hanzo gains fixed energy when casting the Ultimate, and Hanzo's body becomes invincible when the Ultimate is active.
+  We've also optimized Hanzo's normal skills to provide a smoother killing experience.
+ 
+ 
+
+  
+  Passive -           Ame no Habakiri      ADJUST ~ 
+ 
+ 
+  Damage dealt by Hanzo's Basic Attack or skills inflicts a stack of Dark Ninjutsu] on the target, up to 5 stacks. Each stack of [Dark Ninjutsu] increases the damage of Skill 1.  
+  
+ 
+ Skill 1 -           Ninjutsu: Demon Feast   
+ 
+ 
+  The skill can only be used on targets with max stacks of [Dark Ninjutsu]. If the target is a Common Creep, Hanzo will immediately devour it and digest it over a period of time to recover HP. 
+ Deals Physical Damage to heroes and True Damage to the Turtle and the Lord.  
+  
+ 
+ Skill 1 (Hanekage) -           Forbidden Ninjutsu: Soul Snatch   
+ 
+ 
+  Hanekage dashes to an enemy hero, dealing damage after a brief delay. Each stack of [Dark Ninjutsu] on the target increases this damage. When the target has max stacks of [Dark Ninjutsu], an additional high amount of damage is dealt and Hanzo recovers HP.  
+  
+ 
+ Skill 2 -           Ninjutsu: Soul Reap   
+ 
+ 
+  Hanzo dashes in the target direction, leaving a Dark Mist in his path, dealing Physical Damage to enemies in the area and slowing them. The Dark Mist provides Hanzo with a Movement Speed boost.  
+  
+ 
+ Skill 2 (Hanekage) -           Forbidden Ninjutsu: Dark Mist   
+ 
+ 
+  Hanekage dashes in the target direction, knocking enemies in his path airborne and leaving a Dark Mist that deals Physical Damage to enemies in the area and slows them.  
+  
+ 
+ Ultimate -           Kinjutsu: Pinnacle Ninja   
+ 
+ 
+  Hanzo leaves his body behind (invincible during this period) and charges into battle as Hanekage with enhanced skills, consuming energy every second (can be reduced with Purple Buff). When nearby units die, Hanekage gains energy. When energy is depleted, Hanzo's body will gradually be pulled toward Hanekage's current position (Hanzo and Hanekage share the same HP). 
+ When casting this skill again or when Hanekage is killed, Hanekage will quickly return to Hanzo's body (becoming untargetable and recovering a small amount of HP during the process). If Hanekage is killed, Hanzo will suffer a 50% Movement Sped reduction and have his position revealed for 6s.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.47,secondary_archive_text_not_developer_verified,unclassified
+1.9.42,,"This page contains patch notes released on the Official Server.   
+
+  
+An update for   Mobile Legends: Bang Bang   has been released on the Original Server for the month of December, year 2024. This includes the new hero           Lukas   , along with hero adjustments, equipment changes, the launch of MLBB Rising Open, and the start of Season 35.
+  The update was released on 18 December 2024, 00:00  server time .",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42,secondary_archive_text_not_developer_verified,unclassified
+1.9.42,From The Designers,"We've noticed that some Fighter heroes (          Sun   ,           Argus   ,           Aulus   ,           Zilong   , etc.) rely too heavily on Basic Attack output, lacking both the burst damage of skill-based Fighters and the range advantage of Marksmen. This makes it difficult for them to find their suitable role in the game, being very weak in the early game and only able to split push in the late game.
+  We aim to optimize these heroes. Additionally, we hope that through changes to Rose Gold Meteor, these Fighters that rely on Basic Attacks can have durability not significantly lower than other semi-tank Fighters, even without purchasing defensive equipment.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42,secondary_archive_text_not_developer_verified,unclassified
+1.9.42,I. New & Revamped Hero,"New Hero: Beast of Light - Lukas  
+  Hero Feature:  A Fighter who can unleash his power to transform into a Sacred Beast and dominate the battlefield.
+  This hero will be available on 12/21 (Server Time).
+   Passive -           Hero's Resolve    
+Lukas gains [Resolve] over time or by dealing damage to enemy heroes. When [Resolve] is full, he can cast his Ultimate to transform into Sacred Beast form.
+   Skill 1 -           Flash Combo    
+Lukas can enhance Flash Combo with his Basic Attacks. When casting the Skill, Lukas unleashes Pulverize and consumes all Vigor to deliver additional attacks, stunning and damaging enemies in range. He recovers HP when hitting an enemy hero.
+   Skill 2 -           Flash Step    
+Lukas quickly dashes in the target direction and enhances his next Basic Attack into [Flash Strike].
+When casting [Flash Strike], Lukas blinks behind the enemy, gains Attack Speed and Movement Speed for a duration, and summons lightning storms with Basic Attacks to deal Extra Damage.
+   Ultimate -           Unleash the Beast    
+Lukas unleashes his full power and transforms into his Sacred Beast form, greatly enhancing his attributes, empowering all skills, and gaining access to [Shockwave Blast].
+While in Sacred Beast form, tap Ultimate again to cast [Shockwave Blast], firing a bomb in the target direction to deal high Damage in a large area.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42,secondary_archive_text_not_developer_verified,unclassified
+1.9.42,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42,secondary_archive_text_not_developer_verified,unclassified
+1.9.42,III. Battlefield Adjustments,"A. Equipment Adjustments  
+        Malefic Gun   NERF ↓  
+ 
+  We're delighted to see the equipment adjustments revitalizing some classic Marksmen, with           Layla    even making an appearance at M6. However, certain Marksmen have gained benefits that slightly exceeded our expectations. We will slightly reduce the increase in Attack Range and shorten the duration of the Movement Speed boost from Basic Attacks, making this effect only achievable with sufficient Attack Speed in the mid-to-late game.  
+   Unique Passive - Malefic Energy  NERF ↓  
+  Increase Attack Range: 15% → 12% 
+ Movement Speed Boost Duration: 1s → 0.5s    
+        Rose Gold Meteor   BUFF ↑  
+ 
+  We aim to let certain Fighters that rely on Basic Attacks have durability not significantly lower than other semi-tank Fighters, even without purchasing defensive equipment.  
+   Attributes  ADJUST ~  
+  Physical Attack: 60 → 40 
+ Attack Speed: 0 → 20% 
+ Removed Magic Defense (the new Passive effect will increase Hybrid Defense).   
+  Unique Passive - Dragon Scale  BUFF ↑  (New) 
+  Every 1% Lifesteal increases Hybrid Defense by 1, up to 50 (effect is halved for non-Fighter heroes).   
+ Due to the rework of Rose Gold Meteor, we hope to balance the Lifesteal attributes for equipment with Attack Speed and equipment with Crit Chance.  
+        Haas' Claws   ADJUST ~  
+ 
+   Attributes  ADJUST ~  
+  Lifesteal: 25% → 20% 
+ Physical Attack: 30 → 40    
+        Demon Hunter Sword   BUFF ↑  
+ 
+   Attributes  BUFF ↑  
+   New Effect:  +8% Lifesteal   
+  Unique Passive - Devour  BUFF ↑  
+  Lifesteal Granted per Basic Attack: 3% → 2%    
+  B. Battlefield Control Optimization  
+  1. Added a 0.1s protection delay to canceling skills to prevent accidental cancellations during casting. 
+ 2. Optimized the targeting logic for Auto Attack or Auto Attack filter under poor network conditions. 
+ 3. Slightly reduced the activation range of the Last Hit Attack for Turret, preventing activation when the hero is too far away from the Turret. 
+ 4. Added post-channeling calibration for target-location and directional skills to improve accuracy. 
+ 5. Increased the skill wheel size for large-range skills (especially target-location skills) based on their skill range, to improve targeting accuracy. 
+ 6. The Controls > Moving Pursuit setting now also applies to skills that trigger pursuits.  
+  C. Bug Fixes  
+  1. Fixed an issue where           Fanny   's Skill 1 would occasionally be triggered twice or not at all when she cast her Skill 2 consecutively. 
+ 2. Fixed an issue where           Fanny   's Skill 1 would occasionally be triggered abnormally when she gained Power of Cyclone and cast her Skill 2. 
+ 3. Fixed an issue where the cooldown of           Clint   's Ultimate displayed on the skill description page did not match the actual cooldown. 
+ 4. Fixed an issue where           Aulus   's Damage Reduction percentage after upgrading Skill 1 did not match its description. 
+ 5. Fixed an issue where the description of           Yi Sun-shin   's Passive Movement Speed boost didn't match the actual effect. 
+ 6. Fixed an issue where the description of           Bane   's Ultimate slow effect didn't match the actual effect.  
+  D. Other Adjustments  
+  1. Optimized the icon and description of           Thamuz   's Passive buff. 
+ 2. A reminder to purchase       Throw Forbidden  will now be triggered when you are repeatedly thrown by an allied           Jawhead   . 
+ 3. We have revamped the Moniyan Display Background. Heroes like           Tigreal    now have a brand new Display Background.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42,secondary_archive_text_not_developer_verified,unclassified
+1.9.42,IV. System Adjustments,"A. MLBB Rising Open  
+  The new [MLBB Rising Open] is now live! Participate to level up your Esports Player rank, earn Honorary Titles, and win rich rewards! Based on your Neighborhood location, we've designed an exclusive Road to Champion and Champion titles, letting more players witness your incredible strength!  
+  [Open Schedule] 
+ 
+  The MLBB Rising Open will be held on Friday/Saturday evenings (exact start times may vary by region).  
+  [Entry Requirements] 
+ 
+  Players who have reached Epic rank or above are eligible to participate in the MLBB Rising Open.  
+  [Participation Guide] 
+ 
+  Players who meet the participation requirements can participate alone or in teams of two, three, or even five. 
+ You can invite friends to form your own Esports team and recruit more teammates through Team Recruitment or the Neighborhood Map to build a full Esports team and compete together in the Regional Championship. 
+ Players will receive free MLBB Rising Open challenge attempts each week. You can earn additional attempts through the Task system and MRO Shop. Don't worry if you run out of attempts for the week - you can continue challenging failed tournament stages next week!  
+  [Tournament Format] 
+   [Breakout Stage] 
+ 
+  Achieve three victories within your limited weekly challenge attempts to become the Weekly Champion, receiving the champion title and corresponding tier rewards. 
+ After becoming Weekly Champion for 4 weeks, you'll advance to the Division Qualifiers. The competition in this stage will become more challenging, and tickets will become rarer. Additionally, players who have reached the Division Qualifier cannot team up with players who haven't qualified for this stage. 
+ Players who become champions in the final round of Division Qualifiers will qualify for the Championship and receive seasonal access to the MLBB Rising Open Exclusive Skin.  
+  [Championship Stage] 
+ 
+  Win the final round of Division Qualifiers to qualify for the Division Championship. 
+ Teams must register as 5-player Esports teams for the Division Championship. Your team will compete in multiple rounds of best-of-one (BO1) matches, with each victory improving your ranking and eliminating your opponents. 
+ The top 100 teams in each Division will receive exclusive Division Ranking Titles. 
+ In the Live Stream interface, you can watch the Championship matches in real time and enjoy the spectacular plays of top players.  
+  [Championship Finals] 
+ 
+  The top 100 teams in each Division will receive exclusive Division Ranking Titles. The final 8 teams will compete in best-of-three (BO3) matches for the Champion title and generous Diamond rewards!  
+  B. MCL Removed  
+  The MCL mode will be discontinued after the MLBB Rising Open launches server-wide. After the update, we'll remove MCL Entrance Tickets from the Shop, Squad, and Celestial Chests. All previously earned MCL honors will remain on display. Thank you for your support and love for MCL.  
+  C. Ranked  
+  1. S34 will end at 21:59:59 on 12/21 (Server Time). 
+ 2. S35 will start from 00:00:00 on 12/22 (Server Time). Complete Ranked matches to claim rewards including S35 Seasonal Skin:           Minsitthar    ""Symbol of Valor"" and S35 Avatar Border ""Peerless Light"".  
+  D. Squad Adjustments  
+  Optimized the Squad Power calculation rules. Once a member reaches 100 Mythic stars, they will no longer provide additional bonuses to Squad Power. For example: If Player A participates in a 5-player Ranked match with other members of the Squad and is at Mythic 101 stars or above, the Squad Power bonus after winning will be calculated based on 100 Mythic stars. 
+ Added Individual Active Points requirements (100/300/400/600) for claiming Squad Activity rewards. Now you need to meet both the Squad and the Individual Active Points requirements to claim rewards. 
+ If a Squad Leader remains inactive for 28 consecutive days, leadership will automatically transfer to another Squad member with higher Active Points. This mechanism does not apply to Certified Squads.  
+  E. New System Features  
+  1. Added a quick Build adjustment feature during matches. You can now quickly modify your preset equipment order in the In-match Shop. 
+ 2. Added a new Preparation feature. Players can now choose whether to override Exclusive Effects. 
+ 3. Added a Do Not Disturb feature. Players can now choose to only receive the first message from non-friends in Settings to avoid unwanted disturbance. 
+ 4. Added Flex Rank 5v5 as a permanent Ranked mode. Players can participate up to 10 times per week.  
+  F. Optimizations  
+  1. Optimized the UI display of rank icons for Mythic and above ranks in the Main Interface for better visual presentation. 
+ 2. Optimized Birthday Settings: Adjusted UI layout for regions with special text reading/writing orders. 
+ 3. Optimized History Interface: You can now see the number of players in a match within the historical records. 
+ 4. Improved interface loading performance under weak network conditions. 
+ 5. Optimized Vibration Notifications: You can now customize these in Settings - Sound. When enabled, you'll receive vibration notifications for events like successful matchmaking, hero selection, and AFK. 
+ 6. Optimized Report System: Added rule descriptions in the report email feedback, helping players better understand the criteria for rule violations.  
+  G. Issues Fixed  
+  1. Fixed an issue where two tabs could be highlighted simultaneously in certain circumstances. 
+ 2. Fixed an issue where names could be recolored during matches. 
+ 3. Fixed an issue where pre-selecting a hero during the Ranked matches Ban & Pick phase could prevent hero confirmation in the selection phase.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42,secondary_archive_text_not_developer_verified,unclassified
+1.9.42,V. Events,"A. StarLight  
+ The all-new StarLight skin,           Xavier    ""Hardlight Artificer"", will be available from 12/01 to 12/31 (Server Time).
+ 
+  B. Free Heroes  
+ Server Time 11/29/2024 05:01:00 to 12/06/2024 05:00:00 
+ 
+  8 Free Heroes:           Esmeralda   ,           Kagura   ,           Fanny   ,           Atlas   ,           Kaja   ,           Minsitthar   ,           Benedetta   ,           Floryn    
+ 6 Extra StarLight Member Heroes:           Novaria   ,           Faramis   ,           Cyclops   ,           Harley   ,           Hanabi   ,           Vale     
+ Server Time 12/06/2024 05:01:00 to 12/13/2024 05:00:00 
+ 
+  8 Free Heroes:           Harith   ,           Hylos   ,           Popol and Kupa   ,           Uranus   ,           Zhuxin   ,           Rafaela   ,           Baxia   ,           Lesley    
+ 6 Extra StarLight Member Heroes:           Yin   ,           Valir   ,           Lylia   ,           Grock   ,           Beatrix   ,           Lunox     
+ Server Time 12/13/2024 05:01:00 to 12/20/2024 05:00:00 
+ 
+  8 Free Heroes:           Xavier   ,           Bruno   ,           Odette   ,           Martis   ,           Thamuz   ,           Natan   ,           Arlott   ,           Ixia    
+ 6 Extra StarLight Member Heroes:           Lancelot   ,           Aulus   ,           Phoveus   ,           Hilda   ,           Faramis   ,           Badang     
+ Server Time 12/20/2024 05:01:00 to 12/27/2024 05:00:00 
+ 
+  8 Free Heroes:           Hanabi   ,           Claude   ,           Vale   ,           Lesley   ,           Natalia   ,           Bane   ,           Karrie   ,           Yve    
+ 6 Extra StarLight Member Heroes:           Aurora   ,           Esmeralda   ,           Zilong   ,           Khufra   ,           Harith   ,           Gusion     
+ Server Time 12/27/2024 05:01:00 to 01/03/2025 05:00:00 
+ 
+  8 Free Heroes:           Lylia   ,           Cecilion   ,           Sun   ,           Aamon   ,           Hanabi   ,           Zhask   ,           Thamuz   ,           Rafaela    
+ 6 Extra StarLight Member Heroes:           Chang'e   ,           X.Borg   ,           Jawhead   ,           Carmilla   ,           Lesley   ,           Minsitthar     
+  C. Fragment Shop  
+ Fragment Shop Adjustments on 12/19 (Server Time)
+   a. Premium Skin Fragment Shop 
+ 
+  Added:           Argus    ""Winged Nightmare""  
+  b. Rare Skin Fragment Shop 
+ 
+  Added:           Clint    ""Rock and Roll"",           Fanny    ""Royal Cavalry"",           Layla    ""Bunny Babe"",           Martis    ""Searing Maw"", and           Wanwan    ""Darting Star"". 
+ Removed:           Freya    ""Dragon Hunter"",           Karina    ""Black Pearl"",           Angela    ""Shanghai Maiden"",           Roger    ""Anubis"", and           Irithel    ""Silver Cyclone"".  
+  c. Hero Fragment Shop 
+ 
+  Added:           Aurora   ,           Harith   ,           Dyrroth   ,           Cecilion   ,           Julian   ,           Johnson   ,           Zhuxin   ,           Angela   ,           Karrie   ,           Lancelot   ,           Terizla   ,           Barats   ,           Cici   ,           Mathilda   ,           Floryn   , and           Selena   . 
+ Removed:           Zhask   ,           Martis   ,           Novaria   ,           Cyclops   ,           Xavier   ,           Arlott   ,           Lylia   ,           Brody   ,           Paquito   ,           Argus   ,           Lesley   ,           Gatotkaca   ,           Atlas   ,           Kimmy   ,           Leomord   , and           Nolan   .  
+  D. S35 First Recharge Event  
+  Recharge 20 Diamonds to claim S35 First Recharge Avatar Border for free! 
+ Recharge any amount to purchase S35 First Recharge Exclusive Elite Skin           Kimmy    ""High Seas Cadet"". Only for 100 Diamonds after discount! 
+ Recharge a total of 3 days to be able to purchase the Rename Card (7-Day), and with only 50 Diamonds!  
+  E. New Skin  
+ New skin,           Lukas    ""Ardent Roar"", will be available on 12/21 (Server Time) for only 51 Diamonds in the first two weeks.
+ 
+  F. Zodiac Summon  
+           Martis    ""Capricorn"" will return for a limited time on 12/22/2024 (Server Time). It will be available for 30% off for the first week.
+ 
+  G. StarLight Fest  
+ From 12/30/2024 to 01/19/2025, the StarLight Fest event will start and           Vale   's new skin ""Concerto of Light"" will be available for a limited time. Purchase the StarLight Membership and enjoy a 20% discount on the first 30 draws each day during the event!
+  From 01/04/2025 to 01/07/2025, the StarLight Fest Premium Supply event will be available. Complete tasks for a chance to win massive StarLight Fest Tokens!",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42,secondary_archive_text_not_developer_verified,unclassified
+1.9.42,VI. Game Modes/Mode Adjustments,"A. Brawl  
+  v326.1 
+ 
+  As the game patch updates, the heroes' performance in Brawl has changed significantly. We've balanced their buffs in Brawl based on their recent performance. 
+ We've also adjusted the attributes of some Creeps to enhance their impact in battle.  
+  [Shadow Brawl] 
+ 
+  Shadow Brawl is back! A large number of new heroes are now available. Have fun with fast-paced combat!  
+  [Hero Balance Adjustments] 
+ 
+  Based on recent Brawl hero win and pick rates, we've made balance adjustments.  
+           Miya     NERF ↓ 
+ 
+  DMG -10% → -16%  
+           Bruno     NERF ↓ 
+ 
+  (New) DMG -10%  
+           Minotaur     BUFF ↑ 
+ 
+  DMG Taken +20% → +10%; (Removed) Healing -10%  
+           Argus     NERF ↓ 
+ 
+  (Removed) DMG +8%  
+           Hylos     BUFF ↑ 
+ 
+  (Removed) DMG Taken +10%  
+           Hanabi     NERF ↓ 
+ 
+  DMG -14% → -18%  
+           Vale     NERF ↓ 
+ 
+  DMG -10% → -12%  
+           Baxia     BUFF ↑ 
+ 
+  (New) DMG Taken -12%  
+           Masha     BUFF ↑ 
+ 
+  (New) DMG +10%  
+           Cecilion     NERF ↓ 
+ 
+  (New) DMG -8%  
+           Melissa     NERF ↓ 
+ 
+  (New) DMG -8%  
+           Xavier     NERF ↓ 
+ 
+  DMG -14% → -18%  
+           Joy     NERF ↓ 
+ 
+  DMG +20% → +14%, DMG Taken -20% → -14%  
+           Chip     BUFF ↑ 
+ 
+  (New) DMG Taken -14%  
+
+  
+ [Creep Adjustments] 
+   [Crammer] 
+ 
+  Base Attack: 144 → 186 
+ Physical Attack Growth/Min: 2.3 → 18 
+ HP Growth/Min: 190.15 → 290.15 
+ Fixed an issue where the extra gold bonus would not trigger after killing Crammer.  
+  [Runes] 
+ 
+  Group Mana Restore Ratio After Delay: 20% → 40%  
+  B. Magic Chess  
+  v510.1 
+   [Pass] 
+ 
+  The feature to convert StarLight Fragments to Pass Fragments in the Magic Chess Pass Shop has been temporarily disabled.  
+  [Season Settlement] 
+Dear Player, Magic Chess S19 will end on 01/17/2025 at 00:00:00 server time. You'll receive rewards based on your rank.
+ 
+  1. The matching system will be closed for two hours for the reward settlement, and after that, on 01/17/2025 at 02:00:00 (server time), a new season - S20 will officially begin. 
+ 2. After S20 begins, the Season Journey rewards will be updated. Through accumulating battles, you'll be able to obtain Commander Remy's new skin ""Conductor Mousart"". 
+ 3. After S20 begins, the Ban & Pick mode in Mythic rank will be temporarily disabled and will reopen on 01/27/2025 at 00:00:00 (Server Time).  
+―Mobile Legends: Bang Bang",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42,secondary_archive_text_not_developer_verified,unclassified
+1.9.42,Undocumented changes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42,secondary_archive_text_not_developer_verified,unclassified
+1.9.42,References,,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.42,secondary_archive_text_not_developer_verified,unclassified
+1.9.20,,"This page contains patch notes released on the Official Server.   
+
+  
+An update for   Mobile Legends: Bang Bang   has been released on the Original Server for the month of September, year 2024. This includes the new hero           Suyou   , along with hero adjustments, equipment changes, battlefield optimizations, the Battlefield Draft event, and the start of Season 34.
+  The update was released in September 2024.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20,secondary_archive_text_not_developer_verified,unclassified
+1.9.20,From The Designers,"In this update, we have adjusted some heroes according to recent data and feedback. We have also adjusted some equipment in the hope of diversifying hero picks in Ranked matches.
+  We've optimized some basic elements, including the Move and Attack control experience, some heroes' skill ranges or indicators, some heroes' Mana Cost, and more.
+  Additionally, the Battlefield Draft event will be available, bringing a fresh battlefield experience. Have fun in the new version!",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20,secondary_archive_text_not_developer_verified,unclassified
+1.9.20,I. New & Revamped Hero,"New Hero: Mask of the Immortal - Suyou  
+  Hero Feature:  An exorcist from Zhu'an who has inherited the power of the Immortal Nuo. (Assassin/Fighter)
+  This hero will be available on 09/21 (Server Time).
+   Passive -           Transient Immortal    
+ 
+  [Tap-casting] any skill will grant Suyou more Movement Speed. 
+ [Hold-casting] any skill will grant Suyou more Damage Reduction.  
+  Skill 1 -           Blade Surge    
+ 
+  [Tap-Cast]: Suyou throws his weapon in the target direction, dealing damage to enemies in its path. Suyou then blinks to the weapon's location, catches it, and performs a slash in the opposite direction, dealing high damage to enemies. 
+ [Hold]: Suyou charges in the target direction, stops upon hitting an enemy and stuns the enemy in front when he stops.  
+  Skill 2 -           Soul Sever    
+ 
+  [Tap]: Suyou deals damage to enemies in a fan-shaped area, dealing higher damage to enemies with lower HP. 
+ [Hold]: Suyou channels the power of the Immortal to perform 3 cleaves in a fan-shaped area while recovering HP.  
+  Skill 3 -           Evil Queller    
+ 
+  [Tap]: Suyou glides backward and swings his weapon in the target direction, dealing damage to enemies in a rectangular area and on his path backward. 
+ [Hold]: Suyou shoots a deadly arrow in the target direction, dealing damage to the target hit.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20,secondary_archive_text_not_developer_verified,unclassified
+1.9.20,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20,secondary_archive_text_not_developer_verified,unclassified
+1.9.20,III. Battlefield Adjustments,"A. Equipment Adjustments  
+       Clock of Destiny   BUFF ↑ 
+ 
+  Currently, this equipment has a somewhat narrow range of applications. We hope that some magic tanks and fighters, such as           Esmeralda    and           Silvanna   , will also consider this equipment.  
+   Attributes  BUFF ↑  
+  Added 10% CD Reduction. 
+ Mana: 800 → 400   
+  Price  NERF ↓  
+  1950 → 2030    
+       Wishing Lantern   BUFF ↑ 
+ 
+  The CD Reduction provided by this equipment will allow Mages to cast skills more frequently, so we gave it the same Mana attribute as       Lightning Truncheon .  
+   Attributes  BUFF ↑  
+  Magic Power: 70 → 75 
+ Added 400 Mana.   
+  Price  NERF ↓  
+  2160 → 2250    
+       Thunder Belt   NERF ↓ 
+ 
+  The damage of this equipment is a bit high in the early and mid game. We hope it will take longer stacking time to deal high damage.  
+   Unique Passive - Thunderbolt  NERF ↓  
+  Damage: 50 + 100% Total Physical Defense + 100% Total Magic Defense → 50 + 100% Extra Physical Defense + 100% Extra Magic Defense    
+       Twilight Armor   BUFF ↑ 
+ 
+  Increased the adaptivity of this equipment.  
+   Unique Passive - Twilight  BUFF ↑  
+  Excess Damage Reduction: (0.4% Total HP)% → 20% + (0.2% Total HP)%    
+       Glowing Wand   NERF ↓ 
+ 
+  After adding the healing reduction effect, this equipment became too versatile, with its usage rate far exceeding that of other magic equipment. We aim to slightly reduce its damage.  
+   Unique Passive - Scorch  NERF ↓  
+  Damage per Second: 1.5% of target's Max HP → 1% of target's Max HP    
+  B. Other Battlefield Adjustments  
+  [Optimizations] 
+ 
+  1. Following the optimization of Move and Attack experience for           Hanabi    and           Ixia   , more Marksmen will receive the same optimization, allowing them to start moving more quickly after each Basic Attack interval:           Miya   ,           Bruno   ,           Yi Sun-shin   ,           Karrie   ,           Wanwan   ,           Popol and Kupa   ,           Beatrix    (Bennett),           Natan   ,           Melissa    (We will continue to monitor the performance of these heroes after optimization and make adjustments in future updates if necessary.)
+  (Note:           Layla   ,           Moskov   ,           Irithel   ,           Lesley   ,           Claude   ,           Beatrix    (Nibiru) can already start moving more quickly after each Basic Attack interval, so they do not require further optimizations.)   
+ 2. Players have been consistently providing feedback that some heroes' skill ranges or indicators are not clear enough. Therefore, we have comprehensively reviewed the current status of all heroes and optimized the visual effects for the following hero skills:           Gord   's Skill 1,           Hilda   's Ultimate,           Thamuz   's Skill 2,           Carmilla   's Ultimate,           Miya   's Skill 2,           Nana   's Ultimate,           Odette   's Ultimate,           Diggie   's Ultimate,           Hylos   ' Skill 2,           Pharsa   's Ultimate,           Jawhead   's Skill 2,           Claude   's Ultimate,           Terizla   's Skill 2 and Ultimate,           Lylia   's Skill 2. We hope that players can now more intuitively and easily distinguish their skill ranges in the game. 
+ 3. Unified the Mana and Mana Regen per second for most heroes with Mana Cost (except           Alice   ,           Cecilion   ,           Zhuxin   ).
+  Some Tank/Roaming heroes (          Chip   ,           Gloo   ,           Mathilda   ,           Atlas   ,           Carmilla   ,           Baxia   ,           Belerick   ,           Kaja   ,           Uranus   ) have increased Mana and Mana Regen per second.   
+ 4. Optimized the indicator of           Aurora   's Ultimate. 
+ 5. Optimized the visual effects for           Aldous   's Skill 1 & 2 and           Eudora   's Ultimate to make them clearer. 
+ 6. Optimized the combo experience of           Vale   's Skill 2 and Ultimate. The Ultimate will now prioritize enemies in the direction of Skill 2. 
+ 7. Optimized the visual effects of           Inspire   .  
+  [Bug Fixes] 
+ 
+  1. Adjusted the indicator and visual effect range of the third cast of           Terizla   's Skill 2 to better match its actual damage area. 
+ 2. Fixed an issue in Mythic Battlefield where the damage reduction for nearby allied heroes granted by the Outer Turret of the Gold Lane is not increased as normal when the Energy Shield is on.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20,secondary_archive_text_not_developer_verified,unclassified
+1.9.20,IV. System Adjustments,"A. Ranked  
+  1. S33 will end at 23:59:59 on 09/20 (Server Time). 
+ 2. S34 will start from 00:00:00 on 09/21 (Server Time). Complete Ranked matches to claim rewards including S34 Seasonal Skin:           Aulus    ""Ironmane Reaver"" and S34 Avatar Border ""Master of Transformation"". 
+ 3. The new S34 story chapter is now available, revealing the mysterious background of the new hero -           Suyou   . Get the exclusive Suyou Emote by completing all chapters!  
+  This season will end 2 hours earlier than previous seasons. Please allocate your time accordingly. Wish you enjoy the game and have a swift climb to the top!  
+  B. Battlefield Draft  
+  The Battlefield Draft event is coming soon! Here you will have the chance to experience brand new battlefield effects such as Super Entourage, Healing Turret, and Eternal Strength.  
+  This event will have 4 phases. Each phase is divided into Voting Stage, Announcement Stage, and Competing Stage. 
+ During each Voting Stage, you can get Battlefield Effect Votes by completing tasks. You can use these to vote for your favorite one from three different battlefield effects. 
+ The battlefield effect with the highest number of votes will enter the Announcement Stage, and ultimately take effect in Ranked matches for Epic and above ranks during the Competing Stage. 
+ Battlefield Draft: Your Maps, Your Rules! 
+ The Battlefield Draft event will be available from 09/21 to 11/22 (Server Time).  
+  Note: Some event notification features are only visible on Android devices.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20,secondary_archive_text_not_developer_verified,unclassified
+1.9.20,V. Events,"A. Anniversary  
+  MLBB 8th Anniversary events will officially begin on 09/27 (Server Time)! During the Anniversary event, there will be new experiences with generous rewards you won't want to miss!  
+  The Grand Adventure event will be available from 09/27 to 10/27 (Server Time). Time to get the new           Akai    skin! Stay tuned for more Anniversary rewards! 
+ The revamped event for returning players will be available from 09/27 to 10/27 (Server Time). Bring your friends along to get a free Epic skin! 
+ The new           Kagura    skin will be available from 10/18 to 11/03 (Server Time). Participate in the Kagura's Anniversary Gift event to get it for free! Don't miss out! 
+ The Anniversary Skin Giveaway event is on from 10/04 to 10/17 (Server Time), with free Epic skins up for grabs! 
+ Participate in the Anniversary Battle Bonus events from 09/27 to 10/22 (Server Time) to get Killing Notification, Ducati Tokens, and many more rewards for free!  
+  B. MPL Team Recall Effect Lucky Draw  
+  1. On 09/19 (Server Time), an exclusive draw event featuring Recall Effects of 12 MPL Teams—DEWA, EVOS, FCAP, GEEK, LIQUID, OMG, ONIC, RBL, RORA, RSG, TLPH, and TNC—is coming in full force. 
+ 2. During the event, enjoy a 50% discount on your first 1X Draw and 10X Draw. Don't miss out!  
+    C. Brody ""APBren""  
+  1. From 09/19 to 11/02 (Server Time), the           Brody    ""APBren"" event will be available for a limited time. Don't miss out on a limited-time offer of over 60% OFF (was 1,299 Diamonds) once the event begins! 
+ 2. During the event, purchase the Champion Souvenir Card to instantly unlock the M5 Champion Skin           Brody    ""APBren"". Purchase the Deluxe Champion Souvenir Card to unlock all rewards from both tiers, including Recall Effect, Spawn Effect, and Elimination Effect.  
+  D. Shop  
+ Shop Adjustments on 09/19 (Server Time):
+ 
+  1. Removed the Shop - Preparation - Special tab. 
+ 2. Added a new Shop - Special tab showcasing all purchasable packs and items.  
+  (This update is currently limited to Android users only. iOS users please kindly wait for future updates.)  
+  E. New Skins  
+            Paquito    ""Fist of Glory"", the M5 FMVP skin, will be available on 09/19 (Server Time) for 30% off for the first week. 
+ New skin,           Suyou    ""Venerated Vigilance"", will be available on 09/21 (Server Time) for only 51 Diamonds in the first two weeks.  
+  F. S34 First Recharge Event  
+  1. Recharge 20 Diamonds to claim S34 First Recharge Avatar Border for free! 
+ 2. Recharge any amount to purchase S34 First Recharge Exclusive Elite Skin,           Hylos    ""Bloodhoof Marauder"". Only for 100 Diamonds after discount! 
+ 3. Recharge a total of 3 days to be able to purchase the Rename Card (7-Day), and with only 50 Diamonds!  
+  G. Zodiac Summon  
+           Lunox    ""Libra"" will return for a limited time on 09/23 (Server Time). It will be available for 30% off for the first week.
+ 
+  H. Fragment Shop  
+ Fragment Shop Adjustments on 09/20 (Server Time):
+   a. Rare Skins 
+ 
+  Added:           Miya    ""Captain Thorns"",           Franco    ""Apocalypse"",           Freya    ""Dragon Hunter"",           Aurora    ""Heartbreak Empress"",           Belerick    ""Tiger's Claw"" 
+ Removed:           Natalia    ""Phantom Dancer"",           Zilong    ""Eastern Warrior"",           Harley    ""Royal Magister"",           Akai    ""Akazonae Samurai"",           Uranus    ""Ancient Soul""  
+  b. Hero Shop 
+ 
+  Added:           Zhask   ,           Benedetta   ,           Martis   ,           Novaria   ,           Vale   ,           Xavier   ,           Arlott   ,           Lylia    
+ Removed:           Hanabi   ,           Angela   ,           Beatrix   ,           Karrie   ,           Fanny   ,           Aamon   ,           Lancelot   ,           Ruby     
+  I. Free Heroes  
+ Server Time 09/20/2024 05:01:00 to 09/27/2024 05:00:00 
+ 
+  8 Free Heroes:           Cyclops   ,           Silvanna   ,           Chou   ,           Aulus   ,           Lunox   ,           Hylos   ,           Kagura   ,           Arlott    
+ 6 Extra StarLight Member Heroes:           Hanabi   ,           Terizla   ,           Lesley   ,           Cecilion   ,           Carmilla   ,           Harith     
+ Server Time 09/27/2024 05:01:00 to 10/04/2024 05:00:00 
+ 
+  8 Free Heroes:           Valentina   ,           Helcurt   ,           Faramis   ,           Hanzo   ,           Barats   ,           Cici   ,           Karina   ,           Aurora    
+ 6 Extra StarLight Member Heroes:           Mathilda   ,           Leomord   ,           Karrie   ,           Fredrinn   ,           Belerick   ,           Nolan",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20,secondary_archive_text_not_developer_verified,unclassified
+1.9.20,VI. Game Modes/Mode Adjustments,"A. Shadow Brawl  
+ Shadow Brawl returns and will be available for a limited time every week from Thursday to Sunday. Have fun with fast-paced combat!
+ 
+  B. Deathbattle  
+ Deathbattle returns and will be available for a limited time every week from Monday to Wednesday. Have fun with fast-paced combat!
+ 
+  C. Overdrive  
+ Overdrive will be available ONLY on 09/21 (Server Time), which is the season settlement day.
+ 
+  D. Brawl  
+  v304.1 
+   [Hero Balance Adjustments] 
+            Miya     NERF ↓ 
+ 
+  DMG -8% → -10%  
+           Ruby     NERF ↓ 
+ 
+  DMG Taken +10% → +16%  
+           Aurora     NERF ↓ 
+ 
+  (New) DMG -6%  
+           Gatotkaca     NERF ↓ 
+ 
+  DMG Taken +10% → +14%  
+           Argus     NERF ↓ 
+ 
+  DMG +14% → +8%  
+           Hylos     NERF ↓ 
+ 
+  (New) DMG Taken +10%  
+           Jawhead     BUFF ↑ 
+ 
+  DMG Taken -8% → -12%  
+           Kimmy     NERF ↓ 
+ 
+  DMG +14% → +8%  
+           Dyrroth     BUFF ↑ 
+ 
+  DMG Taken -6% → -10%  
+           Mathilda     BUFF ↑ 
+ 
+  (New) DMG +10%  
+           Phoveus     NERF ↓ 
+ 
+  (New) DMG -8%  
+           Xavier     NERF ↓ 
+ 
+  DMG -10% → -14%  
+
+  
+ 
+  E. Magic Chess  
+  v488.1 
+   [Theme Draw Update] 
+ 
+  The Magic Chess themed draw event, Astro Probe, will return from 09/19/2024 at 00:00:00 (Server Time) for a limited time. Participate for a chance to get Tharz Exclusive Skin: Astro Probe, and Teleport Effect: Galactic Warp. Stay tuned! 
+ The Magic Chess themed draw event, Astro Playroom, will return from 10/31/2024 at 00:00:00 (Server Time) for a limited time. Participate for a chance to get the exclusive Chessboard: Astro Playroom and Teleport Effect: Galactic Warp. Stay tuned!  
+  [Synergy Adjustments] 
+ 
+  Immortals  BUFF ↑ : Max Stacks for 2/4/6 Immortals: 35 → 40 
+ Astro Power  NERF ↓ : Damage Increase: 40%/90% → 40%/85%  
+  [Commander Adjustments] 
+ 
+  Harper  NERF ↓ : Warrior's Will: Harper takes 5 → 4 less damage from attacks. 
+ Angela  NERF ↓ : Puppet-on-a-String: Fixed an issue where stunned enemies were unable to restore Mana for an extended period. 
+ Eva  BUFF ↑ : Attack Speed Increase: 35% → 42%  
+  [Hero Adjustments] 
+ 
+  Selena  NERF ↓ : Skill Damage: 2350/3500/6200 → 2100/3150/5600  
+  [Equipment Adjustments] 
+ 
+  Guardian Helmet [Quartermaster]  NERF ↓ : Max HP Increase: 30% → 28%  
+―Mobile Legends: Bang Bang",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20,secondary_archive_text_not_developer_verified,unclassified
+1.9.20,Undocumented changes,-,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20,secondary_archive_text_not_developer_verified,unclassified
+1.9.20,References,,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.9.20,secondary_archive_text_not_developer_verified,unclassified
+1.8.92,,,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92,secondary_archive_text_not_developer_verified,unclassified
+1.8.92,New Hero: Zhuxin,,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92,secondary_archive_text_not_developer_verified,unclassified
+1.8.92,Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92,secondary_archive_text_not_developer_verified,unclassified
+1.8.92,Match-related Adjustments,"Scavenger Crabs  
+ To reduce the number of times the advantaged team would leave before killing the Scavenger Crab and the opposing team would easily finish the job, we reduced the Scavenger Crab's HP Regen interval and increased its HP Regen efficiency upon leaving the fight.
+ 
+  Current of the Turtle  
+ The issue with Current is that just when players want to step on it to help their teammates, the Movement Speed bonus ends. Therefore, we decided to extend the duration of Current.
+  Duration of Current: 10s → 15s
+ 
+  Lord  
+ Some Junglers still prefer to spend their time fighting the Lord. Now the longer you fight the Lord, the higher the ""price"" you have to pay.
+  New Effect: When the Lord is aggro, increase Physical Penetration by 10% per second up to 10 times. (Reverted the Regen Reduction effect from the last Advanced Server patch.)
+  Currently, the Lord serves the dual purpose of providing team economy and increasing push pressure. We want to increase the push pressure of the Lord while decreasing the team economy they provide to balance the advantage gained by the team that takes them.
+ 
+    Lord (Neutral)  
+ Exp Provided: -25%
+  Gold Provided: -26 to -36% (scales with match time)
+ 
+    Lord (Summoned)  
+ HP: +30%
+ 
+  Minion Adjustments  
+ We've noticed that Mages are now having difficulty on clearing lanes in the late game (especially when facing Super Minions after Base Turrets have been destroyed). To change this, we've reduced the Magic Defense of some Minions while increasing the defense of the allied Lord in the late game to balance out the overall duration of the match.
+  1. Reduced the base Magic Defense of Siege Minions and Special Siege Minions by 20, and their Magic Defense growth per minute by 1.
+  2. Reduced the base Magic Defense of Advanced Melee Minions and Advanced Ranged Minions by 30.
+  3. Increased the Physical and Magic Defense growth per minute of allied Lord by 1.5.
+ 
+  Spawn Point  
+ Optimized the speed of Spawn Point's HP Regen. The Regen speed is doubled, but the amount of HP recovered each time has been halved (total Regen time remains unchanged).
+ 
+  Bounty System Optimization  
+ The Killing Spree Bounty and Team Bounty systems have always helped the disadvantaged team catch up to the advantaged team, giving them a chance to turn the tables.
+  However, the current bounty system lacks awareness, resulting in many players still being unfamiliar with it, making it difficult to implement tactics that target high-bounty enemies in the match.
+  In this patch, we have added a display of the current bounty amount for each hero on the scoreboard (only displayed if the bounty is more than 120 Gold), indicating the extra Gold the killer can get for eliminating that hero. We hope this will help players make better use of this mechanism to plan their tactics.
+  Additional Notes: The Killing Spree Bounty increases with the number of consecutive kills the hero makes, but is only awarded to the player who ends the spree. The Team Bounty increases by the amount the hero is ahead of the opposing team's average economy. When a leading hero is killed, the Team Bounty is distributed to all players on the killer's team.
+ 
+  Appearance Order of Purchasable Equipment  
+ Previously, without ""Pre-Order"", the cheapest Equipment would always appear in the top right corner.of the game, but in most cases, it is more cost-effective to build high-level Equipment than to buy a lot of cheaper individual parts, so we have adjusted the order in which the purchasable Equipment appears.
+  For example, if a player purchases Corrosion Scythe, the optimal choice would be to purchase Swift Crossbow, which will now appear in the ""left to right"" order of the Equipment Build Path, and no other low-level purchasable Equipment will appear until the Swift Crossbow is obtained.
+  At the same time, we've changed the order of some Equipment build paths to ensure that in mostncases the optimal order of build pieces is ""left to right"".
+ 
+  Map Adjustments  
+ 1. The new Sanctum Island is now available on the Advanced Server! With better performance on.devices and improved visuals for walls, bushes, and the Cyclone Eye, as well as many classic ML elements waiting to be discovered!
+  2. Western Desert will be removed.
+  3. All maps will apply the Lord and Creep resources from Sanctum Island for better visuals and clarity.
+ 
+  Bug Fixes  
+ 1. Fixed an issue where the enhanced Basic Attack effect of Gusion's Passive would not interrupt properly under certain circumstances.
+  2. Fixed an issue where Zhask's summons would occasionally lose their Spawn Effect.
+  3. Fixed an issue in Training Camp where the infinite skill option would not carry over when switching heroes.
+ 
+  Other Adjustments  
+ 1. Optimized Yin's visuals and added a seal timer during his Ultimate.
+  2. Optimized the graphic performance of Yu Zhong and Ling.
+  3. Optimized the Retribution for some heroes. Now, Saber can use Retribution while casting Ultimate.
+  4. Improved visuals in large-scale team fights with high graphics settings.
+  5. Optimized the Passive description of Jawhead to match the actual targets affected.
+  6. Optimized the icons and skill visuals of some new equipment.
+  7. Optimized the display of Defense attributes in the in-match Attributes panel. Now you can see the damage reduction percentage corresponding to the current Physical or Magic Defense.
+  8. Optimized the camera movement when dragging the map and mini-map to make it smoother and faster.
+  9. Optimized the character movement logic in matches and fixed an issue where characters could twitch or lag when moving.
+  10. Optimized targeting logic for single-target skills to make them more reasonable for heroes to pursue.
+  11. Optimized the display of the Fighters Stage Avatar Border from the KOF collab event.
+  12. Optimized the visuals of each interface within the match, with a clearer visual order, a more consistent icon design element, and art style.
+  13. Painted Skins can now use Skin-exclusive Custom Actions in matches.
+  14. Adjusted the lane assignment icon of some heroes to match their main roles.
+  15. Adjusted the effect of the Flicker spell in BRAWL to be consistent with that in the standard mode. Now, some heroes can cast Flicker properly while using mobility skills.
+  16. To match the activation range of the Last Hit Attack for Turret with the attack range of the Turret itself, we changed the activation range of the Last Hit Attack for Turret from 8 units to 7 units away from the Turret.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92,secondary_archive_text_not_developer_verified,unclassified
+1.8.92,System Adjustments,"Ranked  
+ Starting with S33, the season will end 2 hours earlier than the previous season. The season after next, S34, will also start 2 hours earlier than the previous season.
+  1. S32 will end at 23:59:59 on 6/21 (Server Time).
+  2. S33 will start from 02:00:00 on 6/22 (Server Time). Complete Ranked matches to claim rewards including S33 Seasonal Skin: Jawhead ""Victory Loader"" and S33 Avatar Border ""Butterfly Shadow""
+  3. After S32 ends, players whose highest rank has never reached Master IV will enter the Rookie Season and experience its content in-game.
+ 
+  Story Mode  
+ S33 will feature a new story, tales of zhuxin. New story chapters will be available, revealing the mysterious veil of the new hero, Zhuxin. Get the exclusive Zhuxin Emote by completing all the chapters!
+  Experience the reworked Story mode with better visuals and simpler UI from the Season page or the hero page of Zhuxin.
+ 
+  Revamped Land of Dawn Map  
+ 1. Redesigned the Land of Dawn map and area icons.
+  2. Updated the area information and hero information for the Land of Dawn. The revamped CadianRiverlands-themed display is now available. The default skins of Luo Yi and other heroes originally from Cadia Riverlands will use this display.
+ 
+  Shop  
+ 1. Added a search function to the Heroes and Skins tabs in the Shop.
+  2. Added a preview feature for Battle Effects, Avatar Borders, and other resources in the Shop.
+ 
+  Removed Features  
+ Simplicity and fun are at the core of our game design. We hope to provide players with a smooth, intuitive, and enjoyable gaming experience.
+  We recently reconsidered the existing features and found that there are still many aspects that need to be improved.
+  Group, Conquest of Dawn, and Arena Contest are the features we will be working on to improve.
+  Before the optimization is complete, we have decided to remove these features to avoid taking up players' phone memory and data. We sincerely apologize for any inconvenience this may cause.
+ 
+  Other System Adjustments  
+ 1. Reworked or optimized the in-match UI, making the icon design style and text layout consistent, including:
+  a. Joystick, Select Targeting buttons, Score panel, Shop, in-match indicators.
+  b. In-match hero skill attributes, match details, Shop, recommended Equipment, Settings, Quick Chat and chat interface, Smart Command, etc.
+  2. Training Camp can now be quickly accessed directly from the Hero interface.
+  3. We will continue to reduce the size of the game to take up less space and clean up redundant resources in this version.
+  a. Some Highlight data (no longer accessible in-game) is still stored in the build after the Highlight feature is removed, and we will delete this data two weeks after the new version update to free up more space.
+  b. If you want to keep this data, you can export this part of the file to your computer or other device in the game folder before the data is cleaned up.
+  4. Connect Your Moonton Account: Connect to a Moonton account from 6/20 to receive a Moonton Account Random Elite Skin Chest. (Note: If you have connected a Moonton account before, this reward may still be available for you to claim. Each account can only claim it once).",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92,secondary_archive_text_not_developer_verified,unclassified
+1.8.92,Events,"S33 First Recharge Event  
+ 1. Recharge 20 Diamonds to claim S33 First Recharge Avatar Border for free!
+  2. Recharge any amount to purchase S33 First Recharge Exclusive Elite Skin, Lunox ""Nature's Harmony"". Only for 100 Diamonds after discount!
+  3. Recharge a total of 3 days to be able to purchase the Name Change Card (7-Day), and with only 50 Diamonds!
+ 
+  MSC Pass  
+ 1. MSC Pass is here from 6/26 to 7/16 server time! The new skin, Valentina ""Dark Nexus"" is available for a limited time! Reach full Activity throughout the event for a chance to get this new skin for free.
+  2. Previous MSC skins such as Pharsa ""Hierophant"" and Leomord ""Triumph - Eagle"" are available in the MSC Event Shop for a limited time. There are also new Avatar Borders and Emotes available!
+ 
+  Lucky Box  
+ Revamped Zilong ""Changbanpo Commander"" will be available from 6/21 to 7/4 server time. Participate in Lucky Box for a chance to get the skin!
+ 
+  Zodiac Summon  
+ 1. Zhask ""Cancer"" will return for a limited time on 6/22 (Server Time). It will be available for 30% off for the first week.
+  2. Badang ""Leo"" will return for a limited time on 7123 (Server Time). It will be available for 30% off for the first week.
+ 
+  Coupon Pass  
+ The Coupon Pass has already helped players save over 300 million Diamonds! To celebrate, MLBB has a special surprise for pass holders! Don't miss out on the Coupon Pass discount upgrade!
+  From 6/19, the Heart of the Sea Coupon - 100 Diamonds will be upgraded to the Heart of the Sea Coupon - 450 Diamonds, and you can get Kadita's new skin for as low as 0 Diamond.
+ 
+  Soul Vessels Draw Event  
+ 1. The Soul Vessels Draw event will be available from 7/6 to 8/5 server time with the new skins, Aamon ""Vessel of Deceit"" and Hanabi ""Vessel of Rage""!
+  2. Enjoy the Premium Supply event from 7/13 to 7/16 and 7/20 to 7/23 server time. Log in to claim a Token for free and complete tasks to get extra ones!
+ 
+  Youth Fair  
+ Youth Fair series of events will start on 7/17 (server time). Vibrant youth, endless fun!
+  1. From 7/17 to 8/6, participate in the Silvanna's Gallery event to get the new Special skin, Silvanna ""Classroom Charm"", for free and have a chance to get a limited Epic Permanent Skin Pack for free!
+  2. From 813 to 8/16, participate in the Youth Fair Skin Bundle event to get a Random Special Skin Pack for free, which can randomly give you an unowned Special skin!
+  3. From 8/10 to 8/24, participate in the Nostalgia event to choose a permanent Basic skin for free!
+  4. From 8/17 to 8/31, participate in the Youth Fair Lucky Wheel event to get the new Elimination Effect for free!
+  5. In addition, there will be various content during the event, such as the Youth Fair Challenge Book and Youth Sports Meet, where you can claim lots of free rewards!
+  During the event, you can get the event item, Paper Plane, which can be used to exchange various rewards such as the Special painted skin for Silvanna ""Classroom Charm"", Sivanna ""Classroom Glam"", themed Animated Avatar Border, permanent heroes, new Emotes, themed Gifts, and more!
+  You can check the available time for each event on the event page and enter these events using the shortcuts! Don't miss out!
+ 
+  Diamond Vault  
+ The Diamonds Vault will be available for a limited time from 7/23 to 8/1 server time. Participate in the draw for a chance to win the limited skin, Chou ""Dragon Boy"", Avatar Borders, and other rewards!
+ 
+    New Skins & Emotes  
+ 1. New skin, Zhuxin Ethereal Serenity, will be available on 6/29 (Server Time) for only 51 Diamonds in the first two weeks.
+  2. New skin, Kadita Heart of the Sea, will be available on 7/3 (Server Time) for 50% OFF in the first two weeks.
+  3. New skins, Aamon Vessel of Deceit and Hanabi Vessel of Rage, will be available on 7/6 (Server Time) from the Soul Vessels Draw event.
+  4. New skin, Layla Paranormal Operative, will be available on 7/10 (Server Time) from Grand Collection.
+  5. New skin, Floryn Yatai Waitress, will be available on 7/20 (Server Time) for 30% OFF in the first week.
+  6. The all-new StarLight skin, Gusion Desert Spider, will be available from 7/1 to 7/31 server time.
+  7. Four new Tournament Emotes will be available on 6/26 (Server Time): This is bad, It'll work, Pleasant Surprise, or Give it a shout!",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92,secondary_archive_text_not_developer_verified,unclassified
+1.8.92,Fragment Shop Adjustments,"Fragment Shop Adjustments on 6/20 (Server Time)
+  a. Rare Skins
+  Added: Lancelot Dark Earl, Harley Royal Magister, Zilong Eastern Warrior, Alucard Viscount, Eudora Flame Red Lips.
+  Removed: Cyclops Deep Sea Rescuer, Aurora Heartbreak Empress, Martis Searing Maw, Argus Dark Draconic, Harley Naughty Joker.
+   
+b. Hero Shop
+  Added: Valentina, Gusion, Kadita, Aamon, Hanabi, Irithel, Leomord, Gatotkaca, Beatrix, Angela, Karrie, Lancelot.
+  Removed: Fredrinn, Estes, Melissa, Hayabusa, Valir, Johnson, Paquito, Moskov, Granger, Alpha, Vexana, Terizla.
+  Additionally, StarLight Skins obtained from the Fragments Shop will be marked with the StarLight tag.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92,secondary_archive_text_not_developer_verified,unclassified
+1.8.92,Free Heroes,"Server Time 06/21/2024 05:01:00 to 06/28/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)
+  8 Free Heroes: Aamon, Zhask, Kadita, Lunox, Khaleed, Xavier, Alucard, Irithel
+  6 Extra StarLight Member Heroes: Yve, Vale, Roger, Julian, Hanzo, Ixia
+   
+Server Time 06/28/2024 05:01:00 to 07/05/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)
+  8 Free Heroes: Alpha, Baxia, Gatotkaca, Chou, Helcurt, Belerick, Hanabi, Joy
+  6 Extra StarLight Member Heroes: Aldous, Beatrix, Chang'e, Yu Zhong, Luo Yi, Barats
+   
+Server Time 07/05/2024 05:01:00 to 07/12/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)
+  8 Free Heroes: Gusion, Valentina, Kimmy, Aamon, Floryn, Hanabi, Popol and Kupa, Novaria
+  6 Extra StarLight Member Heroes: Hanzo, Minsitthar, Badang, Cyclops, Granger, Natan
+   
+Server Time 07/12/2024 05:01:00 to 07/19/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)
+  8 Free Heroes: Joy, Kadita, Selena, Zhask, Khufra, Valir, Lolita, Johnson
+  6 Extra StarLight Member Heroes: Helcurt, Esmeralda, Atlas, Edith, Martis, Akai
+   
+Server Time 07/19/2024 05:01:00 to 07/26/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)
+  8 Free Heroes: Floryn, Vexana, Badang, Popol and Kupa, X.Borg, Irithel, Bruno, Roger
+  6 Extra StarLight Member Heroes: Granger, Ling, Dyrroth, Lylia, Valir, Diggie
+   
+Server Time 07/26/2024 05:01:00 to 08/02/2024 05:00:00 (Tap the Settings button in the top-right corner of the main page to check.)
+  8 Free Heroes: Wanwan, Gloo, Martis, Clint, Hayabusa, Fredrinn, Brody, Gatotkaca
+  6 Extra StarLight Member Heroes: Rafaela, Beatrix, Moskov, Zhask, Novaria, Eudora",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.92,secondary_archive_text_not_developer_verified,unclassified
+1.8.90,,,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.90_(Advanced_Server),secondary_archive_text_not_developer_verified,unclassified
+1.8.90,I. New & Revamped Heroes,"New Hero: Suyou, Mask of the Immortal  
+ Hero Feature: An exorcist from Zhu'an who has inherited the power of the Immortal Nuo. This hero is free to use for a limited time and currently not for sale on the Advanced Server.
+  This hero is free to use for a limited time and currently not for sale on the Advanced Server.
+ 
+ 
+  
+  Passive -           Transient Immortal    
+ 
+ 
+  [Tap-casting] any skill will grant Suyou more Movement Speed. 
+ [Hold-casting] any skill will grant Suyou more Damage Reduction. 
+ Suyou cannot benefit from CD Reduction, which will be converted into Physical Attack.  
+  
+ 
+ Skill 1 -           Blade Surge   
+ 
+ 
+  [Tap] - Suyou throws his weapon in the target direction, dealing damage to enemies in its path. 
+ [Hold] - Suyou charges in the target direction, stunning the enemy in front of him when he stops.  
+  
+ 
+ Skill 2 -           Soul Sever   
+ 
+ 
+  [Tap]- suyou deals damage to enemies in a fan-shaped area while gliding backward. 
+ [Hold]- Suyou channels the power of the Immortal to perform 3 cleaves in a fan-shaped area while recovering HP.  
+  
+ 
+ Skill 3 -           Evil Queller   
+ 
+ 
+  [Tap] - Suyou deals damage to enemies in a rectangular area and slows them. 
+ [Hold] - Suyou shoots a deadly arrow in the target direction, dealing damage to the target hit.",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.90_(Advanced_Server),secondary_archive_text_not_developer_verified,unclassified
+1.8.90,II. Hero Adjustments,,https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.90_(Advanced_Server),secondary_archive_text_not_developer_verified,unclassified
+1.8.90,III. Battlefield & System Adjustments,"Equipment Adjustments  
+ 
+
+  
+ Equipment
+ 
+ Change
+  
+ 
+       Flask of the Oasis   NERF ↓ 
+ 
+ Sometimes, after an ally healed you and left for a while, you would still get a shield when attacked, which was unexpected and confusing to enemies. As a result, we have shortened the duration of the Passive of Vial of the Oasis.
+  Unique Passive - Blessing   NERF ↓ 
+ 
+  Within 5s >> 3s of using a healing or shield skill, targets with less than 35% HP gain a shield  
+  
+ 
+       Sky Piercer   BUFF ↑ 
+ 
+  Attributes    NERF ↓ 
+  Movement Speed: 20 >> 15  
+  Unique Passive - Lethality   BUFF ↑ 
+ 
+  Execution Threshold: 5% >> 6% 
+ Max Stacks: 50 >> 60  
+  
+ 
+       Queen's Wings   NERF ↓ 
+ 
+  Unique Passive - Demonize   NERF ↓ 
+  Damage Reduction: 40% >> 30%  
+  
+ 
+       Malefic Gun   NERF ↓ 
+ 
+  Unique Passive - Zeal   NERF ↓ 
+  Movement Speed Boost: 15% >> 10%  
+    
+  Battlefield Adjustments  
+  Minion and Creeps Adjustments  
+ Based on last week's adjustments, the advantage gained by the team that captures the Lord has been increased slightly.
+ 
+ 
+
+  
+ Creeps
+ 
+ Change
+  
+ 
+       Lord (Neutral) 
+ 
+ 
+  Exp Provided: -37.5% >> -25%  
+  
+ 
+       Lord (Summoned) 
+ 
+ 
+  HP: +20% >> +30%  
+    
+  Emblem Adjustments  
+ Slightly reduced the cooldown of the           War Cry    talent, and adjusted the damage distribution ratio of the           Impure Rage    talent to increase its damage against      Tank heroes.
+ 
+ 
+
+  
+ Emblems & Talents
+ 
+ Change
+  
+ 
+           War Cry     NERF ↓ 
+ 
+ 
+  Cooldown: 4s >> 6s  
+  
+ 
+           Impure Rage     ADJUST ~ 
+ 
+ 
+  Extra Adaptive Damage: 44-240 (scales with level) >> 4% of target's Max HP  
+    
+  Bug Fixes  
+  Improved visuals in large-scale team fights with high graphics settings. 
+ The visual update for           Yu Zhong   ,           Yin   , and           Ling    on the Advanced Server is now complete. We will remove the restriction on the use of these heroes' skins. Feel free to try them out!",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.90_(Advanced_Server),secondary_archive_text_not_developer_verified,unclassified
+1.8.90,III. Events,"Free Heroes  
+ Server Time 06/07/2024 05:00:00 to 06/14/2024 05:01:00 (Tap the Settings button in the top-right corner of the main page to check.)
+ 
+  8 Free Heroes:           Martis   ,           Popol and Kupa   ,           Ruby   ,           Lesley   ,           Roger   ,           Akai   ,           Vexana   ,           Pharsa     
+ 6 Extra StarLight Member Heroes:           Estes   ,           Granger   ,           Rafaela   ,           Faramis   ,           Atlas   ,           Jawhead",https://mobilelegends.fandom.com/wiki/Patch_Notes_1.8.90_(Advanced_Server),secondary_archive_text_not_developer_verified,unclassified

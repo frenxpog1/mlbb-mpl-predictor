@@ -1,0 +1,76 @@
+{
+ "maps": 3375,
+ "tournaments": 32,
+ "blue_win": 0.51,
+ "base_ll": 0.6935,
+ "full_gain": 0.0054,
+ "full_ci": [
+  0.0009,
+  0.0102
+ ],
+ "acc_full": 0.551,
+ "acc_base": 0.51,
+ "steps": [
+  {
+   "after": "none",
+   "gain": 0.0,
+   "share": 0.0
+  },
+  {
+   "after": "B1",
+   "gain": 0.002,
+   "share": 0.37
+  },
+  {
+   "after": "R1",
+   "gain": 0.0012,
+   "share": 0.22
+  },
+  {
+   "after": "R2",
+   "gain": 0.0021,
+   "share": 0.39
+  },
+  {
+   "after": "B2",
+   "gain": 0.0024,
+   "share": 0.45
+  },
+  {
+   "after": "B3",
+   "gain": 0.0023,
+   "share": 0.43
+  },
+  {
+   "after": "R3",
+   "gain": 0.0029,
+   "share": 0.53
+  },
+  {
+   "after": "R4",
+   "gain": 0.0031,
+   "share": 0.58
+  },
+  {
+   "after": "B4",
+   "gain": 0.0036,
+   "share": 0.66
+  },
+  {
+   "after": "B5",
+   "gain": 0.0039,
+   "share": 0.72
+  },
+  {
+   "after": "R5",
+   "gain": 0.0054,
+   "share": 1.0
+  }
+ ],
+ "r144_random_k_share": {
+  "1": 0.16,
+  "2": 0.35,
+  "3": 0.54,
+  "4": 0.75
+ }
+}

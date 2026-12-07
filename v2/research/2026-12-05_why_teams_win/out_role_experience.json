@@ -1,0 +1,268 @@
+{
+ "n_domestic": 3492,
+ "coverage_jgl_roam_both": 548,
+ "avg_experience": {
+  "n_train": 1923,
+  "coefs": [
+   0.18
+  ],
+  "all": {
+   "n": 1347,
+   "dLL": -0.00459,
+   "ci": [
+    -0.01061,
+    0.00119
+   ],
+   "p_one": 0.065
+  },
+  "first5": {
+   "n": 529,
+   "dLL": -0.01126,
+   "ci": [
+    -0.02273,
+    0.00044
+   ],
+   "p_one": 0.029
+  }
+ },
+ "jungler": {
+  "n_train": 0,
+  "n_test": 660,
+  "result": "too few"
+ },
+ "roamer": {
+  "n_train": 221,
+  "coefs": [
+   0.005
+  ],
+  "all": {
+   "n": 557,
+   "dLL": -0.00041,
+   "ci": [
+    -0.00085,
+    -8e-05
+   ],
+   "p_one": 0.005
+  },
+  "first5": {
+   "n": 212,
+   "dLL": -0.00044,
+   "ci": [
+    -0.00143,
+    0.00035
+   ],
+   "p_one": 0.138
+  }
+ },
+ "gold": {
+  "n_train": 221,
+  "coefs": [
+   -0.052
+  ],
+  "all": {
+   "n": 675,
+   "dLL": -6e-05,
+   "ci": [
+    -0.00351,
+    0.00394
+   ],
+   "p_one": 0.486
+  },
+  "first5": {
+   "n": 259,
+   "dLL": -0.00217,
+   "ci": [
+    -0.00978,
+    0.0056
+   ],
+   "p_one": 0.277
+  }
+ },
+ "jgl+roam": {
+  "n_train": 0,
+  "n_test": 548,
+  "result": "too few"
+ },
+ "avg+jgl+roam": {
+  "n_train": 0,
+  "n_test": 548,
+  "result": "too few"
+ },
+ "same_role jgl+roam": {
+  "n_train": 0,
+  "n_test": 548,
+  "result": "too few"
+ },
+ "new_in_role jgl+roam": {
+  "n_train": 0,
+  "n_test": 409,
+  "result": "too few"
+ },
+ "all five roles": {
+  "n_train": 0,
+  "n_test": 384,
+  "result": "too few"
+ },
+ "role_years": {
+  "2025": 227,
+  "2026": 451
+ },
+ "train_to_2024__avg_experience": {
+  "n_train": 2352,
+  "coefs": [
+   0.188
+  ],
+  "all": {
+   "n": 918,
+   "dLL": -0.00452,
+   "ci": [
+    -0.01227,
+    0.00157
+   ],
+   "p_one": 0.084
+  },
+  "first5": {
+   "n": 359,
+   "dLL": -0.00963,
+   "ci": [
+    -0.02648,
+    0.00702
+   ],
+   "p_one": 0.128
+  }
+ },
+ "train_to_2024__jungler": {
+  "n_train": 0,
+  "n_test": 660,
+  "result": "too few"
+ },
+ "train_to_2024__roamer": {
+  "n_train": 221,
+  "coefs": [
+   0.005
+  ],
+  "all": {
+   "n": 557,
+   "dLL": -0.00041,
+   "ci": [
+    -0.00085,
+    -8e-05
+   ],
+   "p_one": 0.005
+  },
+  "first5": {
+   "n": 212,
+   "dLL": -0.00044,
+   "ci": [
+    -0.00143,
+    0.00035
+   ],
+   "p_one": 0.138
+  }
+ },
+ "train_to_2024__gold": {
+  "n_train": 221,
+  "coefs": [
+   -0.052
+  ],
+  "all": {
+   "n": 675,
+   "dLL": -6e-05,
+   "ci": [
+    -0.00351,
+    0.00394
+   ],
+   "p_one": 0.486
+  },
+  "first5": {
+   "n": 259,
+   "dLL": -0.00217,
+   "ci": [
+    -0.00978,
+    0.0056
+   ],
+   "p_one": 0.277
+  }
+ },
+ "train_to_2024__jgl+roam": {
+  "n_train": 0,
+  "n_test": 548,
+  "result": "too few"
+ },
+ "train_to_2024__avg+jgl+roam": {
+  "n_train": 0,
+  "n_test": 548,
+  "result": "too few"
+ },
+ "train_to_2024__same_role jgl+roam": {
+  "n_train": 0,
+  "n_test": 548,
+  "result": "too few"
+ },
+ "train_to_2024__new_in_role jgl+roam": {
+  "n_train": 0,
+  "n_test": 409,
+  "result": "too few"
+ },
+ "train_to_2024__all five roles": {
+  "n_train": 0,
+  "n_test": 384,
+  "result": "too few"
+ },
+ "loto_2025_26": {
+  "avg": {
+   "n": 918,
+   "tournaments": 16,
+   "dLL": -0.00256,
+   "ci": [
+    -0.00978,
+    0.00405
+   ]
+  },
+  "jgl+roam": {
+   "n": 548,
+   "tournaments": 12,
+   "dLL": 0.00121,
+   "ci": [
+    -0.00951,
+    0.01063
+   ]
+  },
+  "jgl+roam beyond avg": {
+   "n": 548,
+   "tournaments": 12,
+   "dLL": 0.00428,
+   "ci": [
+    -0.00279,
+    0.01227
+   ]
+  },
+  "same_role jgl+roam beyond avg": {
+   "n": 548,
+   "tournaments": 12,
+   "dLL": 0.00142,
+   "ci": [
+    -0.00672,
+    0.00947
+   ]
+  },
+  "new_in_role jgl+roam": {
+   "n": 409,
+   "tournaments": 11,
+   "dLL": 0.00739,
+   "ci": [
+    0.00329,
+    0.01277
+   ]
+  },
+  "exp+mid+gold beyond avg": {
+   "n": 436,
+   "tournaments": 12,
+   "dLL": 0.00383,
+   "ci": [
+    -0.00736,
+    0.01494
+   ]
+  }
+ }
+}

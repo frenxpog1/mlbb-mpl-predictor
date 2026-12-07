@@ -1,0 +1,87 @@
+{
+ "after": "2026-01-01",
+ "label": "NOT A TEST - code-path check on data that shaped the candidates",
+ "frozen": "notes/PREREGISTERED_S19.md",
+ "items": {
+  "1 experienced-core index": {
+   "n": 468,
+   "tournaments": 8,
+   "dLL": -0.00255,
+   "p_one_sided": 0.1165,
+   "result": "fail"
+  },
+  "3 team1 intercept": {
+   "n": 468,
+   "tournaments": 8,
+   "dLL": -0.00168,
+   "p_one_sided": 0.175,
+   "result": "fail"
+  },
+  "4 newcomer discount": {
+   "n": 468,
+   "tournaments": 8,
+   "dLL": -0.00025,
+   "p_one_sided": 0.0948,
+   "result": "fail"
+  },
+  "5 hot underdog": {
+   "n": 468,
+   "tournaments": 8,
+   "dLL": 0.00027,
+   "p_one_sided": 0.731,
+   "result": "fail"
+  },
+  "6 beta-mixed exact scores": {
+   "n": 530,
+   "tournaments": 10,
+   "dLL": -0.00681,
+   "p_one_sided": 0.0985,
+   "result": "fail"
+  },
+  "6b Bo3 urn (live_model --exact, r127)": {
+   "n": 455,
+   "tournaments": 10,
+   "dLL": -0.00866,
+   "p_one_sided": 0.0232,
+   "result": "PASS"
+  },
+  "2 stomp (no draft)": {
+   "n": 884,
+   "tournaments": 10,
+   "dLL": -0.00542,
+   "p_one_sided": 0.0003,
+   "result": "PASS"
+  },
+  "2 stomp (with draft)": {
+   "n": 884,
+   "tournaments": 10,
+   "dLL": -0.00514,
+   "p_one_sided": 0.0013,
+   "result": "PASS"
+  },
+  "draft terms": {
+   "n": 1414,
+   "tournaments": 10,
+   "dLL": -0.00507,
+   "p_one_sided": 0.0043,
+   "result": "PASS"
+  },
+  "extra-event hero stats": {
+   "n": 1414,
+   "tournaments": 10,
+   "dLL": -0.00092,
+   "p_one_sided": 0.2137,
+   "result": "fail"
+  },
+  "shrink 40/10": {
+   "n": 1414,
+   "tournaments": 10,
+   "dLL": -0.0004,
+   "p_one_sided": 0.1797,
+   "result": "fail"
+  },
+  "7 international variants": {
+   "result": "scored by picks/m8_score.py (p_roll / p_ke vs frozen)"
+  }
+ }
+}

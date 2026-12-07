@@ -1,0 +1,766 @@
+{
+ "rows": [
+  {
+   "layer": "core",
+   "league": "International",
+   "year": "2017",
+   "maps": 35,
+   "side": 1.0,
+   "duration": 0.971,
+   "picks": 1.0,
+   "bans": 0.0
+  },
+  {
+   "layer": "core",
+   "league": "International",
+   "year": "2018",
+   "maps": 30,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.0
+  },
+  {
+   "layer": "core",
+   "league": "International",
+   "year": "2019",
+   "maps": 191,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.461
+  },
+  {
+   "layer": "core",
+   "league": "International",
+   "year": "2021",
+   "maps": 260,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.885
+  },
+  {
+   "layer": "core",
+   "league": "International",
+   "year": "2022",
+   "maps": 229,
+   "side": 0.838,
+   "duration": 0.825,
+   "picks": 0.843,
+   "bans": 0.843
+  },
+  {
+   "layer": "core",
+   "league": "International",
+   "year": "2023",
+   "maps": 460,
+   "side": 0.97,
+   "duration": 0.97,
+   "picks": 0.97,
+   "bans": 0.97
+  },
+  {
+   "layer": "core",
+   "league": "International",
+   "year": "2024",
+   "maps": 609,
+   "side": 0.998,
+   "duration": 0.998,
+   "picks": 0.998,
+   "bans": 0.997
+  },
+  {
+   "layer": "core",
+   "league": "International",
+   "year": "2025",
+   "maps": 260,
+   "side": 0.988,
+   "duration": 0.981,
+   "picks": 0.988,
+   "bans": 0.958
+  },
+  {
+   "layer": "core",
+   "league": "International",
+   "year": "2026",
+   "maps": 250,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL Brazil",
+   "year": "2021",
+   "maps": 90,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL Brazil",
+   "year": "2022",
+   "maps": 310,
+   "side": 0.823,
+   "duration": 0.823,
+   "picks": 0.826,
+   "bans": 0.826
+  },
+  {
+   "layer": "core",
+   "league": "MPL Brazil",
+   "year": "2023",
+   "maps": 208,
+   "side": 0.957,
+   "duration": 0.957,
+   "picks": 0.957,
+   "bans": 0.957
+  },
+  {
+   "layer": "core",
+   "league": "MPL Cambodia",
+   "year": "2021",
+   "maps": 84,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL Cambodia",
+   "year": "2022",
+   "maps": 195,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL Cambodia",
+   "year": "2023",
+   "maps": 202,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL Cambodia",
+   "year": "2024",
+   "maps": 262,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.996
+  },
+  {
+   "layer": "core",
+   "league": "MPL Cambodia",
+   "year": "2025",
+   "maps": 233,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL Cambodia",
+   "year": "2026",
+   "maps": 314,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL ID",
+   "year": "2018",
+   "maps": 274,
+   "side": 0.996,
+   "duration": 0.993,
+   "picks": 0.996,
+   "bans": 0.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL ID",
+   "year": "2019",
+   "maps": 383,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL ID",
+   "year": "2020",
+   "maps": 313,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL ID",
+   "year": "2021",
+   "maps": 329,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.596
+  },
+  {
+   "layer": "core",
+   "league": "MPL ID",
+   "year": "2022",
+   "maps": 339,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL ID",
+   "year": "2023",
+   "maps": 382,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL ID",
+   "year": "2024",
+   "maps": 428,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL ID",
+   "year": "2025",
+   "maps": 424,
+   "side": 1.0,
+   "duration": 0.998,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL ID",
+   "year": "2026",
+   "maps": 420,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL LATAM",
+   "year": "2024",
+   "maps": 250,
+   "side": 0.928,
+   "duration": 0.932,
+   "picks": 0.928,
+   "bans": 0.928
+  },
+  {
+   "layer": "core",
+   "league": "MPL LATAM",
+   "year": "2025",
+   "maps": 194,
+   "side": 0.979,
+   "duration": 0.979,
+   "picks": 0.979,
+   "bans": 0.979
+  },
+  {
+   "layer": "core",
+   "league": "MPL MENA",
+   "year": "2022",
+   "maps": 228,
+   "side": 0.987,
+   "duration": 0.987,
+   "picks": 0.987,
+   "bans": 0.987
+  },
+  {
+   "layer": "core",
+   "league": "MPL MENA",
+   "year": "2023",
+   "maps": 171,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL MENA",
+   "year": "2024",
+   "maps": 223,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL MENA",
+   "year": "2025",
+   "maps": 181,
+   "side": 0.989,
+   "duration": 0.983,
+   "picks": 0.989,
+   "bans": 0.989
+  },
+  {
+   "layer": "core",
+   "league": "MPL MENA",
+   "year": "2026",
+   "maps": 196,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL MY",
+   "year": "2021",
+   "maps": 373,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.582
+  },
+  {
+   "layer": "core",
+   "league": "MPL MY",
+   "year": "2022",
+   "maps": 403,
+   "side": 0.95,
+   "duration": 0.95,
+   "picks": 0.95,
+   "bans": 0.95
+  },
+  {
+   "layer": "core",
+   "league": "MPL MY",
+   "year": "2023",
+   "maps": 289,
+   "side": 0.993,
+   "duration": 0.993,
+   "picks": 0.993,
+   "bans": 0.993
+  },
+  {
+   "layer": "core",
+   "league": "MPL MY",
+   "year": "2024",
+   "maps": 298,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL MY",
+   "year": "2025",
+   "maps": 283,
+   "side": 0.996,
+   "duration": 0.993,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL MY",
+   "year": "2026",
+   "maps": 334,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL MY/SG",
+   "year": "2020",
+   "maps": 130,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL Myanmar",
+   "year": "2020",
+   "maps": 74,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.986
+  },
+  {
+   "layer": "core",
+   "league": "MPL PH",
+   "year": "2019",
+   "maps": 169,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.278
+  },
+  {
+   "layer": "core",
+   "league": "MPL PH",
+   "year": "2020",
+   "maps": 369,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.997
+  },
+  {
+   "layer": "core",
+   "league": "MPL PH",
+   "year": "2021",
+   "maps": 397,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.997
+  },
+  {
+   "layer": "core",
+   "league": "MPL PH",
+   "year": "2022",
+   "maps": 338,
+   "side": 0.994,
+   "duration": 0.994,
+   "picks": 0.994,
+   "bans": 0.994
+  },
+  {
+   "layer": "core",
+   "league": "MPL PH",
+   "year": "2023",
+   "maps": 328,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL PH",
+   "year": "2024",
+   "maps": 331,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL PH",
+   "year": "2025",
+   "maps": 350,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL PH",
+   "year": "2026",
+   "maps": 341,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL SG",
+   "year": "2021",
+   "maps": 190,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL SG",
+   "year": "2022",
+   "maps": 177,
+   "side": 1.0,
+   "duration": 0.994,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL SG",
+   "year": "2023",
+   "maps": 213,
+   "side": 0.911,
+   "duration": 0.911,
+   "picks": 0.911,
+   "bans": 0.911
+  },
+  {
+   "layer": "core",
+   "league": "MPL SG",
+   "year": "2024",
+   "maps": 181,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL SG",
+   "year": "2025",
+   "maps": 157,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL SG",
+   "year": "2026",
+   "maps": 126,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "core",
+   "league": "MPL SG",
+   "year": "????",
+   "maps": 35,
+   "side": 0.086,
+   "duration": 0.086,
+   "picks": 0.086,
+   "bans": 0.086
+  },
+  {
+   "layer": "extra",
+   "league": "extra",
+   "year": "2020",
+   "maps": 325,
+   "side": 1.0,
+   "duration": 0.994,
+   "picks": 1.0,
+   "bans": 0.991
+  },
+  {
+   "layer": "extra",
+   "league": "extra",
+   "year": "2021",
+   "maps": 505,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 1.0
+  },
+  {
+   "layer": "extra",
+   "league": "extra",
+   "year": "2022",
+   "maps": 607,
+   "side": 0.998,
+   "duration": 0.997,
+   "picks": 0.998,
+   "bans": 0.998
+  },
+  {
+   "layer": "extra",
+   "league": "extra",
+   "year": "2023",
+   "maps": 1567,
+   "side": 0.908,
+   "duration": 0.908,
+   "picks": 0.908,
+   "bans": 0.908
+  },
+  {
+   "layer": "extra",
+   "league": "extra",
+   "year": "2024",
+   "maps": 1325,
+   "side": 0.987,
+   "duration": 0.991,
+   "picks": 0.987,
+   "bans": 0.986
+  },
+  {
+   "layer": "extra",
+   "league": "extra",
+   "year": "2025",
+   "maps": 1375,
+   "side": 0.887,
+   "duration": 0.887,
+   "picks": 0.887,
+   "bans": 0.887
+  },
+  {
+   "layer": "extra",
+   "league": "extra",
+   "year": "2026",
+   "maps": 1227,
+   "side": 0.897,
+   "duration": 0.896,
+   "picks": 0.898,
+   "bans": 0.898
+  },
+  {
+   "layer": "extra",
+   "league": "extra",
+   "year": "????",
+   "maps": 45,
+   "side": 0.0,
+   "duration": 0.0,
+   "picks": 0.0,
+   "bans": 0.0
+  },
+  {
+   "layer": "more",
+   "league": "more",
+   "year": "2018",
+   "maps": 30,
+   "side": 1.0,
+   "duration": 1.0,
+   "picks": 1.0,
+   "bans": 0.0
+  },
+  {
+   "layer": "more",
+   "league": "more",
+   "year": "2019",
+   "maps": 88,
+   "side": 0.682,
+   "duration": 0.67,
+   "picks": 0.682,
+   "bans": 0.67
+  },
+  {
+   "layer": "more",
+   "league": "more",
+   "year": "2020",
+   "maps": 303,
+   "side": 0.515,
+   "duration": 0.502,
+   "picks": 0.502,
+   "bans": 0.343
+  },
+  {
+   "layer": "more",
+   "league": "more",
+   "year": "2021",
+   "maps": 1242,
+   "side": 0.514,
+   "duration": 0.499,
+   "picks": 0.507,
+   "bans": 0.425
+  },
+  {
+   "layer": "more",
+   "league": "more",
+   "year": "2022",
+   "maps": 3941,
+   "side": 0.526,
+   "duration": 0.511,
+   "picks": 0.506,
+   "bans": 0.488
+  },
+  {
+   "layer": "more",
+   "league": "more",
+   "year": "2023",
+   "maps": 5783,
+   "side": 0.734,
+   "duration": 0.726,
+   "picks": 0.724,
+   "bans": 0.717
+  },
+  {
+   "layer": "more",
+   "league": "more",
+   "year": "2024",
+   "maps": 6336,
+   "side": 0.745,
+   "duration": 0.712,
+   "picks": 0.733,
+   "bans": 0.71
+  },
+  {
+   "layer": "more",
+   "league": "more",
+   "year": "2025",
+   "maps": 6609,
+   "side": 0.696,
+   "duration": 0.69,
+   "picks": 0.686,
+   "bans": 0.619
+  },
+  {
+   "layer": "more",
+   "league": "more",
+   "year": "2026",
+   "maps": 6030,
+   "side": 0.664,
+   "duration": 0.663,
+   "picks": 0.664,
+   "bans": 0.66
+  },
+  {
+   "layer": "more",
+   "league": "more",
+   "year": "????",
+   "maps": 2526,
+   "side": 0.152,
+   "duration": 0.148,
+   "picks": 0.139,
+   "bans": 0.13
+  }
+ ],
+ "rare_tokens": {
+  "argus": 34,
+  "tbd": 9,
+  "js": 3,
+  "matilda": 3,
+  "none": 7,
+  "unknown": 2,
+  "hc": 7,
+  "1": 1,
+  "t": 1,
+  "8": 1
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "host": {
+  "n": 103,
+  "won": 0.553,
+  "pred": 0.57,
+  "resid_pts": -1.7,
+  "ci95_pts": [
+   -8.7,
+   4.2
+  ],
+  "per_tournament": {
+   "MSC/2017": [
+    3,
+    -43.6
+   ],
+   "MSC/2018": [
+    12,
+    1.0
+   ],
+   "MSC/2019": [
+    10,
+    -18.2
+   ],
+   "M1 World Championship": [
+    14,
+    -0.7
+   ],
+   "MSC/2022": [
+    7,
+    11.2
+   ],
+   "M4 World Championship": [
+    13,
+    5.5
+   ],
+   "M5 World Championship": [
+    14,
+    8.1
+   ],
+   "M6 World Championship": [
+    17,
+    -10.8
+   ],
+   "M7 World Championship": [
+    13,
+    4.6
+   ]
+  },
+  "best_bonus_insample": -10,
+  "loto_d_ll": 0.0054
+ },
+ "nocrowd": {
+  "n": 23,
+  "won": 0.522,
+  "pred": 0.574,
+  "resid_pts": -5.3,
+  "ci95_pts": [
+   -22.2,
+   5.8
+  ],
+  "per_tournament": {
+   "M2 World Championship": [
+    4,
+    -8.8
+   ],
+   "MSC/2021": [
+    7,
+    -22.2
+   ],
+   "M3 World Championship": [
+    12,
+    5.8
+   ]
+  },
+  "best_bonus_insample": -30,
+  "loto_d_ll": 0.0697
+ }
+}

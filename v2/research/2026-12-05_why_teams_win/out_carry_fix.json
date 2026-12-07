@@ -1,0 +1,70 @@
+{
+ "MPL PH": {
+  "settings": {
+   "k": 16,
+   "regress": 0.5,
+   "k_off": 0
+  },
+  "tune": {
+   "n": 267,
+   "accuracy": 0.5655,
+   "log_loss": 0.6535
+  },
+  "test": {
+   "n": 512,
+   "accuracy": 0.6914,
+   "log_loss": 0.5937
+  }
+ },
+ "MPL ID": {
+  "settings": {
+   "k": 16,
+   "regress": 0.9,
+   "k_off": 64
+  },
+  "tune": {
+   "n": 256,
+   "accuracy": 0.6758,
+   "log_loss": 0.5862
+  },
+  "test": {
+   "n": 624,
+   "accuracy": 0.6282,
+   "log_loss": 0.6491
+  }
+ },
+ "MPL MY": {
+  "settings": {
+   "k": 16,
+   "regress": 0.7,
+   "k_off": 16
+  },
+  "tune": {
+   "n": 300,
+   "accuracy": 0.6267,
+   "log_loss": 0.659
+  },
+  "test": {
+   "n": 451,
+   "accuracy": 0.6763,
+   "log_loss": 0.6072
+  }
+ },
+ "MPL SG": {
+  "settings": {
+   "k": 32,
+   "regress": 0.9,
+   "k_off": 0
+  },
+  "tune": {
+   "n": 144,
+   "accuracy": 0.6944,
+   "log_loss": 0.5839
+  },
+  "test": {
+   "n": 278,
+   "accuracy": 0.6295,
+   "log_loss": 0.6392
+  }
+ }
+}

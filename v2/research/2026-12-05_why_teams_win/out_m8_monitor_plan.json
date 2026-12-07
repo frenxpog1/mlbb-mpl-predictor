@@ -1,0 +1,96 @@
+{
+ "mean_fav_prob_m7": 0.695,
+ "calibrated": {
+  "wildcard": {
+   "n": 20,
+   "acc_mean": 69.5,
+   "acc_80": [
+    55.0,
+    80.0
+   ],
+   "acc_95": [
+    50.0,
+    90.0
+   ],
+   "power_z_vs_coin": 0.523,
+   "power_eprocess_vs_coin": 0.573
+  },
+  "swiss": {
+   "n": 53,
+   "acc_mean": 69.5,
+   "acc_80": [
+    62.3,
+    77.4
+   ],
+   "acc_95": [
+    56.6,
+    81.1
+   ],
+   "power_z_vs_coin": 0.754,
+   "power_eprocess_vs_coin": 0.961
+  },
+  "knockout": {
+   "n": 67,
+   "acc_mean": 69.5,
+   "acc_80": [
+    62.7,
+    76.1
+   ],
+   "acc_95": [
+    58.2,
+    80.6
+   ],
+   "power_z_vs_coin": 0.819,
+   "power_eprocess_vs_coin": 0.985
+  }
+ },
+ "overconfident_30pct": {
+  "wildcard": {
+   "n": 20,
+   "acc_mean": 63.6,
+   "acc_80": [
+    50.0,
+    75.0
+   ],
+   "acc_95": [
+    40.0,
+    85.0
+   ],
+   "power_z_vs_coin": 0.21,
+   "power_eprocess_vs_coin": 0.277
+  },
+  "swiss": {
+   "n": 53,
+   "acc_mean": 63.6,
+   "acc_80": [
+    54.7,
+    71.7
+   ],
+   "acc_95": [
+    50.9,
+    75.5
+   ],
+   "power_z_vs_coin": 0.188,
+   "power_eprocess_vs_coin": 0.602
+  },
+  "knockout": {
+   "n": 67,
+   "acc_mean": 63.6,
+   "acc_80": [
+    56.7,
+    71.6
+   ],
+   "acc_95": [
+    52.2,
+    74.6
+   ],
+   "power_z_vs_coin": 0.185,
+   "power_eprocess_vs_coin": 0.667
+  }
+ },
+ "variant_sd75_vs_pre_m7": {
+  "mean_diff": -0.0092,
+  "sd": 0.0926,
+  "series_needed_80pct_power": 630
+ }
+}

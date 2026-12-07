@@ -1,0 +1,462 @@
+{
+ "MPL PH": {
+  "team_seasons": 64,
+  "total_acc_gap_series": 21.0,
+  "n_series": 512,
+  "by_index": {
+   "1-5": {
+    "n_team_series": 320,
+    "gap_ll_per": 0.0629,
+    "acc_gap_pts": 6.2,
+    "share_of_acc_gap": 0.476
+   },
+   "6-10": {
+    "n_team_series": 320,
+    "gap_ll_per": 0.0352,
+    "acc_gap_pts": 2.5,
+    "share_of_acc_gap": 0.19
+   },
+   "11+": {
+    "n_team_series": 384,
+    "gap_ll_per": -0.0395,
+    "acc_gap_pts": 3.6,
+    "share_of_acc_gap": 0.333
+   }
+  },
+  "new_team": {
+   "n_team_series": 215,
+   "gap_ll_per": -0.0113,
+   "acc_gap_pts": 2.8,
+   "share_of_acc_gap": 0.143
+  },
+  "returning_team": {
+   "n_team_series": 809,
+   "gap_ll_per": 0.023,
+   "acc_gap_pts": 4.4,
+   "share_of_acc_gap": 0.857
+  },
+  "by_tier": {
+   "top": {
+    "n_team_series": 280,
+    "gap_ll_per": 0.0197,
+    "acc_gap_pts": 2.9,
+    "share_of_acc_gap": 0.19
+   },
+   "middle": {
+    "n_team_series": 395,
+    "gap_ll_per": 0.0247,
+    "acc_gap_pts": 5.6,
+    "share_of_acc_gap": 0.524
+   },
+   "bottom": {
+    "n_team_series": 349,
+    "gap_ll_per": 0.0027,
+    "acc_gap_pts": 3.4,
+    "share_of_acc_gap": 0.286
+   }
+  },
+  "misjudged_top_quartile": {
+   "n_team_series": 252,
+   "gap_ll_per": 0.0848,
+   "acc_gap_pts": 7.1,
+   "share_of_acc_gap": 0.429
+  },
+  "others": {
+   "n_team_series": 772,
+   "gap_ll_per": -0.0067,
+   "acc_gap_pts": 3.1,
+   "share_of_acc_gap": 0.571
+  },
+  "top10pct_share_of_positive_gap": 0.222,
+  "gini_positive_gap": 0.55,
+  "worst_team_seasons": [
+   {
+    "tournament": "MPL/Philippines/Season 11",
+    "team": "MPL/Philippines/Season 11|blacklist international",
+    "gap": 1.0,
+    "mean_hind": 0.61,
+    "mean_model": 0.59
+   },
+   {
+    "tournament": "MPL/Philippines/Season 11",
+    "team": "MPL/Philippines/Season 11|echo",
+    "gap": 1.0,
+    "mean_hind": 0.75,
+    "mean_model": 0.65
+   },
+   {
+    "tournament": "MPL/Philippines/Season 11",
+    "team": "MPL/Philippines/Season 11|nexplay evos",
+    "gap": 1.0,
+    "mean_hind": 0.33,
+    "mean_model": 0.43
+   },
+   {
+    "tournament": "MPL/Philippines/Season 11",
+    "team": "MPL/Philippines/Season 11|bren esports",
+    "gap": 1.0,
+    "mean_hind": 0.67,
+    "mean_model": 0.62
+   },
+   {
+    "tournament": "MPL/Philippines/Season 12",
+    "team": "MPL/Philippines/Season 12|rsg philippines",
+    "gap": 1.0,
+    "mean_hind": 0.53,
+    "mean_model": 0.53
+   },
+   {
+    "tournament": "MPL/Philippines/Season 12",
+    "team": "MPL/Philippines/Season 12|omega esports",
+    "gap": 1.0,
+    "mean_hind": 0.41,
+    "mean_model": 0.46
+   }
+  ]
+ },
+ "MPL ID": {
+  "team_seasons": 73,
+  "total_acc_gap_series": 2.0,
+  "n_series": 624,
+  "by_index": {
+   "1-5": {
+    "n_team_series": 362,
+    "gap_ll_per": 0.0287,
+    "acc_gap_pts": -0.3,
+    "share_of_acc_gap": -0.25
+   },
+   "6-10": {
+    "n_team_series": 355,
+    "gap_ll_per": 0.0386,
+    "acc_gap_pts": 2.0,
+    "share_of_acc_gap": 1.75
+   },
+   "11+": {
+    "n_team_series": 531,
+    "gap_ll_per": -0.0171,
+    "acc_gap_pts": -0.4,
+    "share_of_acc_gap": -0.5
+   }
+  },
+  "new_team": {
+   "n_team_series": 273,
+   "gap_ll_per": 0.01,
+   "acc_gap_pts": -4.8,
+   "share_of_acc_gap": -3.25
+  },
+  "returning_team": {
+   "n_team_series": 975,
+   "gap_ll_per": 0.0126,
+   "acc_gap_pts": 1.7,
+   "share_of_acc_gap": 4.25
+  },
+  "by_tier": {
+   "top": {
+    "n_team_series": 410,
+    "gap_ll_per": 0.0143,
+    "acc_gap_pts": 3.2,
+    "share_of_acc_gap": 3.25
+   },
+   "middle": {
+    "n_team_series": 421,
+    "gap_ll_per": 0.0107,
+    "acc_gap_pts": -0.2,
+    "share_of_acc_gap": -0.25
+   },
+   "bottom": {
+    "n_team_series": 417,
+    "gap_ll_per": 0.0112,
+    "acc_gap_pts": -1.9,
+    "share_of_acc_gap": -2.0
+   }
+  },
+  "misjudged_top_quartile": {
+   "n_team_series": 318,
+   "gap_ll_per": 0.0459,
+   "acc_gap_pts": 8.2,
+   "share_of_acc_gap": 6.5
+  },
+  "others": {
+   "n_team_series": 930,
+   "gap_ll_per": 0.0004,
+   "acc_gap_pts": -2.4,
+   "share_of_acc_gap": -5.5
+  },
+  "top10pct_share_of_positive_gap": 0.421,
+  "gini_positive_gap": 0.681,
+  "worst_team_seasons": [
+   {
+    "tournament": "MPL/Indonesia/Season 16",
+    "team": "MPL/Indonesia/Season 16|geek fam id",
+    "gap": 2.5,
+    "mean_hind": 0.28,
+    "mean_model": 0.44
+   },
+   {
+    "tournament": "MPL/Indonesia/Season 17",
+    "team": "MPL/Indonesia/Season 17|bigetron by vitality",
+    "gap": 2.5,
+    "mean_hind": 0.6,
+    "mean_model": 0.47
+   },
+   {
+    "tournament": "MPL/Indonesia/Season 12",
+    "team": "MPL/Indonesia/Season 12|geek fam id",
+    "gap": 1.5,
+    "mean_hind": 0.6,
+    "mean_model": 0.5
+   },
+   {
+    "tournament": "MPL/Indonesia/Season 14",
+    "team": "MPL/Indonesia/Season 14|team liquid id",
+    "gap": 1.5,
+    "mean_hind": 0.69,
+    "mean_model": 0.49
+   },
+   {
+    "tournament": "MPL/Indonesia/Season 15",
+    "team": "MPL/Indonesia/Season 15|geek fam id",
+    "gap": 1.5,
+    "mean_hind": 0.6,
+    "mean_model": 0.51
+   },
+   {
+    "tournament": "MPL/Indonesia/Season 16",
+    "team": "MPL/Indonesia/Season 16|dewa united esports",
+    "gap": 1.5,
+    "mean_hind": 0.46,
+    "mean_model": 0.44
+   }
+  ]
+ },
+ "MPL MY": {
+  "team_seasons": 80,
+  "total_acc_gap_series": 26.0,
+  "n_series": 451,
+  "by_index": {
+   "1-5": {
+    "n_team_series": 389,
+    "gap_ll_per": 0.0925,
+    "acc_gap_pts": 6.9,
+    "share_of_acc_gap": 0.519
+   },
+   "6-10": {
+    "n_team_series": 359,
+    "gap_ll_per": 0.003,
+    "acc_gap_pts": 7.0,
+    "share_of_acc_gap": 0.481
+   },
+   "11+": {
+    "n_team_series": 154,
+    "gap_ll_per": -0.0037,
+    "acc_gap_pts": 0.0,
+    "share_of_acc_gap": 0.0
+   }
+  },
+  "new_team": {
+   "n_team_series": 370,
+   "gap_ll_per": 0.0684,
+   "acc_gap_pts": 4.6,
+   "share_of_acc_gap": 0.327
+  },
+  "returning_team": {
+   "n_team_series": 532,
+   "gap_ll_per": 0.0211,
+   "acc_gap_pts": 6.6,
+   "share_of_acc_gap": 0.673
+  },
+  "by_tier": {
+   "top": {
+    "n_team_series": 272,
+    "gap_ll_per": 0.0757,
+    "acc_gap_pts": 7.7,
+    "share_of_acc_gap": 0.404
+   },
+   "middle": {
+    "n_team_series": 333,
+    "gap_ll_per": 0.0155,
+    "acc_gap_pts": 5.4,
+    "share_of_acc_gap": 0.346
+   },
+   "bottom": {
+    "n_team_series": 297,
+    "gap_ll_per": 0.0362,
+    "acc_gap_pts": 4.4,
+    "share_of_acc_gap": 0.25
+   }
+  },
+  "misjudged_top_quartile": {
+   "n_team_series": 208,
+   "gap_ll_per": 0.1652,
+   "acc_gap_pts": 11.5,
+   "share_of_acc_gap": 0.462
+  },
+  "others": {
+   "n_team_series": 694,
+   "gap_ll_per": 0.0031,
+   "acc_gap_pts": 4.0,
+   "share_of_acc_gap": 0.538
+  },
+  "top10pct_share_of_positive_gap": 0.386,
+  "gini_positive_gap": 0.639,
+  "worst_team_seasons": [
+   {
+    "tournament": "MPL/Malaysia/Season 13",
+    "team": "MPL/Malaysia/Season 13|hb",
+    "gap": 2.5,
+    "mean_hind": 0.76,
+    "mean_model": 0.54
+   },
+   {
+    "tournament": "MPL/Malaysia/Season 12",
+    "team": "MPL/Malaysia/Season 12|team smg",
+    "gap": 2.0,
+    "mean_hind": 0.62,
+    "mean_model": 0.58
+   },
+   {
+    "tournament": "MPL/Malaysia/Season 12",
+    "team": "MPL/Malaysia/Season 12|red giants esports",
+    "gap": 2.0,
+    "mean_hind": 0.6,
+    "mean_model": 0.56
+   },
+   {
+    "tournament": "MPL/Malaysia/Season 13",
+    "team": "MPL/Malaysia/Season 13|team haq",
+    "gap": 1.5,
+    "mean_hind": 0.45,
+    "mean_model": 0.52
+   },
+   {
+    "tournament": "MPL/Malaysia/Season 14",
+    "team": "MPL/Malaysia/Season 14|rsg malaysia",
+    "gap": 1.5,
+    "mean_hind": 0.25,
+    "mean_model": 0.44
+   },
+   {
+    "tournament": "MPL/Malaysia/Season 15",
+    "team": "MPL/Malaysia/Season 15|aero esports",
+    "gap": 1.5,
+    "mean_hind": 0.57,
+    "mean_model": 0.5
+   }
+  ]
+ },
+ "MPL SG": {
+  "team_seasons": 75,
+  "total_acc_gap_series": 12.0,
+  "n_series": 278,
+  "by_index": {
+   "1-5": {
+    "n_team_series": 327,
+    "gap_ll_per": -0.0223,
+    "acc_gap_pts": 8.3,
+    "share_of_acc_gap": 1.125
+   },
+   "6-10": {
+    "n_team_series": 213,
+    "gap_ll_per": -0.0417,
+    "acc_gap_pts": -0.9,
+    "share_of_acc_gap": -0.083
+   },
+   "11+": {
+    "n_team_series": 16,
+    "gap_ll_per": -0.0221,
+    "acc_gap_pts": -6.2,
+    "share_of_acc_gap": -0.042
+   }
+  },
+  "new_team": {
+   "n_team_series": 215,
+   "gap_ll_per": -0.0702,
+   "acc_gap_pts": -2.8,
+   "share_of_acc_gap": -0.25
+  },
+  "returning_team": {
+   "n_team_series": 341,
+   "gap_ll_per": -0.0042,
+   "acc_gap_pts": 8.8,
+   "share_of_acc_gap": 1.25
+  },
+  "by_tier": {
+   "top": {
+    "n_team_series": 187,
+    "gap_ll_per": 0.0077,
+    "acc_gap_pts": 7.5,
+    "share_of_acc_gap": 0.583
+   },
+   "middle": {
+    "n_team_series": 211,
+    "gap_ll_per": -0.0523,
+    "acc_gap_pts": 4.3,
+    "share_of_acc_gap": 0.375
+   },
+   "bottom": {
+    "n_team_series": 158,
+    "gap_ll_per": -0.0439,
+    "acc_gap_pts": 0.6,
+    "share_of_acc_gap": 0.042
+   }
+  },
+  "misjudged_top_quartile": {
+   "n_team_series": 116,
+   "gap_ll_per": 0.0837,
+   "acc_gap_pts": 13.8,
+   "share_of_acc_gap": 0.667
+  },
+  "others": {
+   "n_team_series": 440,
+   "gap_ll_per": -0.0596,
+   "acc_gap_pts": 1.8,
+   "share_of_acc_gap": 0.333
+  },
+  "top10pct_share_of_positive_gap": 0.479,
+  "gini_positive_gap": 0.737,
+  "worst_team_seasons": [
+   {
+    "tournament": "MPL/Singapore/Season 8",
+    "team": "MPL/Singapore/Season 8|evil",
+    "gap": 2.0,
+    "mean_hind": 0.59,
+    "mean_model": 0.44
+   },
+   {
+    "tournament": "MPL/Singapore/Season 9",
+    "team": "MPL/Singapore/Season 9|evil",
+    "gap": 2.0,
+    "mean_hind": 0.46,
+    "mean_model": 0.53
+   },
+   {
+    "tournament": "MPL/Singapore/Season 10",
+    "team": "MPL/Singapore/Season 10|evil",
+    "gap": 2.0,
+    "mean_hind": 0.74,
+    "mean_model": 0.52
+   },
+   {
+    "tournament": "MPL/Singapore/Season 12",
+    "team": "MPL/Singapore/Season 12|absolute zero",
+    "gap": 2.0,
+    "mean_hind": 0.66,
+    "mean_model": 0.38
+   },
+   {
+    "tournament": "MPL/Singapore/Season 8",
+    "team": "MPL/Singapore/Season 8|bleed esports",
+    "gap": 1.5,
+    "mean_hind": 0.45,
+    "mean_model": 0.51
+   },
+   {
+    "tournament": "MPL/Singapore/Season 5",
+    "team": "MPL/Singapore/Season 5|team smg sg",
+    "gap": 1.0,
+    "mean_hind": 0.47,
+    "mean_model": 0.45
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "rounds": 47,
+ "by_family": {
+  "draft": {
+   "null": 12,
+   "worse": 2
+  },
+  "external": {
+   "parked": 3
+  },
+  "descriptive": {
+   "descriptive": 12
+  },
+  "live": {
+   "adopted": 1,
+   "descriptive": 1
+  },
+  "infra": {
+   "infra": 2
+  },
+  "people": {
+   "null": 2,
+   "candidate": 1
+  },
+  "results": {
+   "null": 5,
+   "candidate": 1
+  },
+  "context": {
+   "null": 5
+  }
+ },
+ "tests": 29,
+ "adopted": 1,
+ "candidates": 2,
+ "yield_since_r122": 0.034,
+ "combined_with_r122_table": "rounds 1-122: adopted 11 / 122 tests; 123-169: 1 adopted (live tool exact scores) / 29 tests",
+ "open_candidates": [
+  "R59 intl sd75 noise",
+  "R100 newcomer discount",
+  "R106 champion share",
+  "R109 team1 intercept",
+  "R114 familiarity",
+  "R116 experienced-core index",
+  "R145 k_off 8 intl",
+  "R154 MPL ID player Elo"
+ ],
+ "holm_bh_view": "none of the open candidates survives BH at q .10 across ~180 tests; all wait for S19/M8 prospective scoring (PREREGISTERED_S19.md, no refit)",
+ "lessons": [
+  "draft family: 16 tests since R123, 0 gains - current form+counter terms saturate the draft (R143: oracles add 0.005)",
+  "context/schedule/psychology hypotheses: 0/9 - results already priced in",
+  "descriptive work gave the most usable outputs (S19 accuracy bands, decision thresholds, leakage audit)",
+  "remaining real headroom: new information (lineups per map, pick order, S19/M8 prospective data)"
+ ]
+}

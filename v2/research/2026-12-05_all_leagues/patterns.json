@@ -1,0 +1,92 @@
+{
+ "in_series": {
+  "MPL PH": {
+   "after_map_win_residual": 0.0299,
+   "n_w": 654,
+   "ci_w": [
+    -0.007,
+    0.068
+   ],
+   "after_map_loss_residual": -0.0385,
+   "n_l": 622,
+   "ci_l": [
+    -0.073,
+    -0.0
+   ],
+   "momentum_gap": 0.0684,
+   "game1_winner_wins_series": 0.7968,
+   "n_series": 684
+  },
+  "MPL ID": {
+   "after_map_win_residual": 0.0538,
+   "n_w": 760,
+   "ci_w": [
+    0.019,
+    0.088
+   ],
+   "after_map_loss_residual": 0.0079,
+   "n_l": 682,
+   "ci_l": [
+    -0.03,
+    0.045
+   ],
+   "momentum_gap": 0.0459,
+   "game1_winner_wins_series": 0.7714,
+   "n_series": 818
+  },
+  "MPL MY": {
+   "after_map_win_residual": 0.0428,
+   "n_w": 628,
+   "ci_w": [
+    0.007,
+    0.079
+   ],
+   "after_map_loss_residual": 0.0138,
+   "n_l": 563,
+   "ci_l": [
+    -0.027,
+    0.054
+   ],
+   "momentum_gap": 0.029,
+   "game1_winner_wins_series": 0.799,
+   "n_series": 582
+  },
+  "MPL SG": {
+   "after_map_win_residual": 0.048,
+   "n_w": 323,
+   "ci_w": [
+    0.001,
+    0.1
+   ],
+   "after_map_loss_residual": -0.0874,
+   "n_l": 289,
+   "ci_l": [
+    -0.141,
+    -0.029
+   ],
+   "momentum_gap": 0.1354,
+   "game1_winner_wins_series": 0.7915,
+   "n_series": 259
+  }
+ },
+ "pooled_settings_ph_gate": {
+  "pooled_choice": {
+   "k": 24,
+   "regress": 0.7
+  },
+  "ph_only_choice": {
+   "k": 16,
+   "regress": 0.5
+  },
+  "ph_S12_S17_pooled": {
+   "n": 384,
+   "accuracy": 0.6771,
+   "log_loss": 0.5917
+  },
+  "ph_S12_S17_own": {
+   "n": 384,
+   "accuracy": 0.6771,
+   "log_loss": 0.6026
+  }
+ }
+}

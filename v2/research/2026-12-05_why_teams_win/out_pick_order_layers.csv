@@ -1,0 +1,268 @@
+layer,tournament,tier,year,maps,slot_concentration,snake_rho,verdict,curve
+extra,MDL/Indonesia/Season 1,,2020,179,0.56,-0.13,unclear,0.43 0.38 0.29 0.28 0.44 0.42 0.39 0.41 0.34 0.36
+extra,MDL/Indonesia/Season 2,,2020,147,0.79,0.15,role order,0.42 0.36 0.32 0.38 0.40 0.39 0.34 0.29 0.41 0.43
+extra,MDL/Indonesia/Season 3,,2021,241,0.76,-0.28,role order,0.35 0.37 0.24 0.26 0.38 0.35 0.35 0.33 0.33 0.30
+extra,MDL/Indonesia/Season 4,,2021,264,0.78,0.84,role order,0.28 0.31 0.27 0.29 0.35 0.36 0.36 0.35 0.38 0.38
+extra,MDL/Indonesia/Season 5,,2022,285,0.35,-0.93,draft order (likely),0.34 0.31 0.31 0.30 0.30 0.31 0.26 0.23 0.23 0.23
+extra,MDL/Indonesia/Season 6,,2022,277,0.9,0.08,role order,0.29 0.30 0.32 0.33 0.41 0.41 0.29 0.30 0.31 0.31
+extra,Southeast Asian Games/2021,,2022,31,0.53,-0.95,draft order (likely),0.43 0.40 0.33 0.36 0.33 0.32 0.27 0.25 0.21 0.24
+extra,ESL/Snapdragon Pro Series/Season 3/SEA,,2023,155,0.9,0.16,role order,0.31 0.29 0.40 0.40 0.54 0.53 0.35 0.35 0.37 0.37
+extra,ESL/Snapdragon Pro Series/Season 3/SEA/Open Finals/Swiss System,,2023,104,0.92,-0.08,role order,0.31 0.29 0.39 0.44 0.50 0.54 0.32 0.38 0.35 0.23
+extra,MDL/Indonesia/Season 7,,2023,359,0.92,-0.24,role order,0.31 0.25 0.31 0.33 0.41 0.39 0.28 0.30 0.30 0.28
+extra,MDL/Indonesia/Season 8,,2023,375,0.91,0.18,role order,0.30 0.27 0.39 0.39 0.46 0.45 0.32 0.32 0.34 0.34
+extra,MDL/Philippines/Season 1,,2023,171,0.93,-0.53,role order,0.32 0.32 0.31 0.33 0.37 0.36 0.27 0.28 0.31 0.30
+extra,MDL/Philippines/Season 2,,2023,181,0.94,-0.05,role order,0.29 0.34 0.43 0.41 0.46 0.44 0.33 0.33 0.32 0.37
+extra,ESL/Snapdragon Pro Series/Season 5/APAC,,2024,156,0.89,0.64,role order,0.23 0.24 0.26 0.25 0.23 0.24 0.41 0.41 0.26 0.26
+extra,ESL/Snapdragon Pro Series/Season 5/APAC/Open Finals/Swiss System,,2024,143,0.93,0.62,role order,0.18 0.19 0.29 0.29 0.27 0.26 0.38 0.40 0.30 0.28
+extra,ESL/Snapdragon Pro Series/Season 5/LATAM,,2024,37,0.96,0.76,role order,0.16 0.12 0.30 0.26 0.25 0.22 0.36 0.38 0.33 0.31
+extra,ESL/Snapdragon Pro Series/Season 6/APAC/Open Finals/Swiss System,,2024,136,0.92,0.82,role order,0.23 0.23 0.26 0.26 0.27 0.24 0.31 0.31 0.27 0.27
+extra,MDL/Indonesia/Season 10,,2024,206,0.9,-0.2,role order,0.26 0.27 0.27 0.29 0.26 0.24 0.37 0.39 0.25 0.25
+extra,MDL/Indonesia/Season 9,,2024,225,0.91,0.82,role order,0.21 0.18 0.23 0.26 0.26 0.25 0.36 0.35 0.29 0.28
+extra,MDL/Philippines/Season 3,,2024,117,0.92,0.78,role order,0.20 0.19 0.25 0.28 0.24 0.24 0.35 0.37 0.28 0.29
+extra,MDL/Philippines/Season 4,,2024,174,0.92,-0.18,role order,0.27 0.28 0.32 0.32 0.24 0.24 0.38 0.37 0.26 0.24
+extra,ESL/Snapdragon Pro Series/2025/Masters,,2025,86,0.96,-0.13,role order,0.35 0.40 0.28 0.36 0.33 0.33 0.49 0.47 0.31 0.32
+extra,ESL/Snapdragon Pro Series/Season 6/APAC,,2025,150,0.95,-0.13,role order,0.36 0.34 0.30 0.36 0.23 0.23 0.50 0.40 0.26 0.28
+extra,ESL/Snapdragon Pro Series/Season 6/EMEA,,2025,53,0.91,-0.18,role order,0.35 0.33 0.31 0.34 0.21 0.21 0.39 0.44 0.28 0.27
+extra,MDL/Indonesia/Season 11,,2025,214,0.92,-0.03,role order,0.35 0.34 0.28 0.35 0.28 0.23 0.39 0.38 0.32 0.28
+extra,MDL/Indonesia/Season 12,,2025,197,0.95,0.7,role order,0.29 0.26 0.32 0.32 0.37 0.33 0.36 0.37 0.34 0.34
+extra,MDL/LATAM/Season 1,,2025,46,0.95,0.5,role order,0.30 0.32 0.29 0.33 0.36 0.31 0.36 0.34 0.38 0.31
+extra,MDL/Philippines/Season 5,,2025,142,0.93,0.02,role order,0.36 0.37 0.30 0.31 0.25 0.25 0.44 0.42 0.33 0.31
+extra,MDL/Philippines/Season 6,,2025,147,0.96,0.78,role order,0.28 0.27 0.34 0.28 0.35 0.36 0.41 0.35 0.35 0.36
+extra,Southeast Asian Games/2025/Men,,2025,52,0.92,0.66,role order,0.18 0.19 0.25 0.28 0.49 0.39 0.31 0.36 0.31 0.34
+extra,Southeast Asian Games/2025/Women,,2025,48,0.91,0.62,role order,0.18 0.19 0.21 0.27 0.39 0.31 0.30 0.34 0.29 0.29
+extra,MCT/2026/Americas/Split 1,,2026,197,0.95,0.41,role order,0.27 0.26 0.25 0.29 0.31 0.24 0.30 0.31 0.28 0.29
+extra,MCT/2026/Americas/Split 2,,2026,163,0.89,-0.44,role order,0.32 0.29 0.26 0.26 0.27 0.30 0.25 0.26 0.32 0.26
+extra,MCT/2026/East Asia/Split 2,,2026,33,0.91,0.12,role order,0.33 0.31 0.31 0.31 0.36 0.39 0.27 0.29 0.32 0.36
+extra,MDL/Indonesia/Season 13,,2026,155,0.95,0.13,role order,0.29 0.28 0.27 0.29 0.32 0.27 0.33 0.33 0.30 0.26
+extra,MDL/Indonesia/Season 14,,2026,149,0.91,0.01,role order,0.28 0.26 0.27 0.29 0.27 0.26 0.27 0.23 0.33 0.28
+extra,MDL/Philippines/Season 7,,2026,136,0.95,0.32,role order,0.29 0.27 0.25 0.23 0.30 0.28 0.34 0.34 0.28 0.27
+extra,MDL/Philippines/Season 8,,2026,130,0.87,-0.07,role order,0.28 0.25 0.26 0.28 0.23 0.26 0.19 0.18 0.31 0.27
+more,Indonesia Pride Weekdays Challenge/2018/1,C-Tier Tournaments,2018,30,0.71,0.07,unclear,0.44 0.44 0.56 0.61 0.32 0.36 0.42 0.45 0.45 0.48
+more,Piala Presiden/2019,B-Tier Tournaments,2019,40,0.66,-0.37,unclear,0.38 0.46 0.53 0.48 0.45 0.48 0.33 0.38 0.41 0.44
+more,ONE Esports MPL Invitational/2020,A-Tier Tournaments,2020,48,0.79,0.33,role order,0.25 0.24 0.31 0.26 0.35 0.35 0.19 0.29 0.31 0.32
+more,Razer Invitational/SEA/2020,B-Tier Tournaments,2020,54,0.39,-0.78,draft order (likely),0.41 0.38 0.45 0.38 0.33 0.35 0.32 0.34 0.35 0.29
+more,LATAM Championship/2021,B-Tier Tournaments,2021,33,0.66,-0.64,unclear,0.31 0.28 0.29 0.27 0.28 0.24 0.22 0.27 0.29 0.24
+more,Liga Latam/Season 1,B-Tier Tournaments,2021,33,0.52,-0.89,draft order (likely),0.37 0.37 0.36 0.32 0.25 0.27 0.21 0.20 0.24 0.22
+more,M3 Arabia Major,B-Tier Tournaments,2021,32,0.68,0.6,unclear,0.19 0.18 0.23 0.26 0.30 0.27 0.23 0.24 0.27 0.27
+more,ONE Esports MPL Invitational/2021,A-Tier Tournaments,2021,37,0.72,-0.1,unclear,0.41 0.40 0.29 0.31 0.26 0.29 0.27 0.29 0.38 0.41
+more,Piala Presiden/2021,B-Tier Tournaments,2021,47,0.46,-0.77,draft order (likely),0.40 0.36 0.39 0.29 0.34 0.32 0.27 0.31 0.24 0.30
+more,Top Clans/2021/Winter Invitational,B-Tier Tournaments,2021,45,0.47,-0.62,unclear,0.35 0.34 0.30 0.21 0.27 0.26 0.20 0.23 0.22 0.26
+more,Unipin Ladies Series/ID/Season 1,B-Tier Tournaments,2021,106,0.45,-0.98,draft order (likely),0.42 0.38 0.35 0.36 0.34 0.33 0.28 0.28 0.26 0.25
+more,Woman Star League/Season 4,B-Tier Tournaments,2021,104,0.43,-0.95,draft order (likely),0.40 0.33 0.35 0.26 0.30 0.24 0.25 0.21 0.22 0.17
+more,Bolivia National Cup/Season 1,B-Tier Tournaments,2022,38,0.52,-0.85,draft order (likely),0.43 0.29 0.31 0.30 0.28 0.25 0.21 0.18 0.21 0.21
+more,Brazilian Regular League/Season 5,C-Tier Tournaments,2022,30,0.57,-0.9,draft order (likely),0.44 0.34 0.35 0.33 0.30 0.23 0.29 0.25 0.27 0.20
+more,Dunia Games WIB/2022,B-Tier Tournaments,2022,69,0.45,-0.95,draft order (likely),0.38 0.33 0.31 0.28 0.27 0.26 0.24 0.20 0.21 0.22
+more,IESF/World Esports Championships/2022,B-Tier Tournaments,2022,30,0.92,0.2,role order,0.09 0.06 0.17 0.18 0.35 0.36 0.15 0.16 0.17 0.16
+more,Kohai Championship/Season 2,B-Tier Tournaments,2022,40,0.91,0.36,role order,0.11 0.12 0.22 0.14 0.34 0.36 0.14 0.20 0.20 0.20
+more,Last Victory/Girls/Season 1,C-Tier Tournaments,2022,42,0.91,0.54,role order,0.17 0.18 0.20 0.23 0.29 0.27 0.25 0.28 0.24 0.21
+more,Last Victory/Season 5,D-Tier Tournaments,2022,55,0.49,-0.78,draft order (likely),0.36 0.29 0.32 0.32 0.28 0.32 0.27 0.28 0.22 0.25
+more,Last Victory/Season 6,C-Tier Tournaments,2022,143,0.44,-0.92,draft order (likely),0.40 0.36 0.35 0.30 0.30 0.31 0.25 0.25 0.26 0.24
+more,Liga Latam/Season 2,A-Tier Tournaments,2022,49,0.82,-0.25,role order,0.32 0.30 0.31 0.29 0.31 0.26 0.31 0.34 0.29 0.29
+more,MLBB Latam Super League/Season 1,B-Tier Tournaments,2022,110,0.92,0.66,role order,0.25 0.24 0.27 0.27 0.35 0.35 0.29 0.29 0.32 0.31
+more,MLBB Women's Invitational/2022,B-Tier Tournaments,2022,35,0.51,-0.98,draft order (likely),0.33 0.36 0.33 0.25 0.25 0.24 0.21 0.18 0.21 0.16
+more,Mahar Invitational Cup/2022/Season 1,C-Tier Tournaments,2022,71,0.89,0.44,role order,0.21 0.18 0.31 0.31 0.37 0.36 0.27 0.31 0.33 0.31
+more,Mobile Legends Upoint Esports Invitational/Season 2,B-Tier Tournaments,2022,59,0.48,-0.98,draft order (likely),0.42 0.37 0.37 0.34 0.31 0.33 0.26 0.26 0.22 0.25
+more,NACT/2022/Fall,B-Tier Tournaments,2022,55,0.93,0.22,role order,0.25 0.30 0.27 0.28 0.41 0.38 0.26 0.25 0.34 0.34
+more,ONE Esports MPL Invitational/2022,A-Tier Tournaments,2022,53,0.92,0.5,role order,0.16 0.20 0.19 0.21 0.36 0.33 0.18 0.25 0.23 0.23
+more,Piala Presiden/2022,B-Tier Tournaments,2022,79,0.89,0.68,role order,0.18 0.16 0.20 0.21 0.36 0.38 0.21 0.22 0.22 0.25
+more,Razer Invitational/SEA/2021,B-Tier Tournaments,2022,50,0.49,-0.94,draft order (likely),0.36 0.35 0.36 0.30 0.26 0.28 0.22 0.19 0.19 0.18
+more,Smart Kingdom Of Legends SEA Rivals,B-Tier Tournaments,2022,55,0.92,0.26,role order,0.12 0.08 0.21 0.26 0.32 0.33 0.17 0.17 0.21 0.21
+more,Unipin Ladies Series SEA Championship/2022,B-Tier Tournaments,2022,30,0.94,0.21,role order,0.30 0.24 0.31 0.30 0.31 0.35 0.24 0.26 0.33 0.30
+more,Unipin Ladies Series/ID/Season 2,B-Tier Tournaments,2022,156,0.41,-0.88,draft order (likely),0.39 0.27 0.30 0.28 0.27 0.26 0.23 0.18 0.21 0.22
+more,Woman Star League/Season 5,B-Tier Tournaments,2022,103,0.45,-0.79,draft order (likely),0.33 0.36 0.37 0.34 0.35 0.33 0.29 0.29 0.27 0.23
+more,Women Professional Championship/Season 1,C-Tier Tournaments,2022,47,0.46,-0.84,draft order (likely),0.43 0.41 0.41 0.29 0.35 0.32 0.34 0.32 0.26 0.29
+more,Campus Elysium/2023/January,D-Tier Tournaments,2023,39,0.9,0.6,role order,0.15 0.16 0.15 0.12 0.24 0.23 0.17 0.18 0.19 0.19
+more,Campus Elysium/2023/March,D-Tier Tournaments,2023,44,0.94,0.75,role order,0.24 0.15 0.20 0.19 0.22 0.31 0.24 0.25 0.27 0.28
+more,DGWIB/Season 12,C-Tier Tournaments,2023,66,0.92,0.2,role order,0.30 0.28 0.36 0.42 0.45 0.53 0.30 0.33 0.33 0.34
+more,DGWIB/Season 13,C-Tier Tournaments,2023,55,0.91,-0.13,role order,0.38 0.33 0.31 0.43 0.44 0.52 0.35 0.35 0.31 0.37
+more,Galaxy Gaming Academy,D-Tier Tournaments,2023,32,0.94,0.65,role order,0.26 0.19 0.27 0.26 0.39 0.32 0.31 0.30 0.30 0.37
+more,H3RO Esports/4.0,B-Tier Tournaments,2023,77,0.9,-0.19,role order,0.33 0.31 0.34 0.48 0.45 0.46 0.31 0.31 0.33 0.33
+more,IESF/World Esports Championships/2023,B-Tier Tournaments,2023,84,0.93,0.16,role order,0.26 0.28 0.34 0.29 0.36 0.36 0.28 0.25 0.31 0.31
+more,IESF/World Esports Championships/2023/Asia&Oceania,B-Tier Tournaments,2023,43,0.91,0.48,role order,0.21 0.27 0.18 0.23 0.34 0.31 0.28 0.26 0.27 0.27
+more,Johor All Star Esports Championship/2023,B-Tier Tournaments,2023,32,0.95,-0.12,role order,0.24 0.28 0.37 0.41 0.44 0.41 0.25 0.29 0.26 0.25
+more,Just ML Invitationals,C-Tier Tournaments,2023,70,0.96,0.01,role order,0.33 0.27 0.41 0.42 0.48 0.51 0.35 0.33 0.30 0.33
+more,Kohai SEA Championship/Season 1,B-Tier Tournaments,2023,46,0.93,-0.16,role order,0.28 0.31 0.38 0.49 0.50 0.53 0.35 0.33 0.28 0.31
+more,Kohai SEA Championship/Season 2,B-Tier Tournaments,2023,76,0.94,0.37,role order,0.13 0.13 0.27 0.26 0.34 0.28 0.39 0.39 0.16 0.19
+more,Kohai SEA Championship/Season 2/Wildcard,B-Tier Tournaments|Qualifier Tournaments,2023,38,0.95,0.07,role order,0.21 0.22 0.39 0.41 0.44 0.39 0.37 0.32 0.25 0.25
+more,Last Victory/Girls/Season 3,C-Tier Tournaments,2023,50,0.94,0.31,role order,0.18 0.22 0.19 0.16 0.22 0.28 0.21 0.19 0.18 0.26
+more,Last Victory/Season 7,C-Tier Tournaments,2023,40,0.93,0.43,role order,0.23 0.21 0.20 0.20 0.34 0.25 0.18 0.23 0.29 0.28
+more,Liga Esports Nasional/2023/Liga/1,B-Tier Tournaments,2023,155,0.92,0.03,role order,0.26 0.27 0.42 0.42 0.38 0.40 0.26 0.30 0.28 0.29
+more,Liga Esports Nasional/2023/Liga/2,B-Tier Tournaments,2023,306,0.92,0.07,role order,0.29 0.29 0.41 0.41 0.46 0.44 0.28 0.29 0.34 0.33
+more,Liga Esports Nasional/2023/Liga/3,B-Tier Tournaments|Qualifier Tournaments,2023,102,0.93,0.82,role order,0.21 0.21 0.23 0.24 0.29 0.26 0.22 0.26 0.37 0.37
+more,Liga Latam/2023,A-Tier Tournaments,2023,36,0.93,0.01,role order,0.23 0.31 0.40 0.40 0.35 0.34 0.29 0.27 0.34 0.35
+more,M Challenge Cup/Mekong/Season 2,B-Tier Tournaments,2023,149,0.92,0.18,role order,0.25 0.24 0.38 0.37 0.39 0.40 0.31 0.29 0.32 0.31
+more,MESA Legends Series/1,C-Tier Tournaments,2023,46,0.96,0.42,role order,0.29 0.26 0.20 0.18 0.27 0.23 0.27 0.29 0.28 0.30
+more,MLBB Competitive Series/Season 3,B-Tier Tournaments,2023,49,0.93,-0.35,role order,0.30 0.32 0.37 0.42 0.47 0.52 0.28 0.30 0.32 0.22
+more,MLBB Continental Championships/Season 1,B-Tier Tournaments,2023,90,0.97,0.02,role order,0.34 0.29 0.37 0.35 0.38 0.51 0.29 0.25 0.32 0.39
+more,MLBB Continental Championships/Season 2,A-Tier Tournaments,2023,138,0.91,0.36,role order,0.28 0.26 0.35 0.39 0.40 0.43 0.29 0.29 0.36 0.38
+more,MLBB Indonesia Community Cup/Season 1,C-Tier Tournaments,2023,40,0.96,0.04,role order,0.21 0.20 0.45 0.32 0.41 0.42 0.29 0.32 0.25 0.26
+more,MLBB Latam Super League/North/Season 1,B-Tier Tournaments,2023,80,0.95,-0.04,role order,0.30 0.26 0.35 0.33 0.37 0.35 0.32 0.31 0.30 0.29
+more,MLBB Latam Super League/North/Season 2,B-Tier Tournaments,2023,77,0.92,-0.15,role order,0.28 0.27 0.28 0.26 0.40 0.29 0.23 0.24 0.28 0.28
+more,MLBB Latam Super League/South/Season 2,B-Tier Tournaments,2023,81,0.92,0.26,role order,0.29 0.26 0.32 0.34 0.46 0.44 0.33 0.29 0.34 0.31
+more,MLBB Latam Super League/South/Season 3,B-Tier Tournaments,2023,81,0.93,0.59,role order,0.26 0.29 0.28 0.28 0.49 0.42 0.34 0.30 0.31 0.33
+more,MTC Turkiye Championship/Season 1,B-Tier Tournaments,2023,73,0.95,-0.18,role order,0.33 0.32 0.36 0.36 0.54 0.50 0.30 0.29 0.28 0.36
+more,MTC Turkiye Championship/Season 2,A-Tier Tournaments,2023,72,0.97,-0.08,role order,0.30 0.31 0.35 0.38 0.39 0.47 0.24 0.28 0.34 0.32
+more,Mahar Youth Championship/2023,C-Tier Tournaments,2023,38,0.96,0.31,role order,0.25 0.27 0.30 0.37 0.43 0.42 0.26 0.30 0.33 0.34
+more,NACT/2023/Fall,A-Tier Tournaments,2023,105,0.91,0.1,role order,0.25 0.25 0.41 0.37 0.40 0.37 0.30 0.30 0.37 0.36
+more,NACT/2023/Spring,B-Tier Tournaments,2023,142,0.95,0.54,role order,0.26 0.24 0.30 0.29 0.50 0.41 0.29 0.32 0.30 0.35
+more,Nostra Goddess League,C-Tier Tournaments,2023,33,0.98,-0.1,role order,0.30 0.33 0.34 0.29 0.20 0.23 0.24 0.24 0.31 0.33
+more,ONE Esports MPL Invitational/2023,A-Tier Tournaments,2023,50,0.94,0.01,role order,0.25 0.21 0.43 0.41 0.36 0.42 0.32 0.31 0.27 0.25
+more,Phygital Games/10,A-Tier Tournaments|Qualifier Tournaments,2023,69,0.97,0.32,role order,0.14 0.16 0.31 0.25 0.12 0.17 0.25 0.21 0.28 0.24
+more,Phygital Games/9,B-Tier Tournaments,2023,35,0.97,0.15,role order,0.28 0.24 0.35 0.39 0.51 0.44 0.37 0.30 0.28 0.37
+more,Piala Bung Karno Esports/2023,B-Tier Tournaments,2023,39,0.89,-0.16,role order,0.36 0.28 0.33 0.29 0.49 0.50 0.26 0.27 0.34 0.32
+more,Piala Ketum Kadin Esports/2023,B-Tier Tournaments,2023,60,0.92,-0.18,role order,0.35 0.30 0.41 0.39 0.47 0.48 0.28 0.36 0.33 0.34
+more,Piala Presiden/2023,B-Tier Tournaments,2023,53,0.93,-0.16,role order,0.31 0.23 0.50 0.51 0.37 0.49 0.24 0.26 0.32 0.30
+more,Piala Presiden/2023/Closed Qualifier,B-Tier Tournaments|Qualifier Tournaments,2023,36,0.93,0.64,role order,0.19 0.24 0.24 0.30 0.30 0.34 0.26 0.28 0.31 0.30
+more,Piala Presiden/2023/Open Qualifier,B-Tier Tournaments|Qualifier Tournaments,2023,51,0.9,-0.3,role order,0.29 0.32 0.49 0.42 0.43 0.38 0.28 0.21 0.32 0.30
+more,Piala Presiden/2023/Women,B-Tier Tournaments,2023,79,0.93,0.2,role order,0.29 0.25 0.37 0.37 0.39 0.36 0.30 0.28 0.38 0.34
+more,Rise of Olympus Legends,D-Tier Tournaments,2023,32,0.95,0.41,role order,0.20 0.24 0.25 0.30 0.16 0.18 0.30 0.28 0.26 0.26
+more,Syberia/Summer Clash/2023,C-Tier Tournaments,2023,55,0.74,-0.2,unclear,0.34 0.32 0.39 0.38 0.40 0.41 0.32 0.29 0.33 0.34
+more,Unipin Ladies Series/ID/Season 3,B-Tier Tournaments,2023,94,0.94,0.56,role order,0.24 0.28 0.32 0.32 0.31 0.30 0.29 0.29 0.38 0.36
+more,Uzone Gladiator Arena,C-Tier Tournaments,2023,80,0.93,0.05,role order,0.25 0.24 0.34 0.33 0.34 0.41 0.22 0.25 0.32 0.26
+more,WOWNOW & Prince Mall League/Season 2,B-Tier Tournaments,2023,44,0.94,0.18,role order,0.28 0.27 0.41 0.37 0.52 0.51 0.31 0.39 0.29 0.34
+more,WSL/Season 6,B-Tier Tournaments,2023,82,0.92,-0.12,role order,0.25 0.26 0.35 0.35 0.39 0.37 0.28 0.33 0.28 0.24
+more,WSL/Season 7,B-Tier Tournaments,2023,103,0.93,0.37,role order,0.27 0.26 0.36 0.32 0.43 0.32 0.32 0.33 0.32 0.35
+more,1xBet Supernova,B-Tier Tournaments,2024,40,0.95,-0.12,role order,0.21 0.26 0.26 0.28 0.27 0.25 0.45 0.42 0.18 0.20
+more,Asian Esports Games/2024,C-Tier Tournaments,2024,49,0.92,0.13,role order,0.23 0.24 0.27 0.26 0.25 0.23 0.22 0.26 0.25 0.26
+more,BetBoom Rise of Legends,B-Tier Tournaments,2024,60,0.9,0.26,role order,0.15 0.18 0.27 0.29 0.15 0.14 0.29 0.30 0.23 0.21
+more,BetBoom Rise of Legends/Season 3,B-Tier Tournaments,2024,90,0.89,0.1,role order,0.26 0.26 0.30 0.28 0.28 0.27 0.36 0.33 0.24 0.27
+more,BetBoom Rise of Legends/Season 4,B-Tier Tournaments,2024,95,0.95,0.32,role order,0.16 0.16 0.25 0.26 0.20 0.20 0.18 0.23 0.23 0.21
+more,BlazeKrud Arena/Season 3,D-Tier Tournaments,2024,34,0.94,0.66,role order,0.16 0.19 0.25 0.26 0.26 0.33 0.40 0.40 0.30 0.25
+more,China Pre-Season Invitational/Stage 1,B-Tier Tournaments,2024,50,0.95,0.93,role order,0.14 0.12 0.19 0.19 0.20 0.26 0.24 0.23 0.31 0.27
+more,China Pre-Season Invitational/Stage 2,B-Tier Tournaments,2024,48,0.93,0.82,role order,0.14 0.13 0.25 0.23 0.18 0.23 0.29 0.27 0.31 0.25
+more,DarkBlaze Tournament/Season 2,D-Tier Tournaments,2024,52,0.93,0.83,role order,0.20 0.20 0.25 0.25 0.28 0.25 0.33 0.34 0.26 0.30
+more,ESN/National Championship/2024,B-Tier Tournaments,2024,36,0.9,-0.19,role order,0.28 0.26 0.33 0.29 0.25 0.25 0.36 0.37 0.23 0.26
+more,Esports National Championship/2024,C-Tier Tournaments,2024,84,0.92,0.25,role order,0.23 0.22 0.27 0.27 0.26 0.24 0.28 0.25 0.26 0.26
+more,Galaxy Gaming Academy Campus Series/2024,B-Tier Tournaments,2024,31,0.92,0.54,role order,0.20 0.18 0.27 0.29 0.17 0.21 0.36 0.43 0.29 0.26
+more,Games of the Future/2024,A-Tier Tournaments,2024,64,0.92,0.83,role order,0.19 0.21 0.22 0.23 0.22 0.23 0.32 0.27 0.29 0.26
+more,Gameverse/Mission/2024/Male,B-Tier Tournaments,2024,47,0.93,0.6,role order,0.18 0.15 0.30 0.30 0.26 0.22 0.36 0.40 0.31 0.28
+more,H3RO Esports/5.0,B-Tier Tournaments,2024,68,0.94,0.7,role order,0.19 0.23 0.27 0.29 0.26 0.24 0.38 0.38 0.29 0.28
+more,IESF/World Esports Championships/2024,B-Tier Tournaments,2024,62,0.92,0.48,role order,0.17 0.17 0.29 0.24 0.24 0.21 0.31 0.32 0.26 0.23
+more,IESF/World Esports Championships/2024/Americas,B-Tier Tournaments|Qualifier Tournaments,2024,58,0.88,0.56,role order,0.19 0.21 0.23 0.22 0.24 0.22 0.31 0.35 0.27 0.21
+more,IESF/World Esports Championships/2024/Asia&Oceania/South East Asia,B-Tier Tournaments|Qualifier Tournaments,2024,40,0.93,0.68,role order,0.17 0.18 0.28 0.30 0.21 0.18 0.35 0.40 0.28 0.32
+more,IESF/World Esports Championships/2024/Europe,B-Tier Tournaments|Qualifier Tournaments,2024,68,0.91,0.81,role order,0.19 0.16 0.20 0.25 0.20 0.23 0.32 0.31 0.30 0.29
+more,IESF/World Esports Championships/2024/Women,B-Tier Tournaments,2024,49,0.92,0.16,role order,0.23 0.20 0.23 0.25 0.24 0.19 0.18 0.28 0.27 0.20
+more,International Female Legends/Season 2,B-Tier Tournaments,2024,84,0.89,0.35,role order,0.23 0.25 0.31 0.26 0.27 0.28 0.30 0.30 0.27 0.26
+more,Lady MVP/Season 5,C-Tier Tournaments,2024,41,0.93,-0.07,role order,0.25 0.24 0.23 0.27 0.28 0.27 0.25 0.30 0.24 0.21
+more,Last Victory/Season 9,C-Tier Tournaments,2024,127,0.93,0.54,role order,0.17 0.16 0.17 0.21 0.17 0.14 0.22 0.21 0.20 0.17
+more,Liga Esports Nasional/2024/Liga/1,B-Tier Tournaments,2024,206,0.91,0.31,role order,0.22 0.23 0.32 0.28 0.27 0.29 0.38 0.37 0.25 0.24
+more,M Challenge Cup/Mekong/Season 3,B-Tier Tournaments,2024,150,0.92,0.85,role order,0.19 0.18 0.25 0.28 0.26 0.28 0.35 0.31 0.29 0.28
+more,MESL/Pro Series/2024,B-Tier Tournaments,2024,31,0.96,0.7,role order,0.21 0.20 0.25 0.30 0.30 0.27 0.36 0.31 0.32 0.29
+more,MESL/Pro Series/2024/Season 2,B-Tier Tournaments,2024,58,0.93,0.44,role order,0.24 0.23 0.27 0.25 0.20 0.23 0.26 0.30 0.25 0.27
+more,MLBB Academy League/Season 1,B-Tier Tournaments,2024,233,0.91,0.7,role order,0.17 0.17 0.26 0.25 0.25 0.23 0.35 0.36 0.27 0.26
+more,MLBB Academy League/Season 2,B-Tier Tournaments,2024,215,0.9,-0.12,role order,0.25 0.26 0.33 0.31 0.26 0.26 0.35 0.34 0.25 0.24
+more,MLBB Champion Battles/Season 3/Bangladesh,C-Tier Tournaments,2024,38,0.95,0.61,role order,0.17 0.14 0.24 0.26 0.22 0.19 0.34 0.37 0.28 0.23
+more,MLBB Champion Battles/Season 3/Nepal,C-Tier Tournaments,2024,34,0.92,0.42,role order,0.18 0.20 0.30 0.29 0.30 0.23 0.34 0.38 0.24 0.28
+more,MLBB Continental Championships/Season 3,A-Tier Tournaments,2024,143,0.91,0.44,role order,0.20 0.19 0.27 0.28 0.20 0.21 0.34 0.37 0.22 0.21
+more,MLBB Continental Championships/Season 4,A-Tier Tournaments,2024,147,0.91,0.08,role order,0.25 0.24 0.29 0.32 0.25 0.27 0.37 0.34 0.26 0.24
+more,MLBB European Seasonal League/2024,D-Tier Tournaments,2024,47,0.97,0.18,role order,0.25 0.27 0.28 0.25 0.21 0.16 0.26 0.22 0.28 0.28
+more,MLBB Women's Invitational/2024,S-Tier Tournaments,2024,45,0.92,0.67,role order,0.23 0.22 0.27 0.24 0.25 0.23 0.40 0.37 0.30 0.26
+more,MTC Turkiye Championship/Season 3,A-Tier Tournaments,2024,131,0.93,0.73,role order,0.19 0.18 0.24 0.27 0.23 0.25 0.31 0.31 0.27 0.27
+more,MTC Turkiye Championship/Season 4,A-Tier Tournaments,2024,135,0.88,0.33,role order,0.25 0.28 0.31 0.30 0.25 0.22 0.31 0.31 0.28 0.28
+more,NACT/2024/Fall,A-Tier Tournaments,2024,71,0.91,-0.09,role order,0.27 0.24 0.27 0.26 0.24 0.21 0.30 0.31 0.22 0.26
+more,NACT/2024/Spring,A-Tier Tournaments,2024,111,0.93,0.59,role order,0.21 0.16 0.25 0.24 0.26 0.27 0.37 0.31 0.29 0.24
+more,Queen Arena Series,C-Tier Tournaments,2024,41,0.91,0.39,role order,0.16 0.11 0.25 0.26 0.25 0.28 0.38 0.43 0.21 0.25
+more,Rise of Olympus/Season 2,D-Tier Tournaments,2024,66,0.9,0.35,role order,0.25 0.23 0.29 0.27 0.24 0.29 0.35 0.31 0.28 0.24
+more,Shok DV/Season 3,C-Tier Tournaments,2024,33,0.91,0.58,role order,0.24 0.24 0.24 0.27 0.29 0.29 0.33 0.35 0.27 0.27
+more,Syberia M6dness,C-Tier Tournaments,2024,46,0.94,0.59,role order,0.23 0.26 0.27 0.24 0.26 0.23 0.27 0.29 0.28 0.27
+more,Syberia/Spring Clash/2024,C-Tier Tournaments,2024,32,0.89,0.18,role order,0.21 0.23 0.30 0.29 0.23 0.23 0.36 0.30 0.24 0.21
+more,Syberia/Summer Clash/2024,C-Tier Tournaments,2024,52,0.84,-0.13,role order,0.28 0.25 0.33 0.32 0.23 0.20 0.44 0.39 0.24 0.23
+more,T.Y Media Academy Cup/2024,C-Tier Tournaments,2024,87,0.87,0.67,role order,0.16 0.16 0.29 0.33 0.26 0.29 0.37 0.40 0.29 0.31
+more,Vietnam MLBB Championship/2024,B-Tier Tournaments,2024,77,0.88,0.62,role order,0.23 0.21 0.26 0.23 0.21 0.25 0.24 0.25 0.30 0.27
+more,WOWNOW & U Mall League/Season 3,B-Tier Tournaments,2024,48,0.89,0.71,role order,0.24 0.21 0.24 0.29 0.27 0.27 0.41 0.40 0.27 0.29
+more,WSL/Season 8,B-Tier Tournaments,2024,71,0.94,0.03,role order,0.23 0.24 0.18 0.23 0.24 0.22 0.22 0.24 0.26 0.21
+more,We Are Legends/Season 1,B-Tier Tournaments,2024,47,0.9,-0.14,role order,0.28 0.29 0.34 0.35 0.26 0.23 0.42 0.39 0.26 0.26
+more,Athena League/Season 1,B-Tier Tournaments,2025,65,0.91,-0.26,role order,0.38 0.34 0.29 0.31 0.22 0.26 0.38 0.33 0.31 0.31
+more,Battle of Gamehers/Season 1,B-Tier Tournaments,2025,74,0.9,0.5,role order,0.32 0.32 0.25 0.33 0.36 0.34 0.45 0.40 0.32 0.37
+more,BetBoom Rise of Legends/Season 5,B-Tier Tournaments,2025,85,0.96,-0.26,role order,0.34 0.38 0.36 0.34 0.30 0.26 0.41 0.39 0.28 0.26
+more,BetBoom Rise of Legends/Season 6,B-Tier Tournaments,2025,60,0.94,-0.18,role order,0.38 0.37 0.35 0.38 0.24 0.19 0.40 0.40 0.27 0.29
+more,BetBoom Rise of Legends/Season 7,B-Tier Tournaments,2025,94,0.95,0.48,role order,0.22 0.27 0.26 0.27 0.36 0.31 0.33 0.37 0.29 0.26
+more,BetBoom Rise of Legends/Season 8,B-Tier Tournaments,2025,96,0.95,0.78,role order,0.32 0.33 0.25 0.25 0.37 0.33 0.41 0.41 0.38 0.39
+more,BetBoom Rise of Legends/Season 9,B-Tier Tournaments,2025,82,0.97,0.76,role order,0.21 0.20 0.29 0.30 0.40 0.33 0.44 0.36 0.38 0.39
+more,CBDEL Campeonato Brasileiro de Esports/2025,A-Tier Tournaments|Qualifier Tournaments,2025,33,0.93,-0.19,role order,0.34 0.40 0.33 0.23 0.24 0.17 0.36 0.40 0.28 0.24
+more,China Professional Invitational/2025/Stage 1,B-Tier Tournaments,2025,54,0.9,0.43,role order,0.19 0.28 0.18 0.14 0.12 0.20 0.46 0.44 0.22 0.25
+more,China Professional Invitational/2025/Stage 2,B-Tier Tournaments,2025,96,0.93,0.61,role order,0.18 0.17 0.12 0.20 0.15 0.13 0.42 0.45 0.25 0.26
+more,Conquerors of Dawn/Season 2,D-Tier Tournaments,2025,53,0.92,-0.2,role order,0.26 0.24 0.18 0.21 0.24 0.23 0.22 0.17 0.22 0.25
+more,CyberHero Amateurs/Season 1,C-Tier Tournaments,2025,69,0.96,0.78,role order,0.26 0.27 0.31 0.31 0.29 0.31 0.46 0.36 0.37 0.36
+more,CyberHero Amateurs/Season 2,B-Tier Tournaments,2025,36,0.97,0.7,role order,0.22 0.16 0.28 0.35 0.36 0.34 0.41 0.38 0.34 0.37
+more,CyberHero Winter Is Coming,B-Tier Tournaments,2025,56,0.95,0.6,role order,0.21 0.20 0.23 0.26 0.45 0.41 0.40 0.33 0.38 0.36
+more,CyberHero x Donatov.net Showdown S1,B-Tier Tournaments,2025,42,0.96,0.64,role order,0.31 0.29 0.35 0.27 0.38 0.36 0.44 0.43 0.34 0.42
+more,CyberHero x Donatov.net Showdown S1/Closed Qualifier,B-Tier Tournaments|Qualifier Tournaments,2025,45,0.96,0.77,role order,0.26 0.31 0.27 0.28 0.38 0.39 0.45 0.33 0.43 0.38
+more,ESN/National Championship/2025,B-Tier Tournaments,2025,38,0.96,0.66,role order,0.20 0.20 0.29 0.24 0.37 0.37 0.47 0.39 0.37 0.37
+more,GMX Lightborn Tournament/2025,C-Tier Tournaments,2025,110,0.59,-0.88,draft order (likely),0.41 0.33 0.27 0.30 0.25 0.23 0.27 0.26 0.20 0.20
+more,GMX Showdown/2025/May,D-Tier Tournaments|Monthly Tournaments,2025,31,0.9,-0.32,role order,0.34 0.38 0.21 0.20 0.21 0.25 0.28 0.31 0.19 0.27
+more,Games of the Future/2025,A-Tier Tournaments,2025,67,0.94,0.73,role order,0.17 0.21 0.23 0.27 0.41 0.35 0.32 0.29 0.35 0.37
+more,HornyBox Legends Clash of Divisions,B-Tier Tournaments,2025,35,0.95,0.79,role order,0.31 0.31 0.29 0.32 0.32 0.34 0.39 0.40 0.35 0.32
+more,HornyBox Legends Clash of Divisions/2nd Division,B-Tier Tournaments|Qualifier Tournaments,2025,30,0.99,-0.1,role order,0.29 0.32 0.30 0.40 0.40 0.40 0.39 0.37 0.30 0.23
+more,HornyBox Legends Clash of Divisions/3rd Division,B-Tier Tournaments|Qualifier Tournaments,2025,30,0.94,-0.44,role order,0.37 0.26 0.36 0.39 0.42 0.35 0.37 0.35 0.25 0.28
+more,IESF/World Esports Championships/2025,B-Tier Tournaments,2025,72,0.92,0.68,role order,0.20 0.19 0.21 0.24 0.32 0.39 0.41 0.41 0.31 0.29
+more,IESF/World Esports Championships/2025/Women,B-Tier Tournaments,2025,58,0.94,0.64,role order,0.21 0.13 0.22 0.23 0.34 0.30 0.41 0.32 0.26 0.26
+more,Lady MVP/Season 7,B-Tier Tournaments,2025,54,0.93,0.2,role order,0.30 0.30 0.24 0.29 0.31 0.31 0.37 0.34 0.29 0.29
+more,MLBB Academy League/Season 3,B-Tier Tournaments,2025,236,0.9,-0.19,role order,0.33 0.34 0.30 0.31 0.26 0.24 0.42 0.39 0.28 0.30
+more,MLBB Academy League/Season 4,B-Tier Tournaments,2025,64,0.91,0.79,role order,0.23 0.18 0.30 0.31 0.33 0.35 0.36 0.32 0.35 0.34
+more,MLBB Campus League/2025,C-Tier Tournaments,2025,72,0.95,0.54,role order,0.29 0.24 0.29 0.29 0.38 0.35 0.35 0.27 0.35 0.40
+more,MLBB China Masters/2025/Season 1,A-Tier Tournaments,2025,189,0.92,0.58,role order,0.22 0.25 0.23 0.22 0.44 0.37 0.38 0.40 0.31 0.27
+more,MLBB Continental Championships/Season 5,A-Tier Tournaments,2025,178,0.95,-0.02,role order,0.34 0.36 0.29 0.33 0.29 0.28 0.38 0.41 0.31 0.32
+more,MLBB Continental Championships/Season 6,A-Tier Tournaments,2025,173,0.96,0.85,role order,0.22 0.21 0.28 0.28 0.35 0.32 0.33 0.37 0.37 0.35
+more,MLBB Super League/Myanmar/Season 1,A-Tier Tournaments,2025,143,0.92,-0.13,role order,0.37 0.37 0.33 0.39 0.26 0.28 0.46 0.48 0.33 0.31
+more,MLBB Super League/Myanmar/Season 2,A-Tier Tournaments,2025,143,0.8,0.26,role order,0.32 0.28 0.34 0.31 0.42 0.42 0.43 0.39 0.30 0.34
+more,MLBB Women's Invitational/2025,S-Tier Tournaments,2025,69,0.93,0.76,role order,0.31 0.29 0.29 0.26 0.32 0.34 0.40 0.34 0.32 0.35
+more,MSL Collegiate Cup/Season 2,C-Tier Tournaments,2025,123,0.94,0.76,role order,0.28 0.31 0.25 0.25 0.29 0.33 0.38 0.43 0.34 0.33
+more,MTC Turkiye Championship/Season 5,A-Tier Tournaments,2025,87,0.94,0.49,role order,0.34 0.38 0.30 0.31 0.33 0.30 0.42 0.44 0.37 0.39
+more,MTC Turkiye Championship/Season 6,A-Tier Tournaments,2025,83,0.96,0.14,role order,0.29 0.26 0.32 0.26 0.30 0.34 0.43 0.31 0.27 0.29
+more,NCAA Philippines/100,D-Tier Tournaments,2025,70,0.94,0.59,role order,0.25 0.27 0.25 0.25 0.36 0.34 0.37 0.38 0.29 0.32
+more,Piala Esports Malaysia/2025,B-Tier Tournaments,2025,66,0.93,-0.03,role order,0.39 0.37 0.29 0.35 0.23 0.21 0.45 0.46 0.31 0.33
+more,Queen Legends/Season 1,B-Tier Tournaments,2025,88,0.93,-0.19,role order,0.32 0.36 0.25 0.27 0.31 0.23 0.33 0.40 0.27 0.23
+more,Queen Legends/Season 2,B-Tier Tournaments,2025,84,0.95,0.61,role order,0.25 0.19 0.18 0.22 0.37 0.32 0.30 0.31 0.31 0.31
+more,SURGE/European Midseason Cup/2025,C-Tier Tournaments,2025,43,0.97,0.54,role order,0.27 0.27 0.24 0.20 0.40 0.36 0.31 0.36 0.31 0.33
+more,SURGE/MLBB European Championship/Season 1,B-Tier Tournaments,2025,96,0.96,0.67,role order,0.15 0.15 0.23 0.23 0.38 0.37 0.46 0.40 0.32 0.32
+more,Sting Hyper Arena/2025,B-Tier Tournaments,2025,32,0.98,0.88,role order,0.21 0.25 0.26 0.26 0.33 0.34 0.57 0.49 0.35 0.37
+more,Vietnam MLBB Championship/2025/Spring,B-Tier Tournaments,2025,87,0.92,-0.26,role order,0.35 0.37 0.31 0.30 0.32 0.29 0.41 0.34 0.34 0.29
+more,Vietnam MLBB Championship/2025/Winter,B-Tier Tournaments,2025,92,0.93,0.65,role order,0.22 0.25 0.25 0.25 0.35 0.33 0.32 0.26 0.31 0.32
+more,Vikingz Mekong Warrior Invitational,B-Tier Tournaments,2025,63,0.94,0.54,role order,0.19 0.25 0.28 0.20 0.40 0.38 0.42 0.39 0.27 0.30
+more,ADT/South/Season 1,B-Tier Tournaments,2026,51,0.95,-0.36,role order,0.28 0.22 0.22 0.20 0.24 0.21 0.27 0.32 0.18 0.20
+more,Asian Games/2026,B-Tier Tournaments,2026,32,0.92,0.21,role order,0.27 0.30 0.30 0.29 0.29 0.29 0.23 0.23 0.31 0.33
+more,Athena Cup/Season 2,B-Tier Tournaments,2026,75,0.95,-0.58,role order,0.35 0.34 0.29 0.27 0.34 0.27 0.27 0.34 0.31 0.26
+more,Battle of Gamehers/Season 2,B-Tier Tournaments,2026,85,0.94,0.12,role order,0.30 0.33 0.29 0.27 0.36 0.37 0.33 0.37 0.31 0.27
+more,BetBoom Rise of Legends/Season 10,A-Tier Tournaments,2026,122,0.98,-0.3,role order,0.30 0.29 0.31 0.34 0.36 0.36 0.30 0.31 0.28 0.27
+more,ESN/National Championship League/Season 1,B-Tier Tournaments,2026,81,0.93,-0.53,role order,0.30 0.32 0.26 0.26 0.20 0.21 0.19 0.23 0.25 0.26
+more,ESN/National Championship/2026/Season 1/Men,B-Tier Tournaments,2026,34,0.96,0.49,role order,0.24 0.24 0.24 0.36 0.26 0.22 0.39 0.31 0.28 0.33
+more,ESN/National Championship/2026/Season 1/Women,B-Tier Tournaments,2026,33,0.98,-0.09,role order,0.25 0.28 0.31 0.29 0.35 0.21 0.28 0.31 0.28 0.23
+more,GG Gaming Festival/2026/Women,C-Tier Tournaments,2026,30,0.89,0.19,role order,0.25 0.28 0.26 0.27 0.27 0.32 0.21 0.25 0.26 0.33
+more,Games of the Future/2026,S-Tier Tournaments,2026,65,0.96,0.1,role order,0.28 0.30 0.32 0.30 0.25 0.28 0.25 0.28 0.33 0.31
+more,Guyngid Legend Never Die/Season 1,C-Tier Tournaments|Showmatch Tournaments,2026,34,0.91,-0.32,role order,0.30 0.24 0.17 0.20 0.35 0.28 0.23 0.38 0.14 0.14
+more,Just ML Community Cup/Season 1,D-Tier Tournaments,2026,36,0.95,-0.08,role order,0.28 0.29 0.11 0.23 0.23 0.15 0.30 0.53 0.20 0.19
+more,Lady MVP/Season 10,B-Tier Tournaments,2026,76,0.97,-0.36,role order,0.30 0.28 0.28 0.26 0.38 0.29 0.29 0.24 0.28 0.25
+more,League of Champions Tournament/Season 7,B-Tier Tournaments,2026,41,0.97,-0.19,role order,0.30 0.32 0.24 0.32 0.28 0.30 0.23 0.23 0.32 0.28
+more,M Challenge Cup/Mekong/Season 7,B-Tier Tournaments,2026,32,0.99,0.54,role order,0.28 0.26 0.29 0.26 0.38 0.35 0.37 0.37 0.30 0.31
+more,MESL/National Esports Championship/2026,B-Tier Tournaments,2026,60,0.93,-0.1,role order,0.31 0.30 0.25 0.25 0.27 0.21 0.34 0.36 0.24 0.26
+more,ML Masters Series/Season 1,A-Tier Tournaments,2026,81,0.95,0.01,role order,0.31 0.32 0.23 0.29 0.40 0.32 0.36 0.39 0.29 0.24
+more,MLBB Academy League/Season 6,B-Tier Tournaments,2026,75,0.91,-0.12,role order,0.30 0.32 0.28 0.28 0.31 0.26 0.24 0.28 0.34 0.29
+more,MLBB BIG SEASON/Season 4,C-Tier Tournaments,2026,39,0.97,-0.1,role order,0.24 0.28 0.23 0.25 0.26 0.21 0.32 0.35 0.24 0.22
+more,MLBB China Masters/Season 2,A-Tier Tournaments,2026,103,0.95,0.66,role order,0.31 0.26 0.27 0.29 0.29 0.27 0.31 0.33 0.32 0.31
+more,MLBB China Masters/Season 3,A-Tier Tournaments,2026,70,0.92,0.14,role order,0.28 0.22 0.24 0.26 0.26 0.22 0.15 0.16 0.32 0.32
+more,MLBB Continental Championships/Season 7,A-Tier Tournaments,2026,162,0.96,0.41,role order,0.30 0.30 0.31 0.34 0.36 0.30 0.35 0.33 0.32 0.31
+more,MLBB Continental Championships/Season 8,A-Tier Tournaments,2026,165,0.89,0.01,role order,0.29 0.34 0.29 0.30 0.25 0.27 0.19 0.20 0.33 0.34
+more,MLBB Super League/Myanmar/Season 3,A-Tier Tournaments,2026,137,0.94,-0.3,role order,0.36 0.35 0.30 0.31 0.35 0.27 0.34 0.39 0.33 0.30
+more,MLBB Super League/Myanmar/Season 4,A-Tier Tournaments,2026,140,0.89,-0.39,role order,0.31 0.31 0.29 0.33 0.29 0.29 0.25 0.24 0.30 0.30
+more,MLBB Super League/Thailand/Season 1,A-Tier Tournaments,2026,128,0.97,0.13,role order,0.28 0.30 0.28 0.31 0.35 0.29 0.36 0.39 0.30 0.26
+more,MLBB Super League/Thailand/Season 2,A-Tier Tournaments,2026,135,0.88,-0.19,role order,0.31 0.26 0.30 0.32 0.29 0.28 0.26 0.26 0.31 0.28
+more,MLBB Women's International/2026,S-Tier Tournaments,2026,69,0.97,0.35,role order,0.27 0.30 0.22 0.25 0.32 0.26 0.33 0.31 0.28 0.28
+more,MLBB Women's International/2026/Mekong,S-Tier Tournaments|Qualifier Tournaments,2026,34,0.99,-0.12,role order,0.35 0.29 0.24 0.26 0.41 0.21 0.30 0.35 0.27 0.26
+more,MLBB Women's International/2026/Myanmar,B-Tier Tournaments,2026,53,0.96,0.18,role order,0.32 0.31 0.32 0.27 0.35 0.33 0.30 0.21 0.32 0.34
+more,MTC Turkiye Championship/Season 7,A-Tier Tournaments,2026,141,0.95,0.22,role order,0.30 0.28 0.25 0.29 0.31 0.28 0.36 0.38 0.30 0.26
+more,MTC Turkiye Championship/Season 8,A-Tier Tournaments,2026,161,0.85,-0.36,role order,0.29 0.28 0.30 0.31 0.27 0.29 0.30 0.29 0.29 0.27
+more,Mahar Invitational Cup/2026/Season 3,B-Tier Tournaments,2026,47,0.89,0.43,role order,0.31 0.32 0.26 0.27 0.34 0.33 0.28 0.26 0.38 0.34
+more,PGL/MLBB Challengers,C-Tier Tournaments,2026,40,0.98,0.35,role order,0.24 0.21 0.14 0.16 0.29 0.36 0.38 0.35 0.22 0.21
+more,Queen Legends/Season 3,B-Tier Tournaments,2026,90,0.96,0.02,role order,0.27 0.24 0.20 0.15 0.26 0.23 0.32 0.30 0.20 0.21
+more,Queen Legends/Season 4,B-Tier Tournaments,2026,101,0.96,-0.22,role order,0.34 0.30 0.24 0.23 0.17 0.18 0.22 0.18 0.34 0.26
+more,Rai Star x Gyan Gaming Cup,B-Tier Tournaments,2026,44,0.92,-0.09,role order,0.23 0.24 0.23 0.25 0.25 0.20 0.38 0.40 0.22 0.23
+more,Road to BIG OLIMP,C-Tier Tournaments,2026,30,0.97,-0.37,role order,0.37 0.30 0.34 0.31 0.35 0.25 0.19 0.19 0.31 0.32
+more,SURGE/MLBB European Championship/Season 2,B-Tier Tournaments,2026,60,0.98,0.49,role order,0.21 0.26 0.25 0.32 0.31 0.25 0.35 0.32 0.30 0.29
+more,SURGE/MLBB European Championship/Season 3,C-Tier Tournaments,2026,56,0.9,0.02,role order,0.33 0.26 0.28 0.28 0.33 0.39 0.22 0.18 0.34 0.30
+more,V-Code/Road To MSL/Season 3,A-Tier Tournaments|Qualifier Tournaments,2026,69,0.94,-0.07,role order,0.24 0.24 0.28 0.22 0.34 0.23 0.31 0.38 0.23 0.23
+more,V-Code/Road To MSL/Season 4,A-Tier Tournaments|Qualifier Tournaments,2026,69,0.97,-0.08,role order,0.33 0.30 0.27 0.27 0.28 0.31 0.24 0.30 0.32 0.27
+more,Varsity Esports Championship/2026/Season 1,C-Tier Tournaments,2026,46,0.87,0.55,role order,0.26 0.29 0.21 0.20 0.40 0.33 0.30 0.30 0.30 0.30
+more,Vietnam MLBB Championship/2026/Fall,B-Tier Tournaments,2026,46,0.9,-0.62,role order,0.31 0.27 0.25 0.28 0.26 0.22 0.22 0.23 0.23 0.26
+more,Vietnam MLBB Championship/2026/Queens Open,C-Tier Tournaments,2026,44,0.93,-0.79,role order,0.33 0.28 0.26 0.30 0.31 0.23 0.21 0.25 0.24 0.21
+more,Vietnam MLBB Championship/2026/Spring,B-Tier Tournaments,2026,100,0.94,-0.09,role order,0.28 0.31 0.27 0.28 0.36 0.29 0.33 0.40 0.27 0.24

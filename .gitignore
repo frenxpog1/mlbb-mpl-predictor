@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pkl
+*.log
+.env
+.DS_Store
+v2/outputs/*
+!v2/outputs/RESULTS.md
+!v2/outputs/TEAM_PATTERNS.md
+v2/data/multi_league/idmpl_*/
+v2/data/curated/
+v2/data/evidence/

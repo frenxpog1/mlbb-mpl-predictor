@@ -1,0 +1,44 @@
+{
+ "since big patch (10+ heroes) | 0-13 d": {
+  "n": 120,
+  "expected": 0.675,
+  "won": 0.717,
+  "excess_pts": 4.2,
+  "z": 1.01
+ },
+ "since big patch (10+ heroes) | 14-27 d": {
+  "n": 146,
+  "expected": 0.677,
+  "won": 0.678,
+  "excess_pts": 0.1,
+  "z": 0.02
+ },
+ "since big patch (10+ heroes) | 28+ d": {
+  "n": 3030,
+  "expected": 0.662,
+  "won": 0.654,
+  "excess_pts": -0.7,
+  "z": -0.89
+ },
+ "since patch | 0-13 d": {
+  "n": 1544,
+  "expected": 0.665,
+  "won": 0.65,
+  "excess_pts": -1.5,
+  "z": -1.28
+ },
+ "since patch | 14-27 d": {
+  "n": 1034,
+  "expected": 0.658,
+  "won": 0.658,
+  "excess_pts": 0.0,
+  "z": 0.0
+ },
+ "since patch | 28+ d": {
+  "n": 718,
+  "expected": 0.666,
+  "won": 0.674,
+  "excess_pts": 0.8,
+  "z": 0.45
+ }
+}

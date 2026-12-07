@@ -1,0 +1,75 @@
+{
+ "fitted": {
+  "single": 0.9,
+  "group": 0.95,
+  "ko": 0.6,
+  "debut": 0.95,
+  "non_debut": 0.85
+ },
+ "n_tune_debut": 58,
+ "n_test_debut": 70,
+ "calib_test": {
+  "debut": {
+   "n": 70,
+   "fav_p": 0.666,
+   "fav_win": 0.686
+  },
+  "no_debut": {
+   "n": 324,
+   "fav_p": 0.698,
+   "fav_win": 0.645
+  },
+  "group_debut": {
+   "n": 66,
+   "fav_p": 0.657,
+   "fav_win": 0.682
+  },
+  "group_no_debut": {
+   "n": 216,
+   "fav_p": 0.699,
+   "fav_win": 0.63
+  }
+ },
+ "test_ll": {
+  "none": 0.616,
+  "single": 0.6116,
+  "stage": 0.6182,
+  "debut": 0.6104,
+  "debut_only": 0.6157
+ },
+ "stage_vs_none": {
+  "d": 0.0023,
+  "ci": [
+   -0.0087,
+   0.0122
+  ]
+ },
+ "stage_vs_single": {
+  "d": 0.0066,
+  "ci": [
+   0.0007,
+   0.0123
+  ]
+ },
+ "debut_vs_none": {
+  "d": -0.0055,
+  "ci": [
+   -0.0136,
+   0.0018
+  ]
+ },
+ "debut_only_vs_none": {
+  "d": -0.0002,
+  "ci": [
+   -0.0013,
+   0.0007
+  ]
+ },
+ "single_vs_none": {
+  "d": -0.0044,
+  "ci": [
+   -0.0107,
+   0.0013
+  ]
+ }
+}

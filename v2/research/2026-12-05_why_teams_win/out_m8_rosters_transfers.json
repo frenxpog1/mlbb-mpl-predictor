@@ -1,0 +1,291 @@
+{
+ "by_event": {
+  "M7 World Championship": {
+   "series": 61,
+   "teams": 26,
+   "teams_with_transfer_roster3": 10,
+   "precision": 0.625,
+   "recall": 0.364,
+   "ll": {
+    "a": 0.6151,
+    "b": 0.6748,
+    "c": 0.6936,
+    "d": 0.6769
+   },
+   "acc": {
+    "a": 0.656,
+    "b": 0.623,
+    "c": 0.639,
+    "d": 0.623
+   }
+  },
+  "MSC/2025": {
+   "series": 41,
+   "teams": 24,
+   "teams_with_transfer_roster3": 10,
+   "precision": 0.576,
+   "recall": 0.345,
+   "ll": {
+    "a": 0.5564,
+    "b": 0.5776,
+    "c": 0.5849,
+    "d": 0.5467
+   },
+   "acc": {
+    "a": 0.756,
+    "b": 0.683,
+    "c": 0.707,
+    "d": 0.732
+   }
+  },
+  "MSC/2026": {
+   "series": 51,
+   "teams": 25,
+   "teams_with_transfer_roster3": 8,
+   "precision": 0.636,
+   "recall": 0.292,
+   "ll": {
+    "a": 0.8904,
+    "b": 0.8647,
+    "c": 0.8551,
+    "d": 0.8813
+   },
+   "acc": {
+    "a": 0.686,
+    "b": 0.627,
+    "c": 0.588,
+    "d": 0.588
+   }
+  }
+ },
+ "total": {
+  "series": 153,
+  "ll": {
+   "a": 0.6911,
+   "b": 0.7121,
+   "c": 0.7183,
+   "d": 0.7101
+  },
+  "acc": {
+   "a": 0.6928,
+   "b": 0.6405,
+   "c": 0.6405,
+   "d": 0.6405
+  },
+  "series_where_c_differs": 94,
+  "series_where_d_differs": 27,
+  "d_only_rows": {
+   "a": 0.6436,
+   "b": 0.7093,
+   "d": 0.6983
+  }
+ },
+ "m8": [
+  {
+   "team": "Bigetron By Vitality",
+   "stage": "main",
+   "transfer_players": [
+    "Panda",
+    "Panda (Malaysian player)",
+    "X Win"
+   ],
+   "transfer_rating": 9.0,
+   "current_rating": "207.5",
+   "current_source": "team name match (MPL/Indonesia/Season 18|bigetron by vitality, last played 2026-11-08)"
+  },
+  {
+   "team": "Natus Vincere",
+   "stage": "main",
+   "transfer_players": [
+    "YnoT",
+    "Jacklee",
+    "Karss",
+    "Andoryuuu"
+   ],
+   "transfer_rating": 120.7,
+   "current_rating": "204.5",
+   "current_source": "team name match (MPL/Indonesia/Season 18|natus vincere, last played 2026-11-08)"
+  },
+  {
+   "team": "Aurora Gaming PH",
+   "stage": "main",
+   "transfer_players": [
+    "Nathzz",
+    "Koyl"
+   ],
+   "transfer_rating": null,
+   "current_rating": "308.9",
+   "current_source": "team name match (MPL/Philippines/Season 18|aurora gaming ph, last played 2026-10-25)"
+  },
+  {
+   "team": "Team Falcons PH",
+   "stage": "main",
+   "transfer_players": [
+    "Hadji",
+    "Trebor",
+    "FlapTzy"
+   ],
+   "transfer_rating": 182.0,
+   "current_rating": "272.9",
+   "current_source": "team name match (MPL/Philippines/Season 18|team falcons ph, last played 2026-10-25)"
+  },
+  {
+   "team": "Selangor Red Giants",
+   "stage": "main",
+   "transfer_players": [
+    "Unii"
+   ],
+   "transfer_rating": null,
+   "current_rating": "184.7",
+   "current_source": "team name match (MPL/Malaysia/Season 18|selangor red giants, last played 2026-11-01)"
+  },
+  {
+   "team": "Team Rey",
+   "stage": "main",
+   "transfer_players": [
+    "Arss",
+    "Loleal",
+    "Sepat",
+    "NovaXcobar"
+   ],
+   "transfer_rating": 39.7,
+   "current_rating": "121.1",
+   "current_source": "team name match (MPL/Malaysia/Season 18|team rey, last played 2026-11-01)"
+  },
+  {
+   "team": "The MongolZ",
+   "stage": "main",
+   "transfer_players": [
+    "Aizn",
+    "Zxaura",
+    "Bankai",
+    "Aux"
+   ],
+   "transfer_rating": 179.2,
+   "current_rating": "180.6",
+   "current_source": "team name match (MSC/2026|the mongolz, last played 2026-07-03)"
+  },
+  {
+   "team": "DreamMax e-Sports",
+   "stage": "main",
+   "transfer_players": [
+    "Nix",
+    "Akashi",
+    "Jump Style",
+    "Kiing",
+    "Gustalagusta",
+    "Blink (Burmese player)"
+   ],
+   "transfer_rating": 126.6,
+   "current_rating": "0.0",
+   "current_source": "LOW"
+  },
+  {
+   "team": "Team Spirit",
+   "stage": "main",
+   "transfer_players": [
+    "Kid Bomba"
+   ],
+   "transfer_rating": null,
+   "current_rating": "346.6",
+   "current_source": "team name match (MSC/2026|team spirit, last played 2026-08-01)"
+  },
+  {
+   "team": "Aurora Gaming",
+   "stage": "main",
+   "transfer_players": [
+    "APEX47"
+   ],
+   "transfer_rating": null,
+   "current_rating": "307.7",
+   "current_source": "team name match (MSC/2026|aurora gaming, last played 2026-07-30)"
+  },
+  {
+   "team": "Team falcons",
+   "stage": "main",
+   "transfer_players": [
+    "Boyet",
+    "Xeno",
+    "MuMu"
+   ],
+   "transfer_rating": 168.4,
+   "current_rating": "184.9",
+   "current_source": "team name match (MSC/2026|team falcons, last played 2026-07-26)"
+  },
+  {
+   "team": "Leon Esports TH",
+   "stage": "wildcard",
+   "transfer_players": [],
+   "transfer_rating": null,
+   "current_rating": "138.0",
+   "current_source": "team name match (M7 World Championship|leon esports, last played 2026-01-05)"
+  },
+  {
+   "team": "DianFengYaoGuai",
+   "stage": "wildcard",
+   "transfer_players": [],
+   "transfer_rating": null,
+   "current_rating": "140.3",
+   "current_source": "team name match (M7 World Championship|dianfengyaoguai, last played 2026-01-12)"
+  },
+  {
+   "team": "Guangzhou Gaming",
+   "stage": "wildcard",
+   "transfer_players": [],
+   "transfer_rating": null,
+   "current_rating": "203.6",
+   "current_source": "team name match (MSC/2026|guangzhou gaming, last played 2026-07-26)"
+  },
+  {
+   "team": "LYON",
+   "stage": "wildcard",
+   "transfer_players": [
+    "Bestplayer1",
+    "Sindra"
+   ],
+   "transfer_rating": null,
+   "current_rating": "0.0",
+   "current_source": "LOW"
+  },
+  {
+   "team": "Aurevia Team",
+   "stage": "wildcard",
+   "transfer_players": [
+    "ONESHOT"
+   ],
+   "transfer_rating": null,
+   "current_rating": "0.0",
+   "current_source": "LOW"
+  },
+  {
+   "team": "Team Yandex",
+   "stage": "wildcard",
+   "transfer_players": [
+    "Castle",
+    "Marbon"
+   ],
+   "transfer_rating": null,
+   "current_rating": "0.0",
+   "current_source": "LOW"
+  },
+  {
+   "team": "FUT Esports",
+   "stage": "wildcard",
+   "transfer_players": [],
+   "transfer_rating": null,
+   "current_rating": "0.0",
+   "current_source": "LOW"
+  },
+  {
+   "team": "titan esports club ar",
+   "stage": "wildcard",
+   "transfer_players": [
+    "Alpho",
+    "Carvi"
+   ],
+   "transfer_rating": null,
+   "current_rating": "0.0",
+   "current_source": "LOW"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "n_series": 3492,
+ "underdog_persistence": {
+  "n_pairs": 278,
+  "r": -0.043,
+  "mean_resid": 0.035
+ },
+ "favourite_persistence": {
+  "n_pairs": 263,
+  "r": 0.007,
+  "mean_resid": -0.017
+ },
+ "underdogs_with_prior_giant_killing": {
+  "n": 806,
+  "underdog_won": 0.371,
+  "expected": 0.344,
+  "excess_pts": 2.7,
+  "z": 1.64
+ },
+ "underdogs_with_prior_flop": {
+  "n": 721,
+  "underdog_won": 0.301,
+  "expected": 0.322,
+  "excess_pts": -2.1,
+  "z": -1.27
+ },
+ "giant_killer": {
+  "tune_2021_22": 0.00048,
+  "rolling_2023_26": {
+   "n": 1865,
+   "dLL": -0.00016,
+   "ci": [
+    -0.00067,
+    0.00034
+   ]
+  },
+  "full_coef": 0.555
+ },
+ "flat_track_bully": {
+  "tune_2021_22": 0.00033,
+  "rolling_2023_26": {
+   "n": 1865,
+   "dLL": 0.00037,
+   "ci": [
+    -0.00052,
+    0.00125
+   ]
+  },
+  "full_coef": 0.112
+ }
+}

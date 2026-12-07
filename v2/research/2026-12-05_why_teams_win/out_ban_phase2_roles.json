@@ -1,0 +1,22 @@
+{
+ "draft_tournaments": 32,
+ "maps": 2602,
+ "heroes_with_role": 167,
+ "ban_records": 10907,
+ "mean_gap_size": 2.14,
+ "chance_gap": 0.429,
+ "p1_in_gap": 0.416,
+ "p2_in_gap": 0.748,
+ "diff_gap": 0.332,
+ "ci_gap": [
+  0.311,
+  0.351
+ ],
+ "p1_in_late_roles": 0.385,
+ "p2_in_late_roles": 0.627,
+ "diff_late": 0.242,
+ "ci_late": [
+  0.222,
+  0.261
+ ]
+}

@@ -1,0 +1,4 @@
+measure,baseline,now,test_set
+Pre-match series,65.2,65.5,"Rolling test 2019-26, 4 MPL leagues, 3,492 series (Elo baseline; Elo + EB-Kalman blend now)"
+Live series (draft known),71.0,71.7,"2023-26 rolling, 4,606 in-series states once the next map's draft is locked"
+Live single map,61.7,62.8,"Same states, who wins the map being played"

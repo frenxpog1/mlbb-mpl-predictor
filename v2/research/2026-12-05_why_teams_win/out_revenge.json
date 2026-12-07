@@ -1,0 +1,141 @@
+{
+ "n_rolling": 3492,
+ "n_with_previous_meeting_2023_26": 807,
+ "describe_2019_26": {
+  "n": 1447,
+  "last_loser_won": 0.387,
+  "expected": 0.385,
+  "excess_pts": 0.2,
+  "z": 0.14
+ },
+ "describe_2023_26": {
+  "n": 807,
+  "last_loser_won": 0.383,
+  "expected": 0.38,
+  "excess_pts": 0.3,
+  "z": 0.16
+ },
+ "describe_split_2019_26": {
+  "last_was_sweep": {
+   "n": 818,
+   "last_loser_won": 0.364,
+   "expected": 0.355,
+   "excess_pts": 0.9,
+   "z": 0.6
+  },
+  "last_was_close": {
+   "n": 629,
+   "last_loser_won": 0.417,
+   "expected": 0.425,
+   "excess_pts": -0.8,
+   "z": -0.45
+  },
+  "playoff_rematch_of_regular": {
+   "n": 14,
+   "last_loser_won": 0.286,
+   "expected": 0.398,
+   "excess_pts": -11.2,
+   "z": -0.9
+  },
+  "gap_le_21d": {
+   "n": 475,
+   "last_loser_won": 0.402,
+   "expected": 0.38,
+   "excess_pts": 2.2,
+   "z": 1.06
+  },
+  "gap_gt_21d": {
+   "n": 972,
+   "last_loser_won": 0.38,
+   "expected": 0.388,
+   "excess_pts": -0.8,
+   "z": -0.57
+  }
+ },
+ "by_league_2019_26": {
+  "MPL ID": {
+   "n": 598,
+   "last_loser_won": 0.395,
+   "expected": 0.396,
+   "excess_pts": -0.2,
+   "z": -0.09
+  },
+  "MPL MY": {
+   "n": 273,
+   "last_loser_won": 0.425,
+   "expected": 0.391,
+   "excess_pts": 3.4,
+   "z": 1.23
+  },
+  "MPL PH": {
+   "n": 493,
+   "last_loser_won": 0.353,
+   "expected": 0.367,
+   "excess_pts": -1.4,
+   "z": -0.72
+  },
+  "MPL SG": {
+   "n": 83,
+   "last_loser_won": 0.41,
+   "expected": 0.394,
+   "excess_pts": 1.5,
+   "z": 0.3
+  }
+ },
+ "tune_2021_22": {
+  "sign": 0.00339,
+  "sweep": 0.00162,
+  "close": 0.00162,
+  "playoff_rematch": -0.00019,
+  "short_gap": 0.00234
+ },
+ "rolling_2023_26": {
+  "sign": {
+   "n": 1865,
+   "dLL": 0.0001,
+   "ci": [
+    -0.00017,
+    0.00035
+   ]
+  },
+  "sweep": {
+   "n": 1865,
+   "dLL": 0.0003,
+   "ci": [
+    -0.00031,
+    0.00094
+   ]
+  },
+  "close": {
+   "n": 1865,
+   "dLL": 0.00024,
+   "ci": [
+    -0.00021,
+    0.00071
+   ]
+  },
+  "playoff_rematch": {
+   "n": 1865,
+   "dLL": -0.0,
+   "ci": [
+    -0.0,
+    0.0
+   ]
+  },
+  "short_gap": {
+   "n": 1865,
+   "dLL": 0.0001,
+   "ci": [
+    -0.00058,
+    0.00081
+   ]
+  }
+ },
+ "full_coef": {
+  "sign": 0.008,
+  "sweep": 0.046,
+  "close": -0.038,
+  "playoff_rematch": -0.399,
+  "short_gap": 0.105
+ }
+}

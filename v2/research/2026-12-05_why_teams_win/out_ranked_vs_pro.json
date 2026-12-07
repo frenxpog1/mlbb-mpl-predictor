@@ -1,0 +1,125 @@
+{
+ "pro_maps_90d": 1301,
+ "heroes_matched": 145,
+ "unmatched": [
+  "default",
+  "pove",
+  "unknown",
+  "val",
+  "valen",
+  "wuzetian",
+  "yss",
+  "yz",
+  "zx"
+ ],
+ "spearman": {
+  "presence_vs_ranked_ban": 0.36,
+  "presence_vs_ranked_pick": 0.25,
+  "pro_wr_vs_ranked_wr": 0.19,
+  "presence_vs_ranked_wr": -0.01
+ },
+ "top_pro_presence": [
+  [
+   "Freya",
+   0.917,
+   51.44,
+   12.57
+  ],
+  [
+   "Atlas",
+   0.888,
+   50.19,
+   6.6
+  ],
+  [
+   "Hirara",
+   0.865,
+   49.96,
+   67.17
+  ],
+  [
+   "Marcel",
+   0.785,
+   56.91,
+   45.52
+  ],
+  [
+   "Carmilla",
+   0.655,
+   52.7,
+   24.63
+  ],
+  [
+   "Nolan",
+   0.602,
+   50.24,
+   37.68
+  ],
+  [
+   "Uranus",
+   0.597,
+   49.71,
+   0.33
+  ],
+  [
+   "Masha",
+   0.567,
+   58.52,
+   40.0
+  ],
+  [
+   "Belerick",
+   0.565,
+   51.99,
+   56.57
+  ],
+  [
+   "Zhuxin",
+   0.545,
+   49.53,
+   0.38
+  ]
+ ],
+ "ranked_strong_pro_ignored": [
+  [
+   "Argus",
+   57.17,
+   0.002
+  ],
+  [
+   "Khufra",
+   55.18,
+   0.012
+  ],
+  [
+   "Khufra",
+   55.18,
+   0.018
+  ],
+  [
+   "Diggie",
+   55.06,
+   0.001
+  ],
+  [
+   "Floryn",
+   54.02,
+   0.001
+  ],
+  [
+   "Sun",
+   53.69,
+   0.01
+  ],
+  [
+   "Lolita",
+   53.69,
+   0.001
+  ],
+  [
+   "Irithel",
+   53.22,
+   0.001
+  ]
+ ]
+}

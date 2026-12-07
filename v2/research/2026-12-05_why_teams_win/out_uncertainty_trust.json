@@ -1,0 +1,57 @@
+{
+ "reliability_2023_26": {
+  "new (0-2 prior series)": {
+   "n": 474,
+   "acc": 65.4,
+   "ll": 0.6098,
+   "slope": 1.272
+  },
+  "settled (7+)": {
+   "n": 870,
+   "acc": 66.8,
+   "ll": 0.6142,
+   "slope": 0.879
+  },
+  "some (3-6)": {
+   "n": 521,
+   "acc": 66.2,
+   "ll": 0.617,
+   "slope": 0.908
+  }
+ },
+ "scale_tuned_2021_22": {
+  "new (0-2 prior series)": 0.65,
+  "settled (7+)": 0.8,
+  "some (3-6)": 0.75
+ },
+ "fixed_2021_22": {
+  "dLL": 0.00395,
+  "ci": [
+   -0.00011,
+   0.00781
+  ],
+  "acc_change": 0.0
+ },
+ "scale_expanding": {
+  "new (0-2 prior series) 2023": 0.75,
+  "new (0-2 prior series) 2024": 0.95,
+  "new (0-2 prior series) 2025": 1.0,
+  "new (0-2 prior series) 2026": 0.95,
+  "settled (7+) 2023": 0.9,
+  "settled (7+) 2024": 0.9,
+  "settled (7+) 2025": 0.9,
+  "settled (7+) 2026": 0.9,
+  "some (3-6) 2023": 0.8,
+  "some (3-6) 2024": 0.8,
+  "some (3-6) 2025": 0.8,
+  "some (3-6) 2026": 0.8
+ },
+ "expanding": {
+  "dLL": 0.00081,
+  "ci": [
+   -0.00133,
+   0.0029
+  ],
+  "acc_change": 0.0
+ }
+}

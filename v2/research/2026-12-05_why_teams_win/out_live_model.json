@@ -1,0 +1,318 @@
+{
+ "MPL PH": {
+  "after_game_1_bo3": {
+   "n": 448,
+   "acc": 0.812,
+   "ll": 0.4401
+  },
+  "after_game_1_bo5": {
+   "n": 51,
+   "acc": 0.765,
+   "ll": 0.5245
+  },
+  "after_game_1_bo7": {
+   "n": 13,
+   "acc": 0.769,
+   "ll": 0.6019
+  },
+  "after_game_2_bo3": {
+   "n": 174,
+   "acc": 0.621,
+   "ll": 0.6449
+  },
+  "after_game_2_bo5": {
+   "n": 51,
+   "acc": 0.784,
+   "ll": 0.3952
+  },
+  "after_game_2_bo7": {
+   "n": 13,
+   "acc": 0.692,
+   "ll": 0.4447
+  },
+  "after_game_3_bo5": {
+   "n": 35,
+   "acc": 0.829,
+   "ll": 0.4083
+  },
+  "after_game_3_bo7": {
+   "n": 13,
+   "acc": 0.692,
+   "ll": 0.5858
+  },
+  "after_game_4_bo5": {
+   "n": 19,
+   "acc": 0.684,
+   "ll": 0.6084
+  },
+  "after_game_4_bo7": {
+   "n": 10,
+   "acc": 0.7,
+   "ll": 0.4242
+  },
+  "after_game_5_bo7": {
+   "n": 8,
+   "acc": 1.0,
+   "ll": 0.2745
+  },
+  "after_game_6_bo7": {
+   "n": 3,
+   "acc": 0.333,
+   "ll": 0.7222
+  },
+  "game1_winner_rule_bo3": {
+   "n": 448,
+   "acc": 0.806
+  },
+  "game1_winner_rule_bo5": {
+   "n": 51,
+   "acc": 0.725
+  },
+  "game1_winner_rule_bo7": {
+   "n": 13,
+   "acc": 0.769
+  },
+  "pre_series": {
+   "n": 512,
+   "acc": 0.695,
+   "ll": 0.5891
+  }
+ },
+ "MPL ID": {
+  "after_game_1_bo3": {
+   "n": 560,
+   "acc": 0.786,
+   "ll": 0.4968
+  },
+  "after_game_1_bo5": {
+   "n": 46,
+   "acc": 0.717,
+   "ll": 0.5827
+  },
+  "after_game_1_bo7": {
+   "n": 12,
+   "acc": 0.5,
+   "ll": 0.7473
+  },
+  "after_game_2_bo3": {
+   "n": 250,
+   "acc": 0.6,
+   "ll": 0.6686
+  },
+  "after_game_2_bo5": {
+   "n": 46,
+   "acc": 0.783,
+   "ll": 0.4839
+  },
+  "after_game_2_bo7": {
+   "n": 12,
+   "acc": 0.667,
+   "ll": 0.5272
+  },
+  "after_game_3_bo5": {
+   "n": 33,
+   "acc": 0.667,
+   "ll": 0.6205
+  },
+  "after_game_3_bo7": {
+   "n": 12,
+   "acc": 0.917,
+   "ll": 0.3577
+  },
+  "after_game_4_bo5": {
+   "n": 17,
+   "acc": 0.706,
+   "ll": 0.6647
+  },
+  "after_game_4_bo7": {
+   "n": 11,
+   "acc": 0.636,
+   "ll": 0.4388
+  },
+  "after_game_5_bo7": {
+   "n": 7,
+   "acc": 0.571,
+   "ll": 0.8408
+  },
+  "after_game_6_bo7": {
+   "n": 4,
+   "acc": 0.0,
+   "ll": 0.8043
+  },
+  "game1_winner_rule_bo3": {
+   "n": 560,
+   "acc": 0.787
+  },
+  "game1_winner_rule_bo5": {
+   "n": 46,
+   "acc": 0.674
+  },
+  "game1_winner_rule_bo7": {
+   "n": 12,
+   "acc": 0.583
+  },
+  "pre_series": {
+   "n": 618,
+   "acc": 0.636,
+   "ll": 0.652
+  }
+ },
+ "MPL MY": {
+  "after_game_1_bo3": {
+   "n": 355,
+   "acc": 0.823,
+   "ll": 0.447
+  },
+  "after_game_1_bo5": {
+   "n": 44,
+   "acc": 0.705,
+   "ll": 0.5494
+  },
+  "after_game_1_bo7": {
+   "n": 11,
+   "acc": 0.818,
+   "ll": 0.3966
+  },
+  "after_game_2_bo3": {
+   "n": 143,
+   "acc": 0.587,
+   "ll": 0.6842
+  },
+  "after_game_2_bo5": {
+   "n": 44,
+   "acc": 0.75,
+   "ll": 0.4769
+  },
+  "after_game_2_bo7": {
+   "n": 11,
+   "acc": 0.909,
+   "ll": 0.3744
+  },
+  "after_game_3_bo5": {
+   "n": 31,
+   "acc": 0.806,
+   "ll": 0.4599
+  },
+  "after_game_3_bo7": {
+   "n": 11,
+   "acc": 0.909,
+   "ll": 0.2129
+  },
+  "after_game_4_bo5": {
+   "n": 14,
+   "acc": 0.429,
+   "ll": 0.6723
+  },
+  "after_game_4_bo7": {
+   "n": 6,
+   "acc": 1.0,
+   "ll": 0.3545
+  },
+  "after_game_5_bo7": {
+   "n": 6,
+   "acc": 0.833,
+   "ll": 0.3765
+  },
+  "after_game_6_bo7": {
+   "n": 3,
+   "acc": 1.0,
+   "ll": 0.5959
+  },
+  "game1_winner_rule_bo3": {
+   "n": 355,
+   "acc": 0.823
+  },
+  "game1_winner_rule_bo5": {
+   "n": 44,
+   "acc": 0.705
+  },
+  "game1_winner_rule_bo7": {
+   "n": 11,
+   "acc": 0.727
+  },
+  "pre_series": {
+   "n": 410,
+   "acc": 0.68,
+   "ll": 0.6256
+  }
+ },
+ "MPL SG": {
+  "after_game_1_bo3": {
+   "n": 175,
+   "acc": 0.817,
+   "ll": 0.4643
+  },
+  "after_game_1_bo5": {
+   "n": 20,
+   "acc": 0.6,
+   "ll": 0.7964
+  },
+  "after_game_1_bo7": {
+   "n": 8,
+   "acc": 0.625,
+   "ll": 0.6649
+  },
+  "after_game_2_bo3": {
+   "n": 65,
+   "acc": 0.538,
+   "ll": 0.702
+  },
+  "after_game_2_bo5": {
+   "n": 20,
+   "acc": 0.7,
+   "ll": 0.6521
+  },
+  "after_game_2_bo7": {
+   "n": 8,
+   "acc": 0.625,
+   "ll": 0.8905
+  },
+  "after_game_3_bo5": {
+   "n": 16,
+   "acc": 0.688,
+   "ll": 0.6534
+  },
+  "after_game_3_bo7": {
+   "n": 8,
+   "acc": 0.75,
+   "ll": 0.5093
+  },
+  "after_game_4_bo5": {
+   "n": 5,
+   "acc": 0.8,
+   "ll": 0.7087
+  },
+  "after_game_4_bo7": {
+   "n": 7,
+   "acc": 0.714,
+   "ll": 0.8376
+  },
+  "after_game_5_bo7": {
+   "n": 3,
+   "acc": 0.333,
+   "ll": 1.1985
+  },
+  "after_game_6_bo7": {
+   "n": 2,
+   "acc": 0.0,
+   "ll": 0.7864
+  },
+  "game1_winner_rule_bo3": {
+   "n": 175,
+   "acc": 0.823
+  },
+  "game1_winner_rule_bo5": {
+   "n": 20,
+   "acc": 0.6
+  },
+  "game1_winner_rule_bo7": {
+   "n": 8,
+   "acc": 0.5
+  },
+  "pre_series": {
+   "n": 203,
+   "acc": 0.67,
+   "ll": 0.6287
+  }
+ }
+}

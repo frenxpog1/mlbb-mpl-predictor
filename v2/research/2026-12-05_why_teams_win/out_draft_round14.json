@@ -1,0 +1,67 @@
+{
+ "patches": 109,
+ "patch_test": {
+  "form+counter": {
+   "n": 3936,
+   "ll": 0.6493,
+   "acc": 0.6204
+  },
+  "patch form instead of decayed form": {
+   "n": 3936,
+   "ll": 0.65,
+   "acc": 0.6222,
+   "d_ll_vs_form+counter": 0.0006,
+   "ci95": [
+    -0.0006,
+    0.0019
+   ]
+  },
+  "+patch form": {
+   "n": 3936,
+   "ll": 0.6492,
+   "acc": 0.6189,
+   "d_ll_vs_form+counter": -0.0001,
+   "ci95": [
+    -0.0005,
+    0.0002
+   ]
+  },
+  "+buff/nerf": {
+   "n": 3936,
+   "ll": 0.6498,
+   "acc": 0.6199,
+   "d_ll_vs_form+counter": 0.0005,
+   "ci95": [
+    -0.0002,
+    0.0014
+   ]
+  }
+ },
+ "lane_test": {
+  "form+counter": {
+   "n": 3590,
+   "ll": 0.6435,
+   "acc": 0.6315
+  },
+  "lane pairs instead of all pairs": {
+   "n": 3590,
+   "ll": 0.6452,
+   "acc": 0.6234,
+   "d_ll_vs_form+counter": 0.0017,
+   "ci95": [
+    0.0003,
+    0.0033
+   ]
+  },
+  "+lane pairs": {
+   "n": 3590,
+   "ll": 0.6436,
+   "acc": 0.6276,
+   "d_ll_vs_form+counter": 0.0002,
+   "ci95": [
+    -0.0005,
+    0.0008
+   ]
+  }
+ }
+}

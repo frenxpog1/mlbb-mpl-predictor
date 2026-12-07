@@ -1,0 +1,138 @@
+{
+ "n": 592,
+ "curve": {
+  "0.5": {
+   "coverage": 1.0,
+   "acc": 0.681,
+   "n": 592
+  },
+  "0.55": {
+   "coverage": 0.804,
+   "acc": 0.723,
+   "n": 476
+  },
+  "0.6": {
+   "coverage": 0.677,
+   "acc": 0.751,
+   "n": 401
+  },
+  "0.65": {
+   "coverage": 0.534,
+   "acc": 0.766,
+   "n": 316
+  },
+  "0.7": {
+   "coverage": 0.434,
+   "acc": 0.774,
+   "n": 257
+  },
+  "0.75": {
+   "coverage": 0.361,
+   "acc": 0.776,
+   "n": 214
+  },
+  "0.8": {
+   "coverage": 0.274,
+   "acc": 0.821,
+   "n": 162
+  }
+ },
+ "cross_region": {
+  "0.5": {
+   "coverage": 1.0,
+   "acc": 0.725,
+   "n": 236
+  },
+  "0.55": {
+   "coverage": 0.835,
+   "acc": 0.772,
+   "n": 197
+  },
+  "0.6": {
+   "coverage": 0.725,
+   "acc": 0.789,
+   "n": 171
+  },
+  "0.65": {
+   "coverage": 0.589,
+   "acc": 0.806,
+   "n": 139
+  },
+  "0.7": {
+   "coverage": 0.487,
+   "acc": 0.809,
+   "n": 115
+  },
+  "0.75": {
+   "coverage": 0.415,
+   "acc": 0.816,
+   "n": 98
+  },
+  "0.8": {
+   "coverage": 0.331,
+   "acc": 0.859,
+   "n": 78
+  }
+ },
+ "same_or_unknown": {
+  "0.5": {
+   "coverage": 1.0,
+   "acc": 0.652,
+   "n": 356
+  },
+  "0.55": {
+   "coverage": 0.784,
+   "acc": 0.688,
+   "n": 279
+  },
+  "0.6": {
+   "coverage": 0.646,
+   "acc": 0.722,
+   "n": 230
+  },
+  "0.65": {
+   "coverage": 0.497,
+   "acc": 0.734,
+   "n": 177
+  },
+  "0.7": {
+   "coverage": 0.399,
+   "acc": 0.746,
+   "n": 142
+  },
+  "0.75": {
+   "coverage": 0.326,
+   "acc": 0.741,
+   "n": 116
+  },
+  "0.8": {
+   "coverage": 0.236,
+   "acc": 0.786,
+   "n": 84
+  }
+ },
+ "rule": {
+  "threshold_by_event": {
+   "MSC/2017": null,
+   "MSC/2018": null,
+   "MSC/2019": null,
+   "M1 World Championship": null,
+   "M2 World Championship": 0.55,
+   "MSC/2021": 0.55,
+   "M3 World Championship": 0.55,
+   "MSC/2022": 0.55,
+   "M4 World Championship": 0.55,
+   "MSC/2023": 0.55,
+   "M5 World Championship": 0.55,
+   "MSC/2024": 0.55,
+   "M6 World Championship": 0.55,
+   "MSC/2025": 0.6,
+   "M7 World Championship": 0.6,
+   "MSC/2026": 0.6
+  },
+  "test_acc": 0.73,
+  "coverage": 0.765,
+  "n": 378
+ },
+ "m8_threshold": 0.6
+}

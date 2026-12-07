@@ -1,0 +1,54 @@
+{
+ "after": "2026-12-07",
+ "label": "confirmatory",
+ "frozen": "notes/PREREGISTERED_S19.md",
+ "items": {
+  "1 experienced-core index": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "3 team1 intercept": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "4 newcomer discount": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "5 hot underdog": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "6 beta-mixed exact scores": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "6b Bo3 urn (live_model --exact, r127)": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "2 stomp (no draft)": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "2 stomp (with draft)": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "draft terms": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "extra-event hero stats": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "shrink 40/10": {
+   "n": 0,
+   "result": "not enough data yet"
+  },
+  "7 international variants": {
+   "result": "scored by picks/m8_score.py (p_roll / p_ke vs frozen)"
+  }
+ }
+}

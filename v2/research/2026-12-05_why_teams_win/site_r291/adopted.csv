@@ -1,0 +1,7 @@
+order,change,used_in,effect
+1,Hero form and hero-vs-hero counters from the locked draft,Live model,"Map log loss -0.0055, map accuracy 61.7 to 62.4%, every year and league"
+2,Draft stats from extra tournaments (MDL and others),Live model,"About -0.0012 log loss on top of the MPL-only stats"
+3,Shrinking hero stats toward average (40 and 10 pseudo-games),Live model,"-0.0011 log loss, interval excludes zero"
+4,Stomp term: a lopsided previous map carries into the next,Live model (optional input),"-0.0020 map log loss on the rows it applies to"
+5,Bo3 exact scores from a Beta urn,Live model exact-score output,"Sweep rate 58% predicted vs 59% actual (independent maps 54%); exact-score log loss -0.0026"
+6,Blend of Elo and EB-Kalman ratings,Pre-match,"+0.2 pt accuracy, log loss 0.6252 to 0.6207; the only rating model that beat Elo after correction"

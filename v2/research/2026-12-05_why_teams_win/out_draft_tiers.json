@@ -1,0 +1,116 @@
+{
+ "domestic_2023_26_maps": 4606,
+ "intl_2022_26_maps": 815,
+ "domestic_tiers_by_prematch_map_chance": {
+  "50-60% | draft_agrees": {
+   "maps": 825,
+   "share": 0.179,
+   "fav_map_win": 0.628,
+   "live_model_acc": 0.628
+  },
+  "50-60% | draft_neutral": {
+   "maps": 789,
+   "share": 0.171,
+   "fav_map_win": 0.554,
+   "live_model_acc": 0.574
+  },
+  "50-60% | draft_disagrees": {
+   "maps": 814,
+   "share": 0.177,
+   "fav_map_win": 0.479,
+   "live_model_acc": 0.527
+  },
+  "60-70% | draft_agrees": {
+   "maps": 552,
+   "share": 0.12,
+   "fav_map_win": 0.676,
+   "live_model_acc": 0.676
+  },
+  "60-70% | draft_neutral": {
+   "maps": 528,
+   "share": 0.115,
+   "fav_map_win": 0.678,
+   "live_model_acc": 0.68
+  },
+  "60-70% | draft_disagrees": {
+   "maps": 453,
+   "share": 0.098,
+   "fav_map_win": 0.576,
+   "live_model_acc": 0.581
+  },
+  "70-100% | draft_agrees": {
+   "maps": 230,
+   "share": 0.05,
+   "fav_map_win": 0.835,
+   "live_model_acc": 0.835
+  },
+  "70-100% | draft_neutral": {
+   "maps": 227,
+   "share": 0.049,
+   "fav_map_win": 0.758,
+   "live_model_acc": 0.758
+  },
+  "70-100% | draft_disagrees": {
+   "maps": 188,
+   "share": 0.041,
+   "fav_map_win": 0.649,
+   "live_model_acc": 0.649
+  }
+ },
+ "intl_tiers_by_prematch_map_chance": {
+  "50-60% | draft_agrees": {
+   "maps": 143,
+   "share": 0.175,
+   "fav_map_win": 0.608,
+   "live_model_acc": 0.615
+  },
+  "50-60% | draft_neutral": {
+   "maps": 151,
+   "share": 0.185,
+   "fav_map_win": 0.55,
+   "live_model_acc": 0.556
+  },
+  "50-60% | draft_disagrees": {
+   "maps": 134,
+   "share": 0.164,
+   "fav_map_win": 0.403,
+   "live_model_acc": 0.56
+  },
+  "60-70% | draft_agrees": {
+   "maps": 72,
+   "share": 0.088,
+   "fav_map_win": 0.75,
+   "live_model_acc": 0.75
+  },
+  "60-70% | draft_neutral": {
+   "maps": 68,
+   "share": 0.083,
+   "fav_map_win": 0.706,
+   "live_model_acc": 0.706
+  },
+  "60-70% | draft_disagrees": {
+   "maps": 60,
+   "share": 0.074,
+   "fav_map_win": 0.55,
+   "live_model_acc": 0.583
+  },
+  "70-100% | draft_agrees": {
+   "maps": 78,
+   "share": 0.096,
+   "fav_map_win": 0.744,
+   "live_model_acc": 0.744
+  },
+  "70-100% | draft_neutral": {
+   "maps": 59,
+   "share": 0.072,
+   "fav_map_win": 0.814,
+   "live_model_acc": 0.814
+  },
+  "70-100% | draft_disagrees": {
+   "maps": 50,
+   "share": 0.061,
+   "fav_map_win": 0.66,
+   "live_model_acc": 0.66
+  }
+ }
+}

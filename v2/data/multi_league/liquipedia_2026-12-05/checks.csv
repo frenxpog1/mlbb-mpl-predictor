@@ -1,0 +1,224 @@
+check,scope,status,detail
+timezone_unambiguous,M1 World Championship/North America M1World1NA:r1m1 rainfall v ddnex,FLAG,ambiguous_tz_PST
+timezone_unambiguous,M1 World Championship/North America M1World1NA:r1m2 team gosu v katipuneros,FLAG,ambiguous_tz_PST
+timezone_unambiguous,M1 World Championship/North America M1World1NA:r2m1 ddnex v team gosu,FLAG,ambiguous_tz_PST
+timezone_unambiguous,M1 World Championship/North America M1World1NA:rxmtp rainfall v katipuneros,FLAG,ambiguous_tz_PST
+winner_reached_majority,M1 World Championship/Thailand & Laos M1World1TH:r2m1 idonotsleep v candy comeback,FLAG,bo5 1-2
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m1 KBG v Tidal Legends Gaming (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m2 LOT (Male Team) v YBinGame,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m3 Tidal Legends Gaming (Male Team) v YBinGame,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m4 KBG v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m5 Tidal Legends Gaming (Male Team) v LOT (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m6 Art of War v YBinGame,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m7 KBG v YBinGame,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m8 Art of War v LOT (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m9 KBG v LOT (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPA:m10 Tidal Legends Gaming (Male Team) v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m1 DFYG v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m2 Giving Youth Glory v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m3 DFYG v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m4 Giving Youth Glory v SAETA,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m5 Giving Youth Glory v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m6 SAETA v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m7 DFYG v SAETA,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m8 Rare Atom v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m9 SAETA v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Group Stage M6CNGSGRPB:m10 DFYG v Giving Youth Glory,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m1 YBinGame v Giving Youth Glory,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m2 Tidal Legends Gaming (Male Team) v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m3 Art of War v DFYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m4 KBG v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m5 Giving Youth Glory v Tidal Legends Gaming (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r1m6 Art of War v GDY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r2m1 YBinGame v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r2m2 DFYG v KeepBest Gaming,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r2m3 Rare Atom v Tidal Legends Gaming (Male Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r2m4 DFYG v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r4m1 YBinGame v KBG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r3m1 rare atom v DFYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r4m2 YBinGame v DFYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,M6 World Championship/China/Playoffs 5r8OpFeSkl:r5m1 KeepBest Gaming v DFYG,FLAG,ambiguous_tz_CST
+opponent_score_equals_map_wins,MPL/MYSG/Season 6/Regular Season MPLMSS6MD4:m2 red esports my v ole,FLAG,maps 1-2 vs score 2-1
+opponent_score_equals_map_wins,MPL/Singapore/Season 1/Regular Season MPLSGS1MD2:m8 kingsmen v evos sg,FLAG,maps 1-2 vs score 2-1
+date_readable,MPL/Singapore/Season 3/Qualifier ohsz0ojR03:r3m1 Evil v Scythe SG,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m1 REKT Esports v Divine SG,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m2 Vanguard Esports v FFE Dunamis,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m3 Aspects v Alchemy SG,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m4 Blue Mustang v Kingdom Egoist,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r2m1 Rekt Esports v Vanguard Esports,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r2m2 Alchemy SG v Blue Mustang,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r4m1 Vanguard Esports v Blue Mustang,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m5 FFE Dunamis v Divine SG,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r1m6 Kingdom Egoist v Aspects,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r2m3 Alchemy SG v FFE Dunamis,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r2m4 Rekt Esports v Kingdom Egoist,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r3m1 Alchemy SG v Kingdom Egoist,FLAG,no_date
+date_readable,MPL/Singapore/Season 6/Qualifier nEMKFRXigg:r4m2 Blue Mustang v Alchemy SG,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m1 asteris v synergy sg,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m2 banana brawlers v relegate,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m3 exco esports v insomniacs,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m4 aspects v telebubbies,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m5 synergy sg v banana brawlers,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r1m6 aspects v insomniacs,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r2m1 asteris v relegate,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r2m2 exco esports v telebubbies,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r2m3 exco esports v synergy sg,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r2m4 relegate v insomniacs,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r3m1 exco esports v relegate,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r4m1 asteris v telebubbies,FLAG,no_date
+date_readable,MPL/Singapore/Season 7/Qualifier q823D8nLM3:r4m2 telebubbies v exco esports,FLAG,no_date
+date_readable,MSC/2019/Cambodia amUyE6SbQb:r1m1 HELHEIM Esports v Hydrogen,FLAG,no_date
+date_readable,MSC/2019/Cambodia amUyE6SbQb:r1m2 Diversity Helheim v ZombieReborn,FLAG,no_date
+date_readable,MSC/2019/Cambodia amUyE6SbQb:r2m1 Helheim Esports v Diversity Helheim,FLAG,no_date
+date_readable,MSC/2023/Myanmar/Qualifier Stage MSC23MMQQA:r1m1 Zino Alpha v 1Goal,FLAG,no_date
+date_readable,MSC/2023/Myanmar/Qualifier Stage MSC23MMQQB:r1m1 Raging Serpents v Team Mahar,FLAG,no_date
+date_readable,MSC/2023/Myanmar/Qualifier Stage MSC23MMQQC:r1m1 RM Esports v Big bananas,FLAG,no_date
+date_readable,MSC/2023/Myanmar/Qualifier Stage MSC23MMQQD:r1m1 Fight For Success v Basic Esparto,FLAG,no_date
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m1 Mi Ya Gaming v Nova Esports,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m2 MXG v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m3 Nova Esports v AgFox,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m4 Mi Ya Gaming v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m5 MXG v AgFox,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m6 Art of War v AgFox,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m7 Nova Esports v MXG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m8 Mi Ya Gaming v AgFox,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m9 Nova Esports v Art of War,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage hrSl0wtPAq:m10 Mi Ya Gaming v MXG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m1 XYG v KBG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m2 XYG v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m3 JD Gaming v YBINGAME,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m4 Rare Atom v YBINGAME,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m5 JD Gaming v KBG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m6 KBG v YBINGAME,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m7 JD Gaming v XYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m8 KBG v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m9 JD Gaming v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/China/Group Stage KP1erJqrmo:m10 XYG v YBINGAME,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m1 team flash v fire flux esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m2 evos v rrq akira,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m3 rrq akira v fire flux esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m4 evos v nip flash,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m5 rrq akira v nip flash,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage vwz4jv5mgK:m6 fire flux esports v evos,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m1 onic v team falcons,FLAG,ambiguous_tz_AST
+opponent_score_equals_map_wins,MSC/2024/Group Stage bVnq7IklqT:m2 see you soon v red giants esports,FLAG,maps 1-1 vs score 0-2
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m2 see you soon v red giants esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m3 team falcons v red giants esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m4 onic v see you soon,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m5 team falcons v see you soon,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage bVnq7IklqT:m6 red giants esports v onic,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m1 liquid echo v twisted minds,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m2 Team Spirit v HomeBois,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m3 twisted minds v HomeBois,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m4 liquid echo v team spirit,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m5 twisted minds v team spirit,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage q6THiXBctk:m6 HomeBois v liquid echo,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m1 ap.bren v xyg,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m2 cloud9 v falcon esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m3 xyg v falcon esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m4 ap.bren v cloud9,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m5 xyg v cloud9,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Group Stage Cpody89lrG:m6 falcon esports v ap.bren,FLAG,ambiguous_tz_AST
+date_readable,MSC/2024/Myanmar/Qualifier MSC24MMQQA:r1m1 Phoe Thu Taw v Team Shiki,FLAG,no_date
+date_readable,MSC/2024/Myanmar/Qualifier MSC24MMQQB:r1m1 Net Space v Team 7,FLAG,no_date
+winner_reached_majority,MSC/2024/Myanmar/Qualifier MSC24MMQQC:r1m1 Team Sama v Java Plus,FLAG,bo5 1-2
+date_readable,MSC/2024/Myanmar/Qualifier MSC24MMQQC:r1m1 Team Sama v Java Plus,FLAG,no_date
+date_readable,MSC/2024/Myanmar/Qualifier MSC24MMQQD:r1m1 KgKgLay Esports v Newbies,FLAG,no_date
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r1m1 liquid echo v falcon esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r1m2 ap.bren v see you soon,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r1m3 selangor red giants v fire flux esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r1m4 nip flash v homebois,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r2m1 liquid echo v ap.bren,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r2m2 selangor red giants v nip flash,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Playoffs MSC2024PLO:r3m1 bren v selangor red giants,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m1 KeepBest Gaming v S2G Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m2 Entity7 v Zino Zenith,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m3 S2G Esports v Zino Zenith,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m4 Entity7 v KeepBest Gaming,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m5 Zino Zenith v KeepBest Gaming,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard 5KWL8IhjP1:m6 S2G Esports v Entity7,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m1 IHC Esports v Homebois,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m2 Brute Force v Trained to Kill,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m3 Homebois v Trained to kill,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m4 Brute Force v IHC Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m5 Trained to Kill v IHC Esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard eWLRn8uVmv:m6 Homebois v Brute Force,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2024/Wildcard MSC2024WCD:r1m1 Entity7 v Homebois,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRA:r1m1 YJN v TLG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRA:r2m1 DFYG v YJN,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRA:r2m2 YJN v TLG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRB:r1m1 YG (Chinese Team) v TYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRB:r2m1 RA v TYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRB:r2m2 RA v YG (Chinese Team),FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRC:r1m1 GDY v XTY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRC:r2m1 YBINGAME v gdy,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRC:r2m2 gdy v xty,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRD:r1m1 ig v kbg,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRD:r2m1 Radiance legend gaming v kbg,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Group Stage MSCCN25GRD:r2m2 Radiance legend gaming v ig,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m1 DFYG v Rare Atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m2 YBINGAME v Radiance Legend Gaming,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m3 KeepBest Gaming v XTY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m4 TYG v TLG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r2m1 DFYG v YBINGAME,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r2m2 KeepBest Gaming v TYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m5 Rare Atom v Radiance Legend Gaming,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r1m6 XTY v TLG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r2m3 KeepBest Gaming v RA,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r2m4 YBINGAME v XTY,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r3m1 rare atom v ybingame,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r4m1 DFYG v TYG,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r4m2 TYG v rare atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/China/Knockout Stage MSCCN25KNO:r5m1 DFYG v rare atom,FLAG,ambiguous_tz_CST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m1 Team Liquid PH v Ultra Legends,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m2 ONIC Esports v CFU Gaming,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m3 SRG.OG v Virtus.pro,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m4 Mythic Seal v Corinthians,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r2m1 team liquid ph v onic esports,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r2m2 srg.og v mythic seal,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m5 ultra legends v cfu gaming,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r1m6 virtus.pro v corinthians,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r2m3 srg.og v cfu gaming,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrA:r2m4 onic esports v virtus.pro,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m1 HomeBois v Team Flash,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m2 Team Spirit v DianFengYaoGuai,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m3 RRQ Hoshi v Area 77,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m4 ONIC Philippines v Aurora Türkiye,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r2m1 homebois v team spirit,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r2m2 rrq hoshi v aurora türkiye,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m5 team flash v dfyg,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r1m6 area 77 v onic philippines,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r2m3 aurora türkiye v team flash,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Group Stage MSC2025GrB:r2m4 homebois v onic philippines,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r1m1 team liquid ph v aurora turkiye,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r1m2 mythic seal v onic,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r1m3 rrq hoshi v srg.og,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r1m4 team spirit v onic ph,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r2m1 team liquid ph v onic,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r2m2 srg.og v onic ph,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:rxmtp onic v onic ph,FLAG,ambiguous_tz_AST
+timezone_unambiguous,MSC/2025/Knockout Stage MSC2025PLO:r3m1 team liquid ph v srg.og,FLAG,ambiguous_tz_AST
+pages_outside_scope_with_matches,all,pass,PVP Esports/Open/Season 3
+no_duplicate_series,M4 World Championship 2022-10-02,FLAG,lp5382-bNMpK1De4i-m2|lp5382-nyRX17Cs5T-m2
+no_duplicate_series,MPL/Philippines/Season 5 2020-02-16,FLAG,lp1884-Azy7WE6L99-r2m1|lp1884-Azy7WE6L99-r3m1
+no_duplicate_series,MPL/Philippines/Season 6 2020-07-25,FLAG,lp1885-Azy7WE6123-r2m1|lp1885-Azy7WE6123-r3m1
+no_duplicate_series,MPL/Philippines/Season 6 2020-07-26,FLAG,lp1886-Azy7WE6456-r2m1|lp1886-Azy7WE6456-r3m1
+no_duplicate_series,all played dated series,FLAG,4 duplicate groups
+ph_matches_official,MPL PH S6,FLAG,"official 73, liquipedia 73 (0 undated), matched 72+0 one-side-unmapped+1 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S7,pass,"official 75, liquipedia 75 (0 undated), matched 75+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S8,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S9,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S10,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S11,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S12,FLAG,"official 64, liquipedia 64 (0 undated), matched 62+0 one-side-unmapped+2 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S13,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S14,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S15,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S16,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S17,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+ph_matches_official,MPL PH S18,pass,"official 64, liquipedia 64 (0 undated), matched 64+0 one-side-unmapped+0 day-score-only, lp-only 0, official-only 0"
+agrees_with_dex_layer,M7 World Championship,pass,"{""tournament"": ""M7 World Championship"", ""dex_series"": 61, ""liquipedia_series"": 61, ""dex_only"": 0, ""liquipedia_only"": 0}"
+agrees_with_dex_layer,MPL/Indonesia/Season 18,pass,"{""tournament"": ""MPL/Indonesia/Season 18"", ""dex_series"": 80, ""liquipedia_series"": 80, ""dex_only"": 0, ""liquipedia_only"": 0}"
+agrees_with_dex_layer,MPL/Malaysia/Season 18,pass,"{""tournament"": ""MPL/Malaysia/Season 18"", ""dex_series"": 64, ""liquipedia_series"": 64, ""dex_only"": 0, ""liquipedia_only"": 0}"
+agrees_with_dex_layer,MPL/Philippines/Season 18,pass,"{""tournament"": ""MPL/Philippines/Season 18"", ""dex_series"": 64, ""liquipedia_series"": 64, ""dex_only"": 0, ""liquipedia_only"": 0}"
+agrees_with_dex_layer,MSC/2026,FLAG,"{""tournament"": ""MSC/2026"", ""dex_series"": 50, ""liquipedia_series"": 51, ""dex_only"": 0, ""liquipedia_only"": 1}"

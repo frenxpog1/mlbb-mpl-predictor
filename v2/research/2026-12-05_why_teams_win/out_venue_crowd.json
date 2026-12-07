@@ -1,0 +1,110 @@
+{
+ "fav_resid/MPL PH/none": {
+  "n": 331,
+  "mean": -1.9,
+  "z": -0.39,
+  "bh": false
+ },
+ "upset_excess_ll/MPL PH/none": {
+  "n": 331,
+  "mean": 0.026,
+  "z": 0.66,
+  "bh": false
+ },
+ "big_fanbase_resid/MPL PH/none": {
+  "n": 285,
+  "mean": 1.2,
+  "z": 0.43,
+  "bh": false
+ },
+ "fav_resid/MPL PH/crowd": {
+  "n": 696,
+  "mean": -0.6,
+  "z": -0.27,
+  "bh": false
+ },
+ "upset_excess_ll/MPL PH/crowd": {
+  "n": 696,
+  "mean": -0.003,
+  "z": -0.18,
+  "bh": false
+ },
+ "big_fanbase_resid/MPL PH/crowd": {
+  "n": 651,
+  "mean": 2.3,
+  "z": 2.15,
+  "bh": false
+ },
+ "fav_resid/MPL ID/none": {
+  "n": 255,
+  "mean": 0.8,
+  "z": 0.42,
+  "bh": false
+ },
+ "upset_excess_ll/MPL ID/none": {
+  "n": 255,
+  "mean": -0.012,
+  "z": -0.72,
+  "bh": false
+ },
+ "big_fanbase_resid/MPL ID/none": {
+  "n": 205,
+  "mean": 5.8,
+  "z": 17.47,
+  "bh": true
+ },
+ "fav_resid/MPL ID/crowd": {
+  "n": 829,
+  "mean": -1.5,
+  "z": -1.07,
+  "bh": false
+ },
+ "upset_excess_ll/MPL ID/crowd": {
+  "n": 829,
+  "mean": 0.033,
+  "z": 2.57,
+  "bh": false
+ },
+ "big_fanbase_resid/MPL ID/crowd": {
+  "n": 643,
+  "mean": 1.7,
+  "z": 1.27,
+  "bh": false
+ },
+ "fav_resid/both/none": {
+  "n": 586,
+  "mean": -0.7,
+  "z": -0.26,
+  "bh": false
+ },
+ "upset_excess_ll/both/none": {
+  "n": 586,
+  "mean": 0.009,
+  "z": 0.41,
+  "bh": false
+ },
+ "big_fanbase_resid/both/none": {
+  "n": 490,
+  "mean": 3.1,
+  "z": 1.72,
+  "bh": false
+ },
+ "fav_resid/both/crowd": {
+  "n": 1525,
+  "mean": -1.1,
+  "z": -0.92,
+  "bh": false
+ },
+ "upset_excess_ll/both/crowd": {
+  "n": 1525,
+  "mean": 0.017,
+  "z": 1.69,
+  "bh": false
+ },
+ "big_fanbase_resid/both/crowd": {
+  "n": 1294,
+  "mean": 2.0,
+  "z": 2.36,
+  "bh": false
+ }
+}

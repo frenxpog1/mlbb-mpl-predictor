@@ -1,0 +1,333 @@
+{
+ "elo_reproduction_max_abs": 0.254145,
+ "ens_reproduction_max_abs": 0.14633,
+ "n": 3492,
+ "changed_rows": 3325,
+ "filled_teams": 36,
+ "elo": {
+  "n": 3492,
+  "d": -0.00124,
+  "ci": [
+   -0.00321,
+   0.00056
+  ]
+ },
+ "ensemble": {
+  "n": 3492,
+  "d": -0.0007,
+  "ci": [
+   -0.00163,
+   0.00014
+  ]
+ },
+ "acc_ens": [
+  0.6555,
+  0.6564
+ ],
+ "by_year": {
+  "2019": 0.0005,
+  "2020": -0.00115,
+  "2021": -0.00045,
+  "2022": 0.0008,
+  "2023": -0.00188,
+  "2024": -0.00437,
+  "2025": 0.00172,
+  "2026": -0.0007
+ },
+ "by_league": {
+  "MPL PH": -0.00015,
+  "MPL ID": 0.00055,
+  "MPL MY": -0.00114,
+  "MPL SG": -0.00527
+ },
+ "audit": [
+  {
+   "team": "MPL/Philippines/Season 5|execration",
+   "day": "2020-02-29",
+   "card_rated": [
+    "page:Z4pnu",
+    "page:E2MAX"
+   ],
+   "added": [
+    "page:Dian",
+    "page:Ch4knu"
+   ]
+  },
+  {
+   "team": "MPL/Philippines/Season 9|bren esports",
+   "day": "2022-02-19",
+   "card_rated": [
+    "page:FlapTzy",
+    "page:Pheww"
+   ],
+   "added": [
+    "page:Coco",
+    "page:Ribo"
+   ]
+  },
+  {
+   "team": "MPL/Philippines/Season 10|bren esports",
+   "day": "2022-08-13",
+   "card_rated": [
+    "page:Pheww",
+    "page:SUPER MARCO"
+   ],
+   "added": [
+    "page:Coco",
+    "page:FlapTzy"
+   ]
+  },
+  {
+   "team": "MPL/Philippines/Season 12|minana evos",
+   "day": "2023-09-09",
+   "card_rated": [
+    "page:Domeng"
+   ],
+   "added": [
+    "page:Bitoy",
+    "page:Imbadeejay"
+   ]
+  },
+  {
+   "team": "MPL/Philippines/Season 13|omega esports",
+   "day": "2024-03-16",
+   "card_rated": [
+    "page:Ryota",
+    "page:Ch4knu"
+   ],
+   "added": [
+    "page:Ribo",
+    "page:E2MAX"
+   ]
+  },
+  {
+   "team": "MPL/Philippines/Season 16|twisted minds ph",
+   "day": "2025-08-23",
+   "card_rated": [
+    "page:MP the King"
+   ],
+   "added": [
+    "page:Escalera",
+    "page:Sensui"
+   ]
+  },
+  {
+   "team": "MPL/Indonesia/Season 3|bigetron esports",
+   "day": "2019-02-16",
+   "card_rated": [
+    "page:Taka",
+    "page:VYN"
+   ],
+   "added": [
+    "page:JeeL"
+   ]
+  },
+  {
+   "team": "MPL/Indonesia/Season 4|alter ego",
+   "day": "2019-08-23",
+   "card_rated": [
+    "page:Rmitchi",
+    "page:Caesius"
+   ],
+   "added": [
+    "page:Arss"
+   ]
+  },
+  {
+   "team": "MPL/Indonesia/Season 6|geek fam id",
+   "day": "2020-08-14",
+   "card_rated": [
+    "page:Joker",
+    "page:Renv"
+   ],
+   "added": [
+    "page:AyamJAGO"
+   ]
+  },
+  {
+   "team": "MPL/Indonesia/Season 6|aura fire",
+   "day": "2020-08-16",
+   "card_rated": [
+    "page:Phoenix",
+    "page:Ivann"
+   ],
+   "added": [
+    "page:Tezet"
+   ]
+  },
+  {
+   "team": "MPL/Indonesia/Season 10|geek fam id",
+   "day": "2022-08-12",
+   "card_rated": [],
+   "added": [
+    "page:Renv",
+    "page:Schwann",
+    "page:Frzz",
+    "page:Hanz",
+    "page:Rupture"
+   ]
+  },
+  {
+   "team": "MPL/Indonesia/Season 12|rrq hoshi",
+   "day": "2023-07-14",
+   "card_rated": [],
+   "added": [
+    "page:Lemon",
+    "page:R7",
+    "page:Skylar"
+   ]
+  },
+  {
+   "team": "MPL/Indonesia/Season 15|geek fam id",
+   "day": "2025-03-08",
+   "card_rated": [
+    "page:A B O Y",
+    "page:Baloyskie"
+   ],
+   "added": [
+    "page:Schwann",
+    "page:Caderaa",
+    "page:Vincentt"
+   ]
+  },
+  {
+   "team": "MPL/Indonesia/Season 16|natus vincere",
+   "day": "2025-08-22",
+   "card_rated": [
+    "page:Karss",
+    "page:Xyve"
+   ],
+   "added": [
+    "page:XMagic"
+   ]
+  },
+  {
+   "team": "MPL/Indonesia/Season 18|natus vincere",
+   "day": "2026-08-14",
+   "card_rated": [
+    "name:aprho",
+    "page:Karss"
+   ],
+   "added": [
+    "page:Jacklee",
+    "page:Andoryuuu"
+   ]
+  },
+  {
+   "team": "MPL/MYSG/Season 3|geek fam",
+   "day": "2019-03-01",
+   "card_rated": [
+    "page:Feekz",
+    "page:Dominus"
+   ],
+   "added": [
+    "page:Xorn"
+   ]
+  },
+  {
+   "team": "MPL/Malaysia/Season 8|orange esports",
+   "day": "2021-08-14",
+   "card_rated": [
+    "page:Minn",
+    "page:Mann"
+   ],
+   "added": [
+    "page:Kuja",
+    "page:Valenz",
+    "page:Mali"
+   ]
+  },
+  {
+   "team": "MPL/Malaysia/Season 8|team smg",
+   "day": "2021-08-14",
+   "card_rated": [
+    "page:ZAIMSEMPOI",
+    "page:Smooth"
+   ],
+   "added": [
+    "page:Artha",
+    "page:Fakez"
+   ]
+  },
+  {
+   "team": "MPL/Malaysia/Season 8|todak",
+   "day": "2021-08-14",
+   "card_rated": [
+    "page:Moon",
+    "page:CikuGais"
+   ],
+   "added": [
+    "page:Eone",
+    "page:4Meyz"
+   ]
+  },
+  {
+   "team": "MPL/Malaysia/Season 9|mab esports",
+   "day": "2022-02-19",
+   "card_rated": [
+    "name:xslash",
+    "page:Fakez"
+   ],
+   "added": [
+    "page:Nenas"
+   ]
+  },
+  {
+   "team": "MPL/Malaysia/Season 11|madness esports",
+   "day": "2023-03-11",
+   "card_rated": [
+    "page:Mali",
+    "name:sonic"
+   ],
+   "added": [
+    "page:D Ace"
+   ]
+  },
+  {
+   "team": "MPL/Malaysia/Season 11|red giants esports",
+   "day": "2023-03-11",
+   "card_rated": [
+    "page:Xorn",
+    "page:Zakqt"
+   ],
+   "added": [
+    "page:OzoraVeki",
+    "page:Kaizer"
+   ]
+  },
+  {
+   "team": "MPL/Malaysia/Season 12|team secret",
+   "day": "2023-08-18",
+   "card_rated": [
+    "page:Neo",
+    "page:Maima"
+   ],
+   "added": [
+    "page:Aim"
+   ]
+  },
+  {
+   "team": "MPL/Malaysia/Season 12|team lunatix",
+   "day": "2023-08-19",
+   "card_rated": [
+    "page:Aj",
+    "page:Eshaa"
+   ],
+   "added": [
+    "page:Kid (Singaporean player)",
+    "page:Zacus"
+   ]
+  },
+  {
+   "team": "MPL/Malaysia/Season 13|red giants esports",
+   "day": "2024-03-29",
+   "card_rated": [],
+   "added": [
+    "page:OzoraVeki",
+    "page:Yums",
+    "page:Stormie",
+    "page:Gojes"
+   ]
+  }
+ ]
+}

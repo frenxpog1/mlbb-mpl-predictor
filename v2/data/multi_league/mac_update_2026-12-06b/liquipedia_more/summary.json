@@ -1,0 +1,38 @@
+{
+ "created": "2026-12-06",
+ "source": "Liquipedia api.php (CC BY-SA 3.0), fetched on Frenx's Mac",
+ "tournaments": 1327,
+ "series_rows": 23749,
+ "played": 22915,
+ "maps": 32902,
+ "maps_with_drafts": 20682,
+ "roster_rows": 39362,
+ "played_by_year": {
+  "2018": 149,
+  "2019": 289,
+  "2020": 315,
+  "2021": 901,
+  "2022": 2994,
+  "2023": 3601,
+  "2024": 4284,
+  "2025": 3832,
+  "2026": 3585,
+  "undated": 2965
+ },
+ "checks": {
+  "date_readable:FLAG": 2965,
+  "date_readable:pass": 19950,
+  "draft_complete_when_present:FLAG": 8,
+  "draft_complete_when_present:pass": 41214,
+  "every_match_in_a_container:pass": 1707,
+  "game_numbers_contiguous:FLAG": 11,
+  "game_numbers_contiguous:pass": 15491,
+  "no_duplicate_series:FLAG": 46,
+  "opponent_score_equals_map_wins:FLAG": 48,
+  "opponent_score_equals_map_wins:pass": 508,
+  "timezone_unambiguous:FLAG": 475,
+  "winner_reached_majority:FLAG": 120,
+  "winner_reached_majority:pass": 12975
+ },
+ "admitted_to_training": false
+}

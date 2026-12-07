@@ -1,0 +1,168 @@
+{
+ "domestic": {
+  "has": {
+   "n": 2339,
+   "n_nonzero": 952,
+   "w_full": 0.0577,
+   "dLL": -4e-05,
+   "ci": [
+    -0.0005,
+    0.00042
+   ],
+   "dLL_nonzero": -0.0001
+  },
+  "str": {
+   "n": 2339,
+   "n_nonzero": 1114,
+   "w_full": 0.0536,
+   "dLL": -0.00017,
+   "ci": [
+    -0.00157,
+    0.00133
+   ],
+   "dLL_nonzero": -0.0004
+  }
+ },
+ "international": {
+  "has": {
+   "n": 394,
+   "n_nonzero": 140,
+   "w_full": -0.1843,
+   "dLL": -0.00029,
+   "ci": [
+    -0.00766,
+    0.00749
+   ],
+   "dLL_nonzero": -0.0008
+  },
+  "str": {
+   "n": 394,
+   "n_nonzero": 164,
+   "w_full": -0.0879,
+   "dLL": 0.00477,
+   "ci": [
+    -0.00755,
+    0.01525
+   ],
+   "dLL_nonzero": 0.0115
+  }
+ },
+ "desc_domestic_all": {
+  "n": 1456,
+  "sister_team_expected": 0.544,
+  "sister_team_won": 0.556
+ },
+ "desc_domestic_2022": {
+  "n": 952,
+  "sister_team_expected": 0.558,
+  "sister_team_won": 0.577
+ },
+ "desc_intl_all": {
+  "n": 200,
+  "sister_team_expected": 0.599,
+  "sister_team_won": 0.565
+ },
+ "desc_intl_2022": {
+  "n": 140,
+  "sister_team_expected": 0.599,
+  "sister_team_won": 0.571
+ },
+ "org_counts": [
+  [
+   "onic",
+   608
+  ],
+  [
+   "evos",
+   564
+  ],
+  [
+   "geek",
+   387
+  ],
+  [
+   "falcons",
+   370
+  ],
+  [
+   "bigetron",
+   369
+  ],
+  [
+   "rsg",
+   366
+  ],
+  [
+   "rrq",
+   350
+  ],
+  [
+   "alter",
+   270
+  ],
+  [
+   "omega",
+   245
+  ],
+  [
+   "liquid",
+   240
+  ],
+  [
+   "todak",
+   201
+  ],
+  [
+   "blacklist",
+   199
+  ],
+  [
+   "aura",
+   178
+  ],
+  [
+   "tnc",
+   163
+  ],
+  [
+   "flash",
+   157
+  ],
+  [
+   "smg",
+   141
+  ],
+  [
+   "homebois",
+   132
+  ],
+  [
+   "dewa",
+   115
+  ],
+  [
+   "aurora",
+   115
+  ],
+  [
+   "echo",
+   96
+  ],
+  [
+   "louvre",
+   61
+  ],
+  [
+   "nexplay",
+   28
+  ],
+  [
+   "secret",
+   18
+  ],
+  [
+   "forsaken",
+   17
+  ]
+ ]
+}

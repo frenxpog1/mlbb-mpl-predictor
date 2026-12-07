@@ -1,0 +1,184 @@
+{
+ "prior_coefs": {
+  "core": 0.546,
+  "mover": 0.642,
+  "import": 1.385,
+  "const": -0.084
+ },
+ "prior_resid_var": {
+  "mostly_known": 0.572,
+  "mostly_unknown": 0.904
+ },
+ "prior_r2_test_2023_26": {
+  "MPL PH": {
+   "teams": 64,
+   "r2": 0.321
+  },
+  "MPL ID": {
+   "teams": 73,
+   "r2": 0.179
+  },
+  "MPL MY": {
+   "teams": 80,
+   "r2": 0.159
+  },
+  "MPL SG": {
+   "teams": 75,
+   "r2": 0.215
+  }
+ },
+ "leagues": {
+  "MPL PH": {
+   "eb_kalman": {
+    "settings": {
+     "scale": 0.5,
+     "q": 0.001
+    },
+    "tune": {
+     "n": 267,
+     "accuracy": 0.5918,
+     "log_loss": 0.661
+    },
+    "test": {
+     "n": 512,
+     "accuracy": 0.6992,
+     "log_loss": 0.5809
+    }
+   },
+   "vs_elo": {
+    "n": 512,
+    "d_ll": -0.0141,
+    "ci95": [
+     -0.0269,
+     -0.0013
+    ],
+    "d_acc_pts": 0.4,
+    "p_boot": 0.035
+   },
+   "vs_round1_kalman": {
+    "n": 512,
+    "d_ll": -0.0082,
+    "ci95": [
+     -0.0171,
+     0.0005
+    ],
+    "d_acc_pts": 0.4,
+    "p_boot": 0.066
+   }
+  },
+  "MPL ID": {
+   "eb_kalman": {
+    "settings": {
+     "scale": 0.5,
+     "q": 0
+    },
+    "tune": {
+     "n": 256,
+     "accuracy": 0.6875,
+     "log_loss": 0.5937
+    },
+    "test": {
+     "n": 624,
+     "accuracy": 0.6266,
+     "log_loss": 0.6523
+    }
+   },
+   "vs_elo": {
+    "n": 624,
+    "d_ll": 0.0042,
+    "ci95": [
+     -0.0097,
+     0.0175
+    ],
+    "d_acc_pts": -0.3,
+    "p_boot": 0.584
+   },
+   "vs_round1_kalman": {
+    "n": 624,
+    "d_ll": 0.0025,
+    "ci95": [
+     -0.0085,
+     0.0137
+    ],
+    "d_acc_pts": -1.6,
+    "p_boot": 0.682
+   }
+  },
+  "MPL MY": {
+   "eb_kalman": {
+    "settings": {
+     "scale": 0.5,
+     "q": 0.003
+    },
+    "tune": {
+     "n": 300,
+     "accuracy": 0.63,
+     "log_loss": 0.663
+    },
+    "test": {
+     "n": 451,
+     "accuracy": 0.6807,
+     "log_loss": 0.5991
+    }
+   },
+   "vs_elo": {
+    "n": 451,
+    "d_ll": -0.0093,
+    "ci95": [
+     -0.0222,
+     0.004
+    ],
+    "d_acc_pts": 0.9,
+    "p_boot": 0.16
+   },
+   "vs_round1_kalman": {
+    "n": 451,
+    "d_ll": -0.0167,
+    "ci95": [
+     -0.0335,
+     0.0004
+    ],
+    "d_acc_pts": 0.7,
+    "p_boot": 0.058
+   }
+  },
+  "MPL SG": {
+   "eb_kalman": {
+    "settings": {
+     "scale": 1,
+     "q": 0.003
+    },
+    "tune": {
+     "n": 144,
+     "accuracy": 0.6597,
+     "log_loss": 0.5928
+    },
+    "test": {
+     "n": 278,
+     "accuracy": 0.6295,
+     "log_loss": 0.6448
+    }
+   },
+   "vs_elo": {
+    "n": 278,
+    "d_ll": -0.0083,
+    "ci95": [
+     -0.0352,
+     0.0171
+    ],
+    "d_acc_pts": 1.4,
+    "p_boot": 0.521
+   },
+   "vs_round1_kalman": {
+    "n": 278,
+    "d_ll": 0.0078,
+    "ci95": [
+     -0.0102,
+     0.0253
+    ],
+    "d_acc_pts": -1.4,
+    "p_boot": 0.395
+   }
+  }
+ }
+}

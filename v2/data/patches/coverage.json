@@ -1,0 +1,9 @@
+{
+  "legacy_patch_rows": 109,
+  "indexed_versions": 111,
+  "official_full_articles": 10,
+  "official_empty_articles": 1,
+  "exact_tournament_assignments": 0,
+  "training_status": "requires_both_tournament_patch_and_change_scope_verification",
+  "reading_limit": "All legacy rows inspected; full historical text is not complete. Ten official full articles were inspected. Mode-specific and cosmetic sections must not be pooled into competitive balance signals."
+}

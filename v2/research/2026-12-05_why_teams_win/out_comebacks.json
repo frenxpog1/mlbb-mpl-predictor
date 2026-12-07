@@ -1,0 +1,52 @@
+{
+ "n_maps": 1775,
+ "league_comeback_win_rate": 0.065,
+ "long_map_share": 0.208,
+ "split_half": {
+  "n": 87,
+  "comeback": 0.321,
+  "long_map": -0.027
+ },
+ "next_tournament": {
+  "n": 74,
+  "comeback": 0.175,
+  "long_map": 0.1
+ },
+ "pre_series": {
+  "comeback": {
+   "n": 527,
+   "dLL": 0.00016,
+   "ci": [
+    -0.00075,
+    0.00125
+   ]
+  },
+  "long_map": {
+   "n": 527,
+   "dLL": 0.00024,
+   "ci": [
+    -0.0007,
+    0.00132
+   ]
+  },
+  "both": {
+   "n": 527,
+   "dLL": 5e-05,
+   "ci": [
+    -0.00133,
+    0.00144
+   ]
+  }
+ },
+ "live_after_long_map": {
+  "n_rows": 205,
+  "test": {
+   "n": 139,
+   "dLL": 0.00303,
+   "ci": [
+    -0.00657,
+    0.01698
+   ]
+  }
+ }
+}

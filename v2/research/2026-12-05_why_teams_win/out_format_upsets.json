@@ -1,0 +1,131 @@
+{
+ "by_format": {
+  "Bo3": {
+   "n": 2309,
+   "expected": 0.667,
+   "won": 0.667,
+   "excess_pts": -0.0,
+   "z": -0.04,
+   "slope": 0.91
+  },
+  "Bo5": {
+   "n": 210,
+   "expected": 0.645,
+   "won": 0.662,
+   "excess_pts": 1.7,
+   "z": 0.51,
+   "slope": 1.17
+  },
+  "Bo7": {
+   "n": 58,
+   "expected": 0.68,
+   "won": 0.638,
+   "excess_pts": -4.2,
+   "z": -0.72,
+   "slope": 0.99
+  }
+ },
+ "by_gap": {
+  "50-60%": {
+   "n": 1259,
+   "expected": 0.548,
+   "won": 0.559,
+   "excess_pts": 1.1,
+   "z": 0.81
+  },
+  "60-70%": {
+   "n": 991,
+   "expected": 0.648,
+   "won": 0.622,
+   "excess_pts": -2.6,
+   "z": -1.72
+  },
+  "70-80%": {
+   "n": 739,
+   "expected": 0.747,
+   "won": 0.74,
+   "excess_pts": -0.6,
+   "z": -0.4
+  },
+  "80-90%": {
+   "n": 403,
+   "expected": 0.844,
+   "won": 0.806,
+   "excess_pts": -3.8,
+   "z": -2.08
+  },
+  "90-100%": {
+   "n": 100,
+   "expected": 0.933,
+   "won": 0.93,
+   "excess_pts": -0.3,
+   "z": -0.1
+  }
+ },
+ "by_league_stage": {
+  "MPL ID regular": {
+   "n": 1018,
+   "expected": 0.659,
+   "won": 0.648,
+   "excess_pts": -1.1,
+   "z": -0.73
+  },
+  "MPL ID playoff": {
+   "n": 130,
+   "expected": 0.632,
+   "won": 0.685,
+   "excess_pts": 5.3,
+   "z": 1.28
+  },
+  "MPL MY regular": {
+   "n": 823,
+   "expected": 0.656,
+   "won": 0.66,
+   "excess_pts": 0.4,
+   "z": 0.26
+  },
+  "MPL MY playoff": {
+   "n": 148,
+   "expected": 0.641,
+   "won": 0.608,
+   "excess_pts": -3.3,
+   "z": -0.86
+  },
+  "MPL PH regular": {
+   "n": 881,
+   "expected": 0.683,
+   "won": 0.663,
+   "excess_pts": -2.0,
+   "z": -1.3
+  },
+  "MPL PH playoff": {
+   "n": 146,
+   "expected": 0.643,
+   "won": 0.692,
+   "excess_pts": 4.9,
+   "z": 1.27
+  },
+  "MPL SG regular": {
+   "n": 241,
+   "expected": 0.683,
+   "won": 0.61,
+   "excess_pts": -7.3,
+   "z": -2.54
+  },
+  "MPL SG playoff": {
+   "n": 105,
+   "expected": 0.66,
+   "won": 0.676,
+   "excess_pts": 1.6,
+   "z": 0.35
+  }
+ },
+ "per_format_scale_oos": {
+  "n": 2942,
+  "d_ll": 0.0032,
+  "ci95": [
+   0.0004,
+   0.0064
+  ]
+ }
+}

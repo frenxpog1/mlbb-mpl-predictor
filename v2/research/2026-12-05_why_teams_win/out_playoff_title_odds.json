@@ -1,0 +1,239 @@
+{
+ "seasons": {
+  "MPL/Indonesia/Season 11": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "onic",
+   "champion_rating_rank": 1,
+   "top_rated": "onic",
+   "top_rated_path_prob": 0.755,
+   "top_won": true
+  },
+  "MPL/Indonesia/Season 12": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "onic",
+   "champion_rating_rank": 1,
+   "top_rated": "onic",
+   "top_rated_path_prob": 0.541,
+   "top_won": true
+  },
+  "MPL/Indonesia/Season 13": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "fnatic onic",
+   "champion_rating_rank": 2,
+   "top_rated": "bigetron alpha",
+   "top_rated_path_prob": 0.715,
+   "top_won": false
+  },
+  "MPL/Indonesia/Season 14": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "team liquid id",
+   "champion_rating_rank": 2,
+   "top_rated": "rrq hoshi",
+   "top_rated_path_prob": 0.262,
+   "top_won": false
+  },
+  "MPL/Indonesia/Season 15": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "onic",
+   "champion_rating_rank": 1,
+   "top_rated": "onic",
+   "top_rated_path_prob": 0.136,
+   "top_won": true
+  },
+  "MPL/Indonesia/Season 16": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "onic",
+   "champion_rating_rank": 1,
+   "top_rated": "onic",
+   "top_rated_path_prob": 0.63,
+   "top_won": true
+  },
+  "MPL/Indonesia/Season 17": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "bigetron by vitality",
+   "champion_rating_rank": 3,
+   "top_rated": "onic",
+   "top_rated_path_prob": 0.694,
+   "top_won": false
+  },
+  "MPL/Indonesia/Season 18": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "bigetron by vitality",
+   "champion_rating_rank": 3,
+   "top_rated": "team liquid id",
+   "top_rated_path_prob": 0.275,
+   "top_won": false
+  },
+  "MPL/Malaysia/Season 11": {
+   "n_series": 10,
+   "n_teams": 8,
+   "champion": "todak",
+   "champion_rating_rank": 2,
+   "top_rated": "team smg",
+   "top_rated_path_prob": 0.394,
+   "top_won": false
+  },
+  "MPL/Malaysia/Season 12": {
+   "n_series": 10,
+   "n_teams": 8,
+   "champion": "homebois",
+   "champion_rating_rank": 2,
+   "top_rated": "rsg malaysia",
+   "top_rated_path_prob": 0.421,
+   "top_won": false
+  },
+  "MPL/Malaysia/Season 13": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "red giants esports",
+   "champion_rating_rank": 1,
+   "top_rated": "red giants esports",
+   "top_rated_path_prob": 0.54,
+   "top_won": true
+  },
+  "MPL/Malaysia/Season 14": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "selangor red giants",
+   "champion_rating_rank": 1,
+   "top_rated": "selangor red giants",
+   "top_rated_path_prob": 0.364,
+   "top_won": true
+  },
+  "MPL/Malaysia/Season 15": {
+   "n_series": 8,
+   "n_teams": 8,
+   "champion": "srg.og",
+   "champion_rating_rank": 1,
+   "top_rated": "srg.og",
+   "top_rated_path_prob": 0.835,
+   "top_won": true
+  },
+  "MPL/Malaysia/Season 16": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "srg.og",
+   "champion_rating_rank": 1,
+   "top_rated": "srg.og",
+   "top_rated_path_prob": 0.835,
+   "top_won": true
+  },
+  "MPL/Malaysia/Season 17": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "selangor red giants",
+   "champion_rating_rank": 1,
+   "top_rated": "selangor red giants",
+   "top_rated_path_prob": 0.409,
+   "top_won": true
+  },
+  "MPL/Malaysia/Season 18": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "selangor red giants",
+   "champion_rating_rank": 1,
+   "top_rated": "selangor red giants",
+   "top_rated_path_prob": 0.383,
+   "top_won": true
+  },
+  "MPL/Philippines/Season 11": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "echo",
+   "champion_rating_rank": 2,
+   "top_rated": "bren esports",
+   "top_rated_path_prob": 0.356,
+   "top_won": false
+  },
+  "MPL/Philippines/Season 12": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "ap.bren",
+   "champion_rating_rank": 2,
+   "top_rated": "echo",
+   "top_rated_path_prob": 0.296,
+   "top_won": false
+  },
+  "MPL/Philippines/Season 13": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "liquid echo",
+   "champion_rating_rank": 3,
+   "top_rated": "falcons ap.bren",
+   "top_rated_path_prob": 0.258,
+   "top_won": false
+  },
+  "MPL/Philippines/Season 14": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "fnatic onic ph",
+   "champion_rating_rank": 1,
+   "top_rated": "fnatic onic ph",
+   "top_rated_path_prob": 0.486,
+   "top_won": true
+  },
+  "MPL/Philippines/Season 15": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "team liquid ph",
+   "champion_rating_rank": 2,
+   "top_rated": "onic philippines",
+   "top_rated_path_prob": 0.166,
+   "top_won": false
+  },
+  "MPL/Philippines/Season 16": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "team liquid ph",
+   "champion_rating_rank": 2,
+   "top_rated": "aurora gaming ph",
+   "top_rated_path_prob": 0.397,
+   "top_won": false
+  },
+  "MPL/Philippines/Season 17": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "team liquid ph",
+   "champion_rating_rank": 1,
+   "top_rated": "team liquid ph",
+   "top_rated_path_prob": 0.551,
+   "top_won": true
+  },
+  "MPL/Philippines/Season 18": {
+   "n_series": 8,
+   "n_teams": 6,
+   "champion": "aurora gaming ph",
+   "champion_rating_rank": 3,
+   "top_rated": "team liquid ph",
+   "top_rated_path_prob": 0.673,
+   "top_won": false
+  }
+ },
+ "n_playoffs": 24,
+ "champion_rank_counts": {
+  "1": 12,
+  "2": 8,
+  "3": 4
+ },
+ "champion_mean_rank": 1.67,
+ "series_logloss": {
+  "frozen_sd0": 0.6034,
+  "frozen_sd75": 0.6017,
+  "frozen_sd150": 0.6115,
+  "updated_sd0": 0.607
+ },
+ "n_series": 196,
+ "top_rated_title": {
+  "mean_path_prob": 0.474,
+  "won": 12,
+  "of": 24
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "coverage": {
+  "files": 208,
+  "games_teamA_swapped": 165,
+  "linked": 208,
+  "matches": 208,
+  "maps": 557,
+  "draft_5v5": 553,
+  "duration": 384,
+  "side_known": 553
+ },
+ "maps_all": {
+  "n": 557,
+  "ref_ll": 0.6414,
+  "pre_ll": 0.6384,
+  "post_ll": 0.5855,
+  "ref_acc": 0.65,
+  "pre_acc": 0.657,
+  "post_acc": 0.691
+ },
+ "maps_with_draft": {
+  "n": 553,
+  "ref_ll": 0.6417,
+  "pre_ll": 0.6388,
+  "post_ll": 0.5855,
+  "ref_acc": 0.649,
+  "pre_acc": 0.656,
+  "post_acc": 0.691
+ },
+ "by_region": {
+  "ph": {
+   "n": 172,
+   "ref_ll": 0.5925,
+   "pre_ll": 0.5917,
+   "post_ll": 0.5413,
+   "ref_acc": 0.692,
+   "pre_acc": 0.709,
+   "post_acc": 0.709
+  },
+  "id": {
+   "n": 215,
+   "ref_ll": 0.6839,
+   "pre_ll": 0.6755,
+   "post_ll": 0.6199,
+   "ref_acc": 0.6,
+   "pre_acc": 0.6,
+   "post_acc": 0.665
+  },
+  "my": {
+   "n": 170,
+   "ref_ll": 0.637,
+   "pre_ll": 0.6388,
+   "post_ll": 0.5867,
+   "ref_acc": 0.671,
+   "pre_acc": 0.676,
+   "post_acc": 0.706
+  }
+ },
+ "maps_after_g1": {
+  "n": 349,
+  "ref_ll": 0.6459,
+  "pre_ll": 0.6432,
+  "post_ll": 0.5868,
+  "ref_acc": 0.639,
+  "pre_acc": 0.65,
+  "post_acc": 0.673
+ },
+ "series_calibration": [
+  {
+   "bin": "0-10%",
+   "n": 35,
+   "pred": 0.055,
+   "won": 0.114
+  },
+  {
+   "bin": "10-20%",
+   "n": 56,
+   "pred": 0.151,
+   "won": 0.25
+  },
+  {
+   "bin": "20-30%",
+   "n": 45,
+   "pred": 0.242,
+   "won": 0.311
+  },
+  {
+   "bin": "30-40%",
+   "n": 59,
+   "pred": 0.35,
+   "won": 0.305
+  },
+  {
+   "bin": "40-50%",
+   "n": 64,
+   "pred": 0.453,
+   "won": 0.5
+  },
+  {
+   "bin": "50-60%",
+   "n": 55,
+   "pred": 0.544,
+   "won": 0.455
+  },
+  {
+   "bin": "60-70%",
+   "n": 71,
+   "pred": 0.648,
+   "won": 0.592
+  },
+  {
+   "bin": "70-80%",
+   "n": 67,
+   "pred": 0.748,
+   "won": 0.791
+  },
+  {
+   "bin": "80-90%",
+   "n": 61,
+   "pred": 0.856,
+   "won": 0.885
+  },
+  {
+   "bin": "90-100%",
+   "n": 44,
+   "pred": 0.943,
+   "won": 1.0
+  }
+ ],
+ "series_ll_live": 0.5412,
+ "edge_cases": [
+  [
+   "bestOf inferred from maps",
+   "m_01m8v70a9vf3ht1mp7jrv9p0xz",
+   5,
+   [
+    3,
+    4
+   ],
+   "assumed"
+  ],
+  [
+   "bestOf inferred from maps",
+   "m_01m8v773cb9c5zarsvetwy5bzj",
+   5,
+   [
+    3,
+    4
+   ],
+   "assumed"
+  ],
+  [
+   "bestOf inferred from maps",
+   "m_01m8v773cbt9cfa07j3k1rt68c",
+   5,
+   [
+    2,
+    4
+   ],
+   "assumed"
+  ]
+ ],
+ "n_edge": 3,
+ "note": "S18 is inside the live model fit window (fitted on 6,600+ MPL maps up to 2026) and hero stats use maps up to the last core day, so this is a pipeline check, not an out-of-sample test."
+}

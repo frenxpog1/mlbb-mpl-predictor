@@ -1,0 +1,70 @@
+{
+ "team_seasons": {
+  "normal": 417,
+  "renamed_core": 67,
+  "same_name_new": 59
+ },
+ "examples": {
+  "renamed_core": [
+   "MPL/MYSG/Season 2 | MPL/MYSG/Season 2|bigetron singapore",
+   "MPL/MYSG/Season 2 | MPL/MYSG/Season 2|flash tyrants",
+   "MPL/MYSG/Season 2 | MPL/MYSG/Season 2|geek fam mystic",
+   "MPL/MYSG/Season 3 | MPL/MYSG/Season 3|resurgence",
+   "MPL/MYSG/Season 3 | MPL/MYSG/Season 3|reborn",
+   "MPL/MYSG/Season 4 | MPL/MYSG/Season 4|axis esports"
+  ],
+  "same_name_new": [
+   "MPL/MYSG/Season 5 | MPL/MYSG/Season 5|resurgence",
+   "MPL/MYSG/Season 5 | MPL/MYSG/Season 5|notorious villians",
+   "MPL/Malaysia/Season 8 | MPL/Malaysia/Season 8|orange esports",
+   "MPL/Malaysia/Season 10 | MPL/Malaysia/Season 10|suhaz esports",
+   "MPL/Malaysia/Season 10 | MPL/Malaysia/Season 10|rsg malaysia",
+   "MPL/Malaysia/Season 10 | MPL/Malaysia/Season 10|team caracal"
+  ]
+ },
+ "first5_vs_expected": {
+  "renamed_core": {
+   "n": 272,
+   "won": 0.577,
+   "expected": 0.563,
+   "excess_pts": 1.4,
+   "z": 0.5
+  },
+  "same_name_new": {
+   "n": 244,
+   "won": 0.463,
+   "expected": 0.437,
+   "excess_pts": 2.6,
+   "z": 0.86
+  },
+  "normal": {
+   "n": 573,
+   "won": 0.478,
+   "expected": 0.492,
+   "excess_pts": -1.4,
+   "z": -0.73
+  }
+ },
+ "rolling_2023_26": {
+  "renamed_core": {
+   "n": 1865,
+   "dLL": 0.00014,
+   "ci": [
+    -0.00025,
+    0.00052
+   ]
+  },
+  "same_name_new": {
+   "n": 1865,
+   "dLL": 0.00078,
+   "ci": [
+    -0.00054,
+    0.00221
+   ]
+  }
+ },
+ "tune_2021_22": {
+  "renamed_core": 0.00026,
+  "same_name_new": -0.00079
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "created": "2026-12-04",
+ "source": "MLBBDex mirror of Liquipedia (CC BY-SA 3.0); not independent of Liquipedia",
+ "per_tournament": {
+  "MPL/Indonesia/Season 18": {
+   "series": 80,
+   "maps_by_score": 215,
+   "maps_with_detail": 215
+  },
+  "MPL/Malaysia/Season 18": {
+   "series": 64,
+   "maps_by_score": 170,
+   "maps_with_detail": 170
+  },
+  "MPL/Philippines/Season 18": {
+   "series": 64,
+   "maps_by_score": 172,
+   "maps_with_detail": 172
+  },
+  "MSC/2026": {
+   "series": 50,
+   "maps_by_score": 110,
+   "maps_with_detail": 110
+  },
+  "M7 World Championship": {
+   "series": 61,
+   "maps_by_score": 137,
+   "maps_with_detail": 137
+  },
+  "M8 World Championship": {
+   "series": 0,
+   "maps_by_score": 0,
+   "maps_with_detail": 0
+  }
+ },
+ "played_series": 319,
+ "maps": 804,
+ "roster_rows": 458,
+ "cross_tournament_players": 87,
+ "checks": 3547,
+ "checks_by_name": {
+  "all_hero_names_known": {
+   "pass": 1
+  },
+  "dex_bracket_series_found_in_pages": {
+   "pass": 5
+  },
+  "dex_summary_map_total": {
+   "pass": 6
+  },
+  "dex_summary_series_total": {
+   "pass": 5,
+   "FLAG": 1
+  },
+  "five_picks_per_side": {
+   "pass": 1608
+  },
+  "game_numbers_contiguous": {
+   "pass": 319
+  },
+  "no_duplicate_series": {
+   "pass": 1
+  },
+  "ph_s18_matches_official_fixture_set": {
+   "pass": 1
+  },
+  "series_has_date": {
+   "pass": 3,
+   "FLAG": 2
+  },
+  "series_score_equals_map_wins": {
+   "pass": 319
+  },
+  "team_is_registered_participant": {
+   "pass": 638
+  },
+  "winner_matches_score": {
+   "pass": 319
+  },
+  "winner_reached_majority": {
+   "pass": 319
+  }
+ },
+ "flagged": [
+  {
+   "check": "series_has_date",
+   "scope": "MPL/Philippines/Season 18",
+   "status": "FLAG",
+   "detail": "43/64 undated (order known only by container)"
+  },
+  {
+   "check": "series_has_date",
+   "scope": "M7 World Championship",
+   "status": "FLAG",
+   "detail": "12/61 undated (order known only by container)"
+  },
+  {
+   "check": "dex_summary_series_total",
+   "scope": "MSC/2026",
+   "status": "FLAG",
+   "detail": "pages 50 vs summary 54"
+  }
+ ],
+ "admitted_to_training": false
+}

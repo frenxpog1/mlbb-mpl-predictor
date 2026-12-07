@@ -1,0 +1,142 @@
+{
+ "per_source": {
+  "results remix": {
+   "F": 14,
+   "A": 3,
+   "W": 6,
+   "N": 23,
+   "T": 7,
+   "C": 3,
+   "tests": 35,
+   "adopted_rate": 8.6
+  },
+  "roster & people": {
+   "W": 1,
+   "F": 4,
+   "N": 22,
+   "C": 7,
+   "T": 2,
+   "A": 1,
+   "tests": 31,
+   "adopted_rate": 3.2
+  },
+  "schedule & context": {
+   "N": 15,
+   "F": 2,
+   "C": 2,
+   "T": 2,
+   "tests": 17,
+   "adopted_rate": 0.0
+  },
+  "draft & heroes": {
+   "F": 7,
+   "A": 6,
+   "W": 4,
+   "N": 19,
+   "T": 3,
+   "tests": 29,
+   "adopted_rate": 20.7
+  },
+  "in-game / live": {
+   "F": 4,
+   "N": 4,
+   "T": 1,
+   "C": 1,
+   "A": 1,
+   "tests": 6,
+   "adopted_rate": 16.7
+  },
+  "external text, rankings, biometrics": {
+   "N": 4,
+   "F": 1,
+   "tests": 4,
+   "adopted_rate": 0.0
+  }
+ },
+ "effects": {
+  "13": [
+   "EB-Kalman+Elo ensemble, rolling pre-match",
+   -0.002
+  ],
+  "41": [
+   "hero form, live map",
+   -0.0053
+  ],
+  "43": [
+   "form+counters, live map",
+   -0.0055
+  ],
+  "45": [
+   "draft in live series",
+   -0.0029
+  ],
+  "92": [
+   "extra-event draft data",
+   -0.0013
+  ],
+  "120": [
+   "draft shrink 40/10",
+   -0.0011
+  ],
+  "150": [
+   "previous-map stomp, live map",
+   -0.002
+  ],
+  "141": [
+   "intl name-link data fix",
+   null
+  ],
+  "106": [
+   "title-sim rating noise sd150",
+   null
+  ],
+  "107": [
+   "intl series noise sd75",
+   -0.0046
+  ],
+  "132": [
+   "in-event K",
+   -0.0078
+  ],
+  "135": [
+   "transfer prior (first 5 series)",
+   -0.0025
+  ],
+  "148": [
+   "newcomer discount",
+   -0.0003
+  ],
+  "149": [
+   "stomp (first test)",
+   -0.0013
+  ],
+  "154": [
+   "champion share",
+   -0.0021
+  ],
+  "157": [
+   "team1 intercept",
+   -0.0013
+  ],
+  "162": [
+   "familiarity",
+   -0.0015
+  ],
+  "164": [
+   "experienced-core index",
+   -0.003
+  ],
+  "168": [
+   "index given org",
+   -0.0028
+  ],
+  "32": [
+   "gold-margin prior",
+   null
+  ],
+  "39": [
+   "team1 bias",
+   null
+  ]
+ }
+}

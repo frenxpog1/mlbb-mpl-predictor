@@ -1,0 +1,11 @@
+{
+ "n": 239,
+ "n_with_shift_gap": 153,
+ "b_insample": 0.0,
+ "loto_d_ll": 0.0113,
+ "gap3plus": {
+  "n": 37,
+  "less_travelled_won": 0.757,
+  "predicted": 0.722
+ }
+}

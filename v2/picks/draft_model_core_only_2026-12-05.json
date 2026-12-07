@@ -1,0 +1,21 @@
+{
+ "features": [
+  "const",
+  "logit_map_p_pre",
+  "score_diff",
+  "team1_blue",
+  "form",
+  "counter"
+ ],
+ "coefs": [
+  0.0647,
+  0.9156,
+  0.1495,
+  0.0814,
+  0.1627,
+  1.2989
+ ],
+ "hero_half": 90,
+ "pair_half": 365,
+ "fitted_maps": 6643
+}

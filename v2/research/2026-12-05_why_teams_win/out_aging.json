@@ -1,0 +1,177 @@
+{
+ "within_player_slope_pts_per_year": {
+  "players": 321,
+  "slope": -1.06,
+  "ci": [
+   -1.46,
+   -0.67
+  ]
+ },
+ "resid_by_career_year_pts": {
+  "0": {
+   "n": 972,
+   "resid": -2.3
+  },
+  "1": {
+   "n": 562,
+   "resid": 0.2
+  },
+  "2": {
+   "n": 366,
+   "resid": 0.7
+  },
+  "3": {
+   "n": 236,
+   "resid": -0.3
+  },
+  "4": {
+   "n": 150,
+   "resid": 0.5
+  },
+  "5": {
+   "n": 87,
+   "resid": -0.1
+  },
+  "6": {
+   "n": 55,
+   "resid": -3.5
+  }
+ },
+ "final_two_vs_earlier_pts": {
+  "players": 128,
+  "last2": -3.2,
+  "earlier": 1.6,
+  "diff": -4.8,
+  "ci": [
+   -6.5,
+   -3.1
+  ]
+ },
+ "control_active_last2_minus_earlier_pts": {
+  "players": 117,
+  "diff": -2.2
+ },
+ "examples": {
+  "page:Escalera": [
+   {
+    "t": "Season 9",
+    "career_yrs": 0.2,
+    "resid_pts": 3.2,
+    "n": 17
+   },
+   {
+    "t": "Season 10",
+    "career_yrs": 0.6,
+    "resid_pts": -15.1,
+    "n": 14
+   },
+   {
+    "t": "Season 11",
+    "career_yrs": 1.2,
+    "resid_pts": -8.1,
+    "n": 14
+   },
+   {
+    "t": "Season 12",
+    "career_yrs": 1.7,
+    "resid_pts": 1.8,
+    "n": 15
+   },
+   {
+    "t": "Season 13",
+    "career_yrs": 2.2,
+    "resid_pts": 1.7,
+    "n": 15
+   },
+   {
+    "t": "Season 14",
+    "career_yrs": 2.6,
+    "resid_pts": -27.2,
+    "n": 14
+   },
+   {
+    "t": "Season 15",
+    "career_yrs": 3.3,
+    "resid_pts": -5.3,
+    "n": 15
+   }
+  ],
+  "page:Benthings": [
+   {
+    "t": "Season 9",
+    "career_yrs": 0.2,
+    "resid_pts": 3.2,
+    "n": 17
+   },
+   {
+    "t": "Season 10",
+    "career_yrs": 0.6,
+    "resid_pts": -15.1,
+    "n": 14
+   },
+   {
+    "t": "Season 11",
+    "career_yrs": 1.2,
+    "resid_pts": -8.1,
+    "n": 14
+   },
+   {
+    "t": "Season 12",
+    "career_yrs": 1.7,
+    "resid_pts": -8.2,
+    "n": 14
+   }
+  ],
+  "page:Ribo": [
+   {
+    "t": "Season 3",
+    "career_yrs": 1.0,
+    "resid_pts": 9.3,
+    "n": 13
+   },
+   {
+    "t": "Season 4",
+    "career_yrs": 1.3,
+    "resid_pts": -10.3,
+    "n": 11
+   },
+   {
+    "t": "Season 5",
+    "career_yrs": 2.1,
+    "resid_pts": 8.7,
+    "n": 12
+   },
+   {
+    "t": "Season 6",
+    "career_yrs": 2.5,
+    "resid_pts": 14.8,
+    "n": 16
+   },
+   {
+    "t": "Season 7",
+    "career_yrs": 3.0,
+    "resid_pts": -3.4,
+    "n": 16
+   },
+   {
+    "t": "Season 8",
+    "career_yrs": 3.4,
+    "resid_pts": -4.6,
+    "n": 14
+   }
+  ]
+ },
+ "team_share_5yr_term": {
+  "n": 2267,
+  "dLL": 0.00622,
+  "ci": [
+   0.0022,
+   0.01135
+  ],
+  "coef": [
+   0.1079,
+   0.9084,
+   -0.1294
+  ]
+ }
+}

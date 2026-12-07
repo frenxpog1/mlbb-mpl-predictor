@@ -1,0 +1,24 @@
+{
+ "n_seasons": 58,
+ "acc_year_only": {
+  "year_coef": 0.0051,
+  "year_se": 0.0044
+ },
+ "acc_year_and_ns": {
+  "year_coef": 0.0041,
+  "year_se": 0.0029,
+  "ns_coef": 0.2129,
+  "ns_se": 0.0256
+ },
+ "ll_year_only": {
+  "year_coef": -0.0037,
+  "year_se": 0.004
+ },
+ "ll_year_and_ns": {
+  "year_coef": -0.0027,
+  "year_se": 0.0023,
+  "ns_coef": -0.2146,
+  "ns_se": 0.0206
+ },
+ "ns_trend_per_year": 0.0064
+}

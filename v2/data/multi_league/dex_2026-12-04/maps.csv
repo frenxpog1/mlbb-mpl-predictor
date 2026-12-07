@@ -1,0 +1,805 @@
+series_id,game_number,winner_team_id,team1_side,duration_s,team1_picks,team2_picks,team1_bans,team2_bans
+b419f9565c77,1,alter ego,blue,1086,Sora|Guinevere|Pharsa|Cici|Grock,Yu Zhong|Joy|Kimmy|Esmeralda|Hilda,Valentina|Yi Sun-shin|Kalea|Harith|Baxia,Zhuxin|Yve|Claude|Fanny|Leomord
+b419f9565c77,2,alter ego,red,1419,Uranus|Fanny|Lylia|Claude|Kalea,Alice|Baxia|Zhuxin|Moskov|Helcurt,Yi Sun-shin|Grock|Esmeralda|Harith|Arlott,Yve|Freya|Sora|Lunox|Pharsa
+0901037ce5d4,1,aurora gaming ph,red,1399,Uranus|Yi Sun-shin|Pharsa|Cici|Chou,Yu Zhong|Baxia|Kimmy|Granger|Grock,Claude|Yve|Fredrinn|Hayabusa|Joy,Hilda|Luo Yi|Zhuxin|Khaleed|Sora
+0901037ce5d4,2,team liquid ph,blue,731,Uranus|Lancelot|Lylia|Claude|Khaleed,Esmeralda|Yi Sun-shin|Lunox|Freya|Hylos,Grock|Fredrinn|Zhuxin|Harith|Arlott,Yu Zhong|Hilda|Yve|Luo Yi|Pharsa
+0901037ce5d4,3,aurora gaming ph,red,977,Phoveus|Lancelot|Yve|Harith|Khaleed,Yu Zhong|Joy|Kimmy|Freya|Chou,Claude|Grock|Fredrinn|Granger|Esmeralda,Hilda|Luo Yi|Zhuxin|Lapu-Lapu|Gloo
+5b3ae7500d59,1,selangor red giants,blue,1286,Esmeralda|Yi Sun-shin|Pharsa|Sora|Badang,Gloo|Joy|Valentina|Granger|Hilda,Yve|Fanny|Chou|Leomord|Guinevere,Zhuxin|Claude|Kalea|Cici|Lapu-Lapu
+5b3ae7500d59,2,selangor red giants,blue,1056,Phoveus|Yi Sun-shin|Pharsa|Sora|Badang,Lapu-Lapu|Hayabusa|Kagura|Granger|Hilda,Fanny|Yve|Chou|Leomord|Guinevere,Claude|Zhuxin|Kalea|Esmeralda|Uranus
+4efcb984f67c,1,aurora gaming,red,1256,Uranus|Yi Sun-shin|Yve|Cici|Hilda,Esmeralda|Fanny|Zhuxin|Claude|Chou,Baxia|Helcurt|Hylos|Guinevere|Fredrinn,Lancelot|Grock|Kalea|Sora|Ruby
+4efcb984f67c,2,aurora gaming,blue,1365,Esmeralda|Yi Sun-shin|Pharsa|Freya|Kalea,Uranus|Joy|Valentina|Claude|Tigreal,Baxia|Hylos|Yve|Helcurt|Guinevere,Lancelot|Grock|Zhuxin|Cici|Sora
+2374ea966691,1,aurora gaming ph,blue,1105,Sora|Leomord|Kimmy|Minsitthar|Guinevere,Lapu-Lapu|Yi Sun-shin|Pharsa|Freya|Chou,Baxia|Valentina|Yve|Alice|Uranus,Grock|Claude|Zhuxin|Kalea|Esmeralda
+2374ea966691,2,alter ego,blue,830,Yu Zhong|Leomord|Yve|Granger|Hilda,Alice|Yi Sun-shin|Kimmy|Harith|Chou,Baxia|Esmeralda|Claude|Uranus|Arlott,Grock|Freya|Zhuxin|Kalea|Khaleed
+2374ea966691,3,aurora gaming ph,red,1029,Sora|Yi Sun-shin|Yve|Claude|Hylos,Lapu-Lapu|Fredrinn|Zhuxin|Harith|Khaleed,Baxia|Grock|Kalea|Valentina|Esmeralda,Fanny|Freya|Leomord|Guinevere|Hilda
+2374ea966691,4,aurora gaming ph,blue,1072,Lapu-Lapu|Fanny|Zhuxin|Granger|Chou,Sora|Leomord|Pharsa|Claude|Hylos,Baxia|Fredrinn|Kalea|Gatotkaca|Chip,Grock|Hilda|Freya|Harith|Arlott
+a23c0e229551,1,aurora gaming,blue,1102,Uranus|Yi Sun-shin|Valentina|X.Borg|Kalea,Cici|Harley|Zetian|Sora|Gatotkaca,Fanny|Yve|Freya|Guinevere|Leomord,Grock|Zhuxin|Kimmy|Granger|Luo Yi
+a23c0e229551,2,selangor red giants,red,1460,Phoveus|Yi Sun-shin|Lunox|Cici|Chou,Esmeralda|Lancelot|Pharsa|Sora|Hilda,Zhuxin|Kalea|Fanny|Harley|Leomord,Yve|Kimmy|Grock|Uranus|Badang
+a23c0e229551,3,aurora gaming,red,640,Esmeralda|Yi Sun-shin|Pharsa|X.Borg|Kalea,Uranus|Leomord|Lunox|Freya|Grock,Zhuxin|Fanny|Sora|Harley|Guinevere,Yve|Kimmy|Cici|Phoveus|Granger
+a23c0e229551,4,selangor red giants,blue,999,Esmeralda|Leomord|Pharsa|Sora|Chou,Terizla|Joy|Kimmy|Freya|Gatotkaca,Fanny|Yve|Cici|Guinevere|Harley,Grock|Zhuxin|Uranus|Phoveus|Granger
+a23c0e229551,5,selangor red giants,red,986,Alice|Leomord|Pharsa|Claude|Chou,Yu Zhong|Guinevere|Novaria|Harith|Grock,Zhuxin|Sora|Fanny|Lunox|Freya,Yve|Cici|Uranus|Esmeralda|Lapu-Lapu
+c6cc607e374a,1,aurora gaming ph,red,1001,Arlott|Baxia|Lunox|Claude|Kalea,Lapu-Lapu|Leomord|Pharsa|Freya|Chou,Zhuxin|Sora|Cici|Gatotkaca|Gloo,Yve|Grock|Fredrinn|Kimmy|Luo Yi
+c6cc607e374a,2,selangor red giants,red,996,Esmeralda|Fanny|Yve|Claude|Kalea,Uranus|Leomord|Zhuxin|Freya|Hylos,Sora|Hilda|Cici|Chou|Gatotkaca,Fredrinn|Grock|Baxia|Guinevere|Arlott
+c6cc607e374a,3,selangor red giants,blue,1065,Lapu-Lapu|Leomord|Yve|Granger|Chou,Alice|Yi Sun-shin|Zetian|Harith|Hilda,Sora|Freya|Cici|Uranus|Luo Yi,Grock|Claude|Zhuxin|Esmeralda|Lunox
+c6cc607e374a,4,aurora gaming ph,blue,1325,Yu Zhong|Fredrinn|Kimmy|Granger|Hylos,Gloo|Yi Sun-shin|Pharsa|Harith|Chou,Sora|Freya|Hilda|Luo Yi|Lapu-Lapu,Grock|Claude|Zhuxin|Chip|Khaleed
+c6cc607e374a,5,aurora gaming ph,red,1415,Lapu-Lapu|Akai|Kimmy|Harith|Khaleed,Cici|Leomord|Zetian|Claude|Gatotkaca,Sora|Hilda|Zhuxin|Esmeralda|Alice,Baxia|Fredrinn|Grock|Guinevere|Arlott
+8313db502f7c,1,team liquid ph,red,953,Alice|Yi Sun-shin|Valentina|Cici|Hilda,Sora|Lancelot|Pharsa|Esmeralda|Chou,Yu Zhong|Claude|Zhuxin|Uranus|Phoveus,Fanny|Kalea|Yve|Grock|Lunox
+8313db502f7c,2,team liquid ph,red,1119,Uranus|Leomord|Pharsa|Freya|Chou,Lapu-Lapu|Yi Sun-shin|Luo Yi|Sora|Hilda,Yu Zhong|Claude|Zhuxin|Hylos|Gatotkaca,Fanny|Kalea|Yve|Valentina|Esmeralda
+8313db502f7c,3,onic,blue,674,Phoveus|Yi Sun-shin|Lunox|Ruby|Kalea,Alice|Lancelot|Pharsa|Esmeralda|Hylos,Sora|Yve|Hilda|Gatotkaca|Lapu-Lapu,Claude|Zhuxin|Yu Zhong|Uranus|Cici
+8313db502f7c,4,team liquid ph,red,1042,Esmeralda|Yi Sun-shin|Luo Yi|Lunox|Grock,Terizla|Fredrinn|Pharsa|Claude|Gatotkaca,Sora|Yu Zhong|Yve|Lapu-Lapu|Hilda,Fanny|Kalea|Zhuxin|Cici|Freya
+c081e0ddd4ff,1,team spirit,red,1050,Esmeralda|Leomord|Yve|Valentina|Kalea,Alice|Harley|Pharsa|Sora|Hilda,Helcurt|Baxia|Zhuxin|Fanny|Yu Zhong,Chou|Yi Sun-shin|Claude|Karrie|Cici
+c081e0ddd4ff,2,team spirit,blue,749,Arlott|Joy|Zhuxin|Freya|Khaleed,Phoveus|Leomord|Kimmy|Cici|Hilda,Helcurt|Baxia|Chou|Uranus|Pharsa,Yve|Kalea|Yi Sun-shin|Nolan|Lapu-Lapu
+c081e0ddd4ff,3,team spirit,blue,2285,Lapu-Lapu|Leomord|Valentina|Sora|Grock,Alice|Yi Sun-shin|Pharsa|Harith|Chou,Helcurt|Baxia|Yve|Guinevere|Uranus,Kalea|Freya|Zhuxin|Claude|Esmeralda
+4fb23c9024d4,1,aurora gaming,red,654,Uranus|Leomord|Pharsa|Claude|Kalea,Yu Zhong|Yi Sun-shin|Kimmy|Sora|Gatotkaca,Zhuxin|Hylos|Baxia|Luo Yi|Hilda,Fanny|Grock|Yve|Freya|Cici
+4fb23c9024d4,2,team liquid ph,red,1381,Lukas|Leomord|Pharsa|Esmeralda|Badang,Valentina|Yi Sun-shin|Yve|Sora|Hilda,Zhuxin|Hylos|Baxia|Fredrinn|Alice,Fanny|Grock|Kalea|Chou|Claude
+4fb23c9024d4,3,team liquid ph,blue,848,Sora|Hayabusa|Zetian|Cici|Kalea,Arlott|Fredrinn|Pharsa|Claude|Chou,Zhuxin|Hilda|Hylos|Yu Zhong|Gatotkaca,Fanny|Grock|Leomord|Harley|Yi Sun-shin
+4fb23c9024d4,4,team liquid ph,red,1104,Sora|Harley|Yve|Cici|Kaja,Arlott|Hayabusa|Zhuxin|Claude|Khaleed,Fredrinn|Hilda|Baxia|Uranus|Akai,Fanny|Grock|Leomord|Kalea|Freya
+3d1e63f3faa2,1,team spirit,red,1486,Sora|Guinevere|Yve|Esmeralda|Gatotkaca,Alice|Hayabusa|Zhuxin|Freya|Khaleed,Grock|Kalea|Baxia|Yi Sun-shin|Valentina,Fanny|Leomord|Uranus|Chou|Hylos
+3d1e63f3faa2,2,alter ego,blue,1054,Phoveus|Yi Sun-shin|Yve|Cici|Grock,Sora|Harley|Kimmy|Freya|Khaleed,Esmeralda|Valentina|Kalea|Alice|Arlott,Fanny|Zhuxin|Leomord|Uranus|Yu Zhong
+3d1e63f3faa2,3,alter ego,red,712,Esmeralda|Suyou|Yve|Freya|Chip,Arlott|Joy|Zhuxin|Cici|Chou,Alice|Sora|Gloo|Baxia|Yi Sun-shin,Fanny|Uranus|Leomord|Guinevere|Kalea
+3d1e63f3faa2,4,alter ego,red,734,Cici|Fredrinn|Pharsa|Claude|Hilda,Uranus|Leomord|Zetian|Harith|Khaleed,Sora|Alice|Zhuxin|Kalea|Valentina,Freya|Fanny|Yve|Chip|Grock
+7c19b23100bf,1,alter ego,red,932,Khaleed|Baxia|Pharsa|Claude|Tigreal,Uranus|Joy|Kagura|Freya|Kalea,Fanny|Grock|Zhuxin|Lunox|Luo Yi,Arlott|Esmeralda|Yve|Gatotkaca|Phoveus
+7c19b23100bf,2,team liquid ph,blue,761,Yu Zhong|Fredrinn|Luo Yi|Claude|Chip,Esmeralda|Yi Sun-shin|Lylia|Freya|Chou,Fanny|Grock|Yve|Kalea|Pharsa,Arlott|Sora|Zhuxin|Hilda|Khaleed
+7c19b23100bf,3,team liquid ph,red,949,Sora|Leomord|Yve|Granger|Hilda,Yu Zhong|Guinevere|Zhuxin|Claude|Khaleed,Fanny|Grock|Kalea|Chou|Esmeralda,Arlott|Fredrinn|Baxia|Uranus|Harith
+7c19b23100bf,4,alter ego,red,739,Cici|Akai|Luo Yi|Claude|Kalea,Sora|Leomord|Pharsa|Freya|Hylos,Grock|Fanny|Zhuxin|Uranus|Gatotkaca,Arlott|Fredrinn|Baxia|Yi Sun-shin|Yu Zhong
+7c19b23100bf,5,alter ego,blue,1202,Yu Zhong|Leomord|Yve|Esmeralda|Khaleed,Cici|Uranus|Zhuxin|Claude|Hilda,Fanny|Grock|Freya|Joy|Kalea,Arlott|Fredrinn|Baxia|Harith|Karrie
+7c27a08f422c,1,alter ego,red,1124,Lapu-Lapu|Baxia|Kimmy|Claude|Hilda,Cici|Leomord|Yve|Freya|Gloo,Grock|Zhuxin|Fanny|Chou|Chip,Sora|Esmeralda|Pharsa|Selena|Alice
+7c27a08f422c,2,alter ego,blue,739,Sora|Baxia|Zetian|Claude|Hilda,Valentina|Leomord|Kimmy|Freya|Guinevere,Fanny|Grock|Yve|Cici|Chou,Kalea|Pharsa|Zhuxin|Esmeralda|Alice
+7c27a08f422c,3,selangor red giants,blue,879,Yu Zhong|Suyou|Zhuxin|Freya|Hilda,Uranus|Leomord|Yve|Esmeralda|Chou,Fanny|Grock|Kalea|Kimmy|Lunox,Pharsa|Sora|Baxia|Alice|Cici
+7c27a08f422c,4,alter ego,red,1328,Uranus|Joy|Lylia|Claude|Hilda,Ruby|Fanny|Pharsa|Granger|Hylos,Grock|Zhuxin|Freya|Guinevere|Arlott,Sora|Esmeralda|Kalea|Phoveus|Alice
+14229f2c115f,1,aurora gaming ph,blue,904,Lapu-Lapu|Fredrinn|Zhuxin|Harith|Hylos,Phoveus|Nolan|Pharsa|Claude|Kalea,Fanny|Hilda|Freya|Luo Yi|Yve,Baxia|Khaleed|Grock|Chou|Chip
+14229f2c115f,2,aurora gaming ph,red,965,Sora|Leomord|Pharsa|Claude|Grock,Yu Zhong|Suyou|Zhuxin|Granger|Chou,Hilda|Fanny|Freya|Guinevere|Esmeralda,Baxia|Fredrinn|Khaleed|Uranus|Harith
+14229f2c115f,3,aurora gaming ph,red,655,Arlott|Fredrinn|Zhuxin|Granger|Chou,Lapu-Lapu|Leomord|Yve|Cici|Grock,Hilda|Freya|Fanny|Uranus|Yu Zhong,Harith|Valentina|Claude|Sora|Esmeralda
+14229f2c115f,4,aurora gaming ph,red,683,Lapu-Lapu|Leomord|Zetian|Harith|Khaleed,Phoveus|Yi Sun-shin|Zhuxin|Granger|Kalea,Hilda|Fanny|Freya|Esmeralda|Claude,Baxia|Fredrinn|Grock|Uranus|Pharsa
+10a8e69564c2,1,onic,blue,1744,Uranus|Yi Sun-shin|Kadita|Claude|Kalea,Sora|Hayabusa|Valentina|Karrie|Khaleed,Yve|Selena|Yu Zhong|Gatotkaca|Hylos,Zhuxin|Fanny|Grock|Ruby|Lunox
+03eb5473710f,1,black sentence esports,red,1088,Yu Zhong|Joy|Yve|Karrie|Grock,Gloo|Lancelot|Kagura|Claude|Chou,Zhuxin|Sora|Hilda|Valentina|Lapu-Lapu,Fanny|Yi Sun-shin|Kalea|Fredrinn|Phoveus
+e55aed1ba0e0,1,yangon galacticos,red,1203,Yu Zhong|Joy|Lunox|Claude|Gatotkaca,Benedetta|Baxia|Zhuxin|Harith|Helcurt,Grock|Sora|Yve|Lapu-Lapu|Arlott,Kalea|Lancelot|Yi Sun-shin|Leomord|Hayabusa
+e55ba26f7db9,1,team falcons,red,1647,Yu Zhong|Yi Sun-shin|Pharsa|Ruby|Chou,Lapu-Lapu|Fredrinn|Yve|Moskov|Mathilda,Zhuxin|Sora|Kalea|Arlott|Uranus,Fanny|Lancelot|Esmeralda|Claude|Valentina
+649aebb29589,1,team spirit,blue,843,Yu Zhong|Yi Sun-shin|Valentina|Claude|Tigreal,Uranus|Nolan|Pharsa|Karrie|Chou,Zhuxin|Hilda|Fanny|Guinevere|Baxia,Lancelot|Kalea|Yve|Grock|Gatotkaca
+4b6117af91a5,1,selangor red giants,blue,884,Phoveus|Lancelot|Zhuxin|Granger|Kalea,Yu Zhong|Freya|Kimmy|Harith|Gatotkaca,Lunox|Fanny|Yve|Hayabusa|Joy,Sora|Grock|Yi Sun-shin|Karrie|Lapu-Lapu
+3bf15881dfec,1,team liquid ph,blue,1014,Uranus|Fredrinn|Yve|Karrie|Chou,Alice|Yi Sun-shin|Luo Yi|Claude|Hylos,Yu Zhong|Hilda|Lancelot|Pharsa|Sora,Kalea|Zhuxin|Grock|Lapu-Lapu|Arlott
+54ec2e3c3b3b,1,alter ego,blue,1525,Cici|Leomord|Zhuxin|Freya|Hylos,Sora|Nolan|Novaria|Claude|Gatotkaca,Selena|Fanny|Yve|Lunox|Guinevere,Kimmy|Hilda|Grock|Kalea|Valentina
+f33d7a95d577,1,team liquid ph,red,906,Sora|Akai|Valentina|Granger|Mathilda,Phoveus|Nolan|Pharsa|Claude|Gatotkaca,Yu Zhong|Lancelot|Zhuxin|Luo Yi|Hayabusa,Kalea|Yve|Fredrinn|Baxia|Karrie
+a00ea0320aba,1,alter ego,red,744,Hilda|Yi Sun-shin|Yve|Granger|Akai,Lapu-Lapu|Fanny|Pharsa|Claude|Grock,Zhuxin|Leomord|Sora|Uranus|Yu Zhong,Baxia|Esmeralda|Valentina|Karrie|Harith
+efc98e96cf04,1,selangor red giants,blue,791,Lapu-Lapu|Joy|Selena|Claude|Chou,Uranus|Yi Sun-shin|Pharsa|Karrie|Khaleed,Fanny|Yve|Hilda|Grock|Kaja,Kalea|Zhuxin|Lancelot|Valentina|Kimmy
+b4e0b289a05c,1,yangon galacticos,blue,851,Sora|Leomord|Pharsa|Karrie|Gatotkaca,Valentina|Fanny|Luo Yi|Claude|Hylos,Yve|Baxia|Yu Zhong|Grock|Benedetta,Zhuxin|Lancelot|Kalea|Chou|Hilda
+236cf9f2b21d,1,team zone,blue,714,Yu Zhong|Lancelot|Kimmy|Granger|Hylos,Lapu-Lapu|Yi Sun-shin|Pharsa|Karrie|Gatotkaca,Kalea|Grock|Yve|Lunox|Alice,Hayabusa|Selena|Zhuxin|Claude|Obsidia
+e2c0f3118227,1,evil,red,1193,Arlott|Yi Sun-shin|Faramis|Freya|Grock,Alice|Lancelot|Lunox|Karrie|Kalea,Fanny|Zhuxin|Yu Zhong|Valentina|Esmeralda,Baxia|Yve|Sora|Uranus|Lapu-Lapu
+100f8b309142,1,aurora gaming,red,901,Yu Zhong|Lancelot|Pharsa|Moskov|Chou,Uranus|Fanny|Lunox|Harith|Grock,Zhuxin|Selena|Kalea|Lylia|Claude,Yve|Kimmy|Hilda|Badang|Karrie
+658e3ace5341,1,aurora gaming ph,red,1262,Sora|Leomord|Valentina|Granger|Badang,Lapu-Lapu|Yi Sun-shin|Lunox|Claude|Gatotkaca,Grock|Fanny|Yve|Cici|Uranus,Hilda|Kalea|Zhuxin|Karrie|Hylos
+1069ecdfb2d3,1,alter ego,red,1005,Sora|Leomord|Yve|Claude|Gatotkaca,Benedetta|Guinevere|Zhuxin|Karrie|Badang,Baxia|Helcurt|Valentina|Arlott|Lancelot,Grock|Yu Zhong|Fanny|Hylos|Hayabusa
+1069ecdfb2d3,2,alter ego,blue,869,Terizla|Nolan|Yve|Freya|Kalea,Yu Zhong|Fredrinn|Kimmy|Claude|Hylos,Baxia|Helcurt|Valentina|Pharsa|Luo Yi,Zhuxin|Grock|Sora|Yi Sun-shin|Lapu-Lapu
+8ee8abd1ecb5,1,team liquid ph,red,1126,Phoveus|Lancelot|Luo Yi|Sora|Badang,Valentina|Hayabusa|Pharsa|Claude|Hilda,Yu Zhong|Zhuxin|Yve|Joy|Yi Sun-shin,Fanny|Kalea|Grock|Karrie|Chou
+8ee8abd1ecb5,2,selangor red giants,blue,872,Cici|Yi Sun-shin|Zetian|Sora|Chou,Lapu-Lapu|Fredrinn|Kimmy|Karrie|Gatotkaca,Yu Zhong|Lancelot|Yve|Arlott|Pharsa,Kalea|Claude|Zhuxin|Selena|Luo Yi
+8ee8abd1ecb5,3,selangor red giants,red,1645,Uranus|Hayabusa|Yve|Cici|Hilda,Alice|Lancelot|Pharsa|Granger|Hylos,Yu Zhong|Claude|Zhuxin|Arlott|Harith,Fanny|Kalea|Sora|Joy|Yi Sun-shin
+a8e62bc4656f,1,team falcons,red,1027,Lapu-Lapu|X.Borg|Pharsa|Claude|Gatotkaca,Yu Zhong|Baxia|Kimmy|Karrie|Hylos,Zhuxin|Grock|Yve|Angela|Mathilda,Valentina|Kalea|Sora|Lancelot|Joy
+58a61ea03337,1,aurora gaming ph,red,1171,Lapu-Lapu|Leomord|Zhuxin|Karrie|Gatotkaca,Arlott|Fredrinn|Yve|Claude|Khaleed,Grock|Uranus|Sora|Hilda|Hylos,Kalea|Yu Zhong|Yi Sun-shin|Lancelot|Hayabusa
+0fe86c422fef,1,aurora gaming,red,1078,Sora|Joy|Valentina|Karrie|Gatotkaca,Uranus|Lancelot|Pharsa|Claude|Grock,Fanny|Selena|Zhuxin|Lapu-Lapu|Yu Zhong,Freya|Yve|Hylos|Kalea|Hilda
+9733152274d1,1,team spirit,red,896,Esmeralda|Leomord|Pharsa|Granger|Chou,Lapu-Lapu|Lancelot|Kadita|Bruno|Kalea,Zhuxin|Claude|Yi Sun-shin|Lunox|Karrie,Yve|Sora|Yu Zhong|Guinevere|Baxia
+b72700ff90bf,1,cg esports,blue,656,Lapu-Lapu|Lancelot|Lunox|Claude|Grock,Yu Zhong|Hayabusa|Valentina|Moskov|Chou,Yve|Fanny|Sora|Karrie|Harith,Zhuxin|Kalea|Hilda|Uranus|Esmeralda
+b72700ff90bf,2,cg esports,red,1305,Uranus|Lancelot|Lunox|Harith|Chou,Esmeralda|Yi Sun-shin|Pharsa|Claude|Gatotkaca,Kalea|Fanny|Zhuxin|Guinevere|Phoveus,Grock|Yve|Hilda|Lapu-Lapu|Yu Zhong
+dd401e3e8a61,1,cfu gaming,red,849,Phoveus|Hayabusa|Pharsa|Claude|Khaleed,Lapu-Lapu|Fredrinn|Kimmy|Moskov|Kalea,Grock|Zhuxin|Lancelot|Granger|Karrie,Yve|Sora|Fanny|Gatotkaca|Hylos
+dd401e3e8a61,2,cfu gaming,red,789,Phoveus|Leomord|Pharsa|Karrie|Gatotkaca,Uranus|Joy|Kadita|Claude|Chou,Zhuxin|Lancelot|Grock|Lunox|Kimmy,Yve|Sora|Hayabusa|Fanny|Yi Sun-shin
+bca8da908d88,1,aurora gaming,blue,827,Lapu-Lapu|Leomord|Zhuxin|Karrie|Grock,Sora|Harley|Yve|Claude|Hilda,Fanny|Kalea|Lancelot|Hayabusa|Phoveus,Baxia|Mathilda|Akai|Esmeralda|Fredrinn
+bca8da908d88,2,team falcons,blue,1115,Arlott|Fredrinn|Kimmy|Karrie|Grock,Terizla|Guinevere|Yve|Claude|Chou,Fanny|Kalea|Sora|Yu Zhong|Hayabusa,Baxia|Mathilda|Akai|Esmeralda|Uranus
+bca8da908d88,3,aurora gaming,red,1121,Esmeralda|Fredrinn|Valentina|Karrie|Minotaur,Terizla|Lancelot|Lunox|Claude|Grock,Fanny|Sora|Zhuxin|Yu Zhong|Pharsa,Yve|Mathilda|Kimmy|Arlott|Uranus
+3008c6987178,1,aurora gaming ph,red,1213,Sora|Yi Sun-shin|Zetian|Harith|Gatotkaca,Gloo|Nolan|Pharsa|Claude|Kalea,Yu Zhong|Hilda|Zhuxin|Esmeralda|Uranus,Lunox|Grock|Yve|Kagura|Lapu-Lapu
+3008c6987178,2,aurora gaming ph,red,1075,Lapu-Lapu|Fredrinn|Zhuxin|Granger|Chip,Uranus|Guinevere|Yve|Karrie|Chou,Claude|Kalea|Hilda|Esmeralda|Yu Zhong,Lunox|Grock|Yi Sun-shin|Khaleed|Pharsa
+bea1a0d5aa51,1,team liquid ph,blue,1296,Yu Zhong|Yi Sun-shin|Valentina|Sora|Gatotkaca,Uranus|Nolan|Pharsa|Granger|Kalea,Fanny|Baxia|Yve|Fredrinn|Hayabusa,Lancelot|Claude|Zhuxin|Ruby|Harith
+bea1a0d5aa51,2,team liquid ph,red,931,Gloo|Yi Sun-shin|Zhuxin|Granger|Hilda,Arlott|Guinevere|Pharsa|Claude|Chou,Fanny|Baxia|Helcurt|Hayabusa|Fredrinn,Lancelot|Yu Zhong|Yve|Ruby|Sora
+981444e54582,1,cfu gaming,blue,1030,Lapu-Lapu|Fredrinn|Zetian|Claude|Chou,Yu Zhong|Hayabusa|Pharsa|Harith|Hylos,Sora|Yve|Yi Sun-shin|Leomord|Karrie,Grock|Zhuxin|Kalea|Baxia|Joy
+981444e54582,2,cfu gaming,blue,1426,Yu Zhong|Guinevere|Pharsa|Claude|Chou,Lapu-Lapu|Lancelot|Kadita|Karrie|Hylos,Yve|Yi Sun-shin|Sora|Leomord|Joy,Grock|Zhuxin|Kalea|Baxia|Fredrinn
+787ecd9945f5,1,cg esports,red,981,Arlott|Baxia|Pharsa|Granger|Hilda,Gloo|Joy|Yve|Karrie|Chou,Zhuxin|Claude|Fanny|Lancelot|Leomord,Yu Zhong|Grock|Sora|Moskov|Cici
+787ecd9945f5,2,black sentence esports,blue,1027,Esmeralda|Lancelot|Lunox|Karrie|Hylos,Cici|Nolan|Yve|Granger|Hilda,Fanny|Claude|Sora|Baxia|Joy,Grock|Yu Zhong|Kalea|Zhuxin|Selena
+787ecd9945f5,3,cg esports,red,1112,Uranus|Lancelot|Yve|Harith|Chip,Hilda|Yi Sun-shin|Odette|Karrie|Chou,Claude|Sora|Kalea|Lunox|Esmeralda,Yu Zhong|Grock|Zhuxin|Hylos|Gatotkaca
+92c2cc1b0041,1,onic,red,687,Arlott|Baxia|Pharsa|Karrie|Kalea,Yu Zhong|Yi Sun-shin|Faramis|Cici|Gatotkaca,Fanny|Claude|Zhuxin|Harith|Luo Yi,Freya|Sora|Yve|Lapu-Lapu|Uranus
+92c2cc1b0041,2,onic,blue,763,Uranus|Leomord|Zhuxin|Karrie|Chou,Arlott|Yi Sun-shin|Yve|Esmeralda|Chip,Fanny|Claude|Yu Zhong|Gatotkaca|Guinevere,Freya|Sora|Grock|Hylos|Hilda
+fa50b0e49e8a,1,team spirit,blue,838,Valentina|Yi Sun-shin|Lunox|Cici|Kalea,Sora|Leomord|Faramis|Granger|Chou,Yu Zhong|Grock|Yve|Joy|Zetian,Claude|Zhuxin|Pharsa|Esmeralda|Uranus
+fa50b0e49e8a,2,team spirit,red,842,Lapu-Lapu|Lancelot|Valentina|Granger|Chou,Yu Zhong|Joy|Pharsa|Karrie|Grock,Claude|Zhuxin|Kalea|Kadita|Freya,Yve|Yi Sun-shin|Sora|Esmeralda|Fredrinn
+f70b1bb6466e,1,yangon galacticos,red,801,Uranus|Nolan|Zhuxin|Freya|Chou,Phoveus|Yi Sun-shin|Pharsa|Claude|Hilda,Lancelot|Kalea|Grock|Yve|Lunox,Baxia|Helcurt|Fanny|Yu Zhong|Guinevere
+f70b1bb6466e,2,yangon galacticos,blue,1416,Sora|Baxia|Yve|Claude|Kalea,Esmeralda|Yi Sun-shin|Cecilion|Harith|Chou,Lancelot|Lunox|Grock|Odette|Valentina,Helcurt|Zhuxin|Freya|Guinevere|Hayabusa
+f72a04d6ebf6,1,onic,blue,712,Esmeralda|Baxia|Kimmy|Claude|Hilda,Yu Zhong|Hayabusa|Zhuxin|Lunox|Chou,Yi Sun-shin|Kalea|Karrie|Cici|Harith,Fredrinn|Mathilda|Yve|Minotaur|Uranus
+f72a04d6ebf6,2,team falcons,blue,1387,Gloo|Hayabusa|Zhuxin|Cici|Chou,Yu Zhong|Guinevere|Lylia|Karrie|Hylos,Yi Sun-shin|Kalea|Claude|Lancelot|Grock,Fredrinn|Mathilda|Yve|Uranus|Lapu-Lapu
+f72a04d6ebf6,3,onic,red,728,Phoveus|Baxia|Valentina|Moskov|Chou,Yu Zhong|Joy|Kimmy|Granger|Kalea,Yi Sun-shin|Claude|Zhuxin|Karrie|Cici,Fredrinn|Mathilda|Yve|Gloo|Uranus
+4ddde2929a4a,1,team zone,red,634,Phoveus|Yi Sun-shin|Yve|Harith|Kalea,Yu Zhong|Hayabusa|Pharsa|Brody|Baxia,Grock|Uranus|Esmeralda|Claude|Moskov,Gatotkaca|Lunox|Sora|Karrie|Lapu-Lapu
+4ddde2929a4a,2,team zone,red,876,Yu Zhong|Lancelot|Kimmy|Cici|Kalea,Lapu-Lapu|Yi Sun-shin|Pharsa|Karrie|Gatotkaca,Grock|Uranus|Yve|Ruby|Esmeralda,Lunox|Sora|Zhuxin|Harith|Selena
+c2c582d84f61,1,boostgate esports,blue,1211,Valentina|Hayabusa|Yve|Karrie|Gatotkaca,Sora|Yi Sun-shin|Lunox|Claude|Hylos,Fanny|Lapu-Lapu|Kalea|Ruby|Chou,Zhuxin|Grock|Yu Zhong|Arlott|Uranus
+c2c582d84f61,2,boostgate esports,red,1091,Sora|Yi Sun-shin|Yve|X.Borg|Chou,Lapu-Lapu|Lancelot|Zhuxin|Harith|Hylos,Fanny|Kalea|Yu Zhong|Gatotkaca|Hilda,Valentina|Grock|Hayabusa|Ruby|Esmeralda
+6b75ae45f8a2,1,leon esports,blue,897,Yu Zhong|Hayabusa|Kimmy|Granger|Chou,Uranus|Yi Sun-shin|Kadita|Esmeralda|Hilda,Yve|Zhuxin|Grock|Lunox|Pharsa,Sora|Kalea|Fanny|Hylos|Gatotkaca
+6b75ae45f8a2,2,zeta division,blue,1294,Yu Zhong|Hayabusa|Pharsa|Esmeralda|Khaleed,Lapu-Lapu|Yi Sun-shin|Kimmy|Cici|Hilda,Yve|Zhuxin|Grock|Uranus|Ruby,Sora|Fanny|Kalea|Hylos|Harith
+6b75ae45f8a2,3,leon esports,blue,607,Arlott|Joy|Yve|Claude|Gatotkaca,Esmeralda|Yi Sun-shin|Pharsa|Karrie|Hylos,Zhuxin|Grock|Yu Zhong|Kimmy|Lunox,Sora|Kalea|Fanny|Lancelot|Granger
+91d659d65a52,1,team zone,blue,938,Uranus|Guinevere|Zhuxin|Granger|Chou,Esmeralda|Yi Sun-shin|Yve|Cici|Gatotkaca,Kalea|Yu Zhong|Hilda|Ruby|Karrie,Grock|Sora|Fanny|Lancelot|Joy
+91d659d65a52,2,boostgate esports,blue,1169,Uranus|Hayabusa|Zhuxin|Karrie|Chou,Phoveus|Yi Sun-shin|Yve|Claude|Hylos,Kalea|Yu Zhong|Gatotkaca|Ruby|Esmeralda,Grock|Sora|Fanny|Hilda|Cici
+91d659d65a52,3,team zone,blue,964,Esmeralda|Yi Sun-shin|Kimmy|X.Borg|Chou,Arlott|Lancelot|Zhuxin|Cici|Hilda,Kalea|Yu Zhong|Gatotkaca|Karrie|Claude,Grock|Sora|Uranus|Yve|Ruby
+42888c687970,1,team zone,blue,965,Gloo|Lancelot|Lunox|Claude|Kalea,Phoveus|Yi Sun-shin|Yve|Karrie|Hylos,Grock|Fanny|Uranus|Ruby|Lapu-Lapu,Zhuxin|Sora|Yu Zhong|Cici|Esmeralda
+42888c687970,2,team zone,red,627,Arlott|Lancelot|Yve|Claude|Hylos,Esmeralda|Fanny|Valentina|Granger|Kalea,Grock|Sora|Uranus|Lunox|Pharsa,Yu Zhong|Yi Sun-shin|Zhuxin|Moskov|Ruby
+b71c97f1b1b4,1,boostgate esports,blue,851,Phoveus|Yi Sun-shin|Yve|Chou|Gatotkaca,Esmeralda|Fanny|Zhuxin|Cici|Uranus,Yu Zhong|Kalea|Grock|Hylos|Claude,Sora|Lancelot|Hilda|Ruby|Moskov
+b71c97f1b1b4,2,boostgate esports,blue,969,Esmeralda|Yi Sun-shin|Yve|Ruby|Khaleed,Uranus|Joy|Zhuxin|Cici|Hilda,Grock|Yu Zhong|Kalea|X.Borg|Baxia,Sora|Lancelot|Gatotkaca|Hylos|Karrie
+4fb3f349467f,1,guangzhou gaming,blue,1177,Arlott|Joy|Kagura|Sora|Hilda,Phoveus|Yi Sun-shin|Valentina|Esmeralda|Gatotkaca,Lapu-Lapu|Yu Zhong|Uranus|Ruby|Kalea,Fanny|Zhuxin|Yve|Pharsa|Lunox
+4fb3f349467f,2,guangzhou gaming,red,912,Yu Zhong|Yi Sun-shin|Lunox|Freya|Chou,Esmeralda|Hayabusa|Zhuxin|Granger|Tigreal,Lapu-Lapu|Uranus|Kalea|Hilda|Cici,Fanny|Joy|Sora|Ruby|Grock
+5dc977d52d6b,1,virtus.pro,blue,679,Arlott|Lancelot|Zhuxin|Karrie|Hylos,Uranus|Guinevere|Yve|Claude|Gatotkaca,Kalea|Fanny|Yi Sun-shin|Pharsa|Lunox,Baxia|Sora|Yu Zhong|Harith|Obsidia
+5dc977d52d6b,2,virtus.pro,red,744,Arlott|Hayabusa|Zhuxin|Granger|Hilda,Yu Zhong|Guinevere|Pharsa|Claude|Franco,Baxia|Sora|Fanny|Chou|Fredrinn,Yi Sun-shin|Kalea|Grock|Gatotkaca|Hylos
+c4d4cf093d8d,1,guangzhou gaming,red,822,Phoveus|Lancelot|Lunox|Cici|Grock,Yu Zhong|Suyou|Zhuxin|Claude|Chou,Sora|Lapu-Lapu|Fanny|Guinevere|Kalea,Joy|Yi Sun-shin|Yve|Arlott|Esmeralda
+c4d4cf093d8d,2,guangzhou gaming,red,1109,Yu Zhong|Yi Sun-shin|Valentina|Sora|Minotaur,Arlott|Hayabusa|Zhuxin|Harith|Chou,Lapu-Lapu|Grock|Fanny|Claude|Hylos,Cici|Lancelot|Kalea|Freya|Hilda
+59374abab465,1,virtus.pro,blue,1030,Alice|Yi Sun-shin|Lunox|Karrie|Kalea,Uranus|Lancelot|Kimmy|Claude|Tigreal,Lapu-Lapu|Valentina|Yve|Gatotkaca|Baxia,Fanny|Sora|Zhuxin|Yu Zhong|Ruby
+59374abab465,2,virtus.pro,red,569,Yu Zhong|Yi Sun-shin|Yve|Claude|Hylos,Esmeralda|Hayabusa|Zhuxin|Moskov|Gatotkaca,Lapu-Lapu|Uranus|Lancelot|Hilda|Harith,Fanny|Kalea|Sora|Ruby|Grock
+66101ec6b192,1,axe okami,blue,859,Phoveus|Hayabusa|Pharsa|Zhuxin|Hylos,Arlott|Lancelot|Kimmy|Moskov|Grock,Fanny|Yu Zhong|Yve|Kalea|Hilda,Sora|Lapu-Lapu|Yi Sun-shin|Claude|Karrie
+66101ec6b192,2,axe okami,red,568,Uranus|Hayabusa|Pharsa|Granger|Gatotkaca,Cici|Yi Sun-shin|Yve|Moskov|Chou,Fanny|Yu Zhong|Grock|Ruby|Kalea,Sora|Zhuxin|Lancelot|Hylos|Hilda
+3524ade20db2,1,virtus.pro,red,631,Phoveus|Yi Sun-shin|Kagura|Cici|Grock,Arlott|Hayabusa|Zhuxin|Claude|Hylos,Lapu-Lapu|Yu Zhong|Sora|Hilda|Karrie,Lunox|Fanny|Yve|Freya|Kimmy
+3524ade20db2,2,virtus.pro,red,709,Helcurt|Lancelot|Pharsa|Freya|Minotaur,Yu Zhong|Yi Sun-shin|Kadita|Karrie|Grock,Lapu-Lapu|Zhuxin|Sora|Ruby|Esmeralda,Lunox|Fanny|Valentina|Kalea|Hilda
+1e30108ab2dc,1,guangzhou gaming,red,1333,Lapu-Lapu|Lancelot|Pharsa|Harith|Gatotkaca,Yu Zhong|Joy|Lunox|Freya|Hylos,Grock|Sora|Zhuxin|Chou|Hilda,Kalea|Yi Sun-shin|Yve|Kadita|Kimmy
+1e30108ab2dc,2,guangzhou gaming,red,923,Lapu-Lapu|Lancelot|Kimmy|Harith|Gatotkaca,Yu Zhong|Joy|Lunox|Granger|Tigreal,Grock|Sora|Zhuxin|Hilda|Chou,Kalea|Yi Sun-shin|Yve|Ruby|Phoveus
+1e30108ab2dc,3,team zone,blue,853,Yu Zhong|Leomord|Yve|Moskov|Hilda,Lapu-Lapu|Hayabusa|Zhuxin|Harith|Gatotkaca,Lunox|Joy|Sora|Hylos|Grock,Kalea|Yi Sun-shin|Lancelot|Baxia|Fredrinn
+1e30108ab2dc,4,team zone,red,657,Arlott|Hayabusa|Zhuxin|Claude|Gatotkaca,Esmeralda|Lancelot|Lylia|Karrie|Grock,Joy|Yu Zhong|Sora|Yve|Kimmy,Kalea|Yi Sun-shin|Lunox|Harith|Moskov
+1e30108ab2dc,5,team zone,red,1495,Lapu-Lapu|Hayabusa|Pharsa|Cici|Gatotkaca,Phoveus|Fanny|Lunox|Sora|Chip,Joy|Yu Zhong|Zhuxin|Chou|Hilda,Kalea|Yi Sun-shin|Yve|Moskov|Arlott
+595504c16372,1,virtus.pro,red,852,Alice|Fanny|Yve|Claude|Hylos,Uranus|Lancelot|Zhuxin|Moskov|Gatotkaca,Chou|Sora|Kalea|Ruby|Freya,Grock|Arlott|Baxia|Lapu-Lapu|Yu Zhong
+595504c16372,2,boostgate esports,red,1001,Sora|Suyou|Zhuxin|Claude|Hilda,Yu Zhong|Hayabusa|Yve|Obsidia|Khaleed,Chou|Kalea|Gatotkaca|Freya|Karrie,Grock|Arlott|Hylos|Fanny|Fredrinn
+595504c16372,3,virtus.pro,red,773,Yu Zhong|Yi Sun-shin|Zhuxin|Claude|Khaleed,Alice|Hayabusa|Yve|Karrie|Gatotkaca,Kalea|Lancelot|Hilda|Uranus|Sora,Grock|Arlott|Hylos|Tigreal|Ruby
+595504c16372,4,boostgate esports,red,758,Sora|Yi Sun-shin|Yve|Granger|Chou,Uranus|Hayabusa|Zhuxin|Obsidia|Gatotkaca,Lancelot|Kalea|Yu Zhong|Valentina|Lapu-Lapu,Grock|Arlott|Hylos|Ruby|Khaleed
+595504c16372,5,boostgate esports,blue,1300,Yu Zhong|Yi Sun-shin|Lylia|Claude|Grock,Sora|Hayabusa|Selena|Obsidia|Gatotkaca,Uranus|Kalea|Yve|Harith|Esmeralda,Arlott|Hylos|Zhuxin|Ruby|Kimmy
+2a0c0bcfa666,1,onic,blue,1463,Cici|Nolan|Valir|Obsidia|Kalea,Alice|Aulus|Yve|Kimmy|Atlas,Fanny|Valentina|Harley|Uranus|Arlott,Freya|Paquito|Masha|Lylia|Zetian
+2a0c0bcfa666,2,alter ego,blue,885,Sora|Aulus|Zhuxin|Clint|Kalea,Uranus|Nolan|Kimmy|Chou|Belerick,Fanny|Alice|Atlas|Marcel|Valentina,Freya|Paquito|Masha|Esmeralda|Hirara
+2a0c0bcfa666,3,alter ego,blue,1121,Carmilla|Hirara|Eudora|Claude|Kalea,Barats|Aulus|Zhuxin|Kimmy|Atlas,Fanny|Esmeralda|Alice|Zetian|Lylia,Masha|Freya|Paquito|Clint|Uranus
+2a0c0bcfa666,4,alter ego,blue,700,Carmilla|Hirara|Valir|Moskov|Kalea,Uranus|Aulus|Kimmy|Obsidia|Atlas,Fanny|Alice|Esmeralda|Harley|Zetian,Masha|Paquito|Freya|Clint|Lylia
+8bb855e6713a,1,bigetron by vitality,blue,1179,Yu Zhong|Nolan|Kimmy|Esmeralda|Masha,Dyrroth|Suyou|Lylia|Paquito|Kalea,Carmilla|Zhuxin|Alice|Aulus|Cici,Marcel|Freya|Chou|Valentina|Valir
+8bb855e6713a,2,evos,blue,1561,Phoveus|Nolan|Valir|Cici|Mathilda,Alice|Aulus|Kimmy|Lesley|Gloo,Carmilla|Zhuxin|Kalea|Estes|Paquito,Marcel|Freya|Masha|Faramis|Lylia
+8bb855e6713a,3,evos,red,851,Freya|Aulus|Zhuxin|Moskov|Kalea,Cici|Alice|Lylia|Paquito|Masha,Carmilla|Kimmy|Nolan|Hirara|Phoveus,Marcel|Esmeralda|Fanny|Alpha|Chou
+8bb855e6713a,4,bigetron by vitality,blue,996,Yu Zhong|Fanny|Selena|Cici|Kalea,Esmeralda|Suyou|Kagura|Kimmy|Badang,Carmilla|Alice|Lylia|Obsidia|Paquito,Marcel|Freya|Masha|Dyrroth|Chou
+8bb855e6713a,5,bigetron by vitality,red,897,Esmeralda|Nolan|Novaria|Cici|Gloo,Sora|Aulus|Lylia|Paquito|Atlas,Masha|Kalea|Alice|Dyrroth|Lesley,Marcel|Fanny|Selena|Valir|Valentina
+e2469a6d7f9f,1,alter ego,blue,796,Sora|Hirara|Valentina|Paquito|Carmilla,Atlas|Suyou|Kimmy|Cici|Gloo,Kalea|Marcel|Esmeralda|Phoveus|Obsidia,Aulus|Masha|Freya|Alice|Arlott
+e2469a6d7f9f,2,natus vincere,blue,824,Masha|Paquito|Valir|Chou|Atlas,Alice|Suyou|Zhuxin|Freya|Rafaela,Esmeralda|Kalea|Kimmy|Hirara|Carmilla,Aulus|Marcel|Valentina|Estes|Lylia
+e2469a6d7f9f,3,natus vincere,red,1286,Freya|Paquito|Zhuxin|Chou|Belerick,Sora|Hirara|Valir|Clint|Masha,Marcel|Kalea|Atlas|Phoveus|Obsidia,Aulus|Esmeralda|Nolan|Khaleed|Valentina
+e2469a6d7f9f,4,natus vincere,red,841,Uranus|Nolan|Zhuxin|Obsidia|Hilda,Alice|Hirara|Kimmy|Claude|Marcel,Kalea|Masha|Freya|Cici|Sora,Aulus|Paquito|Esmeralda|Gloo|Atlas
+a1200024d780,1,team liquid id,blue,803,Freya|Hirara|Lylia|Harith|Masha,Uranus|Alice|Kimmy|Cici|Gatotkaca,Fanny|Esmeralda|Eudora|Kalea|Aulus,Zhuxin|Nolan|Paquito|Zetian|Valir
+a1200024d780,2,team liquid id,red,860,Kalea|Aulus|Zhuxin|Bruno|Marcel,Carmilla|Nolan|Selena|Claude|Masha,Fanny|Esmeralda|Eudora|Chou|Alice,Paquito|Lylia|Freya|Cici|Atlas
+a1200024d780,3,bigetron by vitality,red,1019,Yu Zhong|Hirara|Zhuxin|Cici|Atlas,Alice|Nolan|Valir|Paquito|Gloo,Fanny|Esmeralda|Masha|Lylia|Selena,Freya|Kalea|Marcel|Valentina|Moskov
+a1200024d780,4,team liquid id,blue,1371,Atlas|Nolan|Zetian|Harith|Marcel,Yu Zhong|Yi Sun-shin|Novaria|Cici|Gloo,Fanny|Esmeralda|Paquito|Alice|Harley,Masha|Kalea|Freya|Lylia|Zhuxin
+f3938e812f52,1,alter ego,blue,1288,Barats|Suyou|Eudora|Freya|Khaleed,Uranus|Nolan|Valir|Paquito|Marcel,Fanny|Esmeralda|Zhuxin|Selena|Alice,Masha|Kalea|Atlas|Gloo|Hilda
+f3938e812f52,2,bigetron by vitality,red,544,Yu Zhong|Aulus|Zhuxin|Paquito|Khaleed,Freya|Nolan|Yve|Chou|Gloo,Masha|Marcel|Selena|Obsidia|Valir,Atlas|Kalea|Esmeralda|Suyou|Hirara
+f3938e812f52,3,bigetron by vitality,blue,694,Carmilla|Aulus|Kimmy|Paquito|Hylos,Yu Zhong|Nolan|Zhuxin|Chou|Atlas,Fanny|Esmeralda|Marcel|Valentina|Alice,Masha|Freya|Kalea|Estes|Valir
+f3938e812f52,4,alter ego,red,810,Phoveus|Nolan|Zhuxin|Obsidia|Badang,Freya|Suyou|Zetian|Paquito|Atlas,Fanny|Masha|Yve|Uranus|Sora,Kalea|Esmeralda|Eudora|Gloo|Marcel
+f3938e812f52,5,bigetron by vitality,red,1059,Esmeralda|Suyou|Valir|Harith|Khaleed,Alice|Nolan|Yve|Cici|Gloo,Chou|Fanny|Masha|Selena|Claude,Kalea|Zhuxin|Freya|Badang|Atlas
+378de64a961b,1,team liquid id,red,1146,Freya|Suyou|Valir|Chou|Atlas,Belerick|Aulus|Zetian|Cici|Masha,Kalea|Marcel|Nolan|Lylia|Valentina,Paquito|Esmeralda|Zhuxin|Alice|Hirara
+378de64a961b,2,natus vincere,red,1077,Uranus|Aulus|Kimmy|Freya|Gatotkaca,Yu Zhong|Alice|Valir|Cici|Masha,Kalea|Marcel|Nolan|Zetian|Lylia,Paquito|Esmeralda|Zhuxin|Atlas|Belerick
+378de64a961b,3,team liquid id,red,853,Freya|Nolan|Selena|Claude|Atlas,Belerick|Hirara|Estes|Kimmy|Masha,Kalea|Aulus|Marcel|Phoveus|Gloo,Paquito|Esmeralda|Zhuxin|Chou|Uranus
+378de64a961b,4,natus vincere,blue,845,Masha|Suyou|Kimmy|Bruno|Marcel,Freya|Hirara|Zhuxin|Claude|Atlas,Esmeralda|Kalea|Aulus|Gloo|Hilda,Paquito|Cici|Lylia|Nolan|Obsidia
+378de64a961b,5,natus vincere,red,1628,Freya|Nolan|Lylia|Bruno|Gatotkaca,Carmilla|Hirara|Kimmy|Cici|Masha,Kalea|Marcel|Aulus|Belerick|Atlas,Paquito|Esmeralda|Zhuxin|Chou|Uranus
+74efa9f72649,1,team liquid id,blue,897,Alice|Hirara|Zhuxin|Cici|Masha,Freya|Aulus|Lylia|Obsidia|Belerick,Fanny|Esmeralda|Nolan|Paquito|Bruno,Kalea|Marcel|Atlas|Phoveus|Estes
+74efa9f72649,2,bigetron by vitality,red,905,Freya|Aulus|Kimmy|Gatotkaca|X.Borg,Phoveus|Hirara|Yve|Cici|Masha,Fanny|Nolan|Esmeralda|Paquito|Chou,Kalea|Marcel|Zhuxin|Estes|Atlas
+74efa9f72649,3,bigetron by vitality,blue,1213,Freya|Aulus|Lylia|Obsidia|Gatotkaca,Phoveus|Hirara|Zhuxin|Lesley|Gloo,Fanny|Nolan|Esmeralda|Cici|Paquito,Kalea|Marcel|Masha|Bruno|Atlas
+74efa9f72649,4,team liquid id,blue,1021,Alice|Hirara|Lylia|Kimmy|Atlas,Esmeralda|Aulus|Zhuxin|Chou|Gloo,Fanny|Nolan|Freya|Suyou|Lesley,Kalea|Marcel|Masha|Cici|Bruno
+74efa9f72649,5,bigetron by vitality,red,875,Esmeralda|Aulus|Zhuxin|Obsidia|Minotaur,Yu Zhong|Harley|Yve|Freya|Atlas,Fanny|Nolan|Masha|Suyou|Alice,Kalea|Marcel|Hirara|Cici|Gloo
+74efa9f72649,6,team liquid id,blue,698,Belerick|Suyou|Estes|Kimmy|Kalea,Benedetta|Alice|Lylia|Cici|Atlas,Fanny|Nolan|Freya|Yu Zhong|Harley,Marcel|Masha|Hirara|Aulus|Zhuxin
+74efa9f72649,7,bigetron by vitality,red,1060,Barats|Hirara|Rafaela|Kimmy|Atlas,Yu Zhong|Harley|Novaria|Clint|Masha,Fanny|Nolan|Freya|Yve|Lylia,Kalea|Marcel|Estes|Belerick|Alice
+ea2bbdb0d4ac,1,bigetron by vitality,red,880,Phoveus|Lancelot|Kimmy|Paquito|Atlas,Sora|Nolan|Selena|Freya|Gloo,Masha|Fanny|Esmeralda|Alice|Yu Zhong,Kalea|Marcel|Zhuxin|Hirara|Valir
+ea2bbdb0d4ac,2,natus vincere,blue,1212,Belerick|Paquito|Lylia|Freya|Carmilla,Phoveus|Hirara|Zhuxin|Brody|Atlas,Fanny|Esmeralda|Nolan|Chou|Cici,Marcel|Kalea|Masha|Alice|Uranus
+ea2bbdb0d4ac,3,bigetron by vitality,red,1211,Sora|Hirara|Zhuxin|Esmeralda|Gatotkaca,Yu Zhong|Aulus|Yve|Freya|Atlas,Masha|Fanny|Nolan|Harley|Lesley,Kalea|Marcel|Paquito|Phoveus|Alice
+ea2bbdb0d4ac,4,natus vincere,blue,1768,Alice|Hirara|Zhuxin|Freya|Gloo,Phoveus|Nolan|Selena|Cici|Atlas,Fanny|Yu Zhong|Esmeralda|Zetian|Paquito,Marcel|Kalea|Masha|Belerick|Uranus
+ea2bbdb0d4ac,5,natus vincere,red,883,Atlas|Paquito|Zhuxin|Bruno|Carmilla,Alice|Nolan|Selena|Clint|Gloo,Masha|Yu Zhong|Freya|Chou|Lesley,Kalea|Marcel|Esmeralda|Belerick|Barats
+ea2bbdb0d4ac,6,bigetron by vitality,red,838,Uranus|Nolan|Zhuxin|Moskov|Hilda,Sora|Fanny|Yve|Brody|Marcel,Masha|Yu Zhong|Freya|Lesley|Bruno,Kalea|Paquito|Atlas|Badang|Khufra
+ea2bbdb0d4ac,7,bigetron by vitality,blue,1379,Atlas|Paquito|Lylia|Obsidia|Carmilla,Sora|Hirara|Zhuxin|Chou|Gloo,Fanny|Yu Zhong|Freya|Lesley|Clint,Kalea|Marcel|Masha|Belerick|Bruno
+c8eae930b701,1,evos,blue,1011,Dyrroth|Paquito|Eudora|Melissa|Belerick,Esmeralda|Hirara|Kadita|Claude|Tigreal,Atlas|Selena|Mathilda|Lylia|Novaria,Freya|Marcel|Uranus|Alice|Gloo
+c8eae930b701,2,evos,red,1480,Uranus|Paquito|Eudora|Clint|Rafaela,Sora|Fredrinn|Valentina|Brody|Mathilda,Freya|Melissa|Atlas|Arlott|Barats,Marcel|Esmeralda|Hirara|Yi Sun-shin|Nolan
+015681b49a8a,1,alter ego,red,1362,Barats|Hirara|Lylia|Claude|Valentina,Esmeralda|Paquito|Kimmy|Moskov|Atlas,Freya|Fanny|Melissa|Uranus|Alice,Phoveus|Marcel|Kaja|Belerick|Mathilda
+015681b49a8a,2,alter ego,blue,687,Barats|Paquito|Eudora|Brody|Chou,Carmilla|Hirara|Cecilion|Melissa|Belerick,Fanny|Marcel|Uranus|Alice|Sora,Freya|Atlas|Esmeralda|Mathilda|Rafaela
+d633172898cd,1,geek fam id,red,650,Uranus|Paquito|Novaria|Melissa|Minotaur,Freya|Nolan|Eudora|Brody|Kaja,Atlas|Marcel|Belerick|Mathilda|Gloo,Phoveus|Barats|Hirara|Zhuxin|Selena
+d633172898cd,2,team liquid id,blue,645,Barats|Hirara|Zhuxin|Claude|Carmilla,Alice|Yi Sun-shin|Odette|Masha|Chip,Paquito|Atlas|Eudora|Uranus|Esmeralda,Freya|Melissa|Marcel|Selena|Lylia
+d633172898cd,3,team liquid id,blue,755,Barats|Hirara|Selena|Claude|Belerick,Carmilla|Yi Sun-shin|Odette|Masha|Chip,Paquito|Atlas|Kaja|Uranus|Esmeralda,Freya|Marcel|Melissa|Zhuxin|Lylia
+895206f7e342,1,rrq hoshi,blue,842,Ruby|Paquito|Rafaela|Brody|Gloo,Uranus|Hirara|Lylia|Moskov|Minotaur,Atlas|Selena|Barats|Novaria|Zhuxin,Freya|Melissa|Marcel|Harley|Yi Sun-shin
+895206f7e342,2,dewa united esports,blue,1182,Alice|Hirara|Eudora|Claude|Belerick,Uranus|Paquito|Zhuxin|Brody|Gatotkaca,Atlas|Selena|Barats|Minotaur|Novaria,Freya|Melissa|Marcel|Mathilda|Rafaela
+895206f7e342,3,rrq hoshi,blue,1351,Uranus|Nolan|Lunox|Claude|Belerick,Esmeralda|Harley|Eudora|Moskov|Ruby,Atlas|Selena|Paquito|Minotaur|Novaria,Freya|Melissa|Hirara|Mathilda|Rafaela
+b3ff678d6751,1,natus vincere,blue,656,Uranus|Hirara|Selena|Clint|Minotaur,Esmeralda|Paquito|Valentina|Claude|Belerick,Atlas|Marcel|Barats|Novaria|Eudora,Freya|Melissa|Fanny|Gatotkaca|Chou
+b3ff678d6751,2,evos,blue,830,Barats|Suyou|Eudora|Melissa|Rafaela,Alice|Hirara|Zhuxin|Miya|Belerick,Atlas|Marcel|Paquito|Claude|Lylia,Freya|Fanny|Uranus|Harley|Nolan
+b3ff678d6751,3,natus vincere,blue,1253,Uranus|Nolan|Lylia|Melissa|Minotaur,Lapu-Lapu|Hirara|Novaria|Claude|Belerick,Atlas|Marcel|Paquito|Esmeralda|Valentina,Freya|Fanny|Eudora|Rafaela|Mathilda
+ba106a262a03,1,team liquid id,blue,857,Barats|Hirara|Zetian|Moskov|Carmilla,Esmeralda|Nolan|Lylia|Melissa|Belerick,Paquito|Atlas|Selena|Zhuxin|Eudora,Freya|Marcel|Claude|Gloo|Novaria
+ba106a262a03,2,team liquid id,red,687,Uranus|Paquito|Zhuxin|Melissa|Minotaur,Arlott|Harley|Lunox|Freya|Chou,Belerick|Marcel|Selena|Novaria|Zetian,Atlas|Barats|Hirara|Phoveus|Esmeralda
+4c4bb94dc64b,1,bigetron by vitality,blue,1076,Uranus|Hayabusa|Novaria|Ixia|Mathilda,Barats|Ling|Kimmy|Brody|Kaja,Atlas|Paquito|Marcel|Eudora|Vexana,Freya|Fanny|Hirara|Melissa|Hanabi
+4c4bb94dc64b,2,geek fam id,red,1337,Barats|Paquito|Selena|Chou|Mathilda,Alice|Hirara|Eudora|Masha|Chip,Freya|Marcel|Uranus|Kaja|Belerick,Atlas|Fanny|Melissa|Novaria|Claude
+4c4bb94dc64b,3,bigetron by vitality,blue,663,Ruby|Suyou|Novaria|Brody|Marcel,Uranus|Harley|Zhuxin|Melissa|Mathilda,Atlas|Chip|Paquito|Guinevere|Eudora,Freya|Fanny|Hirara|Hayabusa|Nolan
+542fd862b057,1,onic,red,881,Dyrroth|Hirara|Zhuxin|Brody|Belerick,Uranus|Harley|Rafaela|Melissa|Gatotkaca,Fanny|Freya|Marcel|Valentina|Hylos,Atlas|Paquito|Kaja|Mathilda|Minotaur
+542fd862b057,2,onic,red,1034,Alice|Fanny|Novaria|Moskov|Marcel,Ruby|Yi Sun-shin|Eudora|Paquito|Badang,Freya|Melissa|Belerick|Mathilda|Harley,Kaja|Barats|Atlas|Phoveus|Brody
+a184c7448901,1,natus vincere,blue,1532,Barats|Yi Sun-shin|Selena|Melissa|Minotaur,Belerick|Harley|Novaria|Claude|Rafaela,Paquito|Atlas|Marcel|Uranus|Hanzo,Freya|Fanny|Hirara|Nolan|Ling
+a184c7448901,2,natus vincere,red,1358,Barats|Paquito|Eudora|Claude|Chip,Esmeralda|Hirara|Novaria|Moskov|Belerick,Atlas|Melissa|Freya|Rafaela|Mathilda,Selena|Fanny|Zhuxin|Marcel|Gloo
+5541f739fcaa,1,bigetron by vitality,red,708,Uranus|Nolan|Selena|Brody|Marcel,Alice|Hirara|Eudora|Claude|Belerick,Freya|Paquito|Melissa|Lunox|Atlas,Novaria|Barats|Fanny|Moskov|Miya
+5541f739fcaa,2,bigetron by vitality,blue,1410,Uranus|Hirara|Valentina|Clint|Mathilda,Sora|Nolan|Selena|Brody|Minotaur,Atlas|Melissa|Paquito|Belerick|Gloo,Novaria|Barats|Freya|Moskov|Zhuxin
+f59a0e759ce4,1,team liquid id,red,990,Uranus|Suyou|Lylia|Melissa|Marcel,Barats|Hirara|Selena|Brody|Mathilda,Rafaela|Novaria|Eudora|Claude|Moskov,Paquito|Atlas|Freya|Hanzo|Zhuxin
+f59a0e759ce4,2,team liquid id,blue,1132,Esmeralda|Fanny|Eudora|Melissa|Hylos,Uranus|Suyou|Valentina|Claude|Marcel,Rafaela|Paquito|Novaria|Selena|Zetian,Freya|Hirara|Atlas|Belerick|Gloo
+9ed83db7d5e4,1,natus vincere,blue,1402,Belerick|Hirara|Lylia|Claude|Gloo,Barats|Paquito|Selena|Moskov|Minotaur,Chip|Fanny|Marcel|Eudora|Melissa,Freya|Atlas|Novaria|Valentina|Rafaela
+9ed83db7d5e4,2,geek fam id,blue,1239,Esmeralda|Hirara|Valentina|Claude|Belerick,Barats|Paquito|Eudora|Brody|Ruby,Fanny|Chip|Marcel|Kaja|Minotaur,Freya|Novaria|Atlas|Gloo|Lylia
+9ed83db7d5e4,3,natus vincere,blue,1097,Uranus|Hirara|Pharsa|Melissa|Marcel,Ruby|Paquito|Vexana|Brody|Belerick,Fanny|Chip|Eudora|Gord|Valentina,Freya|Atlas|Novaria|Lylia|Selena
+d535f52c028c,1,onic,blue,770,Barats|Harley|Selena|Freya|Badang,Esmeralda|Hirara|Kadita|Melissa|Ruby,Atlas|Paquito|Zhuxin|Uranus|Phoveus,Marcel|Fanny|Yi Sun-shin|Claude|Brody
+d535f52c028c,2,onic,red,1800,Terizla|Hirara|Novaria|Clint|Belerick,Barats|Harley|Rafaela|Claude|Chip,Freya|Uranus|Melissa|Moskov|Eudora,Marcel|Atlas|Paquito|Carmilla|Brody
+9df6c3ba28e7,1,alter ego,blue,640,Valentina|Hirara|Lunox|Brody|Kaja,Uranus|Nolan|Eudora|Paquito|Gloo,Marcel|Barats|Fanny|Moskov|Rafaela,Freya|Melissa|Atlas|Mathilda|Minotaur
+9df6c3ba28e7,2,alter ego,red,810,Uranus|Hirara|Novaria|Brody|Khufra,Sora|Fanny|Mathilda|Melissa|Kalea,Freya|Paquito|Barats|Dyrroth|Ruby,Kaja|Atlas|Selena|Badang|Chou
+f93e1c37773d,1,bigetron by vitality,blue,1229,Barats|Fanny|Selena|Claude|Minotaur,Belerick|Hirara|Lylia|Brody|Mathilda,Novaria|Atlas|Paquito|Vexana|Uranus,Freya|Marcel|Melissa|Badang|Chou
+f93e1c37773d,2,onic,blue,1372,Dyrroth|Fanny|Eudora|Claude|Atlas,Uranus|Hirara|Selena|Moskov|Gatotkaca,Paquito|Novaria|Mathilda|Badang|Gloo,Freya|Melissa|Marcel|Ruby|Lylia
+f93e1c37773d,3,bigetron by vitality,blue,1166,Uranus|Hirara|Valentina|Brody|Atlas,Belerick|Fanny|Selena|Claude|Rafaela,Paquito|Novaria|Mathilda|Gloo|Gatotkaca,Freya|Marcel|Melissa|Vexana|Lylia
+9f51943827de,1,evos,blue,863,Uranus|Fanny|Eudora|Claude|Marcel,Ruby|Hirara|Rafaela|Melissa|Belerick,Novaria|Paquito|Gloo|Selena|Barats,Freya|Chip|Atlas|Nolan|Harley
+9f51943827de,2,evos,red,754,Barats|Paquito|Selena|Brody|Badang,Freya|Hanzo|Rafaela|Melissa|Carmilla,Uranus|Marcel|Hirara|Gloo|Belerick,Chip|Atlas|Novaria|Kaja|Mathilda
+b6a47dc61882,1,bigetron by vitality,red,1026,Uranus|Harley|Novaria|Claude|Belerick,Ruby|Paquito|Pharsa|Melissa|Rafaela,Freya|Marcel|Atlas|Lylia|Eudora,Fanny|Mathilda|Selena|Barats|Nolan
+b6a47dc61882,2,bigetron by vitality,red,801,Uranus|Suyou|Novaria|Melissa|Rafaela,Belerick|Hirara|Pharsa|Claude|Chip,Freya|Marcel|Atlas|Lylia|Eudora,Fanny|Mathilda|Selena|Harley|Nolan
+8077a93775f1,1,dewa united esports,blue,798,Arlott|Hanzo|Selena|Melissa|Belerick,Terizla|Paquito|Eudora|Brody|Kalea,Marcel|Barats|Chip|Esmeralda|Uranus,Freya|Atlas|Hirara|Sora|Alice
+8077a93775f1,2,dewa united esports,red,638,Arlott|Hirara|Selena|Moskov|Gatotkaca,Uranus|Suyou|Lylia|Melissa|Gloo,Freya|Barats|Chip|Eudora|Marcel,Fanny|Atlas|Novaria|Brody|Claude
+69efdd2bffb4,1,team liquid id,blue,789,Barats|Hirara|Selena|Claude|Gloo,Belerick|Suyou|Lylia|Paquito|Mathilda,Marcel|Novaria|Fanny|Brody|Obsidia,Freya|Melissa|Uranus|Atlas|Rafaela
+69efdd2bffb4,2,onic,red,1063,Barats|Paquito|Selena|Hanabi|Gloo,Carmilla|Hirara|Mathilda|Moskov|Belerick,Marcel|Fanny|Melissa|Brody|Obsidia,Uranus|Atlas|Freya|Rafaela|Claude
+69efdd2bffb4,3,team liquid id,blue,1314,Barats|Paquito|Selena|Claude|Rafaela,Uranus|Hayabusa|Mathilda|Brody|Belerick,Marcel|Novaria|Fanny|Harley|Suyou,Freya|Melissa|Hirara|Esmeralda|Atlas
+f92febd3edec,1,alter ego,blue,1595,Hilda|Hirara|Zhuxin|Claude|Badang,Belerick|Harley|Lylia|Moskov|Marcel,Novaria|Selena|Atlas|Brody|Barats,Freya|Paquito|Melissa|Uranus|Esmeralda
+f92febd3edec,2,alter ego,red,1042,Barats|Yi Sun-shin|Eudora|Brody|Minotaur,Carmilla|Paquito|Novaria|Miya|Belerick,Melissa|Freya|Selena|Hanzo|Uranus,Fanny|Atlas|Marcel|Mathilda|Hirara
+19c35253a9a3,1,bigetron by vitality,blue,653,Ruby|Hirara|Eudora|Moskov|Gatotkaca,Uranus|Nolan|Lylia|Claude|Atlas,Selena|Marcel|Novaria|Fanny|Harley,Freya|Melissa|Paquito|Belerick|Chip
+19c35253a9a3,2,rrq hoshi,red,632,Uranus|Hirara|Eudora|Moskov|Gloo,Hylos|Harley|Novaria|Claude|Marcel,Freya|Selena|Fanny|Belerick|Barats,Paquito|Melissa|Atlas|Rafaela|Chip
+19c35253a9a3,3,bigetron by vitality,blue,1109,Barats|Paquito|Valentina|Brody|Rafaela,Atlas|Hirara|Lylia|Miya|Mathilda,Selena|Fanny|Novaria|Belerick|Carmilla,Freya|Uranus|Melissa|Moskov|Gloo
+a9173fbc7875,1,natus vincere,blue,1452,Sora|Nolan|Selena|Miya|Marcel,Uranus|Hirara|Eudora|Claude|Badang,Fanny|Novaria|Mathilda|Rafaela|Gloo,Freya|Melissa|Paquito|Barats|Belerick
+a9173fbc7875,2,natus vincere,red,848,Uranus|Hirara|Pharsa|Claude|Belerick,Barats|Harley|Eudora|Melissa|Gloo,Freya|Fanny|Marcel|Mathilda|Rafaela,Paquito|Selena|Novaria|Lylia|Vexana
+a6b506e05c51,1,rrq hoshi,red,708,Uranus|Fanny|Selena|Clint|Badang,Esmeralda|Hirara|Rafaela|Brody|Hylos,Paquito|Freya|Melissa|Ruby|Moskov,Mathilda|Marcel|Atlas|Belerick|Gloo
+a6b506e05c51,2,rrq hoshi,red,1653,Uranus|Hirara|Zetian|Moskov|Belerick,Barats|Paquito|Eudora|Melissa|Gloo,Freya|Atlas|Rafaela|Esmeralda|Ruby,Mathilda|Marcel|Chip|Novaria|Lylia
+e9cd04395d63,1,alter ego,blue,807,Carmilla|Hirara|Selena|Claude|Belerick,Barats|Nolan|Rafaela|Paquito|Gloo,Marcel|Novaria|Fanny|Brody|Moskov,Freya|Melissa|Atlas|Uranus|Esmeralda
+e9cd04395d63,2,team liquid id,red,785,Freya|Hirara|Zetian|Claude|Belerick,Phoveus|Harley|Eudora|Melissa|Mathilda,Marcel|Rafaela|Paquito|Fanny|Nolan,Novaria|Atlas|Selena|Chip|Lylia
+e9cd04395d63,3,team liquid id,red,714,Paquito|Hirara|Eudora|Moskov|Hylos,Uranus|Fanny|Luo Yi|Melissa|Minotaur,Rafaela|Marcel|Barats|Zhuxin|Belerick,Atlas|Novaria|Freya|Chip|Selena
+d8e9120af3fe,1,natus vincere,blue,863,Atlas|Paquito|Valentina|Melissa|Mathilda,Belerick|Hirara|Angela|Claude|Gatotkaca,Novaria|Fanny|Arlott|Uranus|Rafaela,Freya|Marcel|Selena|Esmeralda|Barats
+d8e9120af3fe,2,natus vincere,blue,917,Atlas|Hirara|Eudora|Moskov|Mathilda,Valentina|Paquito|Selena|Claude|Belerick,Novaria|Arlott|Fanny|Esmeralda|Rafaela,Freya|Marcel|Melissa|Hanabi|Miya
+fe6cc55ff10a,1,team liquid id,blue,829,Belerick|Paquito|Zetian|Claude|Atlas,Uranus|Suyou|Faramis|Karrie|Gloo,Rafaela|Marcel|Eudora|Moskov|Miya,Freya|Hirara|Melissa|Fanny|Lylia
+fe6cc55ff10a,2,team liquid id,red,730,Barats|Paquito|Novaria|Miya|Gloo,Belerick|Suyou|Lylia|Melissa|Chip,Rafaela|Marcel|Eudora|Uranus|Esmeralda,Hirara|Freya|Atlas|Claude|Mathilda
+30c94cb28a5e,1,dewa united esports,blue,825,Sora|Yi Sun-shin|Eudora|Paquito|Minotaur,Belerick|Hirara|Selena|Clint|Rafaela,Marcel|Barats|Atlas|Uranus|Valentina,Freya|Arlott|Melissa|Esmeralda|Alice
+30c94cb28a5e,2,onic,red,1114,Sora|Yi Sun-shin|Valentina|Miya|Belerick,Alice|Fanny|Zhuxin|Claude|Atlas,Freya|Marcel|Melissa|Esmeralda|Barats,Paquito|Arlott|Hirara|Hanabi|Brody
+30c94cb28a5e,3,dewa united esports,blue,785,Ruby|Nolan|Eudora|Melissa|Belerick,Uranus|Hirara|Novaria|Claude|Hylos,Marcel|Fanny|Atlas|Minotaur|Mathilda,Freya|Paquito|Arlott|Yi Sun-shin|Rafaela
+1b5d3133484c,1,bigetron by vitality,red,993,Esmeralda|Hirara|Eudora|Brody|Gloo,Uranus|Yi Sun-shin|Lylia|Moskov|Belerick,Freya|Atlas|Marcel|Fanny|Nolan,Selena|Paquito|Melissa|Minotaur|Mathilda
+1b5d3133484c,2,evos,blue,1865,Barats|Nolan|Valentina|Melissa|Hylos,Atlas|Hirara|Selena|Claude|Rafaela,Uranus|Mathilda|Marcel|Gatotkaca|Ruby,Freya|Paquito|Belerick|Gloo|Minotaur
+1b5d3133484c,3,evos,blue,938,Gloo|Paquito|Lylia|Obsidia|Hylos,Belerick|Fanny|Selena|Moskov|Chou,Uranus|Mathilda|Marcel|Gatotkaca|Minotaur,Freya|Melissa|Atlas|Barats|Rafaela
+f4fb29d7cfa4,1,alter ego,blue,983,Barats|Hirara|Cecilion|Paquito|Carmilla,Belerick|Hanzo|Zhuxin|Melissa|Rafaela,Chip|Marcel|Novaria|Uranus|Nolan,Fanny|Freya|Atlas|Gloo|Valentina
+f4fb29d7cfa4,2,alter ego,blue,1451,Uranus|Hirara|Rafaela|Obsidia|Hylos,Sora|Yi Sun-shin|Kimmy|Masha|Atlas,Chip|Marcel|Novaria|Kalea|Estes,Fanny|Freya|Melissa|Paquito|Claude
+af4a861df7c9,1,natus vincere,blue,834,Barats|Hirara|Pharsa|Brody|Khaleed,Uranus|Paquito|Lylia|Miya|Belerick,Marcel|Atlas|Melissa|Gloo|Carmilla,Freya|Rafaela|Angela|Mathilda|Eudora
+af4a861df7c9,2,natus vincere,blue,1339,Esmeralda|Paquito|Eudora|Melissa|Ruby,Uranus|Hirara|Novaria|Moskov|Gatotkaca,Marcel|Atlas|Belerick|Miya|Gloo,Rafaela|Angela|Freya|Chip|Mathilda
+b10be1a854cd,1,onic,blue,1490,Barats|Hirara|Rafaela|Moskov|Chou,Uranus|Suyou|Lylia|Obsidia|Belerick,Selena|Paquito|Atlas|Nolan|Fanny,Freya|Marcel|Melissa|Valentina|Zhuxin
+b10be1a854cd,2,onic,red,824,Alice|Harley|Eudora|Brody|Belerick,Uranus|Paquito|Zhuxin|Miya|Gloo,Freya|Melissa|Selena|Sora|Ruby,Fanny|Marcel|Atlas|Hirara|Nolan
+c1b8f4c41570,1,alter ego,red,678,Atlas|Nolan|Eudora|Obsidia|Belerick,Uranus|Hirara|Selena|Miya|Hylos,Freya|Paquito|Melissa|Gloo|Claude,Mathilda|Marcel|Fanny|Lylia|Novaria
+c1b8f4c41570,2,alter ego,red,655,Esmeralda|Paquito|Lylia|Claude|Belerick,Atlas|Hirara|Selena|Miya|Badang,Freya|Uranus|Melissa|Barats|Carmilla,Mathilda|Marcel|Fanny|Rafaela|Gloo
+899611f22137,1,geek fam id,blue,820,Alice|Hirara|Kimmy|Obsidia|Belerick,Dyrroth|Paquito|Rafaela|Claude|Atlas,Melissa|Fanny|Barats|Harley|Yi Sun-shin,Freya|Masha|Marcel|Miya|Moskov
+899611f22137,2,onic,red,1002,Phoveus|Yi Sun-shin|Kimmy|Minsitthar|Belerick,Esmeralda|Fanny|Lylia|Claude|Marcel,Freya|Melissa|Hirara|Barats|Miya,Masha|Paquito|Atlas|Ruby|Mathilda
+899611f22137,3,geek fam id,blue,842,Belerick|Hirara|Kimmy|Obsidia|Chou,Atlas|Nolan|Lylia|Moskov|Gatotkaca,Fanny|Melissa|Barats|Brody|Miya,Freya|Masha|Paquito|Marcel|Mathilda
+c30efdce6227,1,team liquid id,blue,768,Minotaur|Paquito|Zetian|Melissa|Gloo,Barats|Guinevere|Selena|Clint|Carmilla,Mathilda|Fanny|Atlas|Nolan|Moskov,Freya|Hirara|Uranus|Zhuxin|Novaria
+c30efdce6227,2,team liquid id,red,1148,Minotaur|Paquito|Rafaela|Miya|Carmilla,Hylos|Hirara|Selena|Granger|Gloo,Mathilda|Fanny|Melissa|Barats|Belerick,Uranus|Freya|Atlas|Vexana|Zhuxin
+2056660ff9e6,1,alter ego,blue,1160,Atlas|Nolan|Eudora|Obsidia|Gloo,Paquito|Hirara|Angela|Miya|Belerick,Chip|Marcel|Kaja|Rafaela|Uranus,Freya|Selena|Melissa|Barats|Esmeralda
+2056660ff9e6,2,alter ego,blue,692,Esmeralda|Hirara|Valentina|Miya|Atlas,Uranus|Yi Sun-shin|Rafaela|Paquito|Gatotkaca,Chip|Angela|Marcel|Hylos|Kaja,Freya|Melissa|Selena|Obsidia|Brody
+2d7fe645a6c6,1,natus vincere,blue,1404,Minotaur|Hirara|Selena|Miya|Gatotkaca,Barats|Paquito|Lylia|Obsidia|Belerick,Rafaela|Fanny|Freya|Gloo|Mathilda,Melissa|Atlas|Marcel|Uranus|Carmilla
+2d7fe645a6c6,2,natus vincere,red,1204,Dyrroth|Paquito|Selena|Obsidia|Gatotkaca,Esmeralda|Hirara|Cecilion|Moskov|Carmilla,Freya|Melissa|Gloo|Barats|Miya,Belerick|Atlas|Marcel|Uranus|Minotaur
+3c0e4d9f71d1,1,team liquid id,blue,923,Alice|Hirara|Novaria|Obsidia|Gloo,Minotaur|Paquito|Rafaela|Claude|Carmilla,Atlas|Melissa|Freya|Miya|Brody,Kimmy|Masha|Marcel|Belerick|Barats
+3c0e4d9f71d1,2,team liquid id,red,800,Yu Zhong|Hanzo|Eudora|Claude|Belerick,Minotaur|Paquito|Selena|Miya|Carmilla,Melissa|Freya|Hirara|Moskov|Rafaela,Kimmy|Masha|Atlas|Marcel|Barats
+6bfcf0751a91,1,alter ego,blue,977,Carmilla|Suyou|Rafaela|Melissa|Belerick,Barats|Nolan|Eudora|Paquito|Gloo,Selena|Atlas|Hirara|Yi Sun-shin|Miya,Freya|Fanny|Marcel|Cecilion|Harley
+6bfcf0751a91,2,alter ego,red,1626,Esmeralda|Harley|Eudora|Melissa|Atlas,Hilda|Hirara|Valentina|Obsidia|Badang,Freya|Paquito|Uranus|Gloo|Minotaur,Fanny|Marcel|Selena|Barats|Chou
+829995c31f90,1,geek fam id,blue,663,Barats|Paquito|Selena|Moskov|Badang,Belerick|Suyou|Cecilion|Obsidia|Carmilla,Chip|Kimmy|Atlas|Nolan|Minotaur,Fanny|Hirara|Freya|Chou|Miya
+829995c31f90,2,geek fam id,red,746,Belerick|Paquito|Eudora|Claude|Chou,Terizla|Guinevere|Cecilion|Obsidia|Carmilla,Chip|Kimmy|Hirara|Sora|Barats,Fanny|Atlas|Freya|Lylia|Selena
+b3149a29c44c,1,evos,blue,832,Carmilla|Hirara|Pharsa|Obsidia|Kalea,Minotaur|Paquito|Eudora|Bruno|Gatotkaca,Selena|Atlas|Mathilda|Esmeralda|Miya,Freya|Arlott|Uranus|Cecilion|Barats
+b3149a29c44c,2,evos,blue,1016,Cici|Nolan|Kimmy|Paquito|Gatotkaca,Minotaur|Guinevere|Zhuxin|Obsidia|Chou,Selena|Atlas|Carmilla|Lukas|Mathilda,Freya|Arlott|Yi Sun-shin|Zetian|Lylia
+471f4f7d49db,1,dewa united esports,red,714,Sora|Hirara|Selena|Bruno|Belerick,Aulus|Paquito|Zhuxin|Obsidia|Carmilla,Freya|Arlott|Yi Sun-shin|Rafaela|Marcel,Fanny|Atlas|Minotaur|Esmeralda|Gatotkaca
+471f4f7d49db,2,rrq hoshi,blue,1253,Freya|Fredrinn|Rafaela|Miya|Belerick,Cici|Paquito|Eudora|Obsidia|Hylos,Arlott|Minotaur|Yi Sun-shin|Phoveus|Aulus,Atlas|Carmilla|Fanny|Esmeralda|Chip
+471f4f7d49db,3,dewa united esports,blue,1331,Uranus|Paquito|Eudora|Brody|Minotaur,Aulus|Fanny|Zetian|Claude|Belerick,Arlott|Yi Sun-shin|Obsidia|Zhuxin|Selena,Atlas|Carmilla|Freya|Esmeralda|Miya
+dcbdd154617f,1,natus vincere,blue,818,Phoveus|Hirara|Valentina|Obsidia|Gatotkaca,Atlas|Paquito|Kagura|Miya|Gloo,Uranus|Freya|Minotaur|Selena|Eudora,Kimmy|Rafaela|Carmilla|Sora|Barats
+dcbdd154617f,2,natus vincere,blue,1494,Cici|Hirara|Zhuxin|Miya|Gatotkaca,Arlott|Nolan|Selena|Moskov|Marcel,Paquito|Freya|Atlas|Obsidia|Uranus,Kimmy|Carmilla|Rafaela|Eudora|Valentina
+e610d9a32831,1,rrq hoshi,blue,925,Atlas|Alpha|Zetian|Obsidia|Rafaela,Esmeralda|Suyou|Valentina|Miya|Marcel,Selena|Hirara|Paquito|Nolan|Carmilla,Freya|Minotaur|Fanny|Eudora|Fredrinn
+e610d9a32831,2,alter ego,red,677,Edith|Hirara|Lylia|Obsidia|Carmilla,Uranus|Paquito|Eudora|Moskov|Gloo,Freya|Selena|Atlas|Nolan|Yi Sun-shin,Alpha|Rafaela|Fanny|Zetian|Cecilion
+e610d9a32831,3,alter ego,blue,1010,Arlott|Fredrinn|Zetian|Miya|Atlas,Uranus|Nolan|Rafaela|Hanabi|Gloo,Selena|Hirara|Paquito|Obsidia|Moskov,Freya|Alpha|Fanny|Chip|Mathilda
+19c6b3a8717f,1,team liquid id,red,750,Carmilla|Paquito|Rafaela|Brody|Kalea,Belerick|Hirara|Zhuxin|Claude|Gatotkaca,Freya|Uranus|Minotaur|Valentina|Lylia,Mathilda|Fanny|Atlas|Nolan|Obsidia
+19c6b3a8717f,2,team liquid id,red,603,Kalea|Paquito|Selena|Cici|Minotaur,Belerick|Hirara|Zetian|Miya|Gatotkaca,Freya|Uranus|Carmilla|Zhuxin|Lylia,Mathilda|Fanny|Atlas|Nolan|Obsidia
+c74d8232860f,1,dewa united esports,red,1087,Barats|Harley|Selena|Karrie|Gloo,Aulus|Saber|Vexana|Obsidia|Minotaur,Arlott|Freya|Carmilla|Fanny|Zhuxin,Paquito|Hirara|Atlas|Cici|Miya
+c74d8232860f,2,dewa united esports,blue,868,Freya|Harley|Rafaela|Miya|Hylos,Lukas|Saber|Eudora|Obsidia|Minotaur,Arlott|Aulus|Fanny|Sora|Zhuxin,Paquito|Hirara|Carmilla|Barats|Esmeralda
+f6e2f1b37bdb,1,onic,red,1210,Barats|Hayabusa|Valentina|Obsidia|Minotaur,Alice|Nolan|Cecilion|Miya|Carmilla,Freya|Uranus|Hirara|Esmeralda|Paquito,Mathilda|Atlas|Fanny|Lylia|Zetian
+f6e2f1b37bdb,2,onic,red,1005,Lukas|Nolan|Novaria|Moskov|Minotaur,Sora|Yi Sun-shin|Cecilion|Obsidia|Carmilla,Freya|Uranus|Hirara|Harley|Barats,Mathilda|Atlas|Fanny|Valentina|Esmeralda
+d1665f44dc54,1,team liquid id,blue,1266,Badang|Harley|Kimmy|Freya|Hylos,Minotaur|Paquito|Zhuxin|Claude|Belerick,Hirara|Uranus|Selena|Gloo|Carmilla,Obsidia|Guinevere|Esmeralda|Aulus|Lukas
+d1665f44dc54,2,evos,red,1323,Aulus|Lukas|Valentina|Moskov|Carmilla,Minotaur|Nolan|Novaria|Claude|Atlas,Freya|Hirara|Paquito|Zhuxin|Lylia,Obsidia|Guinevere|Rafaela|Cecilion|Bruno
+d1665f44dc54,3,evos,blue,828,Hilda|Alice|Cecilion|Obsidia|Carmilla,Minotaur|Harley|Valentina|Claude|Belerick,Hirara|Uranus|Freya|Fanny|Nolan,Guinevere|Aulus|Paquito|Lukas|Fredrinn
+c5cf1df23daa,1,bigetron by vitality,blue,1043,Arlott|Alice|Kimmy|Freya|Minotaur,Lukas|Aulus|Zhuxin|Cici|Gloo,Fanny|Atlas|Valentina|Phoveus|Obsidia,Hirara|Masha|Carmilla|Guinevere|Nolan
+c5cf1df23daa,2,geek fam id,red,991,Arlott|Aulus|Faramis|Obsidia|Minotaur,Alice|Hirara|Angela|Lesley|Gloo,Masha|Fanny|Zhuxin|Lukas|Cici,Atlas|Freya|Carmilla|Nolan|Guinevere
+c5cf1df23daa,3,bigetron by vitality,blue,907,Freya|Aulus|Lylia|Obsidia|Belerick,Lukas|Hirara|Selena|Claude|Mathilda,Fanny|Atlas|Zhuxin|Gloo|Gatotkaca,Masha|Carmilla|Minotaur|Valentina|Arlott
+65999669a687,1,team liquid id,blue,612,Alpha|Yi Sun-shin|Zhuxin|Cici|Minotaur,Atlas|Nolan|Yve|Miya|Carmilla,Hirara|Paquito|Freya|Cecilion|Selena,Aulus|Obsidia|Masha|Lukas|Arlott
+65999669a687,2,dewa united esports,blue,918,Alpha|Lukas|Valentina|Claude|Mathilda,Cici|Alice|Zhuxin|Moskov|Carmilla,Hirara|Paquito|Freya|Miya|Esmeralda,Aulus|Obsidia|Masha|Nolan|Fanny
+65999669a687,3,dewa united esports,blue,851,Alice|Fanny|Selena|Claude|Carmilla,Atlas|Nolan|Valentina|Obsidia|Marcel,Hirara|Paquito|Freya|Minotaur|Gloo,Aulus|Lukas|Masha|Arlott|Saber
+83e5f0587ce2,1,natus vincere,blue,921,Arlott|Hirara|Selena|Harith|Atlas,Phoveus|Nolan|Valentina|Miya|Minotaur,Paquito|Aulus|Masha|Marcel|Gloo,Carmilla|Freya|Uranus|Badang|Alice
+83e5f0587ce2,2,alter ego,blue,1045,Aulus|Hayabusa|Yve|Claude|Badang,Cici|Leomord|Zhuxin|Moskov|Masha,Paquito|Hirara|Nolan|Alice|Harley,Carmilla|Freya|Fanny|Uranus|Arlott
+83e5f0587ce2,3,natus vincere,red,683,Freya|Yi Sun-shin|Yve|Claude|Masha,Esmeralda|Aulus|Zhuxin|Cici|Khaleed,Hirara|Nolan|Minotaur|Badang|Rafaela,Carmilla|Fanny|Paquito|Hayabusa|Harley
+f3e979b2b944,1,bigetron by vitality,blue,1164,Esmeralda|Aulus|Eudora|Chou|Minotaur,Dyrroth|Paquito|Lunox|Freya|Rafaela,Atlas|Gloo|Carmilla|Alpha|Lukas,Hirara|Masha|Zhuxin|Cici|Mathilda
+f3e979b2b944,2,rrq hoshi,red,1329,Freya|Fanny|Selena|Chou|Minotaur,Phoveus|Paquito|Rafaela|Aulus|Badang,Masha|Carmilla|Gloo|Eudora|Valentina,Hirara|Atlas|Zhuxin|Alice|Lukas
+f3e979b2b944,3,bigetron by vitality,blue,1004,Lukas|Aulus|Valentina|Obsidia|Gloo,Phoveus|Nolan|Kimmy|Paquito|Minotaur,Atlas|Carmilla|Fanny|Cici|Rafaela,Hirara|Masha|Zhuxin|Mathilda|Alice
+588b2eda1b99,1,geek fam id,red,1553,Barats|Fanny|Zhuxin|Claude|Belerick,Alpha|Alice|Kimmy|Aulus|Gloo,Masha|Carmilla|Atlas|Mathilda|Arlott,Hirara|Nolan|Freya|Nolan|Baxia
+588b2eda1b99,2,dewa united esports,red,975,Uranus|Nolan|Zhuxin|Cici|Gatotkaca,Alice|Aulus|Zetian|Claude|Hylos,Masha|Carmilla|Atlas|Mathilda|Gloo,Hirara|Fanny|Freya|Minotaur|Belerick
+588b2eda1b99,3,geek fam id,red,855,Terizla|Nolan|Zhuxin|Miya|Atlas,Aulus|Hayabusa|Zetian|Claude|Belerick,Masha|Alice|Carmilla|Arlott|Barats,Hirara|Fanny|Freya|Uranus|Esmeralda
+69c3d65cb002,1,team liquid id,red,1145,Atlas|Alpha|Zhuxin|Moskov|Rafaela,Masha|Nolan|Zetian|Claude|Belerick,Paquito|Hirara|Freya|Valentina|Minotaur,Aulus|Lukas|Carmilla|Fanny|Badang
+69c3d65cb002,2,team liquid id,red,804,Badang|Suyou|Zhuxin|Obsidia|Atlas,Masha|Nolan|Zetian|Claude|Gloo,Paquito|Hirara|Freya|Uranus|Esmeralda,Aulus|Lukas|Carmilla|Fanny|Miya
+e32855f4e993,1,rrq hoshi,blue,882,Freya|Leomord|Kimmy|Aulus|Rafaela,Cici|Paquito|Valentina|Obsidia|Minotaur,Hirara|Atlas|Zhuxin|Esmeralda|Phoveus,Masha|Carmilla|Gloo|Nolan|Fanny
+e32855f4e993,2,evos,red,874,Aulus|Fanny|Zetian|Paquito|Minotaur,Sora|Alpha|Cecilion|Obsidia|Carmilla,Hirara|Masha|Atlas|Badang|Ruby,Rafaela|Uranus|Valentina|Zhuxin|Lylia
+e32855f4e993,3,rrq hoshi,blue,1092,Lukas|Nolan|Zetian|Aulus|Mathilda,Sora|Paquito|Zhuxin|Freya|Minotaur,Atlas|Hirara|Obsidia|Esmeralda|Brody,Masha|Rafaela|Carmilla|Valentina|Phoveus
+f9def0f9d93a,1,onic,blue,1027,Sora|Aulus|Valentina|Lukas|Atlas,Freya|Paquito|Novaria|Cici|Masha,Carmilla|Zhuxin|Hirara|Zetian|Miya,Fanny|Rafaela|Esmeralda|Nolan|Phoveus
+f9def0f9d93a,2,natus vincere,red,886,Dyrroth|Hirara|Zhuxin|Lukas|Minotaur,Uranus|Aulus|Kimmy|Cici|Marcel,Masha|Freya|Nolan|Valentina|Obsidia,Atlas|Fanny|Carmilla|Sora|Esmeralda
+f9def0f9d93a,3,onic,blue,855,Phoveus|Hirara|Kimmy|Obsidia|Gloo,Uranus|Nolan|Valentina|Miya|Minotaur,Zhuxin|Carmilla|Atlas|Barats|Esmeralda,Freya|Masha|Aulus|Arlott|Eudora
+012c9317d45a,1,dewa united esports,blue,655,Phoveus|Nolan|Valir|Obsidia|Masha,Lukas|Aulus|Valentina|Hanabi|Minotaur,Zhuxin|Fanny|Alice|Mathilda|Saber,Carmilla|Atlas|Hirara|Esmeralda|Eudora
+012c9317d45a,2,evos,red,941,Cici|Nolan|Selena|Freya|Gatotkaca,Alice|Aulus|Eudora|Hanabi|Mathilda,Carmilla|Lukas|Masha|Minotaur|Fanny,Zhuxin|Atlas|Hirara|Gloo|Esmeralda
+012c9317d45a,3,evos,blue,660,Alice|Alpha|Lylia|Cici|Masha,Sora|Aulus|Valentina|Freya|Mathilda,Zhuxin|Lukas|Minotaur|Nolan|Fanny,Carmilla|Atlas|Hirara|Esmeralda|Barats
+a5ca8afe17b7,1,alter ego,blue,1166,Freya|Hirara|Kimmy|Paquito|Estes,Lukas|Aulus|Valentina|Chou|Atlas,Fanny|Zhuxin|Nolan|Obsidia|Mathilda,Masha|Carmilla|Selena|Marcel|Gloo
+a5ca8afe17b7,2,alter ego,red,806,Freya|Aulus|Cecilion|Paquito|Hylos,Lukas|Nolan|Valentina|Chou|Mathilda,Masha|Hirara|Fanny|Cici|Obsidia,Carmilla|Zhuxin|Selena|Marcel|Kimmy
+c9140c9c350b,1,natus vincere,blue,837,Alice|Aulus|Zhuxin|Cici|Gatotkaca,Masha|Paquito|Kimmy|Freya|Estes,Carmilla|Lukas|Hirara|Zetian|Lylia,Phoveus|Minotaur|Esmeralda|Atlas|Marcel
+c9140c9c350b,2,natus vincere,blue,1280,Alice|Aulus|Valir|Cici|Gloo,Freya|Nolan|Valentina|Claude|Masha,Carmilla|Lukas|Hirara|Eudora|Zetian,Marcel|Gatotkaca|Zhuxin|Esmeralda|Atlas
+3c8c921534c2,1,evos,blue,965,Cici|Hirara|Zhuxin|Aulus|Gatotkaca,Sora|Nolan|Valentina|Harith|Atlas,Fanny|Lukas|Carmilla|Alice|Uranus,Masha|Freya|Marcel|Gloo|Phoveus
+3c8c921534c2,2,onic,red,876,Lukas|Alice|Valentina|Argus|Rafaela,Phoveus|Aulus|Kimmy|Obsidia|Marcel,Hirara|Carmilla|Masha|Cici|Lylia,Zhuxin|Atlas|Freya|Gloo|Mathilda
+3c8c921534c2,3,evos,blue,668,Cici|Alice|Cecilion|Obsidia|Carmilla,Sora|Aulus|Zhuxin|Ruby|Chou,Lukas|Fanny|Hirara|Uranus|Esmeralda,Masha|Freya|Atlas|Nolan|Alpha
+f3313295abca,1,team liquid id,blue,862,Freya|Fanny|Zhuxin|Paquito|Hylos,Esmeralda|Lukas|Kimmy|Cici|Atlas,Hirara|Valentina|Carmilla|Zetian|Phoveus,Rafaela|Aulus|Masha|Minotaur|Mathilda
+f3313295abca,2,team liquid id,blue,834,Lukas|Alpha|Cecilion|Chou|Carmilla,Freya|Alice|Zhuxin|Cici|Atlas,Hirara|Valentina|Esmeralda|Nolan|Zetian,Rafaela|Aulus|Masha|Obsidia|Fanny
+f6b26540a664,1,natus vincere,blue,784,Alice|Hirara|Zhuxin|Claude|Minotaur,Esmeralda|Nolan|Valentina|Obsidia|Atlas,Masha|Cici|Carmilla|Marcel|Selena,Freya|Aulus|Lukas|Phoveus|Arlott
+f6b26540a664,2,natus vincere,blue,871,Lukas|Fanny|Valentina|Obsidia|Carmilla,Badang|Hirara|Zhuxin|Moskov|Marcel,Cici|Atlas|Nolan|Phoveus|Esmeralda,Aulus|Freya|Masha|Gloo|Eudora
+12cf474dd1a7,1,geek fam id,blue,1358,Cici|Alice|Valentina|Esmeralda|Atlas,Arlott|Nolan|Kimmy|Freya|Marcel,Fanny|Carmilla|Hirara|Uranus|Miya,Masha|Zhuxin|Aulus|Alpha|Obsidia
+12cf474dd1a7,2,geek fam id,red,849,Freya|Suyou|Zhuxin|Moskov|Hylos,Barats|Fanny|Kimmy|Wanwan|Atlas,Masha|Carmilla|Aulus|Esmeralda|Obsidia,Cici|Nolan|Hirara|Alice|Lukas
+ce1a0f305bcc,1,onic,blue,1060,Freya|Saber|Kimmy|Aulus|Mathilda,Phoveus|Nolan|Zhuxin|Cici|Atlas,Hirara|Lukas|Obsidia|Esmeralda|Fanny,Masha|Rafaela|Carmilla|Marcel|Minotaur
+ce1a0f305bcc,2,rrq hoshi,red,961,Cici|Alpha|Zetian|Paquito|Atlas,Terizla|Aulus|Lylia|Kimmy|Marcel,Hirara|Masha|Carmilla|Obsidia|Nolan,Rafaela|Lukas|Fanny|Arlott|Freya
+ce1a0f305bcc,3,onic,red,1012,Uranus|Aulus|Cecilion|Paquito|Rafaela,Alice|Nolan|Yve|Freya|Carmilla,Hirara|Masha|Atlas|Zhuxin|Obsidia,Fanny|Lukas|Cici|Esmeralda|Phoveus
+38df8d8738df,1,bigetron by vitality,red,1135,Arlott|Aulus|Eudora|Esmeralda|Hylos,Freya|Alpha|Valentina|Cici|Gloo,Masha|Hirara|Carmilla|Nolan|Chou,Zhuxin|Lukas|Atlas|Minotaur|Moskov
+38df8d8738df,2,bigetron by vitality,blue,788,Joy|Alpha|Selena|Cici|Carmilla,Freya|Aulus|Kimmy|Ruby|Marcel,Hirara|Nolan|Atlas|Valentina|Chou,Masha|Lukas|Zhuxin|Eudora|Zetian
+bdbd38b2f2d0,1,rrq hoshi,red,828,Paquito|Hayabusa|Valentina|Esmeralda|Atlas,Dyrroth|Aulus|Kimmy|Cici|Gatotkaca,Carmilla|Masha|Freya|Marcel|Fanny,Hirara|Nolan|Zhuxin|Obsidia|Lukas
+bdbd38b2f2d0,2,natus vincere,red,713,Lukas|Paquito|Lylia|Cici|Marcel,Esmeralda|Aulus|Yve|Joy|Badang,Carmilla|Masha|Freya|Gatotkaca|Atlas,Hirara|Nolan|Zhuxin|Dyrroth|Alice
+bdbd38b2f2d0,3,natus vincere,blue,1160,Freya|Saber|Zhuxin|Obsidia|Marcel,Paquito|Nolan|Rafaela|Cici|Atlas,Carmilla|Fanny|Esmeralda|Gatotkaca|Phoveus,Hirara|Masha|Aulus|Leomord|Hayabusa
+3a85c0e695cc,1,alter ego,blue,683,Arlott|Aulus|Kimmy|Esmeralda|Marcel,Cici|Nolan|Eudora|Paquito|Kalea,Valentina|Freya|Atlas|Gloo|Hylos,Masha|Fanny|Carmilla|Uranus|Hirara
+3a85c0e695cc,2,alter ego,blue,856,Alice|Nolan|Kimmy|Paquito|Hylos,Aulus|Leomord|Zhuxin|Obsidia|Kalea,Freya|Atlas|Carmilla|Cici|Lukas,Masha|Fanny|Hirara|Zetian|Uranus
+a3297e775964,1,dewa united esports,red,1204,Freya|Alpha|Zhuxin|Obsidia|Gloo,Kalea|Hirara|Lunox|Paquito|Marcel,Masha|Arlott|Selena|Kimmy|Esmeralda,Nolan|Carmilla|Atlas|Aulus|Cici
+a3297e775964,2,onic,blue,1348,Alice|Nolan|Kimmy|Freya|Belerick,Kalea|Aulus|Eudora|Paquito|Gloo,Atlas|Esmeralda|Zhuxin|Lunox|Arlott,Masha|Hirara|Carmilla|Cici|Gatotkaca
+a3297e775964,3,onic,red,1062,Phoveus|Fanny|Kimmy|Cici|Kalea,Lukas|Alice|Valentina|Paquito|Gloo,Masha|Hirara|Freya|Arlott|Zetian,Atlas|Nolan|Carmilla|Lylia|Eudora
+580e26fa6344,1,bigetron by vitality,red,937,Phoveus|Nolan|Zhuxin|Cici|Marcel,Alice|Aulus|Eudora|Freya|Badang,Masha|Carmilla|Hirara|Gloo|Kalea,Atlas|Fanny|Esmeralda|Selena|Lylia
+580e26fa6344,2,evos,blue,960,Freya|Nolan|Selena|Sora|Hylos,Esmeralda|Saber|Kimmy|Cici|Kalea,Carmilla|Atlas|Zhuxin|Eudora|Fanny,Masha|Marcel|Hirara|Gatotkaca|Dyrroth
+580e26fa6344,3,bigetron by vitality,red,1315,Phoveus|Nolan|Zhuxin|Freya|Gatotkaca,Cici|Saber|Selena|Aulus|Minotaur,Masha|Carmilla|Kalea|Kimmy|Esmeralda,Atlas|Fanny|Marcel|Gloo|Uranus
+6d92fe17fd52,1,geek fam id,blue,723,Phoveus|Nolan|Cecilion|Paquito|Carmilla,Alice|Aulus|Valentina|Freya|Gatotkaca,Fanny|Hirara|Marcel|Obsidia|Kalea,Cici|Masha|Atlas|Esmeralda|Barats
+6d92fe17fd52,2,rrq hoshi,blue,1148,Freya|Alpha|Kimmy|Paquito|Gatotkaca,Barats|Aulus|Zhuxin|Wanwan|Atlas,Fanny|Hirara|Esmeralda|Obsidia|Phoveus,Cici|Masha|Nolan|Rafaela|Mathilda
+6d92fe17fd52,3,rrq hoshi,blue,957,Atlas|Nolan|Zhuxin|Freya|Gatotkaca,Phoveus|Aulus|Cecilion|Paquito|Carmilla,Fanny|Hirara|Esmeralda|Wanwan|Alice,Cici|Masha|Valentina|Lylia|Lukas
+fec0561c71fd,1,alter ego,red,874,Cici|Alpha|Zhuxin|Argus|Gatotkaca,Aulus|Nolan|Yve|Obsidia|Kalea,Masha|Paquito|Freya|Kimmy|Eudora,Valentina|Atlas|Zetian|Alice|Saber
+fec0561c71fd,2,evos,blue,946,Dyrroth|Nolan|Lylia|Paquito|Badang,Cici|Aulus|Zhuxin|Esmeralda|Gloo,Atlas|Kalea|Freya|Obsidia|Fanny,Masha|Saber|Carmilla|Eudora|Alice
+fec0561c71fd,3,evos,red,797,Alice|Alpha|Zetian|Obsidia|Carmilla,Aulus|Leomord|Valentina|Claude|Kalea,Masha|Paquito|Freya|Cici|Uranus,Atlas|Fanny|Nolan|Cecilion|Phoveus
+d0b9eaa42c05,1,bigetron by vitality,blue,686,Freya|Hirara|Eudora|Cici|Khufra,Alice|Nolan|Selena|Kimmy|Marcel,Carmilla|Fanny|Esmeralda|Phoveus|Lukas,Masha|Zhuxin|Paquito|Gloo|Kalea
+d0b9eaa42c05,2,bigetron by vitality,red,1381,Esmeralda|Aulus|Kimmy|Cici|Carmilla,Sora|Alpha|Valir|Freya|Marcel,Masha|Selena|Fanny|Hirara|Lukas,Zhuxin|Paquito|Nolan|Gloo|Kalea
+b2c8b949223b,1,team liquid id,red,886,Terizla|Nolan|Zetian|Paquito|Marcel,Atlas|Aulus|Zhuxin|Cici|Gloo,Masha|Hirara|Freya|Obsidia|Barats,Fanny|Esmeralda|Carmilla|Alice|Kimmy
+b2c8b949223b,2,team liquid id,red,744,Cici|Hirara|Kimmy|Paquito|Carmilla,Freya|Aulus|Zetian|Bruno|Marcel,Masha|Atlas|Valentina|Selena|Eudora,Fanny|Esmeralda|Nolan|Cecilion|Alice
+63dd75aef759,1,team vamos,red,710,Benedetta|Alice|Valir|Obsidia|Kalea,Cici|Aulus|Valentina|Moskov|Masha,Freya|Nolan|Atlas|Zetian|Lylia,Paquito|Esmeralda|Zhuxin|Kimmy|Arlott
+63dd75aef759,2,team vamos,red,826,Uranus|Nolan|Zhuxin|Obsidia|Gloo,Barats|Paquito|Selena|Brody|Marcel,Freya|Rafaela|Kalea|Alice|Yu Zhong,Fanny|Esmeralda|Masha|Eudora|Arlott
+63dd75aef759,3,team flash,red,696,Esmeralda|Saber|Zetian|Obsidia|Hylos,Dyrroth|Nolan|Valir|Claude|Kalea,Freya|Marcel|Rafaela|Brody|Lylia,Fanny|Masha|Atlas|Gatotkaca|Belerick
+63dd75aef759,4,team vamos,blue,768,Uranus|Hirara|Valir|Paquito|Masha,Dyrroth|Nolan|Lylia|Bruno|Atlas,Marcel|Obsidia|Rafaela|Esmeralda|Brody,Fanny|Freya|Kalea|Arlott|Aulus
+5c0f81160b92,1,invictus gaming,blue,1060,Atlas|Suyou|Kimmy|Aulus|Marcel,Uranus|Nolan|Cecilion|Sora|Carmilla,Esmeralda|Paquito|Kalea|Barats|Cici,Freya|Alice|Masha|Yu Zhong|Chou
+5c0f81160b92,2,bigetron my by vit,blue,1117,Belerick|Nolan|Zhuxin|Bruno|Marcel,Uranus|Aulus|Yve|Kimmy|Atlas,Esmeralda|Paquito|Kalea|Barats|Estes,Freya|Alice|Masha|Obsidia|Minotaur
+5c0f81160b92,3,bigetron my by vit,blue,686,Barats|Nolan|Selena|Moskov|Marcel,Uranus|Aulus|Zhuxin|Kimmy|Atlas,Esmeralda|Paquito|Kalea|Estes|Yu Zhong,Freya|Alice|Masha|Obsidia|Harith
+5c0f81160b92,4,bigetron my by vit,blue,1459,Uranus|Suyou|Kimmy|Moskov|Marcel,Carmilla|Paquito|Yve|Obsidia|Atlas,Esmeralda|Kalea|Aulus|Dyrroth|Brody,Freya|Alice|Masha|Estes|Mathilda
+45e9038fc3d1,1,team rey,blue,1330,Aulus|Alice|Zhuxin|Bruno|Gloo,Cici|Hirara|Valir|Kimmy|Atlas,Obsidia|Nolan|Masha|Yve|Lylia,Freya|Marcel|Kalea|Mathilda|Paquito
+45e9038fc3d1,2,team rey,red,822,Phoveus|Nolan|Zetian|Claude|Marcel,Freya|Suyou|Zhuxin|Obsidia|Hylos,Gloo|Fanny|Kalea|Masha|Belerick,Bruno|Atlas|Selena|Esmeralda|Brody
+45e9038fc3d1,3,team rey,red,661,Aulus|Alice|Kimmy|Chou|Rafaela,Yu Zhong|Harley|Zhuxin|Paquito|Atlas,Masha|Kalea|Freya|Fanny|Yi Sun-shin,Esmeralda|Marcel|Nolan|Gloo|Obsidia
+ceb831918115,1,selangor red giants,blue,1081,Thamuz|Suyou|Zetian|Obsidia|Marcel,Alice|Paquito|Zhuxin|Moskov|Atlas,Aulus|Kimmy|Kalea|Carmilla|Claude,Freya|Nolan|Masha|Esmeralda|Uranus
+ceb831918115,2,selangor red giants,blue,700,Esmeralda|Nolan|Lylia|Moskov|Marcel,Barats|Suyou|Zhuxin|Paquito|Atlas,Aulus|Kimmy|Kalea|Carmilla|Claude,Freya|Obsidia|Masha|Zetian|Valir
+ceb831918115,3,selangor red giants,blue,773,Alice|Nolan|Selena|Moskov|Marcel,Esmeralda|Paquito|Lylia|Claude|Atlas,Aulus|Kimmy|Kalea|Carmilla|Zhuxin,Freya|Obsidia|Masha|Barats|Dyrroth
+3d6540730b1c,1,team vamos,blue,807,Arlott|Nolan|Valir|Obsidia|Minotaur,Masha|Hirara|Zetian|Bruno|Kalea,Aulus|Kimmy|Paquito|Rafaela|Lylia,Freya|Marcel|Atlas|Carmilla|Esmeralda
+3d6540730b1c,2,team vamos,red,659,Arlott|Nolan|Valir|Harith|Masha,Alice|Hirara|Kimmy|Cici|Kalea,Freya|Paquito|Aulus|Rafaela|Estes,Atlas|Marcel|Fanny|Obsidia|Bruno
+3d6540730b1c,3,bigetron my by vit,blue,825,Uranus|Nolan|Valir|Obsidia|Minotaur,Masha|Suyou|Yve|Bruno|Kalea,Aulus|Paquito|Kimmy|Lylia|Rafaela,Freya|Marcel|Atlas|Arlott|Esmeralda
+3d6540730b1c,4,team vamos,red,886,Arlott|Nolan|Selena|Claude|Marcel,Uranus|Aulus|Zhuxin|Obsidia|Gloo,Freya|Paquito|Masha|Phoveus|Yu Zhong,Fanny|Atlas|Kalea|Lylia|Zetian
+94c5bfb4a45b,1,selangor red giants,red,848,Esmeralda|Suyou|Valentina|Cici|Gatotkaca,Alice|Harley|Zetian|Freya|Atlas,Masha|Kalea|Nolan|Eudora|Zhuxin,Kimmy|Aulus|Marcel|Chou|Obsidia
+94c5bfb4a45b,2,selangor red giants,blue,649,Freya|Alice|Zetian|Wanwan|Minotaur,Uranus|Suyou|Lylia|Kimmy|Atlas,Nolan|Obsidia|Masha|Esmeralda|Phoveus,Aulus|Marcel|Kalea|Gatotkaca|Harley
+94c5bfb4a45b,3,selangor red giants,red,801,Alice|Nolan|Zhuxin|Obsidia|Gatotkaca,Freya|Suyou|Zetian|Claude|Gloo,Masha|Kalea|Atlas|Thamuz|Dyrroth,Kimmy|Aulus|Marcel|Esmeralda|Phoveus
+6f20c6280374,1,team vamos,blue,1293,Uranus|Suyou|Kimmy|Freya|Hylos,Masha|Hirara|Lylia|Esmeralda|Kalea,Nolan|Atlas|Valir|Fanny|Yi Sun-shin,Aulus|Marcel|Alice|Valentina|Zetian
+6f20c6280374,2,team rey,red,800,Uranus|Suyou|Zhuxin|Claude|Kalea,Masha|Hirara|Zetian|Obsidia|Atlas,Freya|Nolan|Valir|Arlott|Dyrroth,Aulus|Marcel|Alice|Fanny|Paquito
+6f20c6280374,3,team rey,red,1169,Alice|Fanny|Zetian|Obsidia|Chou,Arlott|Guinevere|Lylia|Claude|Atlas,Freya|Nolan|Masha|Barats|Hirara,Aulus|Marcel|Kalea|Valentina|Selena
+6f20c6280374,4,team vamos,blue,846,Uranus|Suyou|Lylia|Cici|Kalea,Paquito|Leomord|Zetian|Harith|Masha,Nolan|Valir|Freya|Fanny|Arlott,Aulus|Marcel|Alice|Zhuxin|Kimmy
+6f20c6280374,5,team rey,red,852,Barats|Suyou|Zhuxin|Claude|Kalea,Benedetta|Alice|Lylia|Harith|Masha,Nolan|Freya|Valir|Paquito|Hirara,Aulus|Marcel|Fanny|Obsidia|Esmeralda
+6f20c6280374,6,team rey,blue,641,Carmilla|Suyou|Valentina|Claude|Kalea,Barats|Paquito|Zetian|Freya|Mathilda,Nolan|Valir|Masha|Gloo|Minotaur,Aulus|Marcel|Zhuxin|Esmeralda|Phoveus
+001535d78bd6,1,selangor red giants,red,664,Alice|Nolan|Selena|Miya|Masha,Minotaur|Suyou|Valentina|Claude|Kalea,Aulus|Marcel|Zhuxin|Carmilla|Atlas,Kimmy|Freya|Zetian|Uranus|Esmeralda
+001535d78bd6,2,team rey,blue,900,Esmeralda|Paquito|Valentina|Moskov|Kalea,Cici|Alice|Zhuxin|Bruno|Masha,Aulus|Kimmy|Marcel|Barats|Carmilla,Freya|Nolan|Zetian|Lylia|Valir
+001535d78bd6,3,selangor red giants,red,1034,Esmeralda|Suyou|Lylia|Obsidia|Kalea,Alice|Yi Sun-shin|Zetian|Paquito|Masha,Aulus|Marcel|Zhuxin|Fanny|Claude,Kimmy|Freya|Nolan|Uranus|Thamuz
+001535d78bd6,4,team rey,blue,849,Alice|Suyou|Yve|Bruno|Masha,Barats|Alpha|Zhuxin|Obsidia|Kalea,Aulus|Kimmy|Fanny|Paquito|Claude,Freya|Nolan|Selena|Zetian|Lylia
+001535d78bd6,5,selangor red giants,blue,872,Lapu-Lapu|Suyou|Zhuxin|Claude|Marcel,Barats|Alice|Zetian|Obsidia|Rafaela,Aulus|Kimmy|Kalea|Harley|Carmilla,Freya|Nolan|Masha|Uranus|Esmeralda
+001535d78bd6,6,team rey,red,847,Thamuz|Suyou|Zetian|Miya|Kalea,Cici|Alice|Valentina|Bruno|Masha,Aulus|Marcel|Zhuxin|Claude|Fanny,Kimmy|Freya|Nolan|Uranus|Esmeralda
+001535d78bd6,7,selangor red giants,red,828,Carmilla|Suyou|Zhuxin|Claude|Hilda,Barats|Nolan|Zetian|Bruno|Chou,Masha|Kalea|Marcel|Rafaela|Valentina,Kimmy|Freya|Atlas|Uranus|Alice
+1b2c75793d22,1,bigetron my by vit,red,634,Carmilla|Harley|Valentina|Clint|Belerick,Barats|Suyou|Eudora|Hanabi|Atlas,Freya|Hirara|Paquito|Brody|Nolan,Uranus|Melissa|Marcel|Claude|Alice
+1b2c75793d22,2,ac esports,red,1787,Alice|Ling|Selena|Paquito|Belerick,Terizla|Nolan|Novaria|Karrie|Atlas,Freya|Hirara|Barats|Brody|Phoveus,Melissa|Uranus|Marcel|Eudora|Esmeralda
+1b2c75793d22,3,bigetron my by vit,blue,1802,Esmeralda|Yi Sun-shin|Lylia|Melissa|Belerick,Uranus|Suyou|Valir|Ixia|Mathilda,Hirara|Barats|Atlas|Brody|Claude,Freya|Marcel|Paquito|Fanny|Ling
+6a7c470e7fee,1,team vamos,blue,712,Phoveus|Harley|Valentina|Freya|Belerick,Esmeralda|Paquito|Eudora|Karrie|Chou,Marcel|Selena|Atlas|Moskov|Nolan,Fanny|Hirara|Melissa|Zhuxin|Barats
+6a7c470e7fee,2,team flash,red,775,Esmeralda|Harley|Valentina|Claude|Atlas,Uranus|Paquito|Rafaela|Obsidia|Belerick,Melissa|Freya|Selena|Moskov|Harith,Fanny|Hirara|Marcel|Brody|Barats
+6a7c470e7fee,3,team vamos,blue,940,Yu Zhong|Nolan|Eudora|Melissa|Atlas,Arlott|Paquito|Rafaela|Obsidia|Belerick,Marcel|Selena|Uranus|Esmeralda|Harley,Fanny|Hirara|Freya|Zhuxin|Barats
+c31274b0f9b0,1,team flash,blue,1160,Esmeralda|Nolan|Selena|Melissa|Gatotkaca,Barats|Paquito|Valentina|Claude|Gloo,Uranus|Atlas|Hirara|Novaria|Eudora,Freya|Marcel|Belerick|Chou|Alice
+c31274b0f9b0,2,bigetron my by vit,blue,1102,Carmilla|Yi Sun-shin|Rafaela|Melissa|Belerick,Barats|Paquito|Novaria|Ixia|Gatotkaca,Uranus|Hirara|Atlas|Mathilda|Brody,Freya|Selena|Marcel|Nolan|Esmeralda
+c31274b0f9b0,3,bigetron my by vit,blue,998,Esmeralda|Nolan|Vexana|Hanabi|Marcel,Barats|Paquito|Eudora|Moskov|Rafaela,Uranus|Hirara|Atlas|Gatotkaca|Belerick,Freya|Selena|Melissa|Lylia|Brody
+0c34f594d1f5,1,team rey,blue,877,Esmeralda|Yi Sun-shin|Rafaela|Melissa|Gloo,Barats|Paquito|Novaria|Claude|Belerick,Marcel|Fanny|Atlas|Mathilda|Brody,Freya|Hirara|Uranus|Guinevere|Harley
+0c34f594d1f5,2,team rey,red,901,Esmeralda|Paquito|Novaria|Clint|Belerick,Barats|Hirara|Valentina|Brody|Mathilda,Freya|Fanny|Marcel|Selena|Eudora,Uranus|Atlas|Melissa|Harley|Rafaela
+c96811eaf76b,1,selangor red giants,blue,673,Ruby|Paquito|Rafaela|Clint|Belerick,Uranus|Hirara|Selena|Moskov|Gatotkaca,Atlas|Marcel|Barats|Gloo|Mathilda,Melissa|Freya|Fanny|Zhuxin|Brody
+c96811eaf76b,2,selangor red giants,red,717,Uranus|Hirara|Valentina|Melissa|Badang,Esmeralda|Fanny|Pharsa|Brody|Chou,Freya|Marcel|Paquito|Eudora|Zhuxin,Atlas|Belerick|Barats|Khufra|Selena
+be78ce2d6d2b,1,invictus gaming,blue,998,Hilda|Paquito|Rafaela|Melissa|Belerick,Phoveus|Hirara|Eudora|Moskov|Marcel,Atlas|Uranus|Esmeralda|Brody|Alice,Freya|Fanny|Barats|Lylia|Selena
+be78ce2d6d2b,2,invictus gaming,red,1338,Sora|Nolan|Zhuxin|Esmeralda|Belerick,Dyrroth|Paquito|Novaria|Claude|Gatotkaca,Freya|Hirara|Melissa|Mathilda|Marcel,Atlas|Fanny|Uranus|Brody|Eudora
+f5d2ab11df71,1,selangor red giants,blue,695,Esmeralda|Hirara|Eudora|Claude|Badang,Barats|Leomord|Rafaela|Clint|Belerick,Atlas|Paquito|Melissa|Harley|Nolan,Freya|Marcel|Uranus|Mathilda|Gloo
+f5d2ab11df71,2,selangor red giants,red,788,Sora|Fanny|Valentina|Claude|Belerick,Uranus|Paquito|Rafaela|Obsidia|Ruby,Freya|Hirara|Melissa|Khufra|Badang,Atlas|Marcel|Barats|Esmeralda|Brody
+29e4d8e8005f,1,team vamos,blue,1500,Uranus|Nolan|Zhuxin|Melissa|Marcel,Esmeralda|Hanzo|Novaria|Irithel|Gatotkaca,Belerick|Valentina|Fanny|Masha|Alice,Freya|Paquito|Hirara|Selena|Sora
+29e4d8e8005f,2,invictus gaming,red,699,Hilda|Alice|Rafaela|Moskov|Belerick,Barats|Hanzo|Eudora|Obsidia|Gatotkaca,Freya|Melissa|Fanny|Atlas|Gloo,Marcel|Uranus|Hirara|Paquito|Harley
+29e4d8e8005f,3,invictus gaming,blue,807,Alice|Paquito|Rafaela|Melissa|Gatotkaca,Barats|Hirara|Eudora|Claude|Kaja,Belerick|Novaria|Fanny|Pharsa|Aurora,Freya|Marcel|Uranus|Hilda|Valentina
+c10c532dfb99,1,bigetron my by vit,blue,866,Carmilla|Paquito|Pharsa|Brody|Belerick,Barats|Hirara|Zhuxin|Clint|Rafaela,Atlas|Melissa|Freya|Gloo|Minotaur,Marcel|Novaria|Uranus|Cecilion|Valentina
+c10c532dfb99,2,selangor red giants,red,782,Uranus|Hirara|Yve|Harith|Carmilla,Ruby|Leomord|Rafaela|Clint|Belerick,Freya|Paquito|Melissa|Fanny|Yi Sun-shin,Atlas|Barats|Marcel|Valentina|Novaria
+c10c532dfb99,3,selangor red giants,blue,835,Uranus|Suyou|Novaria|Melissa|Belerick,Ruby|Hirara|Zhuxin|Moskov|Carmilla,Atlas|Rafaela|Freya|Pharsa|Selena,Marcel|Paquito|Mathilda|Hanzo|Gatotkaca
+c785f6620c61,1,team rey,blue,1013,Barats|Paquito|Novaria|Clint|Minotaur,Terizla|Hirara|Rafaela|Brody|Belerick,Atlas|Uranus|Fanny|Carmilla|Esmeralda,Freya|Marcel|Melissa|Mathilda|Gatotkaca
+c785f6620c61,2,team vamos,red,1179,Barats|Hirara|Novaria|Brody|Gatotkaca,Esmeralda|Paquito|Rafaela|Melissa|Gloo,Freya|Fanny|Atlas|Carmilla|Alice,Marcel|Uranus|Belerick|Minotaur|Mathilda
+c785f6620c61,3,team vamos,blue,1139,Uranus|Hanzo|Lylia|Brody|Rafaela,Ruby|Paquito|Novaria|Ixia|Belerick,Atlas|Fanny|Barats|Esmeralda|Alice,Freya|Marcel|Melissa|Ling|Hirara
+cc0e4be81255,1,invictus gaming,red,1150,Alice|Hirara|Eudora|Beatrix|Kaja,Paquito|Nolan|Zhuxin|Melissa|Belerick,Freya|Marcel|Rafaela|Hilda|Uranus,Atlas|Novaria|Fanny|Aurora|Valentina
+cc0e4be81255,2,invictus gaming,red,1128,Paquito|Yi Sun-shin|Selena|Claude|Marcel,Uranus|Hirara|Valentina|Melissa|Gloo,Freya|Rafaela|Alice|Belerick|Zhuxin,Atlas|Novaria|Fanny|Esmeralda|Dyrroth
+4fc57ad25929,1,bigetron my by vit,blue,799,Barats|Hirara|Eudora|Obsidia|Mathilda,Uranus|Harley|Zhuxin|Claude|Belerick,Melissa|Rafaela|Marcel|Novaria|Lylia,Paquito|Freya|Atlas|Brody|Valentina
+4fc57ad25929,2,bigetron my by vit,red,796,Uranus|Hirara|Eudora|Moskov|Kalea,Esmeralda|Fanny|Lylia|Melissa|Chou,Freya|Marcel|Rafaela|Lunox|Selena,Atlas|Paquito|Barats|Brody|Badang
+77ef70ad27fa,1,team rey,blue,1354,Barats|Hirara|Valentina|Brody|Mathilda,Esmeralda|Ling|Rafaela|Paquito|Gatotkaca,Atlas|Uranus|Belerick|Harley|Yi Sun-shin,Freya|Melissa|Marcel|Eudora|Selena
+77ef70ad27fa,2,team rey,red,907,Barats|Suyou|Vexana|Claude|Mathilda,Uranus|Nolan|Rafaela|Brody|Minotaur,Freya|Atlas|Melissa|Belerick|Harley,Paquito|Marcel|Fanny|Ixia|Valentina
+05918f4bae25,1,selangor red giants,blue,903,Barats|Harley|Novaria|Obsidia|Khufra,Uranus|Hirara|Valentina|Melissa|Belerick,Rafaela|Atlas|Moskov|Zhuxin|Selena,Freya|Paquito|Marcel|Mathilda|Brody
+05918f4bae25,2,selangor red giants,red,1316,Barats|Hirara|Aurora|Moskov|Kaja,Uranus|Leomord|Rafaela|Claude|Belerick,Freya|Melissa|Paquito|Hanabi|Obsidia,Atlas|Selena|Marcel|Valentina|Carmilla
+fbf4a1a52520,1,team rey,blue,947,Uranus|Hirara|Novaria|Obsidia|Gatotkaca,Esmeralda|Ling|Vexana|Melissa|Atlas,Marcel|Mathilda|Fanny|Selena|Eudora,Freya|Paquito|Belerick|Claude|Moskov
+fbf4a1a52520,2,bigetron my by vit,red,830,Barats|Hirara|Eudora|Miya|Rafaela,Esmeralda|Paquito|Lylia|Claude|Minotaur,Freya|Marcel|Melissa|Carmilla|Uranus,Mathilda|Atlas|Belerick|Ixia|Valentina
+fbf4a1a52520,3,team rey,blue,1507,Barats|Nolan|Eudora|Melissa|Rafaela,Uranus|Fanny|Selena|Claude|Hylos,Mathilda|Marcel|Atlas|Gatotkaca|Carmilla,Freya|Paquito|Hirara|Suyou|Leomord
+a41031f41f53,1,rrq tora,blue,1065,Belerick|Paquito|Selena|Brody|Gatotkaca,Uranus|Hirara|Rafaela|Miya|Carmilla,Marcel|Novaria|Fanny|Clint|Obsidia,Freya|Melissa|Atlas|Dyrroth|Ruby
+a41031f41f53,2,team vamos,red,1708,Terizla|Paquito|Novaria|Brody|Belerick,Barats|Hirara|Valentina|Ixia|Rafaela,Freya|Melissa|Marcel|Miya|Moskov,Atlas|Fanny|Harley|Esmeralda|Uranus
+a41031f41f53,3,team vamos,blue,1386,Belerick|Hirara|Novaria|Brody|Gloo,Uranus|Harley|Selena|Miya|Carmilla,Rafaela|Marcel|Mathilda|Atlas|Gatotkaca,Freya|Melissa|Fanny|Dyrroth|Ruby
+84b41f7c6caf,1,team rey,blue,913,Alice|Paquito|Selena|Obsidia|Gatotkaca,Uranus|Hirara|Rafaela|Miya|Belerick,Mathilda|Marcel|Fanny|Claude|Brody,Freya|Atlas|Melissa|Esmeralda|Yi Sun-shin
+84b41f7c6caf,2,team rey,red,1362,Esmeralda|Hirara|Eudora|Lesley|Belerick,Barats|Harley|Lylia|Claude|Marcel,Freya|Melissa|Fanny|Novaria|Vexana,Atlas|Rafaela|Selena|Kaja|Mathilda
+9c8b98b40773,1,bigetron my by vit,blue,1448,Uranus|Hirara|Selena|Miya|Hylos,Ruby|Nolan|Novaria|Brody|Belerick,Fanny|Melissa|Atlas|Harley|Gloo,Paquito|Freya|Rafaela|Mathilda|Marcel
+9c8b98b40773,2,team vamos,red,859,Esmeralda|Hirara|Selena|Clint|Belerick,Uranus|Paquito|Zhuxin|Brody|Marcel,Fanny|Freya|Melissa|Gloo|Gatotkaca,Rafaela|Barats|Atlas|Ruby|Mathilda
+9c8b98b40773,3,team vamos,blue,1018,Barats|Leomord|Rafaela|Brody|Gloo,Belerick|Hirara|Selena|Ixia|Marcel,Fanny|Melissa|Atlas|Carmilla|Terizla,Paquito|Freya|Uranus|Suyou|Zhuxin
+ecae90bfc1ec,1,selangor red giants,blue,710,Uranus|Hirara|Rafaela|Moskov|Kalea,Dyrroth|Suyou|Lylia|Claude|Gatotkaca,Atlas|Marcel|Belerick|Ruby|Leomord,Freya|Paquito|Melissa|Carmilla|Clint
+ecae90bfc1ec,2,selangor red giants,red,743,Uranus|Leomord|Rafaela|Moskov|Belerick,Ruby|Suyou|Selena|Hanabi|Gatotkaca,Freya|Paquito|Melissa|Harley|Brody,Fanny|Atlas|Hirara|Gloo|Carmilla
+d88b12f0c887,1,team flash,blue,898,Uranus|Hirara|Valentina|Harith|Angela,Barats|Nolan|Valir|Claude|Marcel,Esmeralda|Selena|Novaria|Moskov|Obsidia,Freya|Melissa|Rafaela|Belerick|Gatotkaca
+d88b12f0c887,2,team flash,red,967,Esmeralda|Fanny|Kagura|Obsidia|Belerick,Uranus|Paquito|Rafaela|Claude|Gatotkaca,Freya|Melissa|Selena|Moskov|Brody,Atlas|Mathilda|Marcel|Zhuxin|Novaria
+6ebdaa0dfec6,1,rrq tora,blue,1420,Barats|Hirara|Novaria|Hanabi|Mathilda,Terizla|Leomord|Rafaela|Harith|Belerick,Atlas|Fanny|Uranus|Brody|Esmeralda,Freya|Paquito|Melissa|Lylia|Miya
+6ebdaa0dfec6,2,ac esports,red,793,Uranus|Nolan|Eudora|Brody|Belerick,Esmeralda|Hirara|Angela|Clint|Gloo,Freya|Melissa|Fanny|Lylia|Carmilla,Atlas|Rafaela|Mathilda|Miya|Paquito
+6ebdaa0dfec6,3,ac esports,blue,1336,Barats|Paquito|Novaria|Obsidia|Marcel,Esmeralda|Ling|Rafaela|Karrie|Belerick,Fanny|Angela|Uranus|Brody|Leomord,Freya|Melissa|Hirara|Miya|Carmilla
+8114f9a0b359,1,team flash,blue,1108,Atlas|Zhuxin|Melissa|Chou|Suyou,Barats|Rafaela|Claude|Belerick|Paquito,Uranus|Selena|Esmeralda|Valentina|Marcel,Freya|Ling|Carmilla|Mathilda|Hirara
+8114f9a0b359,2,team flash,blue,661,Esmeralda|Angela|Karrie|Belerick|Paquito,Barats|Selena|Brody|Chou|Hirara,Rafaela|Freya|Gatotkaca|Atlas|Melissa,Claude|Ling|Mathilda|Gloo|Marcel
+005f3e470dfd,1,selangor red giants,blue,947,Sora|Hirara|Angela|Claude|Belerick,Esmeralda|Paquito|Rafaela|Moskov|Kalea,Fanny|Uranus|Lylia|Atlas|Gloo,Melissa|Barats|Selena|Freya|Miya
+005f3e470dfd,2,rrq tora,red,757,Barats|Hirara|Angela|Moskov|Carmilla,Hylos|Paquito|Rafaela|Miya|Gloo,Atlas|Marcel|Belerick|Hanabi|Minotaur,Freya|Melissa|Uranus|Esmeralda|Claude
+005f3e470dfd,3,rrq tora,blue,841,Alice|Paquito|Rafaela|Hanabi|Gloo,Barats|Hirara|Pharsa|Moskov|Belerick,Atlas|Fanny|Uranus|Lylia|Claude,Freya|Melissa|Angela|Carmilla|Esmeralda
+b25cddf2c4fe,1,team flash,blue,693,Barats|Leomord|Eudora|Brody|Marcel,Uranus|Paquito|Rafaela|Moskov|Belerick,Gloo|Mathilda|Hirara|Lylia|Carmilla,Freya|Melissa|Selena|Nolan|Hanzo
+b25cddf2c4fe,2,team flash,red,1376,Uranus|Paquito|Rafaela|Claude|Atlas,Esmeralda|Suyou|Lylia|Melissa|Belerick,Freya|Hirara|Mathilda|Alice|Gloo,Marcel|Selena|Barats|Chou|Brody
+7087b7e1dcb4,1,team rey,blue,882,Uranus|Paquito|Rafaela|Miya|Hylos,Barats|Hirara|Mathilda|Obsidia|Gloo,Atlas|Belerick|Angela|Eudora|Selena,Freya|Marcel|Melissa|Gatotkaca|Lylia
+7087b7e1dcb4,2,team rey,red,922,Barats|Hirara|Rafaela|Miya|Minotaur,Atlas|Paquito|Vexana|Claude|Belerick,Freya|Melissa|Angela|Selena|Novaria,Mathilda|Marcel|Valentina|Lylia|Gatotkaca
+52201338011e,1,selangor red giants,blue,849,Uranus|Hirara|Selena|Claude|Badang,Sora|Nolan|Valentina|Obsidia|Belerick,Marcel|Fanny|Paquito|Ruby|Barats,Freya|Melissa|Rafaela|Atlas|Gatotkaca
+52201338011e,2,selangor red giants,red,861,Esmeralda|Nolan|Ruby|Melissa|Rafaela,Sora|Hirara|Angela|Miya|Belerick,Freya|Paquito|Fanny|Claude|Moskov,Uranus|Atlas|Selena|Kalea|Leomord
+02dea2619837,1,invictus gaming,blue,1068,Chou|Alice|Zhuxin|Obsidia|Mathilda,Uranus|Hayabusa|Selena|Miya|Marcel,Atlas|Belerick|Hirara|Nolan|Suyou,Freya|Melissa|Paquito|Ruby|Sora
+02dea2619837,2,bigetron my by vit,red,814,Chou|Alice|Selena|Miya|Gatotkaca,Ruby|Suyou|Eudora|Melissa|Atlas,Paquito|Hirara|Freya|Novaria|Zhuxin,Rafaela|Marcel|Mathilda|Angela|Belerick
+02dea2619837,3,invictus gaming,blue,791,Chou|Alice|Selena|Brody|Mathilda,Esmeralda|Suyou|Valentina|Miya|Minotaur,Atlas|Hirara|Belerick|Rafaela|Angela,Freya|Paquito|Melissa|Obsidia|Zhuxin
+d70397e01dee,1,team vamos,blue,889,Esmeralda|Paquito|Vexana|Obsidia|Belerick,Ruby|Hirara|Angela|Brody|Gatotkaca,Uranus|Rafaela|Atlas|Alice|Barats,Freya|Melissa|Marcel|Zhuxin|Eudora
+d70397e01dee,2,team vamos,red,693,Benedetta|Nolan|Selena|Esmeralda|Belerick,Gatotkaca|Hirara|Angela|Paquito|Gloo,Freya|Melissa|Uranus|Alice|Barats,Marcel|Rafaela|Atlas|Brody|Fanny
+76fff2467cf6,1,invictus gaming,blue,1474,Hilda|Baxia|Eudora|Miya|Marcel,Uranus|Fanny|Selena|Harith|Gatotkaca,Hirara|Esmeralda|Paquito|Gloo|Atlas,Freya|Alice|Melissa|Ruby|Chou
+76fff2467cf6,2,invictus gaming,red,1809,Chou|Baxia|Selena|Melissa|Guinevere,Barats|Paquito|Rafaela|Claude|Gatotkaca,Freya|Hirara|Esmeralda|Gloo|Atlas,Belerick|Alice|Marcel|Carmilla|Uranus
+03aab1f12a5b,1,selangor red giants,blue,1440,Lapu-Lapu|Hirara|Eudora|Moskov|Carmilla,Sora|Paquito|Valentina|Obsidia|Belerick,Mathilda|Marcel|Atlas|Ruby|Esmeralda,Freya|Rafaela|Melissa|Barats|Uranus
+03aab1f12a5b,2,selangor red giants,red,794,Minotaur|Nolan|Selena|Melissa|Carmilla,Lapu-Lapu|Hirara|Eudora|Claude|Belerick,Marcel|Paquito|Atlas|Esmeralda|Moskov,Rafaela|Uranus|Freya|Badang|Barats
+a20b1775b20b,1,team flash,blue,1222,Ruby|Hirara|Rafaela|Miya|Belerick,Uranus|Nolan|Eudora|Hanabi|Gatotkaca,Atlas|Gloo|Melissa|Carmilla|Kaja,Freya|Marcel|Selena|Dyrroth|Barats
+a20b1775b20b,2,team flash,red,956,Barats|Nolan|Rafaela|Hanabi|Gloo,Hylos|Paquito|Eudora|Claude|Atlas,Freya|Hirara|Melissa|Fanny|Esmeralda,Marcel|Selena|Uranus|Carmilla|Belerick
+0c09b508385d,1,team rey,blue,1063,Phoveus|Fanny|Novaria|Obsidia|Atlas,Hylos|Hirara|Eudora|Paquito|Mathilda,Marcel|Selena|Rafaela|Miya|Hanabi,Freya|Melissa|Belerick|Barats|Esmeralda
+0c09b508385d,2,team rey,red,996,Carmilla|Fanny|Selena|Obsidia|Badang,Barats|Paquito|Rafaela|Moskov|Kalea,Freya|Melissa|Marcel|Miya|Valentina,Atlas|Belerick|Hirara|Gloo|Gatotkaca
+ee0b9c7f32b7,1,selangor red giants,blue,812,Esmeralda|Hirara|Novaria|Claude|Badang,Atlas|Harley|Zhuxin|Melissa|Gloo,Marcel|Paquito|Rafaela|Eudora|Ruby,Freya|Uranus|Selena|Miya|Brody
+ee0b9c7f32b7,2,rrq tora,red,906,Esmeralda|Hirara|Novaria|Moskov|Badang,Barats|Harley|Zhuxin|Melissa|Carmilla,Freya|Paquito|Atlas|Ruby|Cecilion,Uranus|Rafaela|Selena|Valentina|Chou
+ee0b9c7f32b7,3,selangor red giants,blue,733,Ruby|Leomord|Valentina|Melissa|Atlas,Alice|Hirara|Rafaela|Miya|Belerick,Marcel|Carmilla|Paquito|Barats|Gloo,Freya|Uranus|Selena|Lylia|Minotaur
+458842b0d8bf,1,bigetron my by vit,blue,762,Uranus|Hirara|Valentina|Obsidia|Hylos,Esmeralda|Fanny|Zhuxin|Claude|Atlas,Selena|Rafaela|Melissa|Ruby|Dyrroth,Freya|Marcel|Mathilda|Moskov|Kalea
+458842b0d8bf,2,bigetron my by vit,red,1331,Carmilla|Paquito|Selena|Moskov|Minotaur,Valentina|Hirara|Eudora|Obsidia|Gloo,Freya|Melissa|Atlas|Belerick|Barats,Marcel|Mathilda|Uranus|Alice|Esmeralda
+118126af741b,1,rrq tora,blue,1068,Esmeralda|Paquito|Rafaela|Melissa|Gatotkaca,Barats|Hirara|Vexana|Beatrix|Kaja,Marcel|Selena|Uranus|Aurora|Eudora,Freya|Atlas|Carmilla|Minotaur|Belerick
+118126af741b,2,rrq tora,red,1178,Uranus|Harley|Eudora|Miya|Mathilda,Barats|Nolan|Valentina|Claude|Marcel,Freya|Selena|Melissa|Lylia|Brody,Paquito|Carmilla|Hirara|Gloo|Belerick
+b400c5a97a56,1,team flash,blue,671,Carmilla|Paquito|Eudora|Moskov|Hylos,Minotaur|Aulus|Valentina|Claude|Gatotkaca,Selena|Atlas|Marcel|Brody|Belerick,Freya|Hirara|Fanny|Esmeralda|Uranus
+b400c5a97a56,2,team rey,red,719,Hylos|Suyou|Selena|Bruno|Belerick,Minotaur|Aulus|Lylia|Claude|Gatotkaca,Freya|Marcel|Atlas|Valentina|Rafaela,Fanny|Hirara|Carmilla|Esmeralda|Uranus
+b400c5a97a56,3,team rey,blue,738,Carmilla|Suyou|Pharsa|Bruno|Marcel,Belerick|Aulus|Eudora|Paquito|Mathilda,Atlas|Selena|Minotaur|Lesley|Uranus,Freya|Hirara|Fanny|Nolan|Harley
+2dd7429dcbe9,1,rrq tora,blue,1312,Barats|Lancelot|Lylia|Obsidia|Marcel,Uranus|Nolan|Eudora|Moskov|Gloo,Fanny|Valentina|Atlas|Mathilda|Kalea,Freya|Hirara|Paquito|Suyou|Miya
+2dd7429dcbe9,2,team vamos,red,1347,Barats|Paquito|Lylia|Claude|Marcel,Minotaur|Hirara|Eudora|Melissa|Belerick,Fanny|Freya|Atlas|Mathilda|Cici,Rafaela|Carmilla|Uranus|Miya|Obsidia
+2dd7429dcbe9,3,team vamos,blue,805,Atlas|Harley|Zetian|Moskov|Marcel,Arlott|Nolan|Eudora|Obsidia|Minotaur,Fanny|Valentina|Uranus|Gloo|Mathilda,Freya|Hirara|Paquito|Miya|Lylia
+ce26ea1edd45,1,team vamos,blue,862,Yu Zhong|Paquito|Lylia|Moskov|Belerick,Sora|Hirara|Eudora|Obsidia|Minotaur,Rafaela|Mathilda|Uranus|Barats|Miya,Freya|Atlas|Selena|Marcel|Carmilla
+ce26ea1edd45,2,team vamos,blue,712,Paquito|Fanny|Valentina|Brody|Belerick,Carmilla|Hirara|Eudora|Melissa|Hylos,Rafaela|Mathilda|Barats|Cecilion|Minotaur,Freya|Atlas|Selena|Marcel|Uranus
+364a65387d63,1,rrq tora,red,1243,Esmeralda|X.Borg|Eudora|Obsidia|Minotaur,Hilda|Alice|Zhuxin|Miya|Hylos,Freya|Paquito|Selena|Atlas|Marcel,Hirara|Carmilla|Lylia|Harley|Hanzo
+364a65387d63,2,invictus gaming,red,1233,Uranus|Suyou|Zhuxin|Miya|Marcel,Chou|Guinevere|Valentina|Clint|Minotaur,Freya|Selena|Paquito|Hilda|Brody,Hirara|Carmilla|Esmeralda|Hanzo|Fanny
+364a65387d63,3,invictus gaming,red,978,Uranus|Suyou|Zhuxin|Miya|Marcel,Chou|Guinevere|Valentina|Clint|Minotaur,Freya|Paquito|Selena|Hilda|Brody,Hirara|Carmilla|Esmeralda|Hanzo|Fanny
+4b3188d32f6b,1,selangor red giants,blue,786,Gatotkaca|Hirara|Valentina|Clint|Minotaur,Esmeralda|Nolan|Eudora|Bruno|Atlas,Selena|Rafaela|Marcel|Uranus|Cici,Freya|Paquito|Fanny|Barats|Claude
+4b3188d32f6b,2,selangor red giants,red,700,Sora|Nolan|Selena|Claude|Carmilla,Minotaur|Paquito|Eudora|Bruno|Gatotkaca,Freya|Rafaela|Hirara|Cici|Kalea,Marcel|Atlas|Barats|Belerick|Gloo
+81327c8bc389,1,invictus gaming,blue,777,Belerick|Paquito|Valir|Bruno|Atlas,Cici|Alice|Valentina|Obsidia|Minotaur,Selena|Guinevere|Chou|Yu Zhong|Benedetta,Hirara|Esmeralda|Freya|Eudora|Carmilla
+81327c8bc389,2,bigetron my by vit,red,637,Ruby|Nolan|Valentina|Bruno|Atlas,Cici|Alice|Selena|Obsidia|Minotaur,Freya|Paquito|Guinevere|Chou|Hilda,Hirara|Esmeralda|Carmilla|Uranus|Barats
+81327c8bc389,3,bigetron my by vit,red,650,Freya|Nolan|Valir|Bruno|Atlas,Paquito|Baxia|Selena|Obsidia|Hylos,Guinevere|Chou|Valentina|Marcel|Mathilda,Hirara|Esmeralda|Carmilla|Lylia|Eudora
+f2493d8431f0,1,team rey,blue,794,Ruby|Fanny|Eudora|Melissa|Belerick,Hylos|Nolan|Valentina|Moskov|Minotaur,Atlas|Barats|Carmilla|Selena|Lylia,Freya|Hirara|Paquito|Bruno|Clint
+f2493d8431f0,2,selangor red giants,red,1027,Esmeralda|Leomord|Rafaela|Miya|Carmilla,Minotaur|Hirara|Lylia|Moskov|Belerick,Freya|Selena|Valentina|Barats|Gloo,Atlas|Paquito|Nolan|Clint|Bruno
+f2493d8431f0,3,team rey,blue,945,Minotaur|Nolan|Eudora|Obsidia|Gatotkaca,Uranus|Fanny|Selena|Bruno|Carmilla,Atlas|Barats|Rafaela|Belerick|Hylos,Hirara|Paquito|Freya|Badang|Kalea
+8e976014be53,1,team rey,red,676,Phoveus|Hirara|Cecilion|Esmeralda|Carmilla,Freya|Suyou|Valentina|Aulus|Minotaur,Dyrroth|Masha|Atlas|Nolan|Obsidia,Fanny|Brody|Paquito|Cici|Zhuxin
+8e976014be53,2,team rey,blue,1032,Cici|Aulus|Zhuxin|Esmeralda|Khaleed,Minotaur|Paquito|Kimmy|Brody|Marcel,Dyrroth|Carmilla|Atlas|Nolan|Obsidia,Fanny|Freya|Masha|Gloo|Hirara
+ac8293fd9c37,1,selangor red giants,red,989,Dyrroth|Nolan|Selena|Obsidia|Gloo,Minotaur|Hirara|Kimmy|Paquito|Gatotkaca,Aulus|Carmilla|Freya|Claude|Lukas,Masha|Atlas|Valentina|Eudora|Zhuxin
+ac8293fd9c37,2,selangor red giants,blue,936,Alice|Nolan|Luo Yi|Freya|Gatotkaca,Cici|Yi Sun-shin|Valentina|Esmeralda|Atlas,Aulus|Carmilla|Minotaur|Fanny|Paquito,Masha|Hirara|Obsidia|Dyrroth|Uranus
+dfbb94b75f13,1,team vamos,blue,777,Arlott|Nolan|Valentina|Aulus|Minotaur,Phoveus|Hirara|Angela|Esmeralda|Gatotkaca,Alice|Carmilla|Zhuxin|Cici|Hilda,Masha|Fanny|Freya|Atlas|Lukas
+dfbb94b75f13,2,invictus gaming,red,648,Lukas|Aulus|Zhuxin|Obsidia|Minotaur,Freya|Suyou|Esmeralda|Moskov|Atlas,Alice|Carmilla|Masha|Valentina|Paquito,Fanny|Nolan|Hirara|Ruby|Cici
+dfbb94b75f13,3,team vamos,blue,825,Barats|Hirara|Valentina|Aulus|Gloo,Esmeralda|Suyou|Zhuxin|Paquito|Atlas,Alice|Carmilla|Freya|Hilda|Cici,Masha|Fanny|Nolan|Lukas|Uranus
+567ef6eee9b6,1,ac esports,blue,1437,Alice|Harley|Eudora|Paquito|Atlas,Sora|Suyou|Valentina|Cici|Carmilla,Aulus|Zhuxin|Nolan|Lukas|Obsidia,Masha|Freya|Hirara|Fanny|Uranus
+567ef6eee9b6,2,rrq tora,red,795,Cici|Fanny|Valentina|Esmeralda|Minotaur,Dyrroth|Aulus|Rafaela|Paquito|Hylos,Masha|Freya|Hirara|Moskov|Phoveus,Atlas|Zhuxin|Nolan|Carmilla|Obsidia
+567ef6eee9b6,3,rrq tora,blue,955,Sora|Nolan|Valentina|Chou|Belerick,Uranus|Hirara|Selena|Paquito|Minotaur,Zhuxin|Aulus|Rafaela|Phoveus|Marcel,Atlas|Masha|Freya|Obsidia|Gloo
+3f39f4b015a1,1,team vamos,red,1249,Phoveus|Nolan|Zhuxin|Cici|Marcel,Arlott|Hirara|Zetian|Aulus|Atlas,Fanny|Freya|Masha|Eudora|Valentina,Carmilla|Rafaela|Obsidia|Uranus|Alice
+3f39f4b015a1,2,team vamos,red,907,Alice|Nolan|Zhuxin|Cici|Gatotkaca,Aulus|Hirara|Valentina|Ruby|Atlas,Fanny|Freya|Masha|Eudora|Zetian,Carmilla|Rafaela|Marcel|Phoveus|Minotaur
+9cccf1b5f344,1,ac esports,blue,923,Esmeralda|Fanny|Zhuxin|Cici|Hylos,Freya|Aulus|Zetian|X.Borg|Kalea,Valentina|Eudora|Nolan|Kimmy|Dyrroth,Masha|Alice|Hirara|Atlas|Carmilla
+9cccf1b5f344,2,invictus gaming,red,1028,Dyrroth|Nolan|Valentina|Paquito|Belerick,Esmeralda|Aulus|Selena|Cici|Gatotkaca,Masha|Atlas|Freya|Gloo|Fanny,Alice|Zhuxin|Carmilla|Sora|Uranus
+9cccf1b5f344,3,ac esports,blue,933,Freya|Nolan|Selena|Paquito|Carmilla,Lukas|Hirara|Zhuxin|Brody|Belerick,Atlas|Esmeralda|Fanny|Obsidia|Phoveus,Masha|Alice|Aulus|Cecilion|Valentina
+22b6db2e2aa2,1,team rey,red,850,Uranus|Nolan|Kimmy|Cici|Gloo,Hylos|Aulus|Valentina|Freya|Rafaela,Carmilla|Hirara|Masha|Sora|Belerick,Atlas|Fanny|Zhuxin|Esmeralda|Lukas
+22b6db2e2aa2,2,team rey,red,1393,Hylos|Nolan|Kimmy|Cici|Gloo,Alice|Aulus|Zetian|Freya|Minotaur,Masha|Carmilla|Hirara|Sora|Eudora,Atlas|Fanny|Zhuxin|Esmeralda|Uranus
+3ee41478638f,1,invictus gaming,red,1502,Dyrroth|Fanny|Valentina|Obsidia|Kalea,Uranus|Hirara|Zhuxin|Moskov|Hylos,Masha|Freya|Aulus|Phoveus|Hilda,Cici|Carmilla|Nolan|Paquito|Minotaur
+3ee41478638f,2,invictus gaming,red,725,Ruby|Hirara|Zetian|Obsidia|Kalea,Uranus|Aulus|Zhuxin|Moskov|Belerick,Masha|Freya|Alice|Phoveus|Hylos,Carmilla|Nolan|Cici|Dyrroth|Esmeralda
+8c52cddc9dda,1,team vamos,blue,797,Uranus|Nolan|Selena|Paquito|Marcel,Dyrroth|Hirara|Eudora|Cici|Atlas,Obsidia|Esmeralda|Carmilla|Barats|Phoveus,Masha|Freya|Aulus|Alice|Arlott
+8c52cddc9dda,2,team vamos,red,777,Arlott|Yi Sun-shin|Cecilion|Aulus|Carmilla,Alice|Hirara|Pharsa|Cici|Marcel,Masha|Freya|Obsidia|Valentina|Esmeralda,Fanny|Selena|Nolan|Paquito|Lukas
+95a5a33b1f20,1,bigetron my by vit,blue,1100,Freya|Harley|Cecilion|X.Borg|Carmilla,Aulus|Nolan|Kimmy|Cici|Kalea,Zhuxin|Esmeralda|Hirara|Valentina|Selena,Masha|Atlas|Marcel|Uranus|Paquito
+95a5a33b1f20,2,team flash,blue,1325,Alice|Nolan|Valentina|Freya|Gatotkaca,Phoveus|Paquito|Cecilion|Moskov|Carmilla,Zhuxin|Esmeralda|Selena|Obsidia|Fanny,Masha|Atlas|Marcel|Cici|Hylos
+95a5a33b1f20,3,team flash,blue,1006,Uranus|Nolan|Cecilion|Paquito|Carmilla,Dyrroth|Aulus|Valentina|Freya|Mathilda,Zhuxin|Selena|Kalea|Marcel|Obsidia,Masha|Atlas|Esmeralda|Phoveus|Alice
+7d2167e42773,1,ac esports,blue,1280,Freya|Suyou|Kimmy|Paquito|Kalea,Esmeralda|Nolan|Zetian|Chou|Gatotkaca,Fanny|Atlas|Zhuxin|Marcel|Phoveus,Masha|Hirara|Carmilla|Eudora|Dyrroth
+7d2167e42773,2,team rey,red,732,Alice|Suyou|Zhuxin|Wanwan|Kalea,Barats|Hirara|Selena|Obsidia|Hylos,Masha|Freya|Atlas|Marcel|Gatotkaca,Cici|Carmilla|Nolan|Uranus|Esmeralda
+7d2167e42773,3,ac esports,blue,1483,Alice|Suyou|Kimmy|Freya|Belerick,Esmeralda|Nolan|Zetian|Cici|Minotaur,Fanny|Atlas|Zhuxin|Marcel|Gloo,Masha|Carmilla|Kalea|Dyrroth|X.Borg
+426cccc7c641,1,selangor red giants,blue,867,Esmeralda|Nolan|Zhuxin|Moskov|Hilda,Uranus|Hirara|Selena|Obsidia|Marcel,Carmilla|Freya|Atlas|Dyrroth|Luo Yi,Alice|Masha|Aulus|Kalea|Gloo
+426cccc7c641,2,selangor red giants,red,923,Uranus|Hirara|Zhuxin|Moskov|Belerick,Esmeralda|Nolan|Selena|Obsidia|Marcel,Masha|Freya|Atlas|Dyrroth|Luo Yi,Alice|Carmilla|Fanny|Kalea|Gloo
+4cd2d928424a,1,ac esports,red,1358,Arlott|Suyou|Zhuxin|Harith|Atlas,Lukas|Nolan|Valentina|Aulus|Gatotkaca,Masha|Freya|Marcel|Sora|Phoveus,Kalea|Esmeralda|Carmilla|Alice|Cici
+4cd2d928424a,2,team vamos,red,1166,Barats|Suyou|Cecilion|Carmilla|Bruno,Uranus|Nolan|Valentina|Obsidia|Atlas,Masha|Freya|Marcel|Paquito|Cici,Kalea|Esmeralda|Zhuxin|Alice|Arlott
+4cd2d928424a,3,ac esports,blue,1121,Cici|Nolan|Valentina|Brody|Kalea,Alice|Yi Sun-shin|Cecilion|Paquito|Carmilla,Fanny|Marcel|Atlas|Arlott|Uranus,Masha|Zhuxin|Freya|Obsidia|Harith
+0139e80e3060,1,bigetron my by vit,red,1113,Uranus|Nolan|Eudora|Obsidia|Gloo,Esmeralda|Hirara|Selena|Melissa|Marcel,Masha|Atlas|Freya|Claude|Moskov,Carmilla|Aulus|Zhuxin|Rafaela|Alice
+0139e80e3060,2,bigetron my by vit,blue,1385,Uranus|Nolan|Zhuxin|Freya|Minotaur,Lukas|Harley|Zetian|Obsidia|Hylos,Marcel|Atlas|Esmeralda|Phoveus|Eudora,Masha|Aulus|Carmilla|Gloo|Gatotkaca
+336caed557e5,1,tnc pro team,blue,1008,Kalea|Nolan|Pharsa|Cici|Masha,Freya|Aulus|Kimmy|Obsidia|Hylos,Zhuxin|Esmeralda|Atlas|Marcel|Badang,Carmilla|Lukas|Valentina|Selena|Lylia
+336caed557e5,2,onic philippines,red,965,Alice|Aulus|Zhuxin|Claude|Marcel,Uranus|Suyou|Kimmy|Obsidia|Kalea,Masha|Atlas|Valentina|Nolan|Harley,Carmilla|Esmeralda|Freya|Barats|Lukas
+336caed557e5,3,onic philippines,blue,848,Freya|Nolan|Lylia|Claude|Atlas,Phoveus|Suyou|Valentina|Obsidia|Kalea,Zhuxin|Aulus|Esmeralda|Fanny|Harley,Carmilla|Masha|Marcel|Alice|Barats
+336caed557e5,4,tnc pro team,red,1020,Lukas|Nolan|Zhuxin|Claude|Kalea,Freya|Paquito|Lylia|Miya|Atlas,Masha|Aulus|Marcel|Obsidia|Hirara,Carmilla|Esmeralda|Valentina|Cici|Alice
+336caed557e5,5,onic philippines,blue,1252,Belerick|Hirara|Lylia|Cici|Masha,Esmeralda|Aulus|Kimmy|Ruby|Kalea,Zhuxin|Atlas|Valentina|Obsidia|Uranus,Carmilla|Freya|Marcel|Alice|Dyrroth
+549d77774db5,1,aurora gaming ph,blue,1464,Barats|Hirara|Zhuxin|Freya|Gatotkaca,Carmilla|Harley|Yve|Paquito|Kalea,Esmeralda|Atlas|Marcel|Cici|Uranus,Rafaela|Masha|Nolan|Alice|Dyrroth
+549d77774db5,2,omega esports,red,829,Alice|Paquito|Lylia|Miya|Marcel,Barats|Aulus|Kimmy|Obsidia|Kalea,Masha|Carmilla|Freya|Eudora|Selena,Rafaela|Atlas|Esmeralda|Uranus|Zetian
+549d77774db5,3,omega esports,blue,1220,Esmeralda|Nolan|Zhuxin|Obsidia|Gloo,Uranus|Paquito|Yve|Bruno|Marcel,Kalea|Aulus|Freya|Brody|Hirara,Masha|Rafaela|Atlas|Fanny|Dyrroth
+549d77774db5,4,aurora gaming ph,red,1135,Minotaur|Hirara|Zetian|Obsidia|Gatotkaca,Carmilla|Paquito|Kimmy|Bruno|Kalea,Masha|Freya|Aulus|Lylia|Uranus,Rafaela|Atlas|Fanny|Alice|Barats
+549d77774db5,5,aurora gaming ph,blue,1346,Barats|Hirara|Zetian|Claude|Belerick,Hylos|Fanny|Yve|Obsidia|Kalea,Aulus|Marcel|Freya|Uranus|Selena,Rafaela|Atlas|Masha|Badang|Gatotkaca
+077f6c2fead7,1,team falcons ph,blue,1191,Hylos|Hirara|Zhuxin|Paquito|Mathilda,Atlas|Nolan|Yve|Cici|Marcel,Fanny|Esmeralda|Kalea|Lylia|Selena,Masha|Freya|Aulus|Harley|Saber
+077f6c2fead7,2,team falcons ph,red,866,Barats|Hirara|Rafaela|Paquito|Kalea,Lapu-Lapu|Fanny|Valentina|Cici|Masha,Freya|Atlas|Lylia|Harley|Alice,Zhuxin|Nolan|Aulus|Hylos|Kimmy
+077f6c2fead7,3,team falcons ph,blue,1084,Cici|Alice|Pharsa|Paquito|Kalea,Gatotkaca|Aulus|Cecilion|Chou|Carmilla,Atlas|Lylia|Zhuxin|Obsidia|Esmeralda,Masha|Freya|Marcel|Valentina|Kimmy
+9bffa15ccc36,1,team liquid ph,blue,1189,Aulus|Nolan|Aurora|Paquito|Minotaur,Alice|Hirara|Zhuxin|Harith|Khaleed,Marcel|Valentina|Obsidia|Gloo|Brody,Masha|Atlas|Freya|Lylia|Eudora
+9bffa15ccc36,2,aurora gaming ph,red,1255,Alice|Nolan|Zetian|Aulus|Kalea,Barats|Hirara|Kimmy|Esmeralda|Masha,Marcel|Freya|Zhuxin|Obsidia|Fanny,Paquito|Atlas|Cici|Uranus|Lylia
+9bffa15ccc36,3,aurora gaming ph,blue,810,Alice|Nolan|Zhuxin|Freya|Minotaur,Cici|Hirara|Kimmy|Esmeralda|Belerick,Marcel|Valentina|Obsidia|Gatotkaca|Barats,Masha|Atlas|Paquito|Arlott|Kalea
+9bffa15ccc36,4,aurora gaming ph,red,1270,Arlott|Harley|Valentina|Aulus|Minotaur,Uranus|Hirara|Eudora|Clint|Marcel,Masha|Kimmy|Freya|Obsidia|Cici,Paquito|Atlas|Esmeralda|Lylia|Pharsa
+3c520870e133,1,team liquid ph,blue,915,Lukas|Nolan|Lylia|Aulus|Atlas,Uranus|Hirara|Selena|Bruno|Kalea,Fanny|Esmeralda|Cici|Obsidia|Claude,Masha|Freya|Paquito|Marcel|Alice
+3c520870e133,2,team liquid ph,red,695,Sora|Hirara|Valentina|Aulus|Marcel,Hylos|Nolan|Lylia|Cici|Gloo,Masha|Freya|Kalea|Barats|Alice,Esmeralda|Paquito|Atlas|Lukas|Arlott
+3c520870e133,3,team liquid ph,blue,797,Aulus|Suyou|Zhuxin|Harith|Masha,Phoveus|Hirara|Kimmy|Cici|Hylos,Fanny|Esmeralda|Kalea|Rafaela|Marcel,Paquito|Freya|Atlas|Nolan|Harley
+7d6103912e6b,1,aurora gaming ph,blue,1187,Carmilla|Hirara|Eudora|Cici|Rafaela,Barats|Aulus|Zetian|Kimmy|Marcel,Esmeralda|Nolan|Kalea|Saber|Fanny,Masha|Paquito|Freya|Chou|Mathilda
+7d6103912e6b,2,team falcons ph,red,812,Cici|Aulus|Rafaela|Esmeralda|Kalea,Barats|Hirara|Zetian|Claude|Masha,Freya|Nolan|Kimmy|X.Borg|Harith,Paquito|Chou|Atlas|Alice|Uranus
+7d6103912e6b,3,aurora gaming ph,blue,905,Dyrroth|Nolan|Lylia|Chou|Kalea,Uranus|Hirara|Yve|Cici|Gatotkaca,Esmeralda|Kimmy|Atlas|Zhuxin|Zetian,Masha|Paquito|Freya|Eudora|Rafaela
+7d6103912e6b,4,team falcons ph,red,1602,Atlas|Nolan|Lylia|Cici|Marcel,Barats|Hirara|Eudora|Esmeralda|Gatotkaca,Freya|Kimmy|Masha|Mathilda|Rafaela,Paquito|Kalea|Chou|Dyrroth|Selena
+7d6103912e6b,5,team falcons ph,blue,712,Hylos|Hirara|Pharsa|Cici|Kalea,Uranus|Aulus|Zhuxin|Claude|Marcel,Esmeralda|Kimmy|Nolan|Obsidia|Clint,Masha|Paquito|Freya|Eudora|Rafaela
+a38fe068478b,1,team liquid ph,blue,1174,Atlas|Aulus|Pharsa|Harith|Marcel,Gatotkaca|Nolan|Zetian|Cici|Belerick,Esmeralda|Hirara|Kimmy|Valentina|Uranus,Masha|Paquito|Freya|Eudora|Lylia
+a38fe068478b,2,aurora gaming ph,red,638,Sora|Hirara|Zhuxin|Aulus|Gatotkaca,Yu Zhong|Suyou|Yve|Freya|Kalea,Masha|Kimmy|Nolan|Barats|Uranus,Paquito|Atlas|Esmeralda|Cici|Marcel
+a38fe068478b,3,team liquid ph,blue,907,Barats|Aulus|Valentina|Freya|Marcel,Cici|Nolan|Lylia|Thamuz|Kalea,Hirara|Esmeralda|Kimmy|Zhuxin|Uranus,Masha|Paquito|Atlas|Zetian|Harith
+a38fe068478b,4,aurora gaming ph,red,1245,Lukas|Aulus|Lylia|Obsidia|Marcel,Barats|Hirara|Zhuxin|Cici|Kalea,Masha|Kimmy|Freya|Valentina|Yve,Paquito|Atlas|Esmeralda|Harith|Uranus
+a38fe068478b,5,aurora gaming ph,blue,945,Uranus|Harley|Valentina|Cici|Atlas,Barats|Nolan|Zetian|Claude|Marcel,Kalea|Hirara|Kimmy|Obsidia|Harith,Masha|Paquito|Freya|Eudora|Pharsa
+a38fe068478b,6,team liquid ph,red,1012,Aulus|Nolan|Zhuxin|Harith|Belerick,Barats|Hirara|Kimmy|Cici|Hylos,Masha|Kalea|Freya|Marcel|Gatotkaca,Paquito|Atlas|Esmeralda|Uranus|Carmilla
+a38fe068478b,7,aurora gaming ph,blue,830,Uranus|Nolan|Lylia|Claude|Minotaur,Yu Zhong|Suyou|Kimmy|Harith|Atlas,Valentina|Esmeralda|Kalea|Hirara|Aulus,Masha|Paquito|Freya|Marcel|Cici
+3b8d00a7154f,1,aurora gaming ph,blue,864,Alice|Hirara|Eudora|Cici|Marcel,Arlott|Suyou|Zhuxin|Chou|Atlas,Esmeralda|Kalea|Kimmy|Yu Zhong|Obsidia,Masha|Paquito|Freya|Barats|Hylos
+3b8d00a7154f,2,team falcons ph,red,804,Esmeralda|Saber|Zhuxin|Claude|Kalea,Atlas|Nolan|Zetian|Kimmy|Belerick,Freya|Masha|Hirara|Dyrroth|Barats,Paquito|Chou|Marcel|Cici|Harith
+3b8d00a7154f,3,team falcons ph,blue,1241,Hylos|Hirara|Pharsa|Cici|Marcel,Barats|Suyou|Zhuxin|Chou|Atlas,Esmeralda|Kalea|Nolan|Harith|Kimmy,Masha|Paquito|Freya|Lylia|Zetian
+3b8d00a7154f,4,aurora gaming ph,blue,623,Cici|Hirara|Rafaela|Claude|Kalea,Barats|Suyou|Estes|Kimmy|Masha,Freya|Zhuxin|Nolan|Lylia|Zetian,Paquito|Esmeralda|Atlas|Chou|Carmilla
+3b8d00a7154f,5,aurora gaming ph,blue,762,Hylos|Aulus|Zhuxin|Paquito|Mathilda,Atlas|Hirara|Yve|Chou|Estes,Esmeralda|Kimmy|Barats|Yu Zhong|Cici,Masha|Freya|Marcel|Kalea|Saber
+3b8d00a7154f,6,aurora gaming ph,red,701,Kalea|Hirara|Kimmy|Miya|Marcel,Barats|Suyou|Zhuxin|Clint|Atlas,Freya|Masha|Estes|Arlott|Mathilda,Esmeralda|Paquito|Chou|Cici|Harith
+f2f5fa31f9f1,1,onic philippines,blue,847,Alice|Hirara|Rafaela|Claude|Belerick,Barats|Nolan|Novaria|Melissa|Mathilda,Selena|Fanny|Marcel|Lylia|Valentina,Freya|Atlas|Uranus|Eudora|Kaja
+f2f5fa31f9f1,2,onic philippines,blue,795,Carmilla|Nolan|Lylia|Melissa|Belerick,Barats|Hirara|Aurora|Beatrix|Kaja,Selena|Fanny|Marcel|Claude|Eudora,Freya|Atlas|Uranus|Alice|Novaria
+b087850945c3,1,team liquid ph,blue,682,Uranus|Paquito|Novaria|Clint|Rafaela,Belerick|Hirara|Eudora|Brody|Marcel,Fanny|Selena|Melissa|Mathilda|Ruby,Freya|Atlas|Barats|Gloo|Gatotkaca
+b087850945c3,2,team falcons ph,red,817,Carmilla|Hirara|Selena|Moskov|Badang,Barats|Fanny|Rafaela|Claude|Belerick,Freya|Paquito|Marcel|Gloo|Eudora,Atlas|Melissa|Mathilda|Uranus|Brody
+b087850945c3,3,team falcons ph,blue,1198,Atlas|Harley|Novaria|Clint|Marcel,Barats|Hirara|Valentina|Brody|Rafaela,Fanny|Melissa|Selena|Eudora|Gloo,Freya|Paquito|Uranus|Terizla|Ruby
+3bcf1734407f,1,twisted minds ph,blue,1281,Esmeralda|Hirara|Eudora|Harith|Gatotkaca,Dyrroth|Nolan|Selena|Karrie|Belerick,Atlas|Paquito|Marcel|Uranus|Ruby,Freya|Melissa|Barats|Kaja|Gloo
+3bcf1734407f,2,ap.bren,blue,734,Esmeralda|Paquito|Vexana|Claude|Belerick,Dyrroth|Hirara|Valentina|Moskov|Mathilda,Atlas|Selena|Marcel|Novaria|Eudora,Freya|Melissa|Barats|Rafaela|Zhuxin
+3bcf1734407f,3,ap.bren,blue,668,Barats|Paquito|Eudora|Clint|Rafaela,Carmilla|Hirara|Novaria|Hanabi|Gatotkaca,Selena|Atlas|Marcel|Esmeralda|Gloo,Freya|Melissa|Belerick|Mathilda|Claude
+d6919fcc3714,1,team liquid ph,blue,668,Dyrroth|Ling|Eudora|Brody|Atlas,Uranus|Harley|Novaria|Clint|Mathilda,Marcel|Melissa|Hirara|Claude|Hanzo,Freya|Paquito|Fanny|Nolan|Hayabusa
+d6919fcc3714,2,team liquid ph,red,1138,Barats|Hirara|Valentina|Clint|Angela,Belerick|Paquito|Novaria|Claude|Rafaela,Freya|Marcel|Uranus|Esmeralda|Phoveus,Fanny|Melissa|Atlas|Mathilda|Kaja
+be7b67ecf7b4,1,team falcons ph,blue,632,Belerick|Nolan|Vexana|Paquito|Rafaela,Alice|Hirara|Angela|Claude|Gloo,Atlas|Melissa|Barats|Eudora|Novaria,Freya|Marcel|Fanny|Moskov|Lylia
+be7b67ecf7b4,2,team falcons ph,red,1197,Lapu-Lapu|Paquito|Rafaela|Moskov|Belerick,Barats|Hirara|Lylia|Brody|Badang,Freya|Melissa|Uranus|Mathilda|Valentina,Marcel|Atlas|Fanny|Nolan|Hanabi
+ecf4374fcd39,1,onic philippines,red,867,Belerick|Hirara|Novaria|Brody|Kaja,Esmeralda|Lukas|Mathilda|Melissa|Gatotkaca,Freya|Atlas|Uranus|Paquito|Nolan,Marcel|Selena|Barats|Aurora|Eudora
+ecf4374fcd39,2,onic philippines,red,1431,Barats|Hirara|Vexana|Beatrix|Kaja,Esmeralda|Suyou|Rafaela|Melissa|Belerick,Freya|Uranus|Paquito|Mathilda|Nolan,Marcel|Selena|Atlas|Aurora|Eudora
+a85ca9b5546d,1,tnc pro team,blue,1318,Edith|Paquito|Rafaela|Claude|Belerick,Uranus|Hirara|Cecilion|Brody|Kaja,Atlas|Marcel|Melissa|Vexana|Aurora,Freya|Selena|Fanny|Barats|Esmeralda
+a85ca9b5546d,2,aurora gaming ph,red,725,Arlott|Hirara|Lylia|Brody|Marcel,Esmeralda|Suyou|Zhuxin|Melissa|Mathilda,Freya|Atlas|Fanny|Harley|Nolan,Selena|Barats|Paquito|Uranus|Ruby
+a85ca9b5546d,3,tnc pro team,blue,1122,Belerick|Hirara|Angela|Melissa|Gloo,Barats|Harley|Vexana|Granger|Rafaela,Atlas|Uranus|Fanny|Claude|Moskov,Freya|Paquito|Selena|Mathilda|Lylia
+9409c1adb56a,1,team liquid ph,blue,668,Esmeralda|Hirara|Mathilda|Moskov|Belerick,Atlas|Suyou|Selena|Clint|Minotaur,Harley|Marcel|Paquito|Dyrroth|Uranus,Melissa|Rafaela|Freya|Valentina|Lylia
+9409c1adb56a,2,team liquid ph,red,1045,Barats|Harley|Valentina|Brody|Mathilda,Carmilla|Hirara|Novaria|Paquito|Belerick,Freya|Marcel|Selena|Atlas|Minotaur,Rafaela|Uranus|Melissa|Eudora|Suyou
+9021d6bcac56,1,onic philippines,blue,1027,Uranus|Suyou|Selena|Melissa|Gatotkaca,Belerick|Hirara|Lunox|Claude|Mathilda,Fanny|Kaja|Barats|Brody|Novaria,Freya|Marcel|Atlas|Paquito|Nolan
+9021d6bcac56,2,onic philippines,blue,894,Esmeralda|Paquito|Vexana|Melissa|Belerick,Barats|Hirara|Novaria|Claude|Chou,Fanny|Kaja|Selena|Brody|Atlas,Freya|Marcel|Uranus|Rafaela|Mathilda
+c707c449a332,1,tnc pro team,blue,870,Belerick|Paquito|Eudora|Clint|Mathilda,Uranus|Hirara|Valentina|Brody|Badang,Selena|Atlas|Rafaela|Gloo|Minotaur,Freya|Melissa|Barats|Dyrroth|Moskov
+c707c449a332,2,ap.bren,red,1074,Alice|Hirara|Angela|Claude|Belerick,Barats|Paquito|Valentina|Clint|Atlas,Freya|Selena|Melissa|Brody|Badang,Harley|Mathilda|Rafaela|Esmeralda|Uranus
+c707c449a332,3,tnc pro team,blue,723,Esmeralda|Hirara|Mathilda|Karrie|Gatotkaca,Ruby|Harley|Zhuxin|Claude|Belerick,Selena|Atlas|Rafaela|Lylia|Badang,Freya|Melissa|Barats|Moskov|Valentina
+c38ff1dc3220,1,omega esports,blue,1327,Ruby|Fanny|Selena|Melissa|Gloo,Uranus|Hirara|Novaria|Brody|Marcel,Belerick|Barats|Rafaela|Badang|Kalea,Freya|Atlas|Paquito|Gatotkaca|Mathilda
+c38ff1dc3220,2,team falcons ph,red,656,Paquito|Fredrinn|Selena|Claude|Minotaur,Carmilla|Hirara|Mathilda|Brody|Belerick,Freya|Rafaela|Melissa|Barats|Phoveus,Atlas|Fanny|Novaria|Ruby|Arlott
+c38ff1dc3220,3,omega esports,blue,854,Phoveus|Hirara|Vexana|Paquito|Angela,Carmilla|Fanny|Mathilda|Brody|Hylos,Belerick|Rafaela|Barats|Novaria|Gatotkaca,Freya|Atlas|Melissa|Ruby|Badang
+c60c10e4d361,1,team liquid ph,blue,1358,Ruby|Paquito|Eudora|Clint|Marcel,Uranus|Hirara|Zhuxin|Brody|Minotaur,Fanny|Rafaela|Melissa|Lylia|Novaria,Freya|Selena|Atlas|Belerick|Kaja
+c60c10e4d361,2,team liquid ph,blue,1266,Atlas|Suyou|Eudora|Clint|Marcel,Esmeralda|Hirara|Kimmy|Moskov|Mathilda,Rafaela|Melissa|Uranus|Valentina|Lylia,Freya|Selena|Paquito|Nolan|Hayabusa
+8e00feedab65,1,team falcons ph,blue,682,Phoveus|Hirara|Selena|Brody|Mathilda,Ruby|Paquito|Eudora|Clint|Belerick,Fanny|Barats|Rafaela|Alice|Marcel,Freya|Atlas|Melissa|Novaria|Vexana
+8e00feedab65,2,team falcons ph,red,746,Uranus|Hirara|Selena|Moskov|Baxia,Alice|Paquito|Rafaela|Claude|Belerick,Freya|Melissa|Fanny|Brody|Hanabi,Atlas|Novaria|Barats|Gatotkaca|Ruby
+5b871036a93a,1,onic philippines,red,630,Atlas|Suyou|Selena|Moskov|Belerick,Gatotkaca|Hirara|Kagura|Chou|Angela,Freya|Marcel|Paquito|Uranus|Esmeralda,Barats|Fanny|Melissa|Gloo|Kaja
+5b871036a93a,2,omega esports,red,1239,Belerick|Suyou|Selena|Claude|Khaleed,Gatotkaca|Hirara|Novaria|Hanabi|Mathilda,Freya|Marcel|Paquito|Uranus|Atlas,Barats|Fanny|Melissa|Kaja|Esmeralda
+5b871036a93a,3,onic philippines,red,794,Atlas|Paquito|Luo Yi|Clint|Mathilda,Belerick|Leomord|Kimmy|Brody|Rafaela,Freya|Marcel|Melissa|Valentina|Harley,Barats|Fanny|Hirara|Novaria|Lylia
+8899779e022a,1,aurora gaming ph,blue,1009,Alice|Hirara|Novaria|Yi Sun-shin|Belerick,Uranus|Paquito|Eudora|Clint|Marcel,Fanny|Rafaela|Atlas|Mathilda|Kaja,Freya|Melissa|Selena|Hanabi|Esmeralda
+8899779e022a,2,aurora gaming ph,red,579,Phoveus|Hirara|Eudora|Moskov|Mathilda,Belerick|Paquito|Pharsa|Clint|Rafaela,Freya|Fanny|Melissa|Barats|Brody,Selena|Uranus|Atlas|Hanabi|Esmeralda
+6a92d75c672d,1,tnc pro team,red,1057,Barats|Suyou|Valentina|Claude|Badang,Hylos|Hirara|Selena|Clint|Chou,Freya|Melissa|Marcel|Moskov|Obsidia,Atlas|Paquito|Uranus|Fanny|Gloo
+6a92d75c672d,2,onic philippines,red,800,Barats|Yi Sun-shin|Zhuxin|Claude|Lolita,Hylos|Hirara|Selena|Hanabi|Mathilda,Freya|Melissa|Marcel|Moskov|Obsidia,Atlas|Paquito|Uranus|Fanny|Gloo
+6a92d75c672d,3,onic philippines,blue,671,Uranus|Paquito|Xavier|Brody|Marcel,Sora|Hirara|Novaria|Melissa|Gatotkaca,Fanny|Selena|Mathilda|Gloo|Hylos,Freya|Atlas|Belerick|Lylia|Valentina
+fc5b07d3c74e,1,ap.bren,blue,1195,Ruby|Suyou|Valentina|Melissa|Atlas,Uranus|Hirara|Rafaela|Miya|Minotaur,Barats|Belerick|Paquito|Claude|Eudora,Freya|Selena|Fanny|Nolan|Harley
+fc5b07d3c74e,2,omega esports,red,895,Belerick|Paquito|Eudora|Brody|Kalea,Esmeralda|Hirara|Angela|Miya|Atlas,Freya|Melissa|Barats|Minotaur|Carmilla,Fanny|Selena|Harley|Dyrroth|Ruby
+fc5b07d3c74e,3,omega esports,blue,765,Ruby|Paquito|Eudora|Claude|Hylos,Yu Zhong|Hirara|Rafaela|Moskov|Minotaur,Barats|Belerick|Melissa|Miya|Alice,Fanny|Selena|Freya|Kalea|Hanabi
+8ac240980f09,1,team liquid ph,blue,967,Belerick|Hirara|Novaria|Claude|Badang,Carmilla|Suyou|Eudora|Clint|Atlas,Marcel|Selena|Paquito|Mathilda|Minotaur,Freya|Uranus|Melissa|Valentina|Lylia
+8ac240980f09,2,team liquid ph,red,1331,Atlas|Hirara|Eudora|Claude|Gatotkaca,Belerick|Nolan|Valentina|Melissa|Minotaur,Freya|Marcel|Paquito|Harley|Suyou,Uranus|Fanny|Selena|Kaja|Mathilda
+3a1306ef854d,1,onic philippines,blue,997,Barats|Nolan|Valentina|Beatrix|Kaja,Uranus|Paquito|Mathilda|Obsidia|Gatotkaca,Rafaela|Atlas|Melissa|Hanabi|Zhuxin,Fanny|Hirara|Freya|Chou|Minotaur
+3a1306ef854d,2,team falcons ph,red,823,Barats|Fanny|Lylia|Melissa|Chou,Carmilla|Hirara|Selena|Miya|Khufra,Freya|Atlas|Marcel|Moskov|Brody,Novaria|Valentina|Belerick|Mathilda|Kaja
+3a1306ef854d,3,team falcons ph,red,802,Barats|Suyou|Novaria|Melissa|Marcel,Carmilla|Hirara|Rafaela|Miya|Gloo,Freya|Atlas|Selena|Lylia|Belerick,Mathilda|Valentina|Fanny|Nolan|Harley
+67b25b8727cc,1,team liquid ph,blue,1084,Atlas|Suyou|Eudora|Claude|Minotaur,Belerick|Hirara|Valentina|Harith|Gatotkaca,Uranus|Selena|Melissa|Mathilda|Alice,Freya|Marcel|Paquito|Clint|Brody
+67b25b8727cc,2,team liquid ph,red,761,Barats|Nolan|Selena|Claude|Minotaur,Esmeralda|Hirara|Mathilda|Miya|Gloo,Uranus|Freya|Melissa|Rafaela|Angela,Atlas|Marcel|Paquito|Clint|Brody
+2fed08539fbf,1,aurora gaming ph,blue,833,Uranus|Paquito|Pharsa|Clint|Rafaela,Ruby|Hirara|Novaria|Claude|Belerick,Selena|Fanny|Atlas|Eudora|Vexana,Freya|Melissa|Barats|Miya|Lylia
+2fed08539fbf,2,aurora gaming ph,red,1158,Uranus|Hirara|Eudora|Clint|Marcel,Carmilla|Paquito|Cecilion|Brody|Hylos,Freya|Atlas|Melissa|Ruby|Sora,Belerick|Fanny|Barats|Chou|Khaleed
+913011db9022,1,omega esports,blue,819,Carmilla|Paquito|Cecilion|Claude|Hylos,Uranus|Hirara|Eudora|Karrie|Badang,Barats|Atlas|Belerick|Miya|Kalea,Freya|Melissa|Marcel|Brody|Ruby
+913011db9022,2,twisted minds ph,red,1176,Barats|Hirara|Selena|Miya|Gloo,Gatotkaca|Paquito|Eudora|Moskov|Marcel,Freya|Melissa|Belerick|Uranus|Esmeralda,Fanny|Atlas|Carmilla|Brody|Hanabi
+913011db9022,3,omega esports,blue,836,Ruby|Hirara|Eudora|Moskov|Hylos,Gatotkaca|Fanny|Selena|Miya|Badang,Atlas|Barats|Belerick|Carmilla|Marcel,Freya|Melissa|Paquito|Brody|Gloo
+18748affb85f,1,aurora gaming ph,blue,763,Atlas|Fanny|Selena|Obsidia|Gatotkaca,Barats|Suyou|Valentina|Miya|Belerick,Rafaela|Uranus|Marcel|Badang|Mathilda,Freya|Melissa|Paquito|Carmilla|Brody
+18748affb85f,2,aurora gaming ph,red,771,Uranus|Nolan|Rafaela|Clint|Gloo,Barats|Hirara|Eudora|Brody|Marcel,Freya|Melissa|Paquito|Mathilda|Angela,Atlas|Fanny|Belerick|Selena|Cecilion
+ad7e92dcf4e3,1,tnc pro team,blue,848,Hilda|Paquito|Eudora|Karrie|Gatotkaca,Belerick|Hirara|Selena|Clint|Gloo,Barats|Atlas|Fanny|Brody|Miya,Freya|Melissa|Marcel|Mathilda|Moskov
+ad7e92dcf4e3,2,tnc pro team,red,844,Belerick|Hirara|Selena|Beatrix|Hylos,Barats|Paquito|Valentina|Hanabi|Mathilda,Freya|Melissa|Atlas|Brody|Gloo,Uranus|Marcel|Fanny|Miya|Moskov
+059dc493b3e1,1,team falcons ph,red,883,Esmeralda|Hirara|Vexana|Melissa|Minotaur,Freya|Paquito|Eudora|Clint|Gatotkaca,Mathilda|Rafaela|Belerick|Dyrroth|Harley,Fanny|Atlas|Selena|Gloo|Carmilla
+059dc493b3e1,2,team falcons ph,red,1040,Freya|Hirara|Vexana|Brody|Carmilla,Uranus|Paquito|Zhuxin|Melissa|Minotaur,Mathilda|Rafaela|Eudora|Esmeralda|Barats,Fanny|Atlas|Selena|Marcel|Cecilion
+02518ab26f5b,1,team liquid ph,blue,720,Belerick|Hirara|Aurora|Moskov|Kaja,Carmilla|Paquito|Novaria|Melissa|Minotaur,Marcel|Atlas|Selena|Lylia|Uranus,Fanny|Freya|Mathilda|Beatrix|Miya
+02518ab26f5b,2,team liquid ph,red,680,Belerick|Hirara|Zetian|Claude|Gloo,Uranus|Paquito|Eudora|Clint|Mathilda,Marcel|Atlas|Freya|Minotaur|Carmilla,Fanny|Selena|Melissa|Rafaela|Zhuxin
+9c91bb4aa675,1,omega esports,blue,1029,Minotaur|Suyou|Zhuxin|Melissa|Chou,Phoveus|Hirara|Angela|Paquito|Gatotkaca,Carmilla|Fanny|Barats|Uranus|Hylos,Freya|Atlas|Belerick|Eudora|Selena
+9c91bb4aa675,2,tnc pro team,red,1022,Minotaur|Hirara|Selena|Obsidia|Carmilla,Gatotkaca|Yi Sun-shin|Novaria|Paquito|Marcel,Freya|Melissa|Angela|Hylos|Fanny,Barats|Atlas|Belerick|Mathilda|Uranus
+9c91bb4aa675,3,omega esports,blue,847,Minotaur|Hirara|Selena|Obsidia|Carmilla,Uranus|Suyou|Eudora|Miya|Belerick,Angela|Fanny|Paquito|Nolan|Hanabi,Freya|Atlas|Melissa|Lylia|Valentina
+da72bb0a6745,1,team falcons ph,blue,655,Barats|Hirara|Selena|Miya|Carmilla,Esmeralda|Paquito|Rafaela|Obsidia|Belerick,Mathilda|Fanny|Uranus|Gloo|Clint,Freya|Melissa|Atlas|Marcel|Minotaur
+da72bb0a6745,2,aurora gaming ph,red,843,Minotaur|Hirara|Eudora|Miya|Belerick,Atlas|Nolan|Valentina|Moskov|Gatotkaca,Melissa|Mathilda|Freya|Uranus|Clint,Selena|Carmilla|Marcel|Rafaela|Angela
+da72bb0a6745,3,team falcons ph,blue,2377,Minotaur|Nolan|Eudora|Melissa|Belerick,Sora|Hirara|Rafaela|Moskov|Gatotkaca,Mathilda|Uranus|Atlas|Clint|Brody,Selena|Freya|Carmilla|Lylia|Barats
+91dfcd5c8321,1,team liquid ph,blue,1013,Uranus|Paquito|Eudora|Karrie|Mathilda,Carmilla|Hirara|Valentina|Obsidia|Minotaur,Fanny|Selena|Melissa|Rafaela|Zhuxin,Atlas|Freya|Barats|Marcel|Clint
+91dfcd5c8321,2,tnc pro team,red,1242,Barats|Hirara|Novaria|Clint|Carmilla,Belerick|Fanny|Selena|Bruno|Gatotkaca,Melissa|Freya|Eudora|Marcel|Gloo,Uranus|Paquito|Atlas|Vexana|Moskov
+91dfcd5c8321,3,team liquid ph,blue,1176,Ruby|Paquito|Eudora|Clint|Minotaur,Belerick|Hirara|Cecilion|Bruno|Carmilla,Fanny|Selena|Melissa|Zhuxin|Barats,Freya|Uranus|Atlas|Mathilda|Marcel
+0abcc632cd94,1,aurora gaming ph,blue,848,Ruby|Hirara|Eudora|Bruno|Belerick,Barats|Nolan|Rafaela|Clint|Hylos,Atlas|Fanny|Uranus|Lylia|Valentina,Freya|Carmilla|Paquito|Angela|Brody
+0abcc632cd94,2,aurora gaming ph,blue,830,Ruby|Hirara|Eudora|Miya|Hylos,Uranus|Nolan|Yve|Clint|Gatotkaca,Atlas|Rafaela|Fanny|Lylia|Mathilda,Freya|Carmilla|Paquito|Angela|Brody
+7ad914a9c060,1,ap.bren,blue,1040,Freya|Hirara|Vexana|Bruno|Carmilla,Esmeralda|Paquito|Eudora|Obsidia|Minotaur,Uranus|Mathilda|Angela|Rafaela|Zhuxin,Selena|Fanny|Atlas|Cecilion|Lylia
+7ad914a9c060,2,ap.bren,red,630,Uranus|Nolan|Lylia|Clint|Gatotkaca,Hilda|Hirara|Eudora|Moskov|Carmilla,Freya|Paquito|Angela|Ruby|Esmeralda,Selena|Fanny|Atlas|Badang|Gloo
+a7149578aec2,1,team falcons ph,blue,809,Minotaur|Hirara|Valentina|Paquito|Gloo,Carmilla|Nolan|Selena|Brody|Gatotkaca,Mathilda|Fanny|Atlas|Cici|Uranus,Freya|Barats|Belerick|Eudora|Rafaela
+a7149578aec2,2,team falcons ph,red,823,Uranus|Nolan|Selena|Clint|Minotaur,Gatotkaca|Hanzo|Cecilion|Brody|Carmilla,Freya|Hirara|Paquito|Fredrinn|Sora,Fanny|Barats|Atlas|Miya|Belerick
+22b4645a8ba7,1,aurora gaming ph,blue,1000,Gatotkaca|Yi Sun-shin|Kimmy|Freya|Gloo,Carmilla|Hirara|Zhuxin|Paquito|Angela,Selena|Uranus|Atlas|Minotaur|Mathilda,Rafaela|Fanny|Nolan|Esmeralda|Suyou
+22b4645a8ba7,2,aurora gaming ph,red,806,Esmeralda|Nolan|Eudora|Claude|Gloo,Carmilla|Hirara|Selena|Melissa|Mathilda,Freya|Paquito|Atlas|Barats|Minotaur,Fanny|Rafaela|Uranus|Clint|Obsidia
+33a15fa2868b,1,onic philippines,blue,1016,Barats|Nolan|Novaria|Obsidia|Minotaur,Uranus|Hirara|Eudora|Aulus|Gatotkaca,Fanny|Selena|Atlas|Kalea|Marcel,Freya|Paquito|Carmilla|Zhuxin|Valentina
+33a15fa2868b,2,ap.bren,red,770,Barats|Hirara|Valentina|Claude|Gatotkaca,Hylos|Yi Sun-shin|Eudora|Bruno|Kalea,Atlas|Fanny|Freya|Aulus|Uranus,Paquito|Carmilla|Zhuxin|Selena|Lylia
+33a15fa2868b,3,onic philippines,blue,1241,Uranus|Suyou|Eudora|Moskov|Carmilla,Dyrroth|Hirara|Zhuxin|Obsidia|Gatotkaca,Selena|Fanny|Atlas|Aulus|Beatrix,Freya|Paquito|Barats|Minotaur|Hilda
+018df0983f44,1,team liquid ph,blue,918,Minotaur|Nolan|Zhuxin|Karrie|Marcel,Barats|Hayabusa|Eudora|Brody|Kalea,Fanny|Carmilla|Uranus|Harley|Hirara,Freya|Atlas|Paquito|Esmeralda|Alice
+018df0983f44,2,team liquid ph,blue,1162,Esmeralda|Nolan|Eudora|Bruno|Minotaur,Barats|Hirara|Novaria|Brody|Marcel,Fanny|Carmilla|Uranus|Angela|Gloo,Freya|Atlas|Paquito|Mathilda|Rafaela
+91862c246016,1,ap.bren,blue,650,Hylos|Aulus|Zhuxin|Moskov|Minotaur,Alice|Fanny|Eudora|Obsidia|Carmilla,Barats|Paquito|Hirara|Nolan|Suyou,Freya|Selena|Atlas|Claude|Masha
+91862c246016,2,ap.bren,red,1029,Hylos|Hirara|Zhuxin|Aulus|Angela,Hilda|Suyou|Eudora|Obsidia|Kalea,Freya|Barats|Paquito|Esmeralda|Minotaur,Selena|Atlas|Carmilla|Belerick|Gatotkaca
+f1c63ed10ad5,1,onic philippines,blue,862,Phoveus|Fanny|Cecilion|Obsidia|Carmilla,Belerick|Suyou|Valentina|Moskov|Masha,Atlas|Hirara|Aulus|Kalea|Nolan,Freya|Paquito|Selena|Brody|Barats
+f1c63ed10ad5,2,onic philippines,red,614,Uranus|Nolan|Valentina|Bruno|Minotaur,Dyrroth|Hirara|Selena|Claude|Carmilla,Freya|Atlas|Masha|Esmeralda|Hilda,Paquito|Gloo|Aulus|Obsidia|Fanny
+5252f474b348,1,tnc pro team,blue,691,Masha|Nolan|Lylia|Claude|Gloo,Esmeralda|Aulus|Zhuxin|Moskov|Carmilla,Uranus|Hirara|Freya|Minotaur|Badang,Fanny|Paquito|Barats|Eudora|Atlas
+5252f474b348,2,tnc pro team,red,907,Freya|Alice|Zhuxin|Claude|Atlas,Masha|Nolan|Eudora|Melissa|Belerick,Uranus|Hirara|Esmeralda|Phoveus|Obsidia,Fanny|Esmeralda|Paquito|Aulus|Yi Sun-shin
+7f670b991b0a,1,aurora gaming ph,blue,839,Alice|Hirara|Eudora|Obsidia|Gatotkaca,Minotaur|Nolan|Rafaela|Clint|Masha,Atlas|Fanny|Selena|Gloo|Barats,Freya|Paquito|Carmilla|Hilda|Uranus
+7f670b991b0a,2,aurora gaming ph,blue,1065,Barats|Hirara|Eudora|Claude|Gatotkaca,Minotaur|Nolan|Zhuxin|Obsidia|Gloo,Atlas|Masha|Selena|Lylia|Yve,Carmilla|Paquito|Freya|Hilda|Uranus
+1ad27bd37c48,1,team falcons ph,blue,1043,Hylos|Nolan|Valentina|Obsidia|Masha,Minotaur|Paquito|Luo Yi|Aulus|Marcel,Fanny|Atlas|Hirara|Rafaela|Kimmy,Carmilla|Freya|Selena|Zhuxin|Lylia
+1ad27bd37c48,2,onic philippines,red,806,Cici|Guinevere|Eudora|Paquito|Minotaur,Barats|Hirara|Valentina|Claude|Belerick,Masha|Fanny|Freya|Obsidia|Kalea,Carmilla|Atlas|Nolan|Gloo|Yi Sun-shin
+1ad27bd37c48,3,team falcons ph,blue,1016,Minotaur|Harley|Valentina|Obsidia|Marcel,Belerick|Paquito|Selena|Clint|Carmilla,Fanny|Atlas|Nolan|Aulus|Gatotkaca,Freya|Masha|Hirara|Gloo|Barats
+270115f73962,1,omega esports,blue,782,Belerick|Yi Sun-shin|Yve|Aulus|Masha,Lukas|Alice|Zhuxin|Claude|Carmilla,Atlas|Freya|Valentina|Uranus|Esmeralda,Fanny|Hirara|Nolan|Cici|Minotaur
+270115f73962,2,omega esports,red,956,Barats|Harley|Valentina|Aulus|Minotaur,Hylos|Nolan|Eudora|Obsidia|Gloo,Atlas|Masha|Freya|Esmeralda|Alice,Fanny|Hirara|Uranus|Yi Sun-shin|Marcel
+b8c59fddc20c,1,team falcons ph,blue,867,Uranus|Hirara|Pharsa|Paquito|Rafaela,Barats|Nolan|Kimmy|Aulus|Estes,Selena|Carmilla|Minotaur|Eudora|Gloo,Freya|Masha|Atlas|Bruno|Zhuxin
+b8c59fddc20c,2,team falcons ph,red,1058,Alice|Hirara|Cecilion|Obsidia|Carmilla,Atlas|Nolan|Eudora|Aulus|Marcel,Freya|Masha|Selena|Claude|Barats,Valentina|Minotaur|Gloo|Sora|Gatotkaca
+4f2bc067ed4d,1,onic philippines,blue,834,Belerick|Hirara|Valentina|Brody|Marcel,Minotaur|Nolan|Selena|Miya|Gatotkaca,Carmilla|Aulus|Paquito|Obsidia|Uranus,Masha|Freya|Atlas|Bruno|Barats
+4f2bc067ed4d,2,onic philippines,red,633,Carmilla|Hayabusa|Selena|Obsidia|Gatotkaca,Uranus|Hirara|Valentina|Brody|Minotaur,Masha|Aulus|Paquito|Marcel|Gloo,Fanny|Atlas|Freya|Kalea|Nolan
+9b3ef7e55d4c,1,tnc pro team,blue,1206,Atlas|Nolan|Eudora|Miya|Gatotkaca,Belerick|Hirara|Valentina|Melissa|Marcel,Aulus|Selena|Minotaur|Gloo|Uranus,Freya|Masha|Rafaela|Clint|Alice
+9b3ef7e55d4c,2,aurora gaming ph,red,853,Uranus|Paquito|Zhuxin|Obsidia|Khaleed,Belerick|Hirara|Valentina|Brody|Gloo,Masha|Freya|Carmilla|Esmeralda|Alice,Rafaela|Aulus|Atlas|Clint|Marcel
+9b3ef7e55d4c,3,aurora gaming ph,blue,1238,Uranus|Paquito|Zhuxin|Miya|Atlas,Carmilla|Hirara|Valentina|Obsidia|Gloo,Aulus|Marcel|Minotaur|Barats|Esmeralda,Masha|Freya|Rafaela|Clint|Alice
+a96e354fc3cf,1,omega esports,blue,875,Cici|Hayabusa|Valentina|Paquito|Minotaur,Carmilla|Nolan|Zhuxin|Obsidia|Gloo,Fanny|Atlas|Hirara|Eudora|Cecilion,Masha|Aulus|Freya|Uranus|Esmeralda
+a96e354fc3cf,2,omega esports,red,1100,Cici|Saber|Eudora|Paquito|Minotaur,Barats|Hirara|Vexana|Aulus|Belerick,Masha|Freya|Fanny|Zhuxin|Gloo,Carmilla|Atlas|Uranus|Nolan|Esmeralda
+7e28ccb43eb2,1,ap.bren,blue,1303,Alice|Hirara|Zhuxin|Claude|Carmilla,Minotaur|Nolan|Vexana|Paquito|Belerick,Aulus|Atlas|Selena|Eudora|Lylia,Freya|Masha|Valentina|Obsidia|Sora
+7e28ccb43eb2,2,team falcons ph,red,732,Barats|Paquito|Valentina|Miya|Minotaur,Hylos|Hirara|Eudora|Obsidia|Khufra,Aulus|Masha|Atlas|Belerick|Marcel,Gloo|Fanny|Freya|Carmilla|Uranus
+7e28ccb43eb2,3,team falcons ph,blue,1051,Phoveus|Harley|Valentina|Obsidia|Carmilla,Hylos|Nolan|Eudora|Chou|Marcel,Aulus|Atlas|Selena|Miya|Uranus,Freya|Masha|Hirara|Paquito|Lukas
+f31da8b63da7,1,onic philippines,blue,1528,Carmilla|Fanny|Kimmy|Freya|Gatotkaca,Barats|Harley|Zhuxin|Obsidia|Badang,Rafaela|Atlas|Paquito|Nolan|Suyou,Hirara|Masha|Aulus|Uranus|Kalea
+f31da8b63da7,2,aurora gaming ph,red,615,Atlas|Nolan|Valentina|Moskov|Hylos,Gatotkaca|Fanny|Zhuxin|Obsidia|Belerick,Masha|Freya|Eudora|Marcel|Gloo,Selena|Aulus|Hirara|Barats|Badang
+f31da8b63da7,3,aurora gaming ph,blue,974,Gatotkaca|Hayabusa|Valentina|Aulus|Marcel,Carmilla|Nolan|Lylia|Obsidia|Gloo,Rafaela|Atlas|Zhuxin|Cecilion|Eudora,Hirara|Masha|Freya|Fanny|Harley
+5a8bab6f67df,1,team liquid ph,blue,855,Lukas|Aulus|Kimmy|Freya|Gloo,Esmeralda|Hirara|Eudora|Claude|Minotaur,Zhuxin|Valentina|Obsidia|Alice|Barats,Masha|Atlas|Paquito|Belerick|Carmilla
+5a8bab6f67df,2,team liquid ph,red,1035,Arlott|Hirara|Yve|Freya|Minotaur,Uranus|Nolan|Zhuxin|Brody|Gatotkaca,Masha|Obsidia|Carmilla|Barats|Alice,Atlas|Paquito|Aulus|Gloo|Marcel
+af5fc4f10b49,1,team falcons ph,blue,1083,Sora|Nolan|Valentina|Paquito|Carmilla,Phoveus|Alice|Kimmy|Aulus|Minotaur,Fanny|Zhuxin|Atlas|Mathilda|Gloo,Masha|Freya|Hirara|Belerick|Uranus
+af5fc4f10b49,2,team falcons ph,red,766,Barats|Nolan|Eudora|Chou|Marcel,Aulus|Yi Sun-shin|Selena|Paquito|Belerick,Freya|Masha|Hirara|Zhuxin|Lylia,Atlas|Carmilla|Minotaur|Cici|Gloo
+c22230f29615,1,team liquid ph,blue,1065,Minotaur|Aulus|Eudora|Sora|Marcel,Lukas|Nolan|Zhuxin|Cici|Hilda,Atlas|Paquito|Freya|Gatotkaca|Carmilla,Masha|Valentina|Hirara|Fanny|Alice
+c22230f29615,2,team liquid ph,red,1160,Sora|Hirara|Vexana|Aulus|Marcel,Esmeralda|Nolan|Kimmy|Freya|Gatotkaca,Masha|Atlas|Paquito|Lukas|Hilda,Zhuxin|Valentina|Selena|Alice|Carmilla
+8bfd51b06461,1,onic philippines,blue,1390,Minotaur|Aulus|Rafaela|Lukas|Gatotkaca,Belerick|Nolan|Zetian|Paquito|Marcel,Atlas|Valentina|Freya|Zhuxin|Kimmy,Masha|Hirara|Fanny|Gloo|Eudora
+8bfd51b06461,2,tnc pro team,red,1239,Lukas|Nolan|Valentina|Miya|Gatotkaca,Atlas|Hirara|Eudora|Cici|Marcel,Masha|Freya|Zhuxin|Obsidia|Badang,Aulus|Paquito|Fanny|Belerick|Minotaur
+8bfd51b06461,3,onic philippines,blue,824,Minotaur|Yi Sun-shin|Valentina|Aulus|Kalea,Alice|Nolan|Kimmy|Melissa|Belerick,Atlas|Marcel|Freya|Cici|Paquito,Masha|Hirara|Fanny|Barats|Lukas
+cda68249ebc6,1,omega esports,blue,1085,Barats|Hirara|Valentina|Chou|Minotaur,Uranus|Nolan|Zhuxin|Freya|Gatotkaca,Atlas|Aulus|Paquito|Marcel|Gloo,Carmilla|Masha|Eudora|Obsidia|Esmeralda
+cda68249ebc6,2,omega esports,red,974,Alice|Suyou|Valentina|Obsidia|Minotaur,Phoveus|Paquito|Kimmy|Freya|Marcel,Masha|Aulus|Hirara|Chou|Fanny,Carmilla|Nolan|Zhuxin|Belerick|Esmeralda
+7a9041c47d40,1,tnc pro team,red,1464,Aulus|Alice|Valentina|Lukas|Carmilla,Atlas|Harley|Eudora|Paquito|Khufra,Masha|Freya|Hirara|Marcel|Cici,Fanny|Zhuxin|Nolan|Obsidia|Barats
+7a9041c47d40,2,team falcons ph,red,925,Aulus|Hirara|Eudora|Cici|Badang,Hylos|Nolan|Selena|Freya|Khufra,Masha|Atlas|Rafaela|Carmilla|Minotaur,Fanny|Zhuxin|Esmeralda|Marcel|Gloo
+7a9041c47d40,3,team falcons ph,blue,1441,Uranus|Fanny|Selena|Cici|Belerick,Carmilla|Hirara|Lylia|Chou|Marcel,Paquito|Valentina|Aulus|Khufra|Eudora,Masha|Freya|Atlas|Esmeralda|Lukas
+47233b6daa4a,1,team liquid ph,blue,812,Arlott|Suyou|Zhuxin|Cici|Atlas,Minotaur|Aulus|Luo Yi|Freya|Marcel,Fanny|Valentina|Hirara|Kimmy|Yve,Masha|Paquito|Lukas|Alice|Esmeralda
+47233b6daa4a,2,team liquid ph,red,673,Alice|Hirara|Zhuxin|Cici|Hylos,Minotaur|Yi Sun-shin|Valentina|Aulus|Kalea,Fanny|Masha|Freya|Harley|Nolan,Paquito|Lukas|Atlas|Marcel|Gatotkaca
+26257c7689e9,1,twisted minds ph,blue,1261,Esmeralda|Suyou|Kimmy|Freya|Gatotkaca,Uranus|Aulus|Selena|Paquito|Belerick,Carmilla|Hirara|Zhuxin|Marcel|Badang,Masha|Atlas|Fanny|Nolan|Alice
+26257c7689e9,2,aurora gaming ph,red,722,Barats|Paquito|Zhuxin|Miya|Carmilla,Cici|Aulus|Kimmy|Chou|Gatotkaca,Masha|Hirara|Freya|Valentina|Esmeralda,Atlas|Fanny|Nolan|Obsidia|Uranus
+26257c7689e9,3,aurora gaming ph,blue,1254,Gatotkaca|Aulus|Eudora|Obsidia|Badang,Minotaur|Fanny|Selena|Miya|Belerick,Carmilla|Hirara|Freya|Uranus|Marcel,Masha|Atlas|Nolan|Barats|Gloo
+8398ec5f445e,1,team falcons ph,blue,680,Hylos|Paquito|Eudora|Freya|Marcel,Lukas|Aulus|Kimmy|Cici|Gatotkaca,Zhuxin|Atlas|Esmeralda|Mathilda|Estes,Masha|Hirara|Fanny|Yve|Carmilla
+8398ec5f445e,2,team liquid ph,red,706,Hylos|Paquito|Eudora|Esmeralda|Kalea,Alice|Aulus|Pharsa|Freya|Minotaur,Masha|Atlas|Zhuxin|Kimmy|Lylia,Fanny|Valentina|Hirara|Marcel|Carmilla
+8398ec5f445e,3,team liquid ph,blue,1248,Carmilla|Alice|Eudora|Freya|Gatotkaca,Lapu-Lapu|Aulus|Pharsa|Paquito|Minotaur,Zhuxin|Atlas|Esmeralda|Arlott|Lukas,Masha|Hirara|Hylos|Marcel|Nolan
+2c569cf2cd25,1,bigetron by vitality,blue,590,Paquito|Akai|Valentina|Claude|Atlas,Alice|Ling|Eudora|Karrie|Badang,Phoveus|Zhuxin|Guinevere|Esmeralda|Uranus,Freya|Hirara|Marcel|Moskov|Arlott
+2c569cf2cd25,2,bigetron by vitality,red,1318,Belerick|Hirara|Selena|Harith|Chou,Uranus|Yi Sun-shin|Gord|Moskov|Atlas,Guinevere|Freya|Esmeralda|Eudora|Zhuxin,Marcel|Valentina|Ling|Claude|Karrie
+ddb311bcf807,1,team falcons ph,blue,924,Dyrroth|Ling|Lylia|Brody|Gloo,Esmeralda|Nolan|Zhuxin|Harith|Hilda,Belerick|Claude|Fanny|Hayabusa|Yve,Hirara|Freya|Atlas|Eudora|Lunox
+ddb311bcf807,2,team falcons ph,red,952,Sora|Harley|Eudora|Moskov|Akai,Paquito|Hirara|Yve|Claude|Grock,Freya|Marcel|Atlas|Barats|Uranus,Ling|Fanny|Esmeralda|Brody|Clint
+3420d680cc37,1,team vamos,blue,866,Lapu-Lapu|Guinevere|Eudora|Claude|Atlas,Arlott|Akai|Valentina|Bruno|Chou,Marcel|Phoveus|Zhuxin|Moskov|Belerick,Fanny|Freya|Hirara|Yu Zhong|Paquito
+3420d680cc37,2,team vamos,red,925,Esmeralda|Ling|Eudora|Melissa|Minotaur,Alice|Harley|Valentina|Freya|Chou,Marcel|Atlas|Hilda|Baxia|Moskov,Fanny|Phoveus|Hirara|Belerick|Gloo
+3f5fc4b3f96e,1,team spirit,blue,793,Esmeralda|Ling|Zhuxin|Paquito|Minotaur,Uranus|Suyou|Valentina|Moskov|Chou,Phoveus|Atlas|Eudora|Melissa|Brody,Freya|Fanny|Hirara|Belerick|Gloo
+3f5fc4b3f96e,2,team spirit,red,1362,Barats|Hirara|Zhuxin|Freya|Chou,Alice|Ling|Lylia|Brody|Gloo,Eudora|Atlas|Belerick|Esmeralda|Uranus,Phoveus|Fanny|Marcel|Minotaur|Arlott
+4731554a29a1,1,bigetron by vitality,blue,1157,Uranus|Hirara|Selena|Melissa|Badang,Dyrroth|Fanny|Valentina|Claude|Belerick,Eudora|Zhuxin|Ling|Esmeralda|Harith,Freya|Marcel|Atlas|Chou|Brody
+4731554a29a1,2,bigetron by vitality,red,1103,Esmeralda|Ling|Vexana|Melissa|Belerick,Barats|Fanny|Eudora|Brody|Akai,Atlas|Marcel|Freya|Minotaur|Harith,Phoveus|Valentina|Selena|Badang|Sora
+b59829ef617d,1,team vamos,blue,819,Freya|Hirara|Zhuxin|Melissa|Hylos,Phoveus|Ling|Valentina|Claude|Minotaur,Marcel|Paquito|Esmeralda|Moskov|Belerick,Atlas|Fanny|Eudora|Barats|Uranus
+b59829ef617d,2,team vamos,red,1163,Esmeralda|Hirara|Valentina|Moskov|Belerick,Uranus|Ling|Zhuxin|Claude|Atlas,Freya|Paquito|Fanny|Harith|Ruby,Marcel|Phoveus|Eudora|Melissa|Barats
+d94630ed13d0,1,guangzhou gaming,red,742,Belerick|Ling|Valentina|Paquito|Badang,Yu Zhong|Saber|Eudora|Moskov|Atlas,Hirara|Freya|Claude|Guinevere|Esmeralda,Yi Sun-shin|Phoveus|Marcel|Alice|Uranus
+d94630ed13d0,2,guangzhou gaming,red,1024,Uranus|Harley|Valentina|Moskov|Guinevere,Yu Zhong|Nolan|Zhuxin|Claude|Atlas,Hirara|Freya|Eudora|Saber|Paquito,Yi Sun-shin|Ling|Marcel|Belerick|Alice
+a016d8a2811a,1,team falcons,blue,869,Uranus|Akai|Gord|Clint|Marcel,Barats|Yi Sun-shin|Zhuxin|Paquito|Minotaur,Ling|Hirara|Valentina|Belerick|Yu Zhong,Freya|Eudora|Atlas|Arlott|Melissa
+a016d8a2811a,2,ignite gaming,red,1172,Paquito|Barats|Valentina|Clint|Atlas,Alice|Hirara|Zhuxin|Melissa|Gatotkaca,Ling|Freya|Belerick|Yu Zhong|Hylos,Akai|Marcel|Eudora|Uranus|Harley
+a016d8a2811a,3,team falcons,blue,835,Uranus|Harley|Eudora|Clint|Atlas,Alice|Lancelot|Valentina|Melissa|Grock,Ling|Hirara|Freya|Gatotkaca|Belerick,Akai|Marcel|Barats|Guinevere|Arlott
+c3a6aff5c8f3,1,guangzhou gaming,blue,1302,Esmeralda|Hirara|Eudora|Brody|Belerick,Alice|Paquito|Valentina|Karrie|Grock,Phoveus|Marcel|Melissa|Baxia|Chou,Freya|Atlas|Fanny|Clint|Yve
+c3a6aff5c8f3,2,team spirit,blue,642,Barats|Harley|Eudora|Paquito|Chou,Belerick|Hirara|Valentina|Moskov|Kaja,Phoveus|Marcel|Melissa|Hilda|Esmeralda,Freya|Atlas|Fanny|Clint|Uranus
+c3a6aff5c8f3,3,team spirit,red,1102,Barats|Fanny|Eudora|Granger|Marcel,Uranus|Hirara|Lylia|Brody|Mathilda,Atlas|Freya|Phoveus|Melissa|Moskov,Chou|Paquito|Harley|Clint|Kaja
+c1f5adf6a2d0,1,team falcons ph,red,1039,Uranus|Nolan|Selena|Claude|Gatotkaca,Alice|Hirara|Zhuxin|Moskov|Chou,Marcel|Freya|Atlas|Clint|Valentina,Fanny|Ling|Belerick|Harith|Minotaur
+c1f5adf6a2d0,2,team falcons ph,red,923,Esmeralda|Hirara|Valentina|Claude|Gatotkaca,Uranus|Akai|Zhuxin|Moskov|Chou,Marcel|Freya|Atlas|Melissa|Clint,Fanny|Ling|Selena|Belerick|Minotaur
+92ac36b6b16c,1,yangon galacticos,blue,599,Barats|Fanny|Gord|Claude|Atlas,Belerick|Hirara|Eudora|Moskov|Hylos,Phoveus|Valentina|Esmeralda|Alice|Chou,Arlott|Marcel|Freya|Uranus|Paquito
+92ac36b6b16c,2,yangon galacticos,red,907,Ruby|Ling|Eudora|Clint|Chou,Esmeralda|Hirara|Selena|Paquito|Jawhead,Marcel|Freya|Belerick|Zhuxin|Valentina,Arlott|Fanny|Atlas|Barats|Uranus
+0441d2dd1c44,1,selangor red giants,blue,1085,Uranus|Hirara|Valentina|Moskov|Badang,Sora|Ling|Eudora|Harith|Belerick,Fanny|Phoveus|Marcel|Alice|Ruby,Atlas|Zhuxin|Freya|Hilda|Chou
+0441d2dd1c44,2,pro esports,blue,896,Freya|Hirara|Pharsa|Claude|Chou,Ruby|Ling|Vexana|Harith|Belerick,Marcel|Yi Sun-shin|Fanny|Esmeralda|Eudora,Zhuxin|Atlas|Phoveus|Uranus|Valentina
+0441d2dd1c44,3,pro esports,blue,1353,Yu Zhong|Ling|Valentina|Clint|Badang,Freya|Hirara|Eudora|Harith|Belerick,Marcel|Yi Sun-shin|Fanny|Moskov|Brody,Zhuxin|Atlas|Phoveus|Uranus|Alice
+d09336a2b9ed,1,onic,blue,683,Barats|Hirara|Eudora|Granger|Marcel,Phoveus|Suyou|Yve|Harith|Chip,Esmeralda|Valentina|Atlas|Yi Sun-shin|Nolan,Fanny|Ling|Claude|Alice|Uranus
+d09336a2b9ed,2,onic,red,691,Uranus|Hirara|Lylia|Brody|Chou,Paquito|Harley|Eudora|Claude|Gatotkaca,Freya|Marcel|Atlas|Dyrroth|Sora,Fanny|Valentina|Belerick|Yve|Zhuxin
+be7f09032a6e,1,aurora gaming,red,580,Esmeralda|Yi Sun-shin|Eudora|Claude|Gatotkaca,Uranus|Hirara|Rafaela|Freya|Belerick,Fanny|Ling|Phoveus|Lylia|Selena,Marcel|Atlas|Zhuxin|Chou|Karrie
+be7f09032a6e,2,aurora gaming,blue,881,Arlott|Ling|Zetian|Claude|Belerick,Barats|Harley|Valentina|Paquito|Atlas,Fanny|Hirara|Phoveus|Uranus|Esmeralda,Marcel|Freya|Eudora|Zhuxin|Gord
+3caba70a494e,1,yangon galacticos,blue,1801,Uranus|Fredrinn|Gord|Moskov|Marcel,Phoveus|Fanny|Zetian|Claude|Gloo,Ling|Belerick|Valentina|Eudora|Vexana,Atlas|Freya|Zhuxin|Arlott|Barats
+3caba70a494e,2,yangon galacticos,red,746,Barats|Hirara|Eudora|Ixia|Mathilda,Uranus|Yi Sun-shin|Vexana|Ruby|Belerick,Marcel|Ling|Freya|Zhuxin|Valentina,Atlas|Phoveus|Fredrinn|Minotaur|Carmilla
+6defb547b4ef,1,aurora gaming,red,827,Sora|Ling|Eudora|Melissa|Badang,Uranus|Fanny|Selena|Harith|Minotaur,Paquito|Hirara|Freya|Chou|Belerick,Marcel|Atlas|Zhuxin|Brody|Esmeralda
+6defb547b4ef,2,onic,blue,996,Uranus|Hirara|Valentina|Moskov|Chou,Hilda|Ling|Eudora|Claude|Belerick,Selena|Paquito|Fanny|Esmeralda|Barats,Freya|Marcel|Atlas|Vexana|Brody
+6defb547b4ef,3,aurora gaming,red,581,Barats|Ling|Eudora|Paquito|Minotaur,Uranus|Yi Sun-shin|Luo Yi|Freya|Belerick,Selena|Fanny|Hirara|Guinevere|Rafaela,Marcel|Atlas|Zhuxin|Esmeralda|Karrie
+c839020822a3,1,selangor red giants,red,876,Uranus|Ling|Zhuxin|Helcurt|Belerick,Paquito|Hirara|Yve|Moskov|Hylos,Marcel|Fanny|Freya|Phoveus|Barats,Harley|Eudora|Atlas|Harith|Claude
+c839020822a3,2,geekay esports,blue,752,Esmeralda|Ling|Valir|Claude|Gloo,Dyrroth|Yi Sun-shin|Valentina|Paquito|Atlas,Fanny|Moskov|Freya|Brody|Melissa,Marcel|Hirara|Harley|Zhuxin|Eudora
+c839020822a3,3,selangor red giants,red,658,Alice|Ling|Zhuxin|Freya|Gatotkaca,Paquito|Hirara|Kimmy|Brody|Hilda,Fanny|Moskov|Marcel|Yve|Hylos,Eudora|Harley|Atlas|Esmeralda|Belerick
+c3c3d7b803e1,1,entity7,red,1168,Freya|Barats|Selena|Moskov|Belerick,Uranus|Hirara|Eudora|Paquito|Minotaur,Marcel|Valentina|Atlas|Karrie|Chou,Fanny|Phoveus|Esmeralda|Guinevere|Yi Sun-shin
+c3c3d7b803e1,2,entity7,red,1168,Uranus|Ling|Eudora|Claude|Belerick,Barats|Hirara|Valentina|Melissa|Hilda,Marcel|Atlas|Freya|Chou|Hylos,Fanny|Phoveus|Esmeralda|Moskov|Karrie
+ef34fc832962,1,onic,blue,1422,Uranus|Ling|Aurora|Claude|Belerick,Hilda|Paquito|Zhuxin|Harith|Chou,Selena|Fanny|Atlas|Moskov|Brody,Marcel|Hirara|Freya|Eudora|Valentina
+ef34fc832962,2,onic,red,669,Uranus|Nolan|Lylia|Harith|Belerick,Barats|Hirara|Eudora|Karrie|Khufra,Marcel|Selena|Freya|Chou|Badang,Atlas|Zhuxin|Fanny|Rafaela|Luo Yi
+fd1db459627e,1,pro esports,blue,1417,Sora|Ling|Valentina|Harith|Chou,Esmeralda|Hirara|Eudora|Karrie|Belerick,Phoveus|Atlas|Uranus|Freya|Brody,Marcel|Fanny|Zhuxin|Barats|Alice
+fd1db459627e,2,pro esports,red,1152,Uranus|Yi Sun-shin|Zhuxin|Harith|Gatotkaca,Paquito|Guinevere|Gord|Moskov|Atlas,Marcel|Freya|Hirara|Phoveus|Esmeralda,Fanny|Valentina|Ling|Chou|Belerick
+12e795174956,1,team spirit,blue,919,Benedetta|Guinevere|Zhuxin|Brody|Atlas,Esmeralda|Hirara|Vexana|Claude|Belerick,Paquito|Barats|Marcel|Harith|Moskov,Freya|Fanny|Valentina|Arlott|Melissa
+12e795174956,2,team spirit,red,833,Barats|Nolan|Zhuxin|Brody|Marcel,Uranus|Hirara|Eudora|Paquito|Mathilda,Freya|Belerick|Fanny|Lylia|Gord,Valentina|Atlas|Esmeralda|Melissa|Clint
+12e795174956,3,team spirit,blue,1334,Esmeralda|Fanny|Lylia|Harith|Gatotkaca,Ruby|Harley|Selena|Melissa|Atlas,Paquito|Barats|Belerick|Eudora|Vexana,Freya|Valentina|Hirara|Chou|Gloo
+ee31d19df58c,1,aurora gaming,blue,852,Barats|Hirara|Luo Yi|Paquito|Chou,Esmeralda|Harley|Valentina|Claude|Belerick,Marcel|Atlas|Eudora|Uranus|Lapu-Lapu,Selena|Freya|Fanny|Rafaela|Zhuxin
+ee31d19df58c,2,onic,red,691,Uranus|Lukas|Rafaela|Harith|Belerick,Esmeralda|Hirara|Zhuxin|Granger|Atlas,Freya|Valentina|Barats|Chou|Melissa,Selena|Marcel|Fanny|Paquito|Harley
+ee31d19df58c,3,aurora gaming,blue,779,Barats|Paquito|Eudora|Freya|Minotaur,Lapu-Lapu|Nolan|Pharsa|Esmeralda|Belerick,Marcel|Atlas|Zhuxin|Karrie|Lylia,Selena|Fanny|Hirara|Guinevere|Yi Sun-shin
+ee31d19df58c,4,onic,red,1327,Hylos|Paquito|Eudora|Harith|Belerick,Uranus|Hirara|Zhuxin|Brody|Gatotkaca,Freya|Marcel|Atlas|Chou|Granger,Selena|Barats|Fanny|Esmeralda|Hilda
+ee31d19df58c,5,onic,blue,1083,Uranus|Hirara|Eudora|Claude|Chou,Barats|Fanny|Valentina|Harith|Belerick,Marcel|Atlas|Zhuxin|Brody|Minotaur,Selena|Freya|Paquito|Luo Yi|Melissa
+6e1e6a6d46a2,1,team falcons ph,blue,893,Barats|Paquito|Valentina|Melissa|Minotaur,Lapu-Lapu|Joy|Selena|Clint|Belerick,Esmeralda|Fanny|Atlas|Harley|Nolan,Marcel|Freya|Hirara|Rafaela|Zhuxin
+6e1e6a6d46a2,2,bigetron by vitality,blue,1010,Barats|Nolan|Lylia|Paquito|Gloo,Uranus|Hirara|Selena|Clint|Khaleed,Esmeralda|Fanny|Atlas|Belerick|Chou,Marcel|Freya|Valentina|Claude|Harith
+6e1e6a6d46a2,3,team falcons ph,blue,799,Barats|Paquito|Eudora|Claude|Khufra,Lapu-Lapu|Fanny|Pharsa|Karrie|Belerick,Esmeralda|Selena|Atlas|Yve|Lylia,Marcel|Freya|Melissa|Harley|Hirara
+6e1e6a6d46a2,4,team falcons ph,blue,832,Barats|Hirara|Eudora|Moskov|Chou,Uranus|Fanny|Pharsa|Hanabi|Belerick,Esmeralda|Selena|Atlas|Lapu-Lapu|Karrie,Marcel|Freya|Melissa|Badang|Brody
+ee580fecb7f4,1,yangon galacticos,blue,667,Freya|Guinevere|Zhuxin|Claude|Carmilla,Yu Zhong|Baxia|Gord|Moskov|Chou,Ling|Fanny|Phoveus|Esmeralda|Sora,Marcel|Atlas|Hirara|Gloo|Mathilda
+ee580fecb7f4,2,yangon galacticos,red,836,Barats|Suyou|Eudora|Claude|Gloo,Lapu-Lapu|Hirara|Selena|Moskov|Belerick,Ling|Marcel|Freya|Harith|Sora,Phoveus|Uranus|Atlas|Fanny|Harley
+ee580fecb7f4,3,yangon galacticos,red,932,Ruby|Fanny|Eudora|Melissa|Belerick,Uranus|Hirara|Valentina|Harith|Badang,Ling|Marcel|Freya|Chou|Selena,Atlas|Zhuxin|Phoveus|Esmeralda|Brody
+486e9e125541,1,team spirit,red,1164,Sora|Harley|Eudora|Paquito|Atlas,Belerick|Hirara|Zhuxin|Claude|Chou,Uranus|Freya|Fanny|Harith|Clint,Selena|Marcel|Barats|Esmeralda|Valentina
+486e9e125541,2,team spirit,red,711,Barats|Harley|Eudora|Claude|Atlas,Esmeralda|Hirara|Valentina|Moskov|Gloo,Uranus|Freya|Fanny|Harith|Belerick,Selena|Paquito|Marcel|Melissa|Zhuxin
+486e9e125541,3,team spirit,red,837,Barats|Yi Sun-shin|Valentina|Clint|Atlas,Hylos|Hirara|Gord|Harith|Belerick,Freya|Uranus|Fanny|Lapu-Lapu|Alice,Paquito|Marcel|Harley|Esmeralda|Eudora
+c3ceee9c2217,1,yangon galacticos,red,818,Barats|Nolan|Selena|Harith|Hylos,Arlott|Hirara|Zhuxin|Claude|Badang,Freya|Atlas|Marcel|Carmilla|Gloo,Fanny|Belerick|Phoveus|Gatotkaca|Minotaur
+c3ceee9c2217,2,yangon galacticos,blue,908,Uranus|Nolan|Selena|Moskov|Belerick,Ruby|Hirara|Eudora|Claude|Mathilda,Barats|Valentina|Marcel|Gloo|Esmeralda,Fanny|Atlas|Freya|Clint|Zhuxin
+c3ceee9c2217,3,team falcons ph,blue,813,Esmeralda|Hirara|Pharsa|Claude|Gloo,Uranus|Harley|Valentina|Moskov|Carmilla,Barats|Eudora|Marcel|Guinevere|Nolan,Fanny|Belerick|Freya|Selena|Zhuxin
+c3ceee9c2217,4,team falcons ph,red,851,Esmeralda|Harley|Zhuxin|Claude|Gloo,Uranus|Suyou|Eudora|Clint|Atlas,Freya|Hirara|Marcel|Nolan|Guinevere,Fanny|Valentina|Belerick|Akai|Joy
+c3ceee9c2217,5,yangon galacticos,red,1124,Phoveus|Harley|Zetian|Claude|Gloo,Sora|Guinevere|Zhuxin|Moskov|Khaleed,Freya|Hirara|Marcel|Mathilda|Arlott,Fanny|Belerick|Atlas|Yve|Selena
+f5c7066867d0,1,team spirit,red,1004,Barats|Hirara|Eudora|Paquito|Chip,Uranus|Suyou|Gord|Claude|Marcel,Freya|Fanny|Zhuxin|Guinevere|Lukas,Valentina|Harley|Atlas|Mathilda|Chou
+f5c7066867d0,2,yangon galacticos,red,984,Esmeralda|Harley|Valentina|Clint|Belerick,Arlott|Hirara|Selena|Claude|Gloo,Freya|Fanny|Eudora|Dyrroth|Ruby,Paquito|Barats|Atlas|Melissa|Zhuxin
+f5c7066867d0,3,team spirit,blue,771,Lapu-Lapu|Hirara|Selena|Harith|Belerick,Ruby|Nolan|Eudora|Claude|Gloo,Zhuxin|Atlas|Fanny|Guinevere|Arlott,Freya|Barats|Paquito|Melissa|Phoveus
+f5c7066867d0,4,team spirit,red,930,Uranus|Yi Sun-shin|Zhuxin|Granger|Marcel,Benedetta|Baxia|Eudora|Claude|Belerick,Freya|Fanny|Hirara|Guinevere|Arlott,Barats|Atlas|Paquito|Chou|Harith
+f5c7066867d0,5,yangon galacticos,red,678,Phoveus|Harley|Selena|Paquito|Marcel,Arlott|Guinevere|Zhuxin|Brody|Badang,Freya|Fanny|Hirara|Clint|Gloo,Atlas|Barats|Belerick|Lapu-Lapu|Uranus
+f5c7066867d0,6,yangon galacticos,blue,611,Esmeralda|Hirara|Valentina|Melissa|Gatotkaca,Dyrroth|Paquito|Rafaela|Claude|Belerick,Zhuxin|Guinevere|Fanny|Arlott|Badang,Freya|Barats|Atlas|Eudora|Minotaur
+f5c7066867d0,7,team spirit,blue,981,Lapu-Lapu|Hirara|Valentina|Melissa|Gatotkaca,Paquito|Suyou|Selena|Claude|Belerick,Zhuxin|Guinevere|Fanny|Arlott|Dyrroth,Freya|Barats|Atlas|Esmeralda|Uranus
+8cad2a9279e3,1,fut esports,blue,909,Paquito|Hirara|Gord|Granger|Grock,Sora|Akai|Zhuxin|Moskov|Atlas,Phoveus|Kalea|Valentina|Arlott|Obsidia,Freya|Mathilda|Baxia|Marcel|Claude
+eb7586dd37e8,1,king of gamers club,red,924,Cici|Baxia|Gord|Harith|Mathilda,Suyou|Fredrinn|Yve|Karrie|Atlas,Arlott|Paquito|Freya|Yu Zhong|Sora,Akai|Zhuxin|Phoveus|Lapu-Lapu|Uranus
+58e50b754292,1,the mongolz,blue,1437,Yu Zhong|Yi Sun-shin|Gord|Freya|Belerick,Benedetta|Akai|Yve|Claude|Chou,Phoveus|Baxia|Mathilda|Harley|Lapu-Lapu,Paquito|Atlas|Zhuxin|Ruby|Kalea
+29183711d007,1,the mongolz,red,658,Alice|Hirara|Zhuxin|Harith|Atlas,Sora|Akai|Valentina|Moskov|Chou,Mathilda|Baxia|Fredrinn|Claude|Phoveus,Arlott|Paquito|Freya|Yu Zhong|Yi Sun-shin
+3ff6f94cd2fb,1,fut esports,blue,713,Freya|Fredrinn|Lylia|Moskov|Mathilda,Paquito|Hanzo|Gord|Karrie|Minotaur,Yve|Baxia|Valentina|Marcel|Kaja,Zhuxin|Akai|Atlas|Kimmy|Pharsa
+b123000ca844,1,the mongolz,red,704,Alice|Yi Sun-shin|Zhuxin|Obsidia|Atlas,Arlott|Akai|Yve|Claude|Belerick,Marcel|Paquito|Valentina|Mathilda|Chou,Phoveus|Baxia|Hirara|Yu Zhong|Freya
+fd07762ea0d5,1,alpha7 north,blue,1175,Paquito|Guinevere|Zhuxin|Claude|Khaleed,Benedetta|Fredrinn|Kimmy|Harith|Marcel,Arlott|Atlas|Freya|Yve|Yu Zhong,Baxia|Akai|Phoveus|Mathilda|Moskov
+5a2bd6ce1642,1,alpha7 north,red,1021,Freya|Fredrinn|Lylia|Obsidia|Mathilda,Arlott|Yi Sun-shin|Zhuxin|Ruby|Khaleed,Marcel|Paquito|Atlas|Phoveus|Yu Zhong,Baxia|Akai|Yve|Kimmy|Gord
+af687b23eabf,1,alpha7 north,red,598,Alice|Hirara|Mathilda|Bruno|Chou,Arlott|Roger|Kimmy|Cici|Marcel,Yi Sun-shin|Freya|Zhuxin|Ruby|Guinevere,Baxia|Akai|Fredrinn|Claude|Harith
+cb9ed9e0e917,1,fut esports,red,846,Sora|Fredrinn|Zetian|Harith|Marcel,Paquito|Harley|Lylia|Moskov|Atlas,Freya|Zhuxin|Akai|Karrie|Gord,Baxia|Mathilda|Valentina|Claude|Kimmy
+74480492cef8,1,the huns esports,red,581,Sora|Akai|Yve|Belerick|Claude,Arlott|Hirara|Zhuxin|Moskov|Atlas,Freya|Paquito|Harith|Fredrinn|Karrie,Phoveus|Marcel|Baxia|Uranus|Khaleed
+13b79f9ed2bd,1,team falcons,blue,848,Sora|Baxia|Zetian|Bruno|Gloo,Lapu-Lapu|Akai|Yve|Claude|Atlas,Marcel|Mathilda|Zhuxin|Fredrinn|Guinevere,Paquito|Freya|Valentina|Yu Zhong|Arlott
+66d975c06939,1,the huns esports,blue,1288,Paquito|Fredrinn|Yve|Moskov|Atlas,Yu Zhong|Akai|Valentina|Claude|Hylos,Mathilda|Baxia|Zhuxin|Arlott|Phoveus,Marcel|Hirara|Freya|Gord|Harith
+9cf48ef2cc4f,1,sunset ravens,blue,1246,Phoveus|Baxia|Zhuxin|Bruno|Khaleed,Arlott|Akai|Valentina|Claude|Atlas,Mathilda|Marcel|Freya|Yve|Gloo,Hirara|Fanny|Paquito|Harith|Moskov
+8562c1fef4c8,1,the huns esports,blue,1092,Lapu-Lapu|Akai|Zhuxin|Claude|Gloo,Arlott|Fredrinn|Valentina|Karrie|Marcel,Phoveus|Yve|Baxia|Harith|Gord,Hirara|Freya|Paquito|Yu Zhong|Mathilda
+2d1fb0f0a965,1,team falcons,blue,1046,Paquito|Fredrinn|Yve|Harith|Gloo,Yu Zhong|Harley|Zhuxin|Moskov|Atlas,Phoveus|Mathilda|Baxia|Akai|Guinevere,Marcel|Arlott|Freya|Hylos|Belerick
+6352a665953c,1,king of gamers club,red,1028,Phoveus|Akai|Gord|Claude|Atlas,Paquito|Baxia|Kimmy|Karrie|Khaleed,Bruno|Zhuxin|Valentina|Valir|Zetian,Mathilda|Marcel|Freya|Guinevere|Yve
+6352a665953c,2,king of gamers club,red,864,Gloo|Akai|Gord|Claude|Atlas,Phoveus|Baxia|Zetian|Karrie|Khaleed,Bruno|Zhuxin|Valentina|Valir|Kimmy,Mathilda|Marcel|Freya|Yve|Cici
+1694b642c332,1,niightmare esports,blue,900,Arlott|Baxia|Zhuxin|Harith|Belerick,Paquito|Akai|Gord|Moskov|Chou,Hirara|Yi Sun-shin|Yve|Claude|Gloo,Fredrinn|Marcel|Atlas|Mathilda|Karrie
+1694b642c332,2,the mongolz,red,802,Yu Zhong|Akai|Yve|Karrie|Kalea,Alice|Suyou|Valentina|Freya|Atlas,Hirara|Yi Sun-shin|Zhuxin|Ling|Harley,Arlott|Fredrinn|Marcel|Belerick|Mathilda
+1694b642c332,3,niightmare esports,blue,1497,Freya|Baxia|Zhuxin|Harith|Chou,Paquito|Suyou|Yve|Granger|Atlas,Hirara|Yi Sun-shin|Alice|Gord|Lylia,Arlott|Fredrinn|Marcel|Mathilda|Belerick
+ea5d34e766bc,1,alpha7 north,blue,1320,Alice|Yi Sun-shin|Gord|Ruby|Atlas,Lapu-Lapu|Fredrinn|Kimmy|Harith|Gloo,Baxia|Akai|Phoveus|Hylos|Belerick,Arlott|Marcel|Zhuxin|Paquito|Yu Zhong
+ea5d34e766bc,2,king of gamers club,blue,1091,Uranus|Yi Sun-shin|Gord|Ruby|Atlas,Alice|Barats|Kimmy|Harith|Mathilda,Baxia|Akai|Phoveus|Guinevere|Yu Zhong,Arlott|Zhuxin|Marcel|Paquito|Freya
+ea5d34e766bc,3,alpha7 north,red,695,Benedetta|Fredrinn|Yve|Harith|Kaja,Alice|Barats|Kimmy|Claude|Mathilda,Baxia|Akai|Atlas|Phoveus|Karrie,Arlott|Marcel|Zhuxin|Khaleed|Belerick
+d3fbefd10cca,1,team falcons,blue,792,Yu Zhong|Fredrinn|Yve|Moskov|Marcel,Sora|Baxia|Valentina|Claude|Atlas,Arlott|Phoveus|Freya|Harith|Lapu-Lapu,Zhuxin|Mathilda|Paquito|Gord|Lylia
+d3fbefd10cca,2,team falcons,red,1008,Lapu-Lapu|Hayabusa|Yve|Freya|Atlas,Benedetta|Fredrinn|Zhuxin|Harith|Chou,Arlott|Marcel|Baxia|Paquito|Sora,Mathilda|Phoveus|Yu Zhong|Harley|Yi Sun-shin
+9acd7fc072dd,1,fut esports,red,923,Paquito|Harley|Lylia|Moskov|Atlas,Sora|Fredrinn|Zhuxin|Claude|Mathilda,Baxia|Yu Zhong|Valentina|Arlott|Lapu-Lapu,Phoveus|Yve|Freya|Alice|Terizla
+9acd7fc072dd,2,team falcons,red,1506,Paquito|Akai|Gord|Moskov|Mathilda,Alice|Barats|Kimmy|Karrie|Marcel,Baxia|Yu Zhong|Zhuxin|Claude|Lapu-Lapu,Harley|Yve|Freya|Valentina|Lylia
+9acd7fc072dd,3,team falcons,red,765,Phoveus|Yi Sun-shin|Lylia|Harith|Atlas,Paquito|Akai|Zhuxin|Moskov|Chou,Baxia|Yu Zhong|Valentina|Claude|Mathilda,Harley|Yve|Freya|Arlott|Alice
+21d69351788f,1,the huns esports,blue,795,Paquito|Guinevere|Valentina|Freya|Atlas,Arlott|Suyou|Kimmy|Harith|Hylos,Phoveus|Marcel|Zhuxin|Belerick|Fredrinn,Akai|Baxia|Hirara|Yu Zhong|Yi Sun-shin
+21d69351788f,2,alpha7 north,red,648,Alice|Suyou|Valentina|Claude|Belerick,Yu Zhong|Fredrinn|Yve|Karrie|Atlas,Zhuxin|Marcel|Yi Sun-shin|Harith|Arlott,Baxia|Hirara|Freya|Guinevere|Akai
+21d69351788f,3,the huns esports,blue,836,Yu Zhong|Guinevere|Zhuxin|Claude|Khaleed,Arlott|Fredrinn|Yve|Karrie|Chou,Phoveus|Marcel|Atlas|Belerick|Mathilda,Baxia|Hirara|Freya|Harith|Gloo
+59a388044ba0,1,the huns esports,blue,1288,Yu Zhong|Yi Sun-shin|Yve|Freya|Hylos,Paquito|Akai|Gord|Karrie|Gloo,Hirara|Phoveus|Atlas|Harith|Claude,Zhuxin|Marcel|Mathilda|Harley|Fredrinn
+59a388044ba0,2,team falcons,blue,948,Alice|Akai|Yve|Moskov|Khaleed,Paquito|Guinevere|Valentina|Claude|Atlas,Hirara|Freya|Yu Zhong|Baxia|Harith,Zhuxin|Marcel|Mathilda|Karrie|Chou
+59a388044ba0,3,team falcons,red,1042,Paquito|Balmond|Yve|Moskov|Chou,Lapu-Lapu|Baxia|Valentina|Harith|Atlas,Hirara|Freya|Zhuxin|Yu Zhong|Arlott,Akai|Mathilda|Marcel|Fredrinn|Harley

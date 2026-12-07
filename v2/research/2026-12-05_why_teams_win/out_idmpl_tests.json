@@ -1,0 +1,124 @@
+{
+ "series": 688,
+ "tournaments": [
+  "MPL/Indonesia/Season 9",
+  "MPL/Indonesia/Season 10",
+  "MPL/Indonesia/Season 11",
+  "MPL/Indonesia/Season 12",
+  "MPL/Indonesia/Season 13",
+  "MPL/Indonesia/Season 14",
+  "MPL/Indonesia/Season 15",
+  "MPL/Indonesia/Season 16",
+  "MPL/Indonesia/Season 17",
+  "MPL/Indonesia/Season 18"
+ ],
+ "lineups": {
+  "outside_usual_five=0": {
+   "maps": 1738,
+   "won": 917,
+   "expected": 897.8,
+   "excess_pts": 1.1,
+   "z": 0.94
+  },
+  "outside_usual_five=1": {
+   "maps": 922,
+   "won": 430,
+   "expected": 443.9,
+   "excess_pts": -1.5,
+   "z": -0.94
+  },
+  "outside_usual_five=2+": {
+   "maps": 289,
+   "won": 132,
+   "expected": 133.8,
+   "excess_pts": -0.6,
+   "z": -0.22
+  }
+ },
+ "models": {
+  "team_win_only": {
+   "settings": {
+    "k": 24
+   },
+   "tune": {
+    "n": 311,
+    "acc": 0.6206,
+    "ll": 0.6597
+   },
+   "test": {
+    "n": 377,
+    "acc": 0.6207,
+    "ll": 0.6585
+   }
+  },
+  "team_win_plus_gold": {
+   "settings": {
+    "k": 32,
+    "w": 1.0,
+    "tau": 8000
+   },
+   "tune": {
+    "n": 311,
+    "acc": 0.6013,
+    "ll": 0.6549
+   },
+   "test": {
+    "n": 377,
+    "acc": 0.6074,
+    "ll": 0.6541
+   },
+   "vs_team_win_only": {
+    "d_ll": -0.0044,
+    "ci95": [
+     -0.0143,
+     0.0049
+    ]
+   }
+  },
+  "player_lineups_win_only": {
+   "settings": {
+    "k": 24
+   },
+   "tune": {
+    "n": 311,
+    "acc": 0.6334,
+    "ll": 0.6445
+   },
+   "test": {
+    "n": 377,
+    "acc": 0.5995,
+    "ll": 0.6592
+   },
+   "vs_team_win_only": {
+    "d_ll": 0.0007,
+    "ci95": [
+     -0.0221,
+     0.0226
+    ]
+   }
+  },
+  "player_lineups_plus_gold": {
+   "settings": {
+    "k": 24,
+    "w": 0.5
+   },
+   "tune": {
+    "n": 311,
+    "acc": 0.6367,
+    "ll": 0.6431
+   },
+   "test": {
+    "n": 377,
+    "acc": 0.5968,
+    "ll": 0.6573
+   },
+   "vs_team_win_only": {
+    "d_ll": -0.0013,
+    "ci95": [
+     -0.0251,
+     0.0217
+    ]
+   }
+  }
+ }
+}

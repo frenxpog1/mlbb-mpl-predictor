@@ -1,0 +1,33 @@
+{
+  "repository": "https://github.com/achedon12/mlbb",
+  "ref": "develop",
+  "tree_sha": "4c4b50b5fad491ebfab70543031346d2cd8379d1",
+  "retrieved_on": "2026-11-29",
+  "source_lineage": "Liquipedia and Mobile Legends community wiki via MLBBDex; mirrors are not independent evidence",
+  "files": [
+    {
+      "file": "esports.json",
+      "path": "src/data/game/esports.json",
+      "git_blob_sha": "bc98645029d2c838f7c1bbafa083b59888032e32",
+      "source_url": "https://github.com/achedon12/mlbb/blob/develop/src/data/game/esports.json"
+    },
+    {
+      "file": "patches.json",
+      "path": "src/data/game/patches.json",
+      "git_blob_sha": "7e186d6aef0f50cc9df6272352a6ba7a607403c8",
+      "source_url": "https://github.com/achedon12/mlbb/blob/develop/src/data/game/patches.json"
+    },
+    {
+      "file": "esports-cache.json",
+      "path": "scripts/esports-cache.json",
+      "git_blob_sha": "ccbd7a323df85263ee615000e49d7f5e0e727c6b",
+      "source_url": "https://github.com/achedon12/mlbb/blob/develop/scripts/esports-cache.json"
+    },
+    {
+      "file": "LICENSE",
+      "path": "LICENSE",
+      "git_blob_sha": "a33d24f9d85dec9523466124605c2cd78408d712",
+      "source_url": "https://github.com/achedon12/mlbb/blob/develop/LICENSE"
+    }
+  ]
+}

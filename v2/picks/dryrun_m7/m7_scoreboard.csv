@@ -1,0 +1,62 @@
+day,sid,team_a,team_b,best_of,score,a_won,rating_source,p_pre,p_sd75,p_after_g1,opener
+2026-01-03,lp16769-M7WORLDWC1-m1,team zone,zeta division,3,2-0,1,frozen_engine,0.5924,0.5795,0.8081,1
+2026-01-03,lp16769-M7WORLDWC1-m2,boostgate esports,leon esports,3,2-0,1,frozen_engine,0.5,0.5,0.75,1
+2026-01-03,lp16769-M7WORLDWC2-m1,gzg,axe,3,2-0,1,frozen_engine,0.5471,0.5404,0.7804,1
+2026-01-03,lp16769-M7WORLDWC2-m2,virtus.pro,rlg se,3,2-0,1,frozen_engine,0.6874,0.6627,0.8614,1
+2026-01-04,lp16769-M7WORLDWC1-m3,leon esports,zeta division,3,2-1,1,frozen_engine,0.5924,0.5795,0.8081,0
+2026-01-04,lp16769-M7WORLDWC1-m4,boostgate esports,team zone,3,1-2,0,frozen_engine,0.5,0.5,0.25,0
+2026-01-04,lp16769-M7WORLDWC2-m3,gzg,rlg se,3,2-0,1,frozen_engine,0.6874,0.6627,0.8614,0
+2026-01-04,lp16769-M7WORLDWC2-m4,virtus.pro,axe,3,2-0,1,frozen_engine,0.5471,0.5404,0.7804,0
+2026-01-05,lp16769-M7WORLDWC1-m5,team zone,leon esports,3,2-0,1,frozen_engine,0.5,0.5,0.75,0
+2026-01-05,lp16769-M7WORLDWC1-m6,boostgate esports,zeta division,3,2-0,1,frozen_engine,0.5924,0.5795,0.8081,0
+2026-01-05,lp16769-M7WORLDWC2-m5,axe,rlg se,3,2-0,1,frozen_engine,0.6449,0.6251,0.8383,0
+2026-01-05,lp16769-M7WORLDWC2-m6,gzg,virtus.pro,3,0-2,0,frozen_engine,0.5,0.5,0.25,0
+2026-01-06,lp16769-M7WILDCARD-r1m1,team zone,guangzhou gaming,5,3-2,1,frozen_engine,0.5,0.5,0.3125,1
+2026-01-06,lp16769-M7WILDCARD-r1m2,virtus.pro,boostgate esports,5,2-3,0,frozen_engine,0.5,0.5,0.6875,0
+2026-01-10,lp16770-M7SWISSRD1-m1,onic,boostgate esports,1,1-0,1,frozen_engine,0.9092,0.8791,,1
+2026-01-10,lp16770-M7SWISSRD1-m2,black sentence esports,cfu gaming,1,1-0,1,frozen_engine,0.4528,0.4595,,1
+2026-01-10,lp16770-M7SWISSRD1-m3,team zone,yangon galacticos,1,0-1,0,frozen_engine,0.4511,0.458,,1
+2026-01-10,lp16770-M7SWISSRD1-m4,dfyg,team falcons,1,0-1,0,frozen_engine,0.6509,0.6305,,1
+2026-01-10,lp16770-M7SWISSRD1-m5,evil,team spirit,1,0-1,0,frozen_engine,0.307,0.3322,,1
+2026-01-10,lp16770-M7SWISSRD1-m6,srg.og,cg esports,1,1-0,1,frozen_engine,0.3874,0.403,,1
+2026-01-10,lp16770-M7SWISSRD1-m7,aurora gaming ph,team liquid ph,1,0-1,0,frozen_engine,0.3156,0.3399,,1
+2026-01-10,lp16770-M7SWISSRD1-m8,alter ego,aurora gaming,1,1-0,1,frozen_engine,0.7935,0.7605,,1
+2026-01-11,lp16770-M7SWISSR20-m1,team falcons,team liquid ph,1,0-1,0,frozen_engine,0.0094,0.0163,,0
+2026-01-11,lp16770-M7SWISSR20-m2,black sentence esports,alter ego,1,0-1,0,frozen_engine,0.2124,0.2451,,0
+2026-01-11,lp16770-M7SWISSR20-m3,selangor red giants,team spirit,1,1-0,1,frozen_engine,0.8162,0.7824,,1
+2026-01-11,lp16770-M7SWISSR20-m4,onic,yangon galacticos,1,0-1,0,frozen_engine,0.8897,0.8577,,0
+2026-01-11,lp16770-M7SWISSR21-m1,boostgate esports,team zone,1,0-1,0,frozen_engine,0.5,0.5,,0
+2026-01-11,lp16770-M7SWISSR21-m2,evil,dianfengyaoguai,1,1-0,1,frozen_engine,0.5351,0.5301,,1
+2026-01-11,lp16770-M7SWISSR21-m3,cg esports,aurora gaming,1,0-1,0,frozen_engine,0.6207,0.604,,0
+2026-01-11,lp16770-M7SWISSR21-m4,cfu gaming,aurora gaming ph,1,0-1,0,frozen_engine,0.0673,0.0938,,0
+2026-01-12,lp16770-M7SWISSR30-m1,alter ego,yangon galacticos,3,2-0,1,frozen_engine,0.7516,0.7211,0.8943,0
+2026-01-12,lp16770-M7SWISSR31-m1,black sentence esports,team falcons,1,0-1,0,frozen_engine,0.6792,0.6554,,0
+2026-01-12,lp16770-M7SWISSR31-m2,team zone,aurora gaming ph,1,0-1,0,frozen_engine,0.055,0.0788,,0
+2026-01-12,lp16770-M7SWISSR32-m1,cg esports,dianfengyaoguai,3,2-0,1,frozen_engine,0.6126,0.597,0.8199,0
+2026-01-13,lp16770-M7SWISSR30-m2,selangor red giants,team liquid ph,3,2-1,1,frozen_engine,0.257,0.2868,0.11,0
+2026-01-13,lp16770-M7SWISSR31-m3,evil,aurora gaming,1,0-1,0,frozen_engine,0.5435,0.5373,,0
+2026-01-13,lp16770-M7SWISSR31-m4,team spirit,onic,1,1-0,1,frozen_engine,0.2169,0.2494,,0
+2026-01-13,lp16770-M7SWISSR32-m2,boostgate esports,cfu gaming,3,0-2,0,frozen_engine,0.4528,0.4595,0.2195,0
+2026-01-15,lp16770-M7SWISSR41-m1,team falcons,aurora gaming,3,1-2,0,frozen_engine,0.3284,0.3513,0.1471,0
+2026-01-15,lp16770-M7SWISSR41-m2,aurora gaming ph,team spirit,3,2-0,1,frozen_engine,0.8569,0.8232,0.9433,0
+2026-01-15,lp16770-M7SWISSR41-m3,team liquid ph,yangon galacticos,3,2-0,1,frozen_engine,0.9711,0.955,0.9897,0
+2026-01-16,lp16770-M7SWISSR40-m1,cfu gaming,team zone,3,2-0,1,frozen_engine,0.5472,0.5405,0.7805,0
+2026-01-16,lp16770-M7SWISSR40-m2,black sentence esports,cg esports,3,1-2,0,frozen_engine,0.3874,0.403,0.1801,0
+2026-01-16,lp16770-M7SWISSR40-m3,evil,onic id,3,0-2,0,frozen_engine,0.5351,0.5301,0.274,1
+2026-01-17,lp16770-M7SWISSRD5-m1,team spirit,cfu gaming,3,2-0,1,frozen_engine,0.6824,0.6583,0.8587,0
+2026-01-17,lp16770-M7SWISSRD5-m2,yangon galacticos,cg esports,3,2-0,1,frozen_engine,0.435,0.4442,0.7047,0
+2026-01-17,lp16770-M7SWISSRD5-m3,team falcons,onic,3,1-2,0,frozen_engine,0.041,0.0611,0.0149,0
+2026-01-18,lp16771-M7KNOCKOUT-r1m1,alter ego,onic,3,2-0,1,frozen_engine,0.2827,0.3103,0.5784,0
+2026-01-18,lp16771-M7KNOCKOUT-r1m2,team liquid ph,aurora gaming ph,3,1-2,0,frozen_engine,0.6844,0.6601,0.3914,0
+2026-01-18,lp16771-M7KNOCKOUT-r1m3,selangor red giants,team spirit,3,2-0,1,frozen_engine,0.8162,0.7824,0.9251,0
+2026-01-18,lp16771-M7KNOCKOUT-r1m4,aurora gaming,yangon galacticos,3,2-0,1,frozen_engine,0.4427,0.4508,0.7103,0
+2026-01-21,lp16771-M7KNOCKOUT-r2m1,alter ego,aurora gaming ph,5,1-3,0,frozen_engine,0.1399,0.1893,0.0706,0
+2026-01-21,lp16771-M7KNOCKOUT-r2m2,selangor red giants,aurora gaming,5,3-2,1,frozen_engine,0.9662,0.9359,0.8723,0
+2026-01-22,lp16771-M7KNOCKOUT-r4m1,aurora gaming ph,selangor red giants,5,3-2,1,frozen_engine,0.5872,0.5704,0.7542,0
+2026-01-22,lp16771-M7KNOCKOUT-r1m5,onic,team liquid ph,5,1-3,0,frozen_engine,0.1671,0.2163,0.086,0
+2026-01-22,lp16771-M7KNOCKOUT-r1m6,team spirit,yangon galacticos,5,3-0,1,frozen_engine,0.7216,0.6825,0.8463,0
+2026-01-23,lp16771-M7KNOCKOUT-r2m3,aurora gaming,team liquid ph,5,1-3,0,frozen_engine,0.006,0.0161,0.0416,0
+2026-01-23,lp16771-M7KNOCKOUT-r2m4,alter ego,team spirit,5,3-1,1,frozen_engine,0.6054,0.5853,0.402,0
+2026-01-24,lp16771-M7KNOCKOUT-r3m1,team liquid ph,alter ego,5,2-3,0,frozen_engine,0.9493,0.9122,0.8341,0
+2026-01-24,lp16771-M7KNOCKOUT-r4m2,selangor red giants,alter ego,5,1-3,0,frozen_engine,0.8077,0.7597,0.614,0
+2026-01-25,lp16771-M7KNOCKOUT-r5m1,aurora gaming ph,alter ego,7,4-0,1,frozen_engine,0.8963,0.8346,0.943,0

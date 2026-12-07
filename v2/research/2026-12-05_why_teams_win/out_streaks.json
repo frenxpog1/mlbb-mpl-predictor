@@ -1,0 +1,50 @@
+{
+ "n_series_team": 6984,
+ "team_seasons": 542,
+ "hazard_terms": {
+  "w3": {
+   "coef_logit": -0.125,
+   "ci": [
+    -0.283,
+    0.037
+   ],
+   "n": 1052,
+   "won": 0.622,
+   "expected": 0.642
+  },
+  "l3": {
+   "coef_logit": -0.066,
+   "ci": [
+    -0.229,
+    0.122
+   ],
+   "n": 829,
+   "won": 0.328,
+   "expected": 0.336
+  },
+  "fl": {
+   "coef_logit": 0.003,
+   "ci": [
+    -0.319,
+    0.367
+   ],
+   "n": 195,
+   "won": 0.626,
+   "expected": 0.62
+  }
+ },
+ "longest_streak": {
+  "team_seasons": 490,
+  "real_mean": 3.59,
+  "sim_mean": 3.44,
+  "pit_mean": 0.497,
+  "pit_se": 0.013,
+  "pit_deciles": [
+   0.194,
+   0.206,
+   0.218,
+   0.198,
+   0.184
+  ]
+ }
+}

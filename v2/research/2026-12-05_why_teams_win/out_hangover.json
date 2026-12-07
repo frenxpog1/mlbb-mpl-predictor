@@ -1,0 +1,105 @@
+{
+ "flagged_team_seasons": 61,
+ "describe": {
+  "champ": {
+   "season": {
+    "n": 303,
+    "won": 0.726,
+    "expected": 0.698,
+    "excess_pts": 2.8,
+    "z": 1.15
+   },
+   "first_21_days": {
+    "n": 97,
+    "won": 0.763,
+    "expected": 0.706,
+    "excess_pts": 5.7,
+    "z": 1.29
+   },
+   "rest": {
+    "n": 206,
+    "won": 0.709,
+    "expected": 0.694,
+    "excess_pts": 1.5,
+    "z": 0.5
+   }
+  },
+  "runner_up": {
+   "season": {
+    "n": 342,
+    "won": 0.585,
+    "expected": 0.583,
+    "excess_pts": 0.2,
+    "z": 0.09
+   },
+   "first_21_days": {
+    "n": 109,
+    "won": 0.716,
+    "expected": 0.605,
+    "excess_pts": 11.0,
+    "z": 2.46
+   },
+   "rest": {
+    "n": 233,
+    "won": 0.524,
+    "expected": 0.572,
+    "excess_pts": -4.8,
+    "z": -1.61
+   }
+  },
+  "intl_champ": {
+   "season": {
+    "n": 161,
+    "won": 0.522,
+    "expected": 0.568,
+    "excess_pts": -4.7,
+    "z": -1.32
+   },
+   "first_21_days": {
+    "n": 47,
+    "won": 0.447,
+    "expected": 0.608,
+    "excess_pts": -16.1,
+    "z": -2.4
+   },
+   "rest": {
+    "n": 114,
+    "won": 0.553,
+    "expected": 0.552,
+    "excess_pts": 0.0,
+    "z": 0.01
+   }
+  }
+ },
+ "tune_2021_22": {
+  "champ": 0.0,
+  "runner_up": 0.0,
+  "intl_champ": 0.00019
+ },
+ "rolling_2023_26": {
+  "champ": {
+   "n": 1865,
+   "dLL": 1e-05,
+   "ci": [
+    -0.00068,
+    0.00072
+   ]
+  },
+  "runner_up": {
+   "n": 1865,
+   "dLL": 0.00064,
+   "ci": [
+    -0.00141,
+    0.00271
+   ]
+  },
+  "intl_champ": {
+   "n": 1865,
+   "dLL": 0.00071,
+   "ci": [
+    -0.00022,
+    0.00157
+   ]
+  }
+ }
+}

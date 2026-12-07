@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "unclear": {
+   "tournaments": 18,
+   "maps": 2312
+  },
+  "draft order (likely)": {
+   "tournaments": 13,
+   "maps": 1810
+  },
+  "role order": {
+   "tournaments": 70,
+   "maps": 10286
+  }
+ },
+ "maps_by_year": {
+  "2017": {
+   "unclear": 35
+  },
+  "2018": {
+   "draft order (likely)": 125,
+   "unclear": 179
+  },
+  "2019": {
+   "unclear": 663,
+   "draft order (likely)": 62
+  },
+  "2020": {
+   "unclear": 518,
+   "role order": 140,
+   "draft order (likely)": 204
+  },
+  "2021": {
+   "role order": 466,
+   "unclear": 917,
+   "draft order (likely)": 184
+  },
+  "2022": {
+   "draft order (likely)": 1235,
+   "role order": 788
+  },
+  "2023": {
+   "role order": 2283
+  },
+  "2024": {
+   "role order": 2556
+  },
+  "2025": {
+   "role order": 2212
+  },
+  "2026": {
+   "role order": 1841
+  }
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "coverage": {
+  "skipped_maps": 1,
+  "maps": 893
+ },
+ "comfort_sd": 0.0883,
+ "first_time_mean_abs": 0.97,
+ "comfort_pre_draft_offset": {
+  "n": 893,
+  "beta": -0.486,
+  "beta_ci": [
+   -1.953,
+   1.118
+  ],
+  "ll_change": -0.0002
+ },
+ "first_time_pre_draft_offset": {
+  "n": 893,
+  "beta": -0.011,
+  "beta_ci": [
+   -0.105,
+   0.081
+  ],
+  "ll_change": -0.0
+ },
+ "comfort_with_draft_offset": {
+  "n": 893,
+  "beta": -0.741,
+  "beta_ci": [
+   -2.151,
+   0.757
+  ],
+  "ll_change": -0.0004
+ },
+ "first_time_with_draft_offset": {
+  "n": 893,
+  "beta": -0.013,
+  "beta_ci": [
+   -0.106,
+   0.078
+  ],
+  "ll_change": -0.0
+ },
+ "note": "Positive beta on comfort = players on their proven heroes win more; negative beta on first = first-time picks lose. In-sample LL change, one parameter."
+}

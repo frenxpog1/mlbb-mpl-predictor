@@ -1,0 +1,418 @@
+{
+ "n_rows": 3492,
+ "n_tests": 38,
+ "segments": {
+  "po_round=r1|all": {
+   "n": 121,
+   "tournaments": 59,
+   "fav_expected": 0.625,
+   "fav_won": 0.711,
+   "diff_pts": 8.6,
+   "z": 2.25,
+   "p": 0.0247,
+   "bh_pass": false
+  },
+  "week=mid|all": {
+   "n": 1000,
+   "tournaments": 58,
+   "fav_expected": 0.671,
+   "fav_won": 0.646,
+   "diff_pts": -2.5,
+   "z": -1.75,
+   "p": 0.0806,
+   "bh_pass": false
+  },
+  "po_round=r1|bo3": {
+   "n": 47,
+   "tournaments": 26,
+   "fav_expected": 0.638,
+   "fav_won": 0.723,
+   "diff_pts": 8.5,
+   "z": 1.6,
+   "p": 0.1088,
+   "bh_pass": false
+  },
+  "week=late|bo3": {
+   "n": 704,
+   "tournaments": 57,
+   "fav_expected": 0.695,
+   "fav_won": 0.662,
+   "diff_pts": -3.3,
+   "z": -1.55,
+   "p": 0.1223,
+   "bh_pass": false
+  },
+  "stage=regular|all": {
+   "n": 2982,
+   "tournaments": 58,
+   "fav_expected": 0.667,
+   "fav_won": 0.653,
+   "diff_pts": -1.4,
+   "z": -1.52,
+   "p": 0.128,
+   "bh_pass": false
+  },
+  "leg=second+|all": {
+   "n": 962,
+   "tournaments": 37,
+   "fav_expected": 0.686,
+   "fav_won": 0.662,
+   "diff_pts": -2.4,
+   "z": -1.33,
+   "p": 0.1822,
+   "bh_pass": false
+  },
+  "elim=elimination|bo3": {
+   "n": 77,
+   "tournaments": 26,
+   "fav_expected": 0.63,
+   "fav_won": 0.688,
+   "diff_pts": 5.8,
+   "z": 1.23,
+   "p": 0.2182,
+   "bh_pass": false
+  },
+  "po_round=r1|bo5+": {
+   "n": 54,
+   "tournaments": 30,
+   "fav_expected": 0.622,
+   "fav_won": 0.704,
+   "diff_pts": 8.2,
+   "z": 1.23,
+   "p": 0.2202,
+   "bh_pass": false
+  },
+  "week=late|all": {
+   "n": 973,
+   "tournaments": 58,
+   "fav_expected": 0.692,
+   "fav_won": 0.67,
+   "diff_pts": -2.2,
+   "z": -1.23,
+   "p": 0.2203,
+   "bh_pass": false
+  },
+  "stage=playoffs|bo3": {
+   "n": 118,
+   "tournaments": 27,
+   "fav_expected": 0.649,
+   "fav_won": 0.695,
+   "diff_pts": 4.6,
+   "z": 1.19,
+   "p": 0.2352,
+   "bh_pass": false
+  },
+  "size=10|bo5+": {
+   "n": 70,
+   "tournaments": 21,
+   "fav_expected": 0.653,
+   "fav_won": 0.586,
+   "diff_pts": -6.7,
+   "z": -1.19,
+   "p": 0.2354,
+   "bh_pass": false
+  },
+  "week=early|bo3": {
+   "n": 751,
+   "tournaments": 57,
+   "fav_expected": 0.641,
+   "fav_won": 0.659,
+   "diff_pts": 1.8,
+   "z": 1.11,
+   "p": 0.2671,
+   "bh_pass": false
+  },
+  "leg=second+|bo3": {
+   "n": 786,
+   "tournaments": 35,
+   "fav_expected": 0.686,
+   "fav_won": 0.667,
+   "diff_pts": -1.9,
+   "z": -1.04,
+   "p": 0.2996,
+   "bh_pass": false
+  },
+  "size=8|bo5+": {
+   "n": 135,
+   "tournaments": 24,
+   "fav_expected": 0.657,
+   "fav_won": 0.696,
+   "diff_pts": 3.9,
+   "z": 1.02,
+   "p": 0.3085,
+   "bh_pass": false
+  },
+  "stage=playoffs|all": {
+   "n": 510,
+   "tournaments": 59,
+   "fav_expected": 0.644,
+   "fav_won": 0.665,
+   "diff_pts": 2.1,
+   "z": 0.96,
+   "p": 0.3366,
+   "bh_pass": false
+  },
+  "leg=first|all": {
+   "n": 2020,
+   "tournaments": 58,
+   "fav_expected": 0.658,
+   "fav_won": 0.648,
+   "diff_pts": -1.0,
+   "z": -0.9,
+   "p": 0.3662,
+   "bh_pass": false
+  },
+  "size=10|all": {
+   "n": 1262,
+   "tournaments": 22,
+   "fav_expected": 0.655,
+   "fav_won": 0.644,
+   "diff_pts": -1.1,
+   "z": -0.88,
+   "p": 0.3795,
+   "bh_pass": false
+  },
+  "elim=elimination|all": {
+   "n": 335,
+   "tournaments": 59,
+   "fav_expected": 0.634,
+   "fav_won": 0.654,
+   "diff_pts": 2.0,
+   "z": 0.79,
+   "p": 0.4302,
+   "bh_pass": false
+  },
+  "size=other|all": {
+   "n": 190,
+   "tournaments": 4,
+   "fav_expected": 0.66,
+   "fav_won": 0.621,
+   "diff_pts": -3.9,
+   "z": -0.78,
+   "p": 0.4357,
+   "bh_pass": false
+  },
+  "elim=non-elimination|all": {
+   "n": 175,
+   "tournaments": 59,
+   "fav_expected": 0.662,
+   "fav_won": 0.686,
+   "diff_pts": 2.3,
+   "z": 0.66,
+   "p": 0.5074,
+   "bh_pass": false
+  },
+  "size=8|bo3": {
+   "n": 1020,
+   "tournaments": 24,
+   "fav_expected": 0.682,
+   "fav_won": 0.69,
+   "diff_pts": 0.8,
+   "z": 0.61,
+   "p": 0.5432,
+   "bh_pass": false
+  },
+  "size=10|bo3": {
+   "n": 745,
+   "tournaments": 22,
+   "fav_expected": 0.662,
+   "fav_won": 0.652,
+   "diff_pts": -1.0,
+   "z": -0.52,
+   "p": 0.604,
+   "bh_pass": false
+  },
+  "po_round=later|bo5+": {
+   "n": 214,
+   "tournaments": 56,
+   "fav_expected": 0.661,
+   "fav_won": 0.645,
+   "diff_pts": -1.6,
+   "z": -0.52,
+   "p": 0.6059,
+   "bh_pass": false
+  },
+  "leg=first|bo3": {
+   "n": 1405,
+   "tournaments": 57,
+   "fav_expected": 0.658,
+   "fav_won": 0.665,
+   "diff_pts": 0.6,
+   "z": 0.5,
+   "p": 0.6141,
+   "bh_pass": false
+  },
+  "size=9|bo3": {
+   "n": 496,
+   "tournaments": 8,
+   "fav_expected": 0.647,
+   "fav_won": 0.639,
+   "diff_pts": -0.8,
+   "z": -0.34,
+   "p": 0.7328,
+   "bh_pass": false
+  },
+  "po_round=later|bo3": {
+   "n": 71,
+   "tournaments": 17,
+   "fav_expected": 0.657,
+   "fav_won": 0.676,
+   "diff_pts": 1.9,
+   "z": 0.34,
+   "p": 0.7371,
+   "bh_pass": false
+  },
+  "week=mid|bo3": {
+   "n": 736,
+   "tournaments": 57,
+   "fav_expected": 0.67,
+   "fav_won": 0.675,
+   "diff_pts": 0.5,
+   "z": 0.32,
+   "p": 0.7461,
+   "bh_pass": false
+  },
+  "week=early|all": {
+   "n": 1009,
+   "tournaments": 58,
+   "fav_expected": 0.638,
+   "fav_won": 0.642,
+   "diff_pts": 0.4,
+   "z": 0.32,
+   "p": 0.7475,
+   "bh_pass": false
+  },
+  "size=9|all": {
+   "n": 552,
+   "tournaments": 8,
+   "fav_expected": 0.646,
+   "fav_won": 0.639,
+   "diff_pts": -0.6,
+   "z": -0.3,
+   "p": 0.763,
+   "bh_pass": false
+  },
+  "elim=non-elimination|bo3": {
+   "n": 41,
+   "tournaments": 19,
+   "fav_expected": 0.686,
+   "fav_won": 0.707,
+   "diff_pts": 2.2,
+   "z": 0.29,
+   "p": 0.7686,
+   "bh_pass": false
+  },
+  "stage=regular|bo3": {
+   "n": 2191,
+   "tournaments": 57,
+   "fav_expected": 0.668,
+   "fav_won": 0.665,
+   "diff_pts": -0.3,
+   "z": -0.28,
+   "p": 0.7775,
+   "bh_pass": false
+  },
+  "size=8|all": {
+   "n": 1458,
+   "tournaments": 24,
+   "fav_expected": 0.678,
+   "fav_won": 0.675,
+   "diff_pts": -0.3,
+   "z": -0.24,
+   "p": 0.8139,
+   "bh_pass": false
+  },
+  "elim=elimination|bo5+": {
+   "n": 182,
+   "tournaments": 56,
+   "fav_expected": 0.647,
+   "fav_won": 0.654,
+   "diff_pts": 0.7,
+   "z": 0.2,
+   "p": 0.8394,
+   "bh_pass": false
+  },
+  "stage=playoffs|bo5+": {
+   "n": 268,
+   "tournaments": 56,
+   "fav_expected": 0.653,
+   "fav_won": 0.657,
+   "diff_pts": 0.4,
+   "z": 0.14,
+   "p": 0.8912,
+   "bh_pass": false
+  },
+  "size=9|bo5+": {
+   "n": 56,
+   "tournaments": 8,
+   "fav_expected": 0.635,
+   "fav_won": 0.643,
+   "diff_pts": 0.7,
+   "z": 0.13,
+   "p": 0.8972,
+   "bh_pass": false
+  },
+  "elim=non-elimination|bo5+": {
+   "n": 86,
+   "tournaments": 39,
+   "fav_expected": 0.666,
+   "fav_won": 0.663,
+   "diff_pts": -0.3,
+   "z": -0.07,
+   "p": 0.9419,
+   "bh_pass": false
+  },
+  "size=other|bo3": {
+   "n": 43,
+   "tournaments": 3,
+   "fav_expected": 0.648,
+   "fav_won": 0.651,
+   "diff_pts": 0.3,
+   "z": 0.03,
+   "p": 0.9747,
+   "bh_pass": false
+  },
+  "po_round=later|all": {
+   "n": 389,
+   "tournaments": 59,
+   "fav_expected": 0.65,
+   "fav_won": 0.65,
+   "diff_pts": 0.1,
+   "z": 0.03,
+   "p": 0.9756,
+   "bh_pass": false
+  }
+ },
+ "offset_tests_top3_by_p": {
+  "po_round=r1|all": {
+   "scale": 1.25,
+   "n_train": 55,
+   "n_test": 66,
+   "dLL": -0.01528,
+   "ci": [
+    -0.0262,
+    -0.00341
+   ]
+  },
+  "week=mid|all": {
+   "scale": 0.75,
+   "n_train": 464,
+   "n_test": 536,
+   "dLL": 0.00547,
+   "ci": [
+    -0.00199,
+    0.01345
+   ]
+  },
+  "po_round=r1|bo3": {
+   "scale": 0.6,
+   "n_train": 24,
+   "n_test": 23,
+   "dLL": 0.0471,
+   "ci": [
+    0.00979,
+    0.0772
+   ]
+  }
+ }
+}

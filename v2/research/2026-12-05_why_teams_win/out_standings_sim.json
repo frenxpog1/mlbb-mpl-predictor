@@ -1,0 +1,403 @@
+{
+ "seasons": {
+  "MPL/Indonesia/Season 11": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.619,
+    "rank_mae": 1.46,
+    "brier_qualify": 0.1855,
+    "brier_qualify_equal": 0.1889
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.857,
+    "rank_mae": 1.01,
+    "brier_qualify": 0.1961,
+    "brier_qualify_equal": 0.1626
+   }
+  },
+  "MPL/Indonesia/Season 12": {
+   "start": {
+    "n_teams": 10,
+    "n_qualify": 6,
+    "spearman_wins": 0.721,
+    "rank_mae": 1.52,
+    "brier_qualify": 0.1749,
+    "brier_qualify_equal": 0.2157
+   },
+   "half": {
+    "n_teams": 10,
+    "n_qualify": 6,
+    "spearman_wins": 0.552,
+    "rank_mae": 1.77,
+    "brier_qualify": 0.2541,
+    "brier_qualify_equal": 0.2072
+   }
+  },
+  "MPL/Indonesia/Season 13": {
+   "start": {
+    "n_teams": 9,
+    "n_qualify": 6,
+    "spearman_wins": 0.483,
+    "rank_mae": 1.58,
+    "brier_qualify": 0.2131,
+    "brier_qualify_equal": 0.2221
+   },
+   "half": {
+    "n_teams": 9,
+    "n_qualify": 6,
+    "spearman_wins": 0.533,
+    "rank_mae": 1.84,
+    "brier_qualify": 0.2497,
+    "brier_qualify_equal": 0.2329
+   }
+  },
+  "MPL/Indonesia/Season 14": {
+   "start": {
+    "n_teams": 9,
+    "n_qualify": 6,
+    "spearman_wins": 0.117,
+    "rank_mae": 2.18,
+    "brier_qualify": 0.2313,
+    "brier_qualify_equal": 0.221
+   },
+   "half": {
+    "n_teams": 9,
+    "n_qualify": 6,
+    "spearman_wins": 0.917,
+    "rank_mae": 0.79,
+    "brier_qualify": 0.0687,
+    "brier_qualify_equal": 0.0708
+   }
+  },
+  "MPL/Indonesia/Season 15": {
+   "start": {
+    "n_teams": 9,
+    "n_qualify": 6,
+    "spearman_wins": 0.367,
+    "rank_mae": 2.11,
+    "brier_qualify": 0.177,
+    "brier_qualify_equal": 0.224
+   },
+   "half": {
+    "n_teams": 9,
+    "n_qualify": 6,
+    "spearman_wins": 0.583,
+    "rank_mae": 1.52,
+    "brier_qualify": 0.1769,
+    "brier_qualify_equal": 0.1691
+   }
+  },
+  "MPL/Indonesia/Season 16": {
+   "start": {
+    "n_teams": 9,
+    "n_qualify": 6,
+    "spearman_wins": -0.067,
+    "rank_mae": 2.84,
+    "brier_qualify": 0.4173,
+    "brier_qualify_equal": 0.2225
+   },
+   "half": {
+    "n_teams": 9,
+    "n_qualify": 6,
+    "spearman_wins": 0.7,
+    "rank_mae": 0.77,
+    "brier_qualify": 0.1112,
+    "brier_qualify_equal": 0.0925
+   }
+  },
+  "MPL/Indonesia/Season 18": {
+   "start": {
+    "n_teams": 9,
+    "n_qualify": 6,
+    "spearman_wins": -0.05,
+    "rank_mae": 2.74,
+    "brier_qualify": 0.1857,
+    "brier_qualify_equal": 0.2223
+   },
+   "half": {
+    "n_teams": 9,
+    "n_qualify": 6,
+    "spearman_wins": 0.95,
+    "rank_mae": 0.59,
+    "brier_qualify": 0.0175,
+    "brier_qualify_equal": 0.0598
+   }
+  },
+  "MPL/Malaysia/Season 11": {
+   "start": {
+    "n_teams": 11,
+    "n_qualify": 8,
+    "spearman_wins": 0.145,
+    "rank_mae": 2.61,
+    "brier_qualify": 0.1947,
+    "brier_qualify_equal": 0.145
+   },
+   "half": {
+    "n_teams": 11,
+    "n_qualify": 8,
+    "spearman_wins": 0.955,
+    "rank_mae": 0.61,
+    "brier_qualify": 0.0329,
+    "brier_qualify_equal": 0.0299
+   }
+  },
+  "MPL/Malaysia/Season 12": {
+   "start": {
+    "n_teams": 10,
+    "n_qualify": 8,
+    "spearman_wins": 0.442,
+    "rank_mae": 2.5,
+    "brier_qualify": 0.1499,
+    "brier_qualify_equal": 0.1602
+   },
+   "half": {
+    "n_teams": 10,
+    "n_qualify": 8,
+    "spearman_wins": 0.697,
+    "rank_mae": 1.76,
+    "brier_qualify": 0.0372,
+    "brier_qualify_equal": 0.0697
+   }
+  },
+  "MPL/Malaysia/Season 14": {
+   "start": {
+    "n_teams": 10,
+    "n_qualify": 6,
+    "spearman_wins": 0.442,
+    "rank_mae": 2.09,
+    "brier_qualify": 0.2044,
+    "brier_qualify_equal": 0.241
+   },
+   "half": {
+    "n_teams": 10,
+    "n_qualify": 6,
+    "spearman_wins": 0.964,
+    "rank_mae": 1.1,
+    "brier_qualify": 0.0543,
+    "brier_qualify_equal": 0.0955
+   }
+  },
+  "MPL/Malaysia/Season 16": {
+   "start": {
+    "n_teams": 10,
+    "n_qualify": 6,
+    "spearman_wins": 0.758,
+    "rank_mae": 1.76,
+    "brier_qualify": 0.1957,
+    "brier_qualify_equal": 0.2403
+   },
+   "half": {
+    "n_teams": 10,
+    "n_qualify": 6,
+    "spearman_wins": 0.939,
+    "rank_mae": 0.61,
+    "brier_qualify": 0.0527,
+    "brier_qualify_equal": 0.0842
+   }
+  },
+  "MPL/Malaysia/Season 17": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": -0.238,
+    "rank_mae": 2.01,
+    "brier_qualify": 0.2562,
+    "brier_qualify_equal": 0.1886
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.905,
+    "rank_mae": 0.86,
+    "brier_qualify": 0.0143,
+    "brier_qualify_equal": 0.0391
+   }
+  },
+  "MPL/Malaysia/Season 18": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.595,
+    "rank_mae": 1.25,
+    "brier_qualify": 0.154,
+    "brier_qualify_equal": 0.1887
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.952,
+    "rank_mae": 0.44,
+    "brier_qualify": 0.0003,
+    "brier_qualify_equal": 0.0143
+   }
+  },
+  "MPL/Philippines/Season 11": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.762,
+    "rank_mae": 1.53,
+    "brier_qualify": 0.1566,
+    "brier_qualify_equal": 0.1883
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.952,
+    "rank_mae": 0.72,
+    "brier_qualify": 0.1085,
+    "brier_qualify_equal": 0.1003
+   }
+  },
+  "MPL/Philippines/Season 12": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.81,
+    "rank_mae": 1.03,
+    "brier_qualify": 0.1079,
+    "brier_qualify_equal": 0.1881
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.786,
+    "rank_mae": 0.69,
+    "brier_qualify": 0.0012,
+    "brier_qualify_equal": 0.0201
+   }
+  },
+  "MPL/Philippines/Season 13": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.405,
+    "rank_mae": 1.66,
+    "brier_qualify": 0.1384,
+    "brier_qualify_equal": 0.1879
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.976,
+    "rank_mae": 0.49,
+    "brier_qualify": 0.0092,
+    "brier_qualify_equal": 0.0395
+   }
+  },
+  "MPL/Philippines/Season 14": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.0,
+    "rank_mae": 2.46,
+    "brier_qualify": 0.2341,
+    "brier_qualify_equal": 0.1869
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.905,
+    "rank_mae": 0.83,
+    "brier_qualify": 0.201,
+    "brier_qualify_equal": 0.1314
+   }
+  },
+  "MPL/Philippines/Season 15": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.857,
+    "rank_mae": 1.29,
+    "brier_qualify": 0.1581,
+    "brier_qualify_equal": 0.1871
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.952,
+    "rank_mae": 0.72,
+    "brier_qualify": 0.1244,
+    "brier_qualify_equal": 0.0967
+   }
+  },
+  "MPL/Philippines/Season 16": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.619,
+    "rank_mae": 1.32,
+    "brier_qualify": 0.0592,
+    "brier_qualify_equal": 0.1871
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.857,
+    "rank_mae": 0.64,
+    "brier_qualify": 0.1346,
+    "brier_qualify_equal": 0.1401
+   }
+  },
+  "MPL/Philippines/Season 17": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.405,
+    "rank_mae": 1.89,
+    "brier_qualify": 0.1694,
+    "brier_qualify_equal": 0.189
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.905,
+    "rank_mae": 0.78,
+    "brier_qualify": 0.0466,
+    "brier_qualify_equal": 0.0826
+   }
+  },
+  "MPL/Philippines/Season 18": {
+   "start": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.929,
+    "rank_mae": 0.77,
+    "brier_qualify": 0.0975,
+    "brier_qualify_equal": 0.1876
+   },
+   "half": {
+    "n_teams": 8,
+    "n_qualify": 6,
+    "spearman_wins": 0.905,
+    "rank_mae": 0.5,
+    "brier_qualify": 0.0002,
+    "brier_qualify_equal": 0.0121
+   }
+  }
+ },
+ "mean": {
+  "start_spearman_wins": 0.4343,
+  "start_rank_mae": 1.8381,
+  "start_brier_qualify": 0.1839,
+  "start_brier_qualify_equal": 0.1992,
+  "half_spearman_wins": 0.8449,
+  "half_rank_mae": 0.9067,
+  "half_brier_qualify": 0.0901,
+  "half_brier_qualify_equal": 0.0929
+ },
+ "n_seasons": 21,
+ "start_rank_error_by_carried_rating": {
+  "carried": {
+   "n": 157,
+   "mae": 1.86
+  },
+  "new/unrated": {
+   "n": 27,
+   "mae": 1.92
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "teams_keeping_core": 215,
+ "new_coach": 114,
+ "same_coach": 101,
+ "mean_change_new_coach": -0.09,
+ "mean_change_same_coach": -0.154,
+ "new_coach_effect_after_mean_reversion": -0.018,
+ "ci95": [
+  -0.185,
+  0.166
+ ],
+ "prev_strength_of_teams_that_changed": 0.249,
+ "prev_strength_of_teams_that_kept": 0.462
+}

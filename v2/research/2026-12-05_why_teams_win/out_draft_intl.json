@@ -1,0 +1,28 @@
+{
+ "intl": {
+  "n_maps": 766,
+  "acc": {
+   "nod": 0.6397,
+   "a": 0.6423,
+   "b": 0.6488
+  },
+  "core_draft_vs_none": {
+   "d_ll": -0.0077,
+   "ci95": [
+    -0.0146,
+    -0.0013
+   ]
+  },
+  "extra_vs_core": {
+   "d_ll": -0.001,
+   "ci95": [
+    -0.0036,
+    0.0018
+   ]
+  },
+  "series_after_g1_nod": 0.6911,
+  "series_after_g1_a": 0.6873,
+  "series_after_g1_b": 0.6873,
+  "series_pre": 0.668
+ }
+}

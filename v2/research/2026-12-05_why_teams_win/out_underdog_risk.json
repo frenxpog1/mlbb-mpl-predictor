@@ -1,0 +1,47 @@
+{
+ "maps": 4730,
+ "clear_underdog_maps": 2326,
+ "q1_rare_heroes": {
+  "n": 2326,
+  "underdog_minus_fav": 0.0116,
+  "ci": [
+   -0.0094,
+   0.0325
+  ],
+  "fav_mean": 0.106
+ },
+ "q1_uncertainty": {
+  "n": 2326,
+  "underdog_minus_fav": 0.0005,
+  "ci": [
+   -0.0007,
+   0.0016
+  ],
+  "fav_mean": 0.076
+ },
+ "q2_rare_heroes": {
+  "beta_2023_24": -0.043,
+  "n_train": 1072,
+  "n_test": 1254,
+  "test_ll_change": 0.00058,
+  "ci": [
+   5e-05,
+   0.00113
+  ],
+  "beta_full": 0.128,
+  "underdog_win_rate_test": 0.316
+ },
+ "q2_uncertainty": {
+  "beta_2023_24": 1.434,
+  "n_train": 1072,
+  "n_test": 1254,
+  "test_ll_change": -0.00098,
+  "ci": [
+   -0.0019,
+   -9e-05
+  ],
+  "beta_full": 3.846,
+  "underdog_win_rate_test": 0.316
+ },
+ "note": "Q1 >0: underdogs draft riskier. Q2 beta>0: extra underdog risk helps it beyond form+counters; test LL < 0 = helps out of sample."
+}

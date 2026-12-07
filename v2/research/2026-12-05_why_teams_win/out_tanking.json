@@ -1,0 +1,62 @@
+{
+ "regular_series_rolling": 1691,
+ "states": {
+  "open": 2894,
+  "in": 409,
+  "out": 79
+ },
+ "locked_vs_open": {
+  "locked": {
+   "n": 200,
+   "won": 0.685,
+   "expected": 0.695,
+   "excess_pts": -1.0,
+   "z": -0.35
+  },
+  "locked_in": {
+   "n": 219,
+   "won": 0.731,
+   "expected": 0.761,
+   "excess_pts": -3.0,
+   "z": -1.1
+  },
+  "locked_out": {
+   "n": 71,
+   "won": 0.31,
+   "expected": 0.245,
+   "excess_pts": 6.5,
+   "z": 1.31
+  }
+ },
+ "tune_2021_22": {
+  "locked": -0.0,
+  "locked_in": -0.0,
+  "locked_out": -0.0
+ },
+ "rolling_2023_26": {
+  "locked": {
+   "n": 1449,
+   "dLL": 0.00055,
+   "ci": [
+    -0.00095,
+    0.00194
+   ]
+  },
+  "locked_in": {
+   "n": 1449,
+   "dLL": 0.00061,
+   "ci": [
+    -0.00215,
+    0.00332
+   ]
+  },
+  "locked_out": {
+   "n": 1449,
+   "dLL": 0.00185,
+   "ci": [
+    -0.00113,
+    0.00461
+   ]
+  }
+ }
+}

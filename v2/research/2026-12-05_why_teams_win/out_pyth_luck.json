@@ -1,0 +1,16 @@
+{
+ "series": 2577,
+ "season_pairs": 213,
+ "corr_prev_luck_next_residual": -0.046,
+ "sd_prev_luck_per_series": 0.05,
+ "tune_2021_22": 0.00014,
+ "rolling_2023_26": {
+  "n": 1743,
+  "dLL": -0.00032,
+  "ci": [
+   -0.00118,
+   0.00054
+  ]
+ },
+ "full_coef": 0.681
+}

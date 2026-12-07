@@ -1,0 +1,44 @@
+{
+ "fav rank3+ | 3-4 weeks before": {
+  "n": 486,
+  "expected": 0.644,
+  "won": 0.607,
+  "excess_pts": -3.7,
+  "z": -1.75
+ },
+ "fav rank3+ | last week": {
+  "n": 230,
+  "expected": 0.662,
+  "won": 0.652,
+  "excess_pts": -1.0,
+  "z": -0.32
+ },
+ "fav rank3+ | second last": {
+  "n": 240,
+  "expected": 0.654,
+  "won": 0.679,
+  "excess_pts": 2.5,
+  "z": 0.84
+ },
+ "fav top2 | 3-4 weeks before": {
+  "n": 354,
+  "expected": 0.717,
+  "won": 0.692,
+  "excess_pts": -2.4,
+  "z": -1.06
+ },
+ "fav top2 | last week": {
+  "n": 176,
+  "expected": 0.735,
+  "won": 0.676,
+  "excess_pts": -5.9,
+  "z": -1.85
+ },
+ "fav top2 | second last": {
+  "n": 190,
+  "expected": 0.743,
+  "won": 0.721,
+  "excess_pts": -2.2,
+  "z": -0.73
+ }
+}

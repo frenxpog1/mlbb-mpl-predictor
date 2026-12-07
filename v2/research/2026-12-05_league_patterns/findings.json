@@ -1,0 +1,916 @@
+{
+ "international_h2h": {
+  "MPL ID vs MPL MY": {
+   "series": "12/21",
+   "series_wr": 0.571,
+   "ci": [
+    0.365,
+    0.755
+   ],
+   "map_wr": 0.63
+  },
+  "MPL ID vs MPL PH": {
+   "series": "16/48",
+   "series_wr": 0.333,
+   "ci": [
+    0.217,
+    0.475
+   ],
+   "map_wr": 0.396
+  },
+  "MPL ID vs MPL SG": {
+   "series": "4/6",
+   "series_wr": 0.667,
+   "ci": [
+    0.3,
+    0.903
+   ],
+   "map_wr": 0.583
+  },
+  "MPL ID vs Other": {
+   "series": "59/72",
+   "series_wr": 0.819,
+   "ci": [
+    0.715,
+    0.891
+   ],
+   "map_wr": 0.745
+  },
+  "MPL MY vs MPL ID": {
+   "series": "9/21",
+   "series_wr": 0.429,
+   "ci": [
+    0.245,
+    0.635
+   ],
+   "map_wr": 0.37
+  },
+  "MPL MY vs MPL PH": {
+   "series": "3/26",
+   "series_wr": 0.115,
+   "ci": [
+    0.04,
+    0.29
+   ],
+   "map_wr": 0.276
+  },
+  "MPL MY vs MPL SG": {
+   "series": "7/10",
+   "series_wr": 0.7,
+   "ci": [
+    0.397,
+    0.892
+   ],
+   "map_wr": 0.69
+  },
+  "MPL MY vs Other": {
+   "series": "56/87",
+   "series_wr": 0.644,
+   "ci": [
+    0.539,
+    0.736
+   ],
+   "map_wr": 0.608
+  },
+  "MPL PH vs MPL ID": {
+   "series": "32/48",
+   "series_wr": 0.667,
+   "ci": [
+    0.525,
+    0.783
+   ],
+   "map_wr": 0.604
+  },
+  "MPL PH vs MPL MY": {
+   "series": "23/26",
+   "series_wr": 0.885,
+   "ci": [
+    0.71,
+    0.96
+   ],
+   "map_wr": 0.724
+  },
+  "MPL PH vs MPL SG": {
+   "series": "7/8",
+   "series_wr": 0.875,
+   "ci": [
+    0.529,
+    0.978
+   ],
+   "map_wr": 0.941
+  },
+  "MPL PH vs Other": {
+   "series": "70/88",
+   "series_wr": 0.795,
+   "ci": [
+    0.7,
+    0.867
+   ],
+   "map_wr": 0.706
+  },
+  "MPL SG vs MPL ID": {
+   "series": "2/6",
+   "series_wr": 0.333,
+   "ci": [
+    0.097,
+    0.7
+   ],
+   "map_wr": 0.417
+  },
+  "MPL SG vs MPL MY": {
+   "series": "3/10",
+   "series_wr": 0.3,
+   "ci": [
+    0.108,
+    0.603
+   ],
+   "map_wr": 0.31
+  },
+  "MPL SG vs MPL PH": {
+   "series": "1/8",
+   "series_wr": 0.125,
+   "ci": [
+    0.022,
+    0.471
+   ],
+   "map_wr": 0.059
+  },
+  "MPL SG vs Other": {
+   "series": "20/36",
+   "series_wr": 0.556,
+   "ci": [
+    0.396,
+    0.705
+   ],
+   "map_wr": 0.507
+  },
+  "Other vs MPL ID": {
+   "series": "13/72",
+   "series_wr": 0.181,
+   "ci": [
+    0.109,
+    0.285
+   ],
+   "map_wr": 0.255
+  },
+  "Other vs MPL MY": {
+   "series": "31/87",
+   "series_wr": 0.356,
+   "ci": [
+    0.264,
+    0.461
+   ],
+   "map_wr": 0.392
+  },
+  "Other vs MPL PH": {
+   "series": "18/88",
+   "series_wr": 0.205,
+   "ci": [
+    0.133,
+    0.3
+   ],
+   "map_wr": 0.294
+  },
+  "Other vs MPL SG": {
+   "series": "16/36",
+   "series_wr": 0.444,
+   "ci": [
+    0.295,
+    0.604
+   ],
+   "map_wr": 0.493
+  }
+ },
+ "international_record": {
+  "MPL ID 2017-2020": {
+   "series": "20/30",
+   "wr": 0.667,
+   "ci": [
+    0.488,
+    0.808
+   ]
+  },
+  "MPL ID 2021-2023": {
+   "series": "43/68",
+   "wr": 0.632,
+   "ci": [
+    0.514,
+    0.737
+   ]
+  },
+  "MPL ID 2024-2026": {
+   "series": "28/49",
+   "wr": 0.571,
+   "ci": [
+    0.433,
+    0.7
+   ]
+  },
+  "MPL ID all": {
+   "series": "91/147",
+   "wr": 0.619,
+   "ci": [
+    0.538,
+    0.694
+   ]
+  },
+  "MPL MY 2017-2020": {
+   "series": "11/28",
+   "wr": 0.393,
+   "ci": [
+    0.236,
+    0.576
+   ]
+  },
+  "MPL MY 2021-2023": {
+   "series": "32/62",
+   "wr": 0.516,
+   "ci": [
+    0.394,
+    0.636
+   ]
+  },
+  "MPL MY 2024-2026": {
+   "series": "32/54",
+   "wr": 0.593,
+   "ci": [
+    0.46,
+    0.713
+   ]
+  },
+  "MPL MY all": {
+   "series": "75/144",
+   "wr": 0.521,
+   "ci": [
+    0.44,
+    0.601
+   ]
+  },
+  "MPL PH 2017-2020": {
+   "series": "25/34",
+   "wr": 0.735,
+   "ci": [
+    0.569,
+    0.854
+   ]
+  },
+  "MPL PH 2021-2023": {
+   "series": "69/86",
+   "wr": 0.802,
+   "ci": [
+    0.706,
+    0.873
+   ]
+  },
+  "MPL PH 2024-2026": {
+   "series": "38/50",
+   "wr": 0.76,
+   "ci": [
+    0.626,
+    0.857
+   ]
+  },
+  "MPL PH all": {
+   "series": "132/170",
+   "wr": 0.776,
+   "ci": [
+    0.708,
+    0.833
+   ]
+  },
+  "MPL SG 2021-2023": {
+   "series": "18/41",
+   "wr": 0.439,
+   "ci": [
+    0.299,
+    0.59
+   ]
+  },
+  "MPL SG 2024-2026": {
+   "series": "8/19",
+   "wr": 0.421,
+   "ci": [
+    0.231,
+    0.637
+   ]
+  },
+  "MPL SG all": {
+   "series": "26/60",
+   "wr": 0.433,
+   "ci": [
+    0.316,
+    0.559
+   ]
+  },
+  "Other 2017-2020": {
+   "series": "15/50",
+   "wr": 0.3,
+   "ci": [
+    0.191,
+    0.438
+   ]
+  },
+  "Other 2021-2023": {
+   "series": "29/125",
+   "wr": 0.232,
+   "ci": [
+    0.167,
+    0.313
+   ]
+  },
+  "Other 2024-2026": {
+   "series": "34/108",
+   "wr": 0.315,
+   "ci": [
+    0.235,
+    0.407
+   ]
+  },
+  "Other all": {
+   "series": "78/283",
+   "wr": 0.276,
+   "ci": [
+    0.227,
+    0.33
+   ]
+  }
+ },
+ "international_finals_last_bo5plus": {
+  "M1 World Championship": {
+   "winner": "EVOS Legends",
+   "league": "MPL ID",
+   "final_date": "2019-11-17"
+  },
+  "M2 World Championship": {
+   "winner": "Bren Esports",
+   "league": "MPL PH",
+   "final_date": "2021-01-24"
+  },
+  "M3 World Championship": {
+   "winner": "Blacklist International",
+   "league": "MPL PH",
+   "final_date": "2021-12-19"
+  },
+  "M4 World Championship": {
+   "winner": "ECHO",
+   "league": "MPL PH",
+   "final_date": "2023-01-15"
+  },
+  "M5 World Championship": {
+   "winner": "AP.Bren",
+   "league": "MPL PH",
+   "final_date": "2023-12-17"
+  },
+  "M6 World Championship": {
+   "winner": "Fnatic ONIC PH",
+   "league": "MPL PH",
+   "final_date": "2024-12-15"
+  },
+  "M7 World Championship": {
+   "winner": "Aurora Gaming PH",
+   "league": "MPL PH",
+   "final_date": "2026-01-25"
+  },
+  "MSC/2017": {
+   "winner": "IDONOTSLEEP Esports",
+   "league": "Other",
+   "final_date": "2017-09-03"
+  },
+  "MSC/2018": {
+   "winner": "Aether Main",
+   "league": "MPL PH",
+   "final_date": "2018-07-29"
+  },
+  "MSC/2019": {
+   "winner": "ONIC Esports",
+   "league": "MPL ID",
+   "final_date": "2019-06-24"
+  },
+  "MSC/2021": {
+   "winner": "Execration",
+   "league": "MPL PH",
+   "final_date": "2021-06-13"
+  },
+  "MSC/2022": {
+   "winner": "RSG PH",
+   "league": "MPL PH",
+   "final_date": "2022-06-19"
+  },
+  "MSC/2023": {
+   "winner": "ONIC",
+   "league": "MPL ID",
+   "final_date": "2023-06-18"
+  },
+  "MSC/2024": {
+   "winner": "Selangor Red Giants",
+   "league": "MPL MY",
+   "final_date": "2024-07-14"
+  },
+  "MSC/2025": {
+   "winner": "Team Liquid PH",
+   "league": "MPL PH",
+   "final_date": "2025-08-02"
+  },
+  "MSC/2026": {
+   "winner": "team spirit",
+   "league": "Other",
+   "final_date": "2026-08-01"
+  }
+ },
+ "at_internationals": {
+  "MPL PH": {
+   "map_wr_by_game": {
+    "1": {
+     "wr": 0.724,
+     "n": 170,
+     "ci": [
+      0.652,
+      0.785
+     ]
+    },
+    "2": {
+     "wr": 0.61,
+     "n": 141,
+     "ci": [
+      0.528,
+      0.687
+     ]
+    },
+    "3": {
+     "wr": 0.694,
+     "n": 85,
+     "ci": [
+      0.59,
+      0.782
+     ]
+    },
+    "4": {
+     "wr": 0.8,
+     "n": 40,
+     "ci": [
+      0.652,
+      0.895
+     ]
+    },
+    "5": {
+     "wr": 0.591,
+     "n": 22,
+     "ci": [
+      0.387,
+      0.767
+     ]
+    }
+   },
+   "decider_maps": {
+    "wr": 0.758,
+    "n": 33,
+    "ci": [
+     0.59,
+     0.872
+    ]
+   },
+   "series_wr_by_best_of": {
+    "0": {
+     "wr": 0.654,
+     "n": 26
+    },
+    "1": {
+     "wr": 0.815,
+     "n": 27
+    },
+    "2": {
+     "wr": 0.9,
+     "n": 10
+    },
+    "3": {
+     "wr": 0.778,
+     "n": 54
+    },
+    "5": {
+     "wr": 0.783,
+     "n": 46
+    },
+    "7": {
+     "wr": 0.857,
+     "n": 7
+    }
+   },
+   "side_wr": {
+    "blue": {
+     "wr": 0.7,
+     "n": 230
+    },
+    "red": {
+     "wr": 0.667,
+     "n": 228
+    }
+   },
+   "median_win_s": 906,
+   "median_loss_s": 978,
+   "after_map_win": {
+    "wr": 0.68,
+    "n": 181
+   },
+   "after_map_loss": {
+    "wr": 0.626,
+    "n": 107,
+    "ci": [
+     0.532,
+     0.712
+    ]
+   }
+  },
+  "MPL ID": {
+   "map_wr_by_game": {
+    "1": {
+     "wr": 0.605,
+     "n": 147,
+     "ci": [
+      0.525,
+      0.681
+     ]
+    },
+    "2": {
+     "wr": 0.661,
+     "n": 115,
+     "ci": [
+      0.57,
+      0.741
+     ]
+    },
+    "3": {
+     "wr": 0.469,
+     "n": 64,
+     "ci": [
+      0.352,
+      0.589
+     ]
+    },
+    "4": {
+     "wr": 0.406,
+     "n": 32,
+     "ci": [
+      0.255,
+      0.577
+     ]
+    },
+    "5": {
+     "wr": 0.533,
+     "n": 15,
+     "ci": [
+      0.301,
+      0.752
+     ]
+    }
+   },
+   "decider_maps": {
+    "wr": 0.615,
+    "n": 26,
+    "ci": [
+     0.425,
+     0.776
+    ]
+   },
+   "series_wr_by_best_of": {
+    "0": {
+     "wr": 0.588,
+     "n": 17
+    },
+    "1": {
+     "wr": 0.594,
+     "n": 32
+    },
+    "2": {
+     "wr": 0.4,
+     "n": 10
+    },
+    "3": {
+     "wr": 0.826,
+     "n": 46
+    },
+    "5": {
+     "wr": 0.514,
+     "n": 37
+    },
+    "7": {
+     "wr": 0.2,
+     "n": 5
+    }
+   },
+   "side_wr": {
+    "red": {
+     "wr": 0.571,
+     "n": 191
+    },
+    "blue": {
+     "wr": 0.588,
+     "n": 182
+    }
+   },
+   "median_win_s": 911,
+   "median_loss_s": 937,
+   "after_map_win": {
+    "wr": 0.608,
+    "n": 125
+   },
+   "after_map_loss": {
+    "wr": 0.505,
+    "n": 101,
+    "ci": [
+     0.409,
+     0.6
+    ]
+   }
+  },
+  "MPL MY": {
+   "map_wr_by_game": {
+    "1": {
+     "wr": 0.507,
+     "n": 144,
+     "ci": [
+      0.426,
+      0.587
+     ]
+    },
+    "2": {
+     "wr": 0.509,
+     "n": 116,
+     "ci": [
+      0.419,
+      0.598
+     ]
+    },
+    "3": {
+     "wr": 0.556,
+     "n": 63,
+     "ci": [
+      0.433,
+      0.672
+     ]
+    },
+    "4": {
+     "wr": 0.381,
+     "n": 21,
+     "ci": [
+      0.208,
+      0.591
+     ]
+    },
+    "5": {
+     "wr": 0.5,
+     "n": 14,
+     "ci": [
+      0.268,
+      0.732
+     ]
+    }
+   },
+   "decider_maps": {
+    "wr": 0.486,
+    "n": 37,
+    "ci": [
+     0.334,
+     0.641
+    ]
+   },
+   "series_wr_by_best_of": {
+    "0": {
+     "wr": 0.526,
+     "n": 19
+    },
+    "1": {
+     "wr": 0.536,
+     "n": 28
+    },
+    "2": {
+     "wr": 0.571,
+     "n": 7
+    },
+    "3": {
+     "wr": 0.556,
+     "n": 63
+    },
+    "5": {
+     "wr": 0.4,
+     "n": 25
+    },
+    "7": {
+     "wr": 0.5,
+     "n": 2
+    }
+   },
+   "side_wr": {
+    "blue": {
+     "wr": 0.543,
+     "n": 188
+    },
+    "red": {
+     "wr": 0.471,
+     "n": 170
+    }
+   },
+   "median_win_s": 908,
+   "median_loss_s": 901,
+   "after_map_win": {
+    "wr": 0.514,
+    "n": 107
+   },
+   "after_map_loss": {
+    "wr": 0.505,
+    "n": 107,
+    "ci": [
+     0.411,
+     0.598
+    ]
+   }
+  },
+  "MPL SG": {
+   "map_wr_by_game": {
+    "1": {
+     "wr": 0.4,
+     "n": 60,
+     "ci": [
+      0.286,
+      0.526
+     ]
+    },
+    "2": {
+     "wr": 0.444,
+     "n": 45,
+     "ci": [
+      0.309,
+      0.588
+     ]
+    },
+    "3": {
+     "wr": 0.2,
+     "n": 20,
+     "ci": [
+      0.081,
+      0.416
+     ]
+    },
+    "4": {
+     "wr": 0.5,
+     "n": 4,
+     "ci": [
+      0.15,
+      0.85
+     ]
+    },
+    "5": {
+     "wr": 1.0,
+     "n": 2,
+     "ci": [
+      0.342,
+      1.0
+     ]
+    }
+   },
+   "decider_maps": {
+    "wr": 0.3,
+    "n": 10,
+    "ci": [
+     0.108,
+     0.603
+    ]
+   },
+   "series_wr_by_best_of": {
+    "0": {
+     "wr": 0.375,
+     "n": 8
+    },
+    "1": {
+     "wr": 0.6,
+     "n": 15
+    },
+    "2": {
+     "wr": 0.667,
+     "n": 6
+    },
+    "3": {
+     "wr": 0.348,
+     "n": 23
+    },
+    "5": {
+     "wr": 0.25,
+     "n": 8
+    }
+   },
+   "side_wr": {
+    "red": {
+     "wr": 0.364,
+     "n": 66
+    },
+    "blue": {
+     "wr": 0.431,
+     "n": 65
+    }
+   },
+   "median_win_s": 1040,
+   "median_loss_s": 908,
+   "after_map_win": {
+    "wr": 0.556,
+    "n": 27
+   },
+   "after_map_loss": {
+    "wr": 0.295,
+    "n": 44,
+    "ci": [
+     0.182,
+     0.442
+    ]
+   }
+  }
+ },
+ "domestic_profiles_2021plus": {
+  "MPL PH": {
+   "series": 779,
+   "maps": 2055,
+   "median_game_s": 991,
+   "share_under_15min": 0.365,
+   "blue_side_wr": 0.521,
+   "blue_n": 2053,
+   "bo3_sweep_rate": 0.614,
+   "win_pct_spread": 0.226,
+   "heroes_per_season": 90.6,
+   "top10_hero_pick_share": 0.386
+  },
+  "MPL ID": {
+   "series": 880,
+   "maps": 2322,
+   "median_game_s": 938,
+   "share_under_15min": 0.429,
+   "blue_side_wr": 0.511,
+   "blue_n": 2322,
+   "bo3_sweep_rate": 0.559,
+   "win_pct_spread": 0.202,
+   "heroes_per_season": 101.4,
+   "top10_hero_pick_share": 0.383
+  },
+  "MPL MY": {
+   "series": 751,
+   "maps": 1942,
+   "median_game_s": 928,
+   "share_under_15min": 0.446,
+   "blue_side_wr": 0.527,
+   "blue_n": 1941,
+   "bo3_sweep_rate": 0.573,
+   "win_pct_spread": 0.232,
+   "heroes_per_season": 97.2,
+   "top10_hero_pick_share": 0.378
+  },
+  "MPL SG": {
+   "series": 428,
+   "maps": 1018,
+   "median_game_s": 950,
+   "share_under_15min": 0.425,
+   "blue_side_wr": 0.526,
+   "blue_n": 1018,
+   "bo3_sweep_rate": 0.644,
+   "win_pct_spread": 0.239,
+   "heroes_per_season": 80.9,
+   "top10_hero_pick_share": 0.401
+  }
+ },
+ "ahead_of_meta": {
+  "MPL PH": {
+   "signature_heroes": 391,
+   "later_spread_to_other_leagues": 79,
+   "rate": 0.202
+  },
+  "MPL ID": {
+   "signature_heroes": 356,
+   "later_spread_to_other_leagues": 56,
+   "rate": 0.157
+  },
+  "MPL MY": {
+   "signature_heroes": 301,
+   "later_spread_to_other_leagues": 53,
+   "rate": 0.176
+  }
+ },
+ "check_ph_longer_games": {
+  "ph_median": 991,
+  "others_median": 937,
+  "diff_median_s_ci": [
+   31,
+   70
+  ],
+  "ph_share_under_15": 0.365,
+  "others_share_under_15": 0.435
+ },
+ "check_bounce_back": {
+  "ph_after_loss": 0.626,
+  "n": 107,
+  "rest_after_loss": 0.468,
+  "n_rest": 252,
+  "diff_ci": [
+   0.05,
+   0.272
+  ],
+  "ph_dip": 0.053,
+  "rest_dip": 0.095,
+  "note": "Descriptive; stronger teams win more maps in any state, so part of this is just PH being stronger."
+ }
+}

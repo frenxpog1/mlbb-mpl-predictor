@@ -1,0 +1,40 @@
+{
+ "dh_2019-22": {
+  "n": 2382,
+  "slope_pts_per_sd": 0.2,
+  "z": 0.21,
+  "resid_hard_start_pts": 1.9,
+  "resid_easy_start_pts": 2.1
+ },
+ "dh_2023-26": {
+  "n": 2596,
+  "slope_pts_per_sd": 1.98,
+  "z": 2.18,
+  "resid_hard_start_pts": 1.8,
+  "resid_easy_start_pts": -2.2
+ },
+ "du_2019-22": {
+  "n": 2382,
+  "slope_pts_per_sd": 0.99,
+  "z": 0.94,
+  "resid_hard_start_pts": 1.6,
+  "resid_easy_start_pts": -1.3
+ },
+ "du_2023-26": {
+  "n": 2596,
+  "slope_pts_per_sd": 1.14,
+  "z": 1.38,
+  "resid_hard_start_pts": 2.2,
+  "resid_easy_start_pts": -1.2
+ },
+ "term": {
+  "coef_logit_per_unit": 0.302,
+  "n_train": 1235,
+  "n_test": 1387,
+  "dLL": -0.00047,
+  "ci95": [
+   -0.00175,
+   0.00077
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "lower_tier_series": 19083,
+ "rows": 1594,
+ "rows_with_new_team": 873,
+ "rows_matched": 238,
+ "test_rows_matched": 127,
+ "chosen": {
+  "2023": 0.3,
+  "2024": 0.3,
+  "2025": 0.2,
+  "2026": 0.1
+ },
+ "d_ll_all": 0.00087,
+ "ci": [
+  -0.00045,
+  0.00263
+ ],
+ "d_ll_matched_only": 0.0051,
+ "full_sample_w": 0.05
+}

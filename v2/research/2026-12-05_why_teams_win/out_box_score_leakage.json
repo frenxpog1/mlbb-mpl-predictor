@@ -1,0 +1,8 @@
+{
+ "n_maps": 1771,
+ "rule_more_gold_wins_pct": 97.6,
+ "same_game_box_score_random_5fold_pct": 98.9,
+ "same_game_box_score_train_S9_14_test_S15_18_pct": 99.6,
+ "previous_maps_box_score_n": 1736,
+ "previous_maps_box_score_train_S9_14_test_S15_18_pct": 52.9
+}

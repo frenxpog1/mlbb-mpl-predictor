@@ -1,0 +1,59 @@
+{
+ "coverage": {
+  "MPL ID 2019": "10/22",
+  "MPL ID 2020": "16/16",
+  "MPL ID 2021": "16/16",
+  "MPL ID 2022": "16/16",
+  "MPL ID 2023": "17/18",
+  "MPL ID 2024": "18/18",
+  "MPL ID 2025": "18/18",
+  "MPL ID 2026": "18/19",
+  "MPL MY 2019": "3/20",
+  "MPL MY 2020": "6/21",
+  "MPL MY 2021": "10/21",
+  "MPL MY 2022": "20/20",
+  "MPL MY 2023": "19/21",
+  "MPL MY 2024": "18/21",
+  "MPL MY 2025": "20/22",
+  "MPL MY 2026": "6/16",
+  "MPL PH 2019": "3/21",
+  "MPL PH 2020": "15/20",
+  "MPL PH 2021": "16/18",
+  "MPL PH 2022": "16/16",
+  "MPL PH 2023": "16/16",
+  "MPL PH 2024": "16/16",
+  "MPL PH 2025": "16/16",
+  "MPL PH 2026": "16/16",
+  "MPL SG 2021": "2/17",
+  "MPL SG 2022": "11/15",
+  "MPL SG 2023": "12/16",
+  "MPL SG 2024": "14/18",
+  "MPL SG 2025": "12/21",
+  "MPL SG 2026": "12/20"
+ },
+ "r2_test_players_only": 0.21,
+ "r2_test_players_plus_coach": 0.207,
+ "coach_coefs": {
+  "core": 0.516,
+  "mover": 0.666,
+  "imp": 1.336,
+  "coach_prev": -0.018,
+  "coach_known": 0.256,
+  "const": -0.138
+ },
+ "r2_gain_ci95": [
+  -0.037,
+  0.026
+ ],
+ "consecutive_stints": {
+  "pairs": 222,
+  "corr": 0.024,
+  "perm_p": 0.722
+ },
+ "stints_after_changing_team": {
+  "pairs": 117,
+  "corr": 0.066,
+  "perm_p": 0.478
+ },
+ "coaches_with_2plus_stints": 87
+}

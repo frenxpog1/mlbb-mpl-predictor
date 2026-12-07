@@ -1,0 +1,91 @@
+{
+ "rec": {
+  "coef_pre2022": [
+   -0.0773
+  ],
+  "coef_all": [
+   -0.0864
+  ],
+  "n_test": 394,
+  "dLL": -0.00185,
+  "ci": [
+   -0.0042,
+   0.00059
+  ],
+  "acc_base": 0.6523,
+  "acc_new": 0.6497
+ },
+ "res": {
+  "coef_pre2022": [
+   -0.1603
+  ],
+  "coef_all": [
+   -0.178
+  ],
+  "n_test": 394,
+  "dLL": -0.00239,
+  "ci": [
+   -0.00605,
+   0.00118
+  ],
+  "acc_base": 0.6523,
+  "acc_new": 0.6523
+ },
+ "both": {
+  "coef_pre2022": [
+   -0.0444,
+   -0.1111
+  ],
+  "coef_all": [
+   -0.0367,
+   -0.1302
+  ],
+  "n_test": 394,
+  "dLL": -0.00249,
+  "ci": [
+   -0.00603,
+   0.001
+  ],
+  "acc_base": 0.6523,
+  "acc_new": 0.6548
+ },
+ "slices_2022_26": {
+  "elim": {
+   "n": 29,
+   "fav_p": 0.68,
+   "fav_win": 0.724
+  },
+  "fav_better_record": {
+   "n": 133,
+   "fav_p": 0.719,
+   "fav_win": 0.699
+  },
+  "fav_worse_record": {
+   "n": 62,
+   "fav_p": 0.658,
+   "fav_win": 0.694
+  },
+  "fav_overperformed": {
+   "n": 117,
+   "fav_p": 0.675,
+   "fav_win": 0.641
+  },
+  "fav_underperformed": {
+   "n": 164,
+   "fav_p": 0.703,
+   "fav_win": 0.683
+  }
+ },
+ "slices_pre2022": {
+  "fav_better_record": {
+   "n": 88,
+   "fav_p": 0.743,
+   "fav_win": 0.716
+  },
+  "fav_worse_record": {
+   "n": 25,
+   "fav_p": 0.622,
+   "fav_win": 0.68
+  }
+ }
+}

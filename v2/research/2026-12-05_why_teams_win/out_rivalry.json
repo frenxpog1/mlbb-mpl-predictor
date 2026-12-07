@@ -1,0 +1,106 @@
+{
+ "n": 3492,
+ "orgs": 168,
+ "favourites_by_past_meetings": {
+  "0": {
+   "n": 1595,
+   "fav_won": 0.663,
+   "expected": 0.661,
+   "excess_pts": 0.1,
+   "z": 0.11
+  },
+  "1-4": {
+   "n": 1033,
+   "fav_won": 0.627,
+   "expected": 0.664,
+   "excess_pts": -3.7,
+   "z": -2.58
+  },
+  "5-9": {
+   "n": 497,
+   "fav_won": 0.662,
+   "expected": 0.672,
+   "excess_pts": -1.0,
+   "z": -0.47
+  },
+  "10-19": {
+   "n": 293,
+   "fav_won": 0.669,
+   "expected": 0.652,
+   "excess_pts": 1.7,
+   "z": 0.63
+  },
+  "20+": {
+   "n": 74,
+   "fav_won": 0.743,
+   "expected": 0.687,
+   "excess_pts": 5.6,
+   "z": 1.08
+  }
+ },
+ "h2h_favoured_side_n5plus": {
+  "n": 864,
+  "won": 0.565,
+  "expected": 0.544
+ },
+ "most_played_pairs": [
+  [
+   "onic vs rrq hoshi",
+   33
+  ],
+  [
+   "alter ego vs onic",
+   33
+  ],
+  [
+   "alter ego vs rrq hoshi",
+   31
+  ],
+  [
+   "geek fam vs rrq hoshi",
+   29
+  ],
+  [
+   "alter ego vs geek fam",
+   29
+  ],
+  [
+   "geek fam vs onic",
+   28
+  ],
+  [
+   "alter ego vs bigetron alpha",
+   26
+  ],
+  [
+   "evos legends vs onic",
+   25
+  ]
+ ],
+ "tune_2021_22": {
+  "fav_x_logn": 0.00017,
+  "h2h": -3e-05
+ },
+ "rolling_2023_26": {
+  "fav_x_logn": {
+   "n": 1865,
+   "dLL": 0.0005,
+   "ci": [
+    -0.00121,
+    0.00199
+   ]
+  },
+  "h2h": {
+   "n": 1865,
+   "dLL": 3e-05,
+   "ci": [
+    -0.00077,
+    0.00086
+   ]
+  }
+ },
+ "full_coef": {
+  "fav_x_logn": -0.036,
+  "h2h": 0.395
+ }
+}

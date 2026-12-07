@@ -1,0 +1,28 @@
+{
+ "n_series": 64,
+ "n_tournaments": 9,
+ "js_mean": 0.0415,
+ "js_terciles": [
+  0.0354,
+  0.0427
+ ],
+ "b_full": 6.0,
+ "favourites": {
+  "high": {
+   "n": 22,
+   "pred": 0.694,
+   "won": 0.682
+  },
+  "mid": {
+   "n": 21,
+   "pred": 0.715,
+   "won": 0.524
+  },
+  "low": {
+   "n": 21,
+   "pred": 0.685,
+   "won": 0.714
+  }
+ },
+ "loto_d_ll": 0.02324
+}

@@ -1,0 +1,24 @@
+{
+ "features": [
+  "const",
+  "logit_map_p_pre",
+  "score_diff",
+  "team1_blue",
+  "form",
+  "counter"
+ ],
+ "coefs": [
+  0.0639,
+  0.9156,
+  0.15,
+  0.0783,
+  0.1313,
+  1.8453
+ ],
+ "hero_half": 90,
+ "pair_half": 365,
+ "fitted_maps": 6642,
+ "hero_stats": "core + extra layer (mac_update_2026-12-06)",
+ "created": "2026-12-06",
+ "evidence": "README findings 92, 94, 99: pooled -0.0012 log loss vs core-only stats over 3 independent test sets"
+}

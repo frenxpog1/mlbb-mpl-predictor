@@ -1,0 +1,67 @@
+{
+ "maps": 2366,
+ "conf80": 106,
+ "lost80": 9,
+ "expected_lost80": 17.6,
+ "bins": {
+  "0.5-0.6": {
+   "n": 1071,
+   "predicted": 0.549,
+   "actual": 0.548
+  },
+  "0.6-0.7": {
+   "n": 794,
+   "predicted": 0.647,
+   "actual": 0.657
+  },
+  "0.7-0.8": {
+   "n": 395,
+   "predicted": 0.739,
+   "actual": 0.722
+  },
+  "0.8-1.0": {
+   "n": 106,
+   "predicted": 0.834,
+   "actual": 0.915
+  }
+ },
+ "patterns_lost": {
+  "game:2": 7,
+  "score_before:1": 6,
+  "draft_agrees:True": 5,
+  "after_stomp:False": 5,
+  "side_fav:blue": 5,
+  "league:MPL PH": 4,
+  "side_fav:red": 4,
+  "league:MPL MY": 4,
+  "draft_agrees:False": 4,
+  "after_stomp:True": 4,
+  "game:3": 1,
+  "score_before:2": 1,
+  "league:MPL ID": 1,
+  "score_before:-1": 1,
+  "game:1": 1,
+  "score_before:0": 1
+ },
+ "patterns_conf": {
+  "draft_agrees:True": 80,
+  "side_fav:blue": 66,
+  "game:2": 54,
+  "after_stomp:True": 54,
+  "league:MPL PH": 52,
+  "after_stomp:False": 52,
+  "score_before:0": 43,
+  "league:MPL MY": 43,
+  "score_before:1": 41,
+  "side_fav:red": 40,
+  "game:1": 32,
+  "draft_agrees:False": 26,
+  "game:3": 16,
+  "score_before:-1": 15,
+  "league:MPL ID": 11,
+  "score_before:2": 5,
+  "game:4": 3,
+  "score_before:3": 2,
+  "game:6": 1
+ }
+}

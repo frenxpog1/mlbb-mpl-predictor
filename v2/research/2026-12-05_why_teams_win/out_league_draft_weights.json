@@ -1,0 +1,68 @@
+{
+ "rows": 4606,
+ "tuning_dLL_by_lambda": {
+  "1": 0.0017,
+  "10": 0.00029,
+  "100": 3e-05,
+  "1000": 0.0
+ },
+ "lam": 1000,
+ "league_vs_pooled": {
+  "n": 4606,
+  "dLL": 1e-05,
+  "ci": [
+   -1e-05,
+   2e-05
+  ],
+  "by_year": {
+   "2023": 0.0,
+   "2024": -0.0,
+   "2025": 0.0,
+   "2026": 0.0
+  }
+ },
+ "pooled_last_fold": {
+  "form": 0.354,
+  "counter": 2.508
+ },
+ "league_weights_shrunk": {
+  "MPL PH": {
+   "form": 0.351,
+   "counter": 2.507,
+   "n_test": 1350
+  },
+  "MPL ID": {
+   "form": 0.351,
+   "counter": 2.508,
+   "n_test": 1628
+  },
+  "MPL MY": {
+   "form": 0.355,
+   "counter": 2.508,
+   "n_test": 1089
+  },
+  "MPL SG": {
+   "form": 0.36,
+   "counter": 2.509,
+   "n_test": 539
+  }
+ },
+ "league_weights_unshrunk_train_to_2025": {
+  "MPL PH": {
+   "form": 0.505,
+   "counter": 0.83
+  },
+  "MPL ID": {
+   "form": 0.07,
+   "counter": 4.006
+  },
+  "MPL MY": {
+   "form": 0.448,
+   "counter": 2.019
+  },
+  "MPL SG": {
+   "form": 0.536,
+   "counter": 3.727
+  }
+ }
+}

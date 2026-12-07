@@ -811,3 +811,13 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 2026-12-07 R311 summary doc update rounds 301-310. ZIP r613.
 2026-12-07 R312 data check nothing new; reproduce_scoreboard 0 mismatches. ZIP r615.
 2026-12-07 R313 lit dive 14 EGT (notes/LITERATURE_EGT_2026-12.md); queued R316 form x share. ZIP r617.
+2026-12-07 R314 GitHub rows 308-313; site research_status v3. ZIP r619.
+2026-12-07 R315 meta-review 18; queue R316-R323. ZIP r621.
+2026-12-07 R316 form x popularity (form_share.py): null. ZIP r623.
+2026-12-07 R317 strength-adjusted hero stats (hero_adjusted.py): -0.0003 n.s., all years negative; R324 queued. ZIP r625.
+2026-12-07 R318 hero stats adjusted on all layers (hero_adjusted_all.py): -0.0006 n.s., tuning worse; watch only. ZIP r627.
+2026-12-07 R319 league draft weights (league_draft_weights.py): null, pooled best. ZIP r629.
+2026-12-07 R320 data check nothing new; mm_adjusted.py adjusted hero stats MSL holdout -0.0025 borderline; watch. ZIP r631.
+2026-12-07 R321 lit dive 15 adjusted plus-minus (notes/LITERATURE_ADJUST_2026-12.md); queued R325. ZIP r633.
+2026-12-07 R322 biggest misses 2025-26 (biggest_misses.py, BIGGEST_MISSES_2025_26.md). ZIP r635.
+2026-12-07 R323 meta-review 19; queue R324-R331; GitHub rows 314-323 sent. ZIP r637.

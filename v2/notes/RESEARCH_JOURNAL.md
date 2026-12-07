@@ -1,5 +1,35 @@
 # Research journal (running, newest first)
 
+## Round 323 (2026-12-07) meta-review 19
+R316-R322: 5 tests, 0 adopted, 1 watch item (adjusted hero stats). ~272 tests, 12 adopted. Queue: R324 Ramadan, R325 RAPM ridge heroes, R326 watch_score.py, R327 MY upset audit vs MLBBHub, R328 data check, R329 lit dive 16 BMA, R330 summary doc, R331 meta-review 20.
+
+## Round 322 (2026-12-07) biggest live misses 2025-26 (descriptive)
+notes/BIGGEST_MISSES_2025_26.md. 80%+ calls lost 8.5% vs 16.6% expected; misses cluster in game 2 after fav won G1, and when draft disagrees (44% vs 25%); MY S17-18 series upsets. Next: R323 meta-review 19 + GitHub rows.
+
+## Round 321 (2026-12-07) lit dive 15: adjusted plus-minus
+notes/LITERATURE_ADJUST_2026-12.md. Adjusting hero stats for user skill matters in ranked, little among pros (matches R317-R320). Queued R325 RAPM-style ridge hero model with strength offset. Next: R322 biggest live misses.
+
+## Round 320 (2026-12-07) data check + adjusted hero stats on MSL holdout
+No new data. Adjusted hero stats on MSL holdout -0.0025 LL (CI touches 0; Thailand -0.0065). Tally: rolling -0.0006, tuning worse, holdout borderline -> watch item for M8/S19. Next: R321 lit dive 15.
+
+## Round 319 (2026-12-07) league-specific draft weights: null
+Ridge-tuned league interactions shrink to pooled (lam 1000); unshrunk per-league weights trade form vs counters = noise. Draft weighs the same in every MPL league. Next: R320 data check.
+
+## Round 318 (2026-12-07) strength-adjusted hero stats, all layers: not a candidate
+Elo-credited hero stats on every map: rolling -0.0004/-0.0006 LL (CIs span 0), tuning 2021-22 worse. Watch item only. Next: R319 league-specific draft weights.
+
+## Round 317 (2026-12-07) strength-adjusted hero stats: weak, consistent sign
+Residual credit (0.5 + y - p) on rated maps (32% of all): replace -0.0003 LL, every year negative, CI spans 0. Queued R324 = residualise all layers with in-layer walk-forward Elo. Next: R318 Ramadan effect.
+
+## Round 316 (2026-12-07) frequency-dependent hero form: null
+Popularity diff and form x popularity both ~0 LL (CIs span 0), sign as expected but tiny. Next: R317 strength-adjusted hero stats.
+
+## Round 315 (2026-12-07) meta-review 18
+R308-R314: 3 tests, 0 adopted (~267 tests, 12 adopted, none since R225). Queue: R316 form x pick share, R317 strength-adjusted hero form/counters, R318 Ramadan effect ID/MY, R319 league-specific draft weights, R320 data check, R321 lit dive 15 opponent adjustment, R322 biggest live misses 2025-26, R323 meta-review 19.
+
+## Round 314 (2026-12-07) GitHub rows + site refresh
+Rows 308-313 sent to GitHub thread; site research_status v3 (313 rounds, ~267 tests, 12 adopted). Next: R315 meta-review 18.
+
 ## Round 313 (2026-12-07) lit dive 14: evolutionary game theory
 notes/LITERATURE_EGT_2026-12.md. Metas cycle in card games via frequency-dependent payoffs; our data shows no cycling beyond form. Queued R316: hero form x pick share (popular heroes' edge shrinks?). Next: R314 GitHub rows + site refresh.
 

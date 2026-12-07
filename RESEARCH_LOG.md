@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-313: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-323: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -352,6 +352,16 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 311 | Summary doc refresh | Summary updated for rounds 301-310 | r613 |
 | 312 | Data check + reproducibility | Nothing new; scoreboard rebuilt with 0 mismatches | r615 |
 | 313 | Literature dive 14: evolutionary game theory of metas | Card-game metas cycle; MLBB shows no cycling beyond hero form; queued a test of whether popular heroes' edge shrinks | r617 |
+| 314 | Public log + website refresh | Rows 308-313 published here; website status now 313 rounds, ~267 tests, 12 adopted | r619 |
+| 315 | Meta-review 18 | 3 tests since round 308, 0 adopted; next ideas queued | r621 |
+| 316 | Frequency-dependent hero form | Null: popular heroes' edge shrinks only trivially; ~0 log loss | r623 |
+| 317 | Strength-adjusted hero stats | Weak: crediting heroes by result minus expected -0.0003 log loss, same sign every year, not significant | r625 |
+| 318 | Strength-adjusted hero stats, all data layers | Not a candidate: -0.0006 log loss 2023-26 but worse in 2021-22 | r627 |
+| 319 | League-specific draft weights | Null: drafts matter about equally in every MPL league | r629 |
+| 320 | Data check + adjusted hero stats on the MSL holdout | No new data; holdout -0.0025 log loss (borderline); added to the M8/S19 watch list | r631 |
+| 321 | Literature dive 15: adjusted plus-minus | Adjusting hero stats matters in ranked play, little among pros | r633 |
+| 322 | Biggest live-model misses 2025-26 | 80%+ map calls lost 8.5% of the time (16.6% expected); misses cluster in game 2 after a game-1 win and when the draft disagrees | r635 |
+| 323 | Meta-review 19 | 5 tests, 0 adopted (~272 tests, 12 adopted overall); next ideas queued | r637 |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

@@ -2313,3 +2313,26 @@ external families 0 adoptions. Remaining: M8 prospective test, S19 pre-registere
 ## 346. Round 301: summary doc update + public log rows (2026-12-07)
 Summary Claude Doc gains "Update, rounds 295-300" (milestone scoreboard, S19 season-start prereg, lit dive 13, M8 draft
 guide, ranked snapshot pace). Round-log rows 299-301 sent to the GitHub publishing thread (public rules applied).
+
+## 347. Round 302: M8 Swiss seeding check (2026-12-07 15:08Z)
+Not published: GosuGamers M8 page lists only the format (16-team Swiss, 3 wins advance / 3 losses out, top 8 to a
+double-elimination knockout, start 2026-12-17). M7's draw came out ~2025-12-12 (opening-ceremony press release), so
+M8's is expected ~Dec 12-16; re-check then and run picks/m8_sim.py with seeded round-1 pairs (R244 note). MLBBHub
+/events/m8 still has 0 matches. Nothing run.
+
+## 348. Round 303: brainstorm of 10 hypotheses (2026-12-07)
+notes/BRAINSTORM_R303.md, each grep-checked: 6 already covered. Selected: R304 hero meta as predator-prey (does lagged
+counter-pressure from rising heroes forecast next-period hero form beyond decayed form?), R305 meta diversity (Simpson
+index of recent picks) as a moderator of the favourite's edge (pre-match calibration slope by diversity).
+
+## 349. Round 304: hero meta as predator-prey (2026-12-07)
+meta_predator_prey.py -> out_meta_predator_prey.json. For each team's locked heroes, "pressure" = sum over rising heroes (14-day pick share minus 60-day share > 0.01) of rise x logit pair win rate against them. Added (team1 minus team2) to the live map draft model z=[map p, side, draft, form, counters, dm], rolling 2023-26, trained 2021 to prior year, series bootstrap. 6,642 maps; pressure is 81% correlated with hero form. dLL +0.00001 (CI -0.00019..+0.0002), every year ~0. NULL: counter-pressure from rising heroes is already inside hero form (patch-meta rate). The separate share-change forecast was not run since the signal is collinear with form.
+
+## 350. Round 305: meta diversity as moderator of the favourite's edge (2026-12-07)
+meta_diversity.py -> out_meta_diversity.json. Diversity = effective number of heroes (1/Simpson) in all picks of the 30 days before a series, all three draft layers. 3,465 rolling pre-match predictions 2019-26. Calibration slope of the ensemble by diversity tercile: low 0.93, mid 0.85, high 0.90 (flat; higher accuracy in the high tercile, 67.3 vs 64.7%, is just later years, since diversity rises 25 -> 43 heroes from 2019 to 2026). Walk-forward interaction logit(p) x diversity: dLL +0.0074 (CI +0.0025..+0.0141), worse; 2022-26 each ~0, the damage is 2020-21 when the trend extrapolates. NULL/WORSE: a varied meta does not make favourites less reliable.
+
+## 351. Round 306: data check (2026-12-07 15:22Z)
+MLBBHub: PH/ID/MY seasons still 17-18 only; /events/m8 = schedule only (matches 0, results_published false); /live empty. Liquipedia snapshots: newest still mac_update_2026-12-06b. mlbb.io ranked snapshots 12-05/06/07 files differ only by fetch (source still one distinct update, see R298). Web search: no M8 Swiss draw article yet (M7's was ~Dec 12). Nothing to run; re-check Dec 12-16.
+
+## 352. Round 307: meta-review 17 (2026-12-07)
+Rounds 300-306: 2 new tests (R304 predator-prey, draft family: null; R305 meta diversity, context family: worse), 0 adopted; the rest were milestone/doc/data/brainstorm rounds. Running total ~264 tests, 12 adopted, none since R225 (82 rounds). Data: no M8 results, no S19, no newer snapshot. Queue R308-R315 (from BRAINSTORM_R303 leftovers + new): R308 hero-meta speed x stomp term (#10: does the stomp coefficient depend on the era's median map length), R309 local-linear-trend Kalman rating velocity (#3, never tested as a trend state), R310 young-roster learning curve within a season (#7: share of players in first MPL season x season-half residual), R311 summary doc refresh 301-310, R312 data check + M8 Swiss draw, R313 lit dive 14 (evolutionary game theory of metas), R314 GitHub rows + site research_status refresh, R315 meta-review 18.

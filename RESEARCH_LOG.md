@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-301: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-307: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -340,6 +340,12 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 299 | Meta-review 16 | 0 adopted in rounds 293-298; next ideas queued (milestone review next) | r589 |
 | 300 | Milestone review | Scoreboard reproduced exactly (pre-match 65.5%, live series 71.7%, live map 62.8%); ~260 tests, 12 adopted; the draft is the only consistent new skill | r591 |
 | 301 | Summary doc update | Research summary brought up to round 300 | r593 |
+| 302 | M8 Swiss seeding check | Draw not published yet (M7's came ~12 Dec); re-check 12-16 Dec | r595 |
+| 303 | Brainstorm of 10 new hypotheses | Written up in v2/notes/BRAINSTORM_R303.md; picked predator-prey meta dynamics and meta diversity | r597 |
+| 304 | Hero meta as predator-prey (rising heroes and their counters) | Null: counter-pressure from rising heroes is 81% the same signal as hero form; log loss +0.00001 | r599 |
+| 305 | Meta diversity x favourite edge | Null/worse: favourites equally reliable in narrow and wide metas (slopes 0.93/0.85/0.90); interaction +0.0074 log loss | r601 |
+| 306 | Data check | Nothing new (MLBBHub seasons 17-18, M8 schedule only, no newer snapshot) | r603 |
+| 307 | Meta-review 17 | 2 tests, 0 adopted; ~264 tests, 12 adopted overall; next ideas queued | r605 |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

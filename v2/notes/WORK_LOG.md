@@ -799,3 +799,9 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-07 R299: meta-review 16, queue R300-R307; ZIP r589.
 - 2026-12-07 R300: milestone review (notes/MILESTONE_R300.md), scoreboard reproduced; ZIP r591.
 - 2026-12-07 R301: summary doc rounds 295-300; rows 299-301 to GitHub thread; ZIP r593.
+- 2026-12-07 R302: M8 Swiss draw not published (expect ~Dec 12-16); data unchanged; ZIP r595.
+- 2026-12-07 R303: brainstorm (notes/BRAINSTORM_R303.md), picks R304 predator-prey hero form, R305 meta diversity; ZIP r597.
+2026-12-07 R304 hero meta predator-prey (meta_predator_prey.py): null, dLL +0.00001, corr with form 0.81. ZIP r599.
+2026-12-07 R305 meta diversity x favourite edge (meta_diversity.py): null/worse, slopes flat, interaction +0.0074 LL. ZIP r601.
+2026-12-07 R306 data check: nothing new (hub 17-18, M8 schedule only, snapshot 06b, no Swiss draw). ZIP r603.
+2026-12-07 R307 meta-review 17; queue R308-R315; GitHub rows 302-307 sent. ZIP r605.

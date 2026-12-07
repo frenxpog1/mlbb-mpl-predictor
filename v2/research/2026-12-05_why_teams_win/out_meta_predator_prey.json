@@ -1,0 +1,20 @@
+{
+ "rows": 6642,
+ "pressure_sd": 0.4234,
+ "pressure_corr_with_form": 0.809,
+ "last_fold_coef_pressure": -0.021,
+ "pressure_vs_base": {
+  "n": 4606,
+  "dLL": 1e-05,
+  "ci": [
+   -0.00019,
+   0.0002
+  ],
+  "by_year": {
+   "2023": -0.0,
+   "2024": 0.0,
+   "2025": 0.0,
+   "2026": -0.0
+  }
+ }
+}

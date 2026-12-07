@@ -1,5 +1,27 @@
 # Research journal (running, newest first)
 
+## Round 307 (2026-12-07) meta-review 17
+R300-R306: 2 tests (both null/worse), 0 adopted; ~264 tests, 12 adopted, none since R225. Queue: R308 meta speed x stomp, R309 rating velocity (local linear trend Kalman), R310 young-roster in-season learning, R311 summary doc 301-310, R312 data check + Swiss draw, R313 lit dive 14 evolutionary game theory, R314 GitHub rows + site refresh, R315 meta-review 18.
+
+## Round 306 (2026-12-07) data check: nothing new
+MLBBHub seasons 17-18 only, M8 schedule only, /live empty; no newer Liquipedia snapshot; no M8 Swiss draw yet. Next: R307 meta-review 17.
+
+## Round 305 (2026-12-07) meta diversity x favourite edge: null/worse
+Effective heroes in the last 30 days (1/Simpson, all layers) rises 25 (2019) -> 43 (2026). Ensemble calibration slope by tercile 0.93/0.85/0.90, flat. Interaction term walk-forward +0.0074 LL (worse, CI excl 0), 2022-26 ~0. Favourites are equally reliable in narrow and wide metas. Not adopted. Next: R306 data check.
+
+## Round 304 (2026-12-07) hero meta as predator-prey: null
+Pressure from rising heroes (rise x logit pair rate) on a team's locked heroes, added to the live map draft model, rolling 2023-26: dLL +0.00001 (CI -0.00019..+0.0002), 6,642 maps, every year ~0. Pressure correlates 0.81 with hero form, so it is the same patch-meta signal. Not adopted. Next: R305 meta diversity as moderator of favourite edge.
+
+## Round 303 (2026-12-07) brainstorm
+notes/BRAINSTORM_R303.md: 10 hypotheses, 6 already covered (R45, R14/R160, R104, R98, long-map test, experience family).
+Picks: R304 hero meta as predator-prey (lagged counter-pressure term in hero form); R305 meta diversity (Simpson index)
+x favourite edge. Velocity trend and meta-speed x stomp judged low.
+
+## Round 302 (2026-12-07) M8 Swiss seeding: not published yet
+No M8 Swiss draw/seeds yet (GosuGamers M8 page: format only, 16 teams, 3 wins advance / 3 losses out, top 8 to double-
+elim KO; schedule 'updated soon'). M7's draw was revealed ~Dec 12 last year, so expect M8's ~Dec 12-16: re-check then
+and run a seeded m8_sim. MLBBHub M8 still matches 0. No sim change.
+
 ## Round 301 (2026-12-07) summary doc + GitHub rows
 Summary doc has "Update, rounds 295-300". Round-log rows 299-301 and safe files sent to the GitHub publishing thread.
 

@@ -805,3 +805,9 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 2026-12-07 R305 meta diversity x favourite edge (meta_diversity.py): null/worse, slopes flat, interaction +0.0074 LL. ZIP r601.
 2026-12-07 R306 data check: nothing new (hub 17-18, M8 schedule only, snapshot 06b, no Swiss draw). ZIP r603.
 2026-12-07 R307 meta-review 17; queue R308-R315; GitHub rows 302-307 sent. ZIP r605.
+2026-12-07 R308 meta speed x stomp (meta_speed_stomp.py): null, +0.00014 LL. ZIP r607.
+2026-12-07 R309 trend Kalman (trend_kalman.py): null, tuned +0.00024 LL. ZIP r609.
+2026-12-07 R310 rookie learning (rookie_learning.py): share -0.0017 LL but = experience family, adds -0.0003 beyond frozen index. ZIP r611.
+2026-12-07 R311 summary doc update rounds 301-310. ZIP r613.
+2026-12-07 R312 data check nothing new; reproduce_scoreboard 0 mismatches. ZIP r615.
+2026-12-07 R313 lit dive 14 EGT (notes/LITERATURE_EGT_2026-12.md); queued R316 form x share. ZIP r617.

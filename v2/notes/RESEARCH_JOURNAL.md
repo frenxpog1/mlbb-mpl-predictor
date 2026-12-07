@@ -1,5 +1,23 @@
 # Research journal (running, newest first)
 
+## Round 313 (2026-12-07) lit dive 14: evolutionary game theory
+notes/LITERATURE_EGT_2026-12.md. Metas cycle in card games via frequency-dependent payoffs; our data shows no cycling beyond form. Queued R316: hero form x pick share (popular heroes' edge shrinks?). Next: R314 GitHub rows + site refresh.
+
+## Round 312 (2026-12-07) data check: nothing new; scoreboard reproduces
+No new data or Swiss draw. reproduce_scoreboard.py 0 mismatches. Next: R313 lit dive 14 (evolutionary game theory of metas).
+
+## Round 311 (2026-12-07) summary doc refresh
+Summary doc: "Update, rounds 301-310" added. Next: R312 data check + M8 Swiss draw.
+
+## Round 310 (2026-12-07) young-roster learning: experience family again
+Rookie-heavy teams under-perform early (-3.3 pts) and recover a little; rookie share term -0.0017 LL walk-forward, learning interaction only -0.0003. Correlates -0.57 with the frozen experienced-core index and adds nothing beyond it (-0.0003, CI spans 0). Index itself replicates (-0.0022 on 2021-26). No new candidate. Next: R311 summary doc refresh.
+
+## Round 309 (2026-12-07) rating velocity (trend Kalman): null
+Slope-state EB-Kalman (S0=0 reproduces exactly). Tuned S0 +0.00024 LL, fixed 1e-5 -0.00013 (CI spans 0), bigger slopes worse. Momentum family closed again. Next: R310 young-roster in-season learning.
+
+## Round 308 (2026-12-07) meta speed x stomp: null
+Stomp coef flat across fast/mid/slow metas (-0.37/-0.34/-0.42); interaction with 60-day median map length +0.00014 LL (CI spans 0). Fixed 16-min threshold stays. Next: R309 rating velocity.
+
 ## Round 307 (2026-12-07) meta-review 17
 R300-R306: 2 tests (both null/worse), 0 adopted; ~264 tests, 12 adopted, none since R225. Queue: R308 meta speed x stomp, R309 rating velocity (local linear trend Kalman), R310 young-roster in-season learning, R311 summary doc 301-310, R312 data check + Swiss draw, R313 lit dive 14 evolutionary game theory, R314 GitHub rows + site refresh, R315 meta-review 18.
 

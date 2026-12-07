@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-307: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-313: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -346,6 +346,12 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 305 | Meta diversity x favourite edge | Null/worse: favourites equally reliable in narrow and wide metas (slopes 0.93/0.85/0.90); interaction +0.0074 log loss | r601 |
 | 306 | Data check | Nothing new (MLBBHub seasons 17-18, M8 schedule only, no newer snapshot) | r603 |
 | 307 | Meta-review 17 | 2 tests, 0 adopted; ~264 tests, 12 adopted overall; next ideas queued | r605 |
+| 308 | Meta speed x stomp term | Null: the stomp effect is the same in fast and slow metas; interaction +0.00014 log loss | r607 |
+| 309 | Rating velocity (a Kalman model with a trend) | Null: no usable within-season improvement trend; tuned +0.00024 log loss, bigger slopes worse | r609 |
+| 310 | Young rosters learning in-season | Rookie-heavy teams start ~3 pts below forecast, but that is the experience signal already frozen for S19; adds -0.0003 beyond it, no learning curve | r611 |
+| 311 | Summary doc refresh | Summary updated for rounds 301-310 | r613 |
+| 312 | Data check + reproducibility | Nothing new; scoreboard rebuilt with 0 mismatches | r615 |
+| 313 | Literature dive 14: evolutionary game theory of metas | Card-game metas cycle; MLBB shows no cycling beyond hero form; queued a test of whether popular heroes' edge shrinks | r617 |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

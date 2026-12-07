@@ -1,0 +1,82 @@
+{
+ "n": 3492,
+ "pool_ll": 0.6207,
+ "pool_acc": 0.6546,
+ "pair": {
+  "ambiguity": 0.001267,
+  "corr_logit_elo_ebk": 0.9301
+ },
+ "rule": "screen pass if ambiguity >= 2x pair ambiguity",
+ "candidates": {
+  "plain_kalman": {
+   "n": 3492,
+   "corr_logit_with_pool": 0.9714,
+   "ambiguity": 0.002162,
+   "ratio_to_pair": 1.71,
+   "passes": false,
+   "signal_corr": 0.0255,
+   "own_ll": 0.6232,
+   "pool3_minus_pool_ll": -0.0003
+  },
+  "eb_calibrated": {
+   "n": 3492,
+   "corr_logit_with_pool": 0.9788,
+   "ambiguity": 0.001425,
+   "ratio_to_pair": 1.12,
+   "passes": false,
+   "signal_corr": -0.0013,
+   "own_ll": 0.6241,
+   "pool3_minus_pool_ll": 0.0004
+  },
+  "transfer_elo_r89": {
+   "n": 3492,
+   "corr_logit_with_pool": 0.9749,
+   "ambiguity": 0.00178,
+   "ratio_to_pair": 1.4,
+   "passes": false,
+   "signal_corr": 0.0227,
+   "own_ll": 0.6234,
+   "pool3_minus_pool_ll": -0.0001
+  },
+  "transfer_ebk_r89": {
+   "n": 3492,
+   "corr_logit_with_pool": 0.979,
+   "ambiguity": 0.001499,
+   "ratio_to_pair": 1.18,
+   "passes": false,
+   "signal_corr": 0.0205,
+   "own_ll": 0.622,
+   "pool3_minus_pool_ll": -0.0004
+  },
+  "trend_kalman_1.6e-4": {
+   "n": 3492,
+   "corr_logit_with_pool": 0.9639,
+   "ambiguity": 0.003007,
+   "ratio_to_pair": 2.37,
+   "passes": true,
+   "signal_corr": 0.0029,
+   "own_ll": 0.6273,
+   "pool3_minus_pool_ll": 0.0005
+  },
+  "trend_kalman_4e-5": {
+   "n": 3492,
+   "corr_logit_with_pool": 0.9812,
+   "ambiguity": 0.001328,
+   "ratio_to_pair": 1.05,
+   "passes": false,
+   "signal_corr": 0.0086,
+   "own_ll": 0.6225,
+   "pool3_minus_pool_ll": -0.0001
+  },
+  "asym_0.3_ebk": {
+   "n": 3492,
+   "corr_logit_with_pool": 0.9826,
+   "ambiguity": 0.001249,
+   "ratio_to_pair": 0.99,
+   "passes": false,
+   "signal_corr": 0.0068,
+   "own_ll": 0.6224,
+   "pool3_minus_pool_ll": -0.0001
+  }
+ }
+}

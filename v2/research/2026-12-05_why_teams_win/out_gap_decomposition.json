@@ -1,0 +1,296 @@
+{
+ "n": 3492,
+ "model_ll": 0.6207,
+ "hindsight_ll": 0.5973,
+ "gap": 0.0233,
+ "by_phase": {
+  "early": {
+   "n": 1185,
+   "model_ll": 0.6333,
+   "hind_ll": 0.5873,
+   "gap_per_series": 0.0459,
+   "share_of_gap": 0.669,
+   "acc_model": 0.643,
+   "acc_hind": 0.689
+  },
+  "late": {
+   "n": 1152,
+   "model_ll": 0.6138,
+   "hind_ll": 0.6169,
+   "gap_per_series": -0.0031,
+   "share_of_gap": -0.044,
+   "acc_model": 0.67,
+   "acc_hind": 0.68
+  },
+  "mid": {
+   "n": 1155,
+   "model_ll": 0.6145,
+   "hind_ll": 0.5881,
+   "gap_per_series": 0.0264,
+   "share_of_gap": 0.375,
+   "acc_model": 0.651,
+   "acc_hind": 0.697
+  }
+ },
+ "by_phase_x_close": {
+  "early|55-65": {
+   "n": 250,
+   "model_ll": 0.7192,
+   "hind_ll": 0.6915,
+   "gap_per_series": 0.0278,
+   "share_of_gap": 0.085,
+   "acc_model": 0.548,
+   "acc_hind": 0.544
+  },
+  "early|65-80": {
+   "n": 375,
+   "model_ll": 0.6803,
+   "hind_ll": 0.6649,
+   "gap_per_series": 0.0154,
+   "share_of_gap": 0.071,
+   "acc_model": 0.592,
+   "acc_hind": 0.651
+  },
+  "early|80+": {
+   "n": 446,
+   "model_ll": 0.5343,
+   "hind_ll": 0.4374,
+   "gap_per_series": 0.0969,
+   "share_of_gap": 0.531,
+   "acc_model": 0.758,
+   "acc_hind": 0.839
+  },
+  "early|<55": {
+   "n": 114,
+   "model_ll": 0.6775,
+   "hind_ll": 0.6904,
+   "gap_per_series": -0.0129,
+   "share_of_gap": -0.018,
+   "acc_model": 0.57,
+   "acc_hind": 0.553
+  },
+  "late|55-65": {
+   "n": 272,
+   "model_ll": 0.6679,
+   "hind_ll": 0.6752,
+   "gap_per_series": -0.0073,
+   "share_of_gap": -0.024,
+   "acc_model": 0.614,
+   "acc_hind": 0.588
+  },
+  "late|65-80": {
+   "n": 359,
+   "model_ll": 0.6396,
+   "hind_ll": 0.6316,
+   "gap_per_series": 0.008,
+   "share_of_gap": 0.035,
+   "acc_model": 0.666,
+   "acc_hind": 0.682
+  },
+  "late|80+": {
+   "n": 359,
+   "model_ll": 0.5044,
+   "hind_ll": 0.5265,
+   "gap_per_series": -0.0221,
+   "share_of_gap": -0.097,
+   "acc_model": 0.797,
+   "acc_hind": 0.797
+  },
+  "late|<55": {
+   "n": 162,
+   "model_ll": 0.7084,
+   "hind_ll": 0.6867,
+   "gap_per_series": 0.0217,
+   "share_of_gap": 0.043,
+   "acc_model": 0.494,
+   "acc_hind": 0.568
+  },
+  "mid|55-65": {
+   "n": 254,
+   "model_ll": 0.6976,
+   "hind_ll": 0.6648,
+   "gap_per_series": 0.0329,
+   "share_of_gap": 0.102,
+   "acc_model": 0.559,
+   "acc_hind": 0.61
+  },
+  "mid|65-80": {
+   "n": 344,
+   "model_ll": 0.7019,
+   "hind_ll": 0.6759,
+   "gap_per_series": 0.026,
+   "share_of_gap": 0.11,
+   "acc_model": 0.561,
+   "acc_hind": 0.637
+  },
+  "mid|80+": {
+   "n": 429,
+   "model_ll": 0.4602,
+   "hind_ll": 0.4427,
+   "gap_per_series": 0.0176,
+   "share_of_gap": 0.093,
+   "acc_model": 0.823,
+   "acc_hind": 0.834
+  },
+  "mid|<55": {
+   "n": 128,
+   "model_ll": 0.7315,
+   "hind_ll": 0.687,
+   "gap_per_series": 0.0446,
+   "share_of_gap": 0.07,
+   "acc_model": 0.5,
+   "acc_hind": 0.57
+  }
+ },
+ "by_league": {
+  "MPL ID": {
+   "n": 1148,
+   "model_ll": 0.6328,
+   "hind_ll": 0.6135,
+   "gap_per_series": 0.0193,
+   "share_of_gap": 0.272,
+   "acc_model": 0.652,
+   "acc_hind": 0.66
+  },
+  "MPL MY": {
+   "n": 971,
+   "model_ll": 0.6252,
+   "hind_ll": 0.5941,
+   "gap_per_series": 0.0311,
+   "share_of_gap": 0.371,
+   "acc_model": 0.651,
+   "acc_hind": 0.695
+  },
+  "MPL PH": {
+   "n": 1027,
+   "model_ll": 0.601,
+   "hind_ll": 0.5623,
+   "gap_per_series": 0.0387,
+   "share_of_gap": 0.488,
+   "acc_model": 0.667,
+   "acc_hind": 0.72
+  },
+  "MPL SG": {
+   "n": 346,
+   "model_ll": 0.6259,
+   "hind_ll": 0.6568,
+   "gap_per_series": -0.0309,
+   "share_of_gap": -0.131,
+   "acc_model": 0.636,
+   "acc_hind": 0.673
+  }
+ },
+ "by_year": {
+  "2019": {
+   "n": 371,
+   "model_ll": 0.6608,
+   "hind_ll": 0.6072,
+   "gap_per_series": 0.0536,
+   "share_of_gap": 0.244,
+   "acc_model": 0.606,
+   "acc_hind": 0.668
+  },
+  "2020": {
+   "n": 365,
+   "model_ll": 0.5605,
+   "hind_ll": 0.4913,
+   "gap_per_series": 0.0692,
+   "share_of_gap": 0.31,
+   "acc_model": 0.712,
+   "acc_hind": 0.759
+  },
+  "2021": {
+   "n": 417,
+   "model_ll": 0.6366,
+   "hind_ll": 0.6195,
+   "gap_per_series": 0.0172,
+   "share_of_gap": 0.088,
+   "acc_model": 0.633,
+   "acc_hind": 0.657
+  },
+  "2022": {
+   "n": 474,
+   "model_ll": 0.6482,
+   "hind_ll": 0.6408,
+   "gap_per_series": 0.0074,
+   "share_of_gap": 0.043,
+   "acc_model": 0.635,
+   "acc_hind": 0.652
+  },
+  "2023": {
+   "n": 459,
+   "model_ll": 0.6224,
+   "hind_ll": 0.6103,
+   "gap_per_series": 0.0121,
+   "share_of_gap": 0.068,
+   "acc_model": 0.645,
+   "acc_hind": 0.686
+  },
+  "2024": {
+   "n": 466,
+   "model_ll": 0.6265,
+   "hind_ll": 0.6074,
+   "gap_per_series": 0.0191,
+   "share_of_gap": 0.109,
+   "acc_model": 0.659,
+   "acc_hind": 0.708
+  },
+  "2025": {
+   "n": 472,
+   "model_ll": 0.6083,
+   "hind_ll": 0.6011,
+   "gap_per_series": 0.0073,
+   "share_of_gap": 0.042,
+   "acc_model": 0.655,
+   "acc_hind": 0.684
+  },
+  "2026": {
+   "n": 468,
+   "model_ll": 0.5985,
+   "hind_ll": 0.582,
+   "gap_per_series": 0.0165,
+   "share_of_gap": 0.095,
+   "acc_model": 0.692,
+   "acc_hind": 0.703
+  }
+ },
+ "by_closeness": {
+  "55-65": {
+   "n": 776,
+   "model_ll": 0.6942,
+   "hind_ll": 0.677,
+   "gap_per_series": 0.0171,
+   "share_of_gap": 0.163,
+   "acc_model": 0.575,
+   "acc_hind": 0.581
+  },
+  "65-80": {
+   "n": 1078,
+   "model_ll": 0.6736,
+   "hind_ll": 0.6573,
+   "gap_per_series": 0.0163,
+   "share_of_gap": 0.216,
+   "acc_model": 0.607,
+   "acc_hind": 0.657
+  },
+  "80+": {
+   "n": 1234,
+   "model_ll": 0.4999,
+   "hind_ll": 0.4652,
+   "gap_per_series": 0.0347,
+   "share_of_gap": 0.526,
+   "acc_model": 0.792,
+   "acc_hind": 0.825
+  },
+  "<55": {
+   "n": 404,
+   "model_ll": 0.707,
+   "hind_ll": 0.6878,
+   "gap_per_series": 0.0192,
+   "share_of_gap": 0.095,
+   "acc_model": 0.517,
+   "acc_hind": 0.564
+  }
+ },
+ "note": "hindsight uses future maps of the same tournament (leave-one-series-out): an upper bound for any season-strength model, not reachable"
+}

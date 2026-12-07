@@ -1,0 +1,36 @@
+{
+ "n": 69,
+ "seasons": 8,
+ "intl_coverage": 13,
+ "expert_r2_on_prior": 0.477,
+ "expert_r2_on_prior_plus_proxies": 0.573,
+ "partial_r2_proxies": 0.185,
+ "expert_coefs": {
+  "prior": 0.37,
+  "org_last": 0.121,
+  "top_carry": 0.18,
+  "intl_off": -0.02,
+  "known": 0.257,
+  "const": -0.0
+ },
+ "proxy_vs_truth_resid": {
+  "org_last": 0.068,
+  "top_carry": 0.076,
+  "intl_off": 0.029,
+  "known": 0.121
+ },
+ "expert_resid_vs_truth_resid_after_prior": [
+  0.211,
+  [
+   -0.039,
+   0.436
+  ]
+ ],
+ "expert_resid_vs_truth_resid_after_prior_and_proxies": [
+  0.199,
+  [
+   0.007,
+   0.345
+  ]
+ ]
+}

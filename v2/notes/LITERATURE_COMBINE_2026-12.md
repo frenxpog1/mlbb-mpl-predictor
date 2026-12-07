@@ -23,3 +23,6 @@ The equal 50/50 logit pool is already the textbook answer. The literature says t
 Status: notes only. Nothing tested and nothing adopted.
 
 Sources: arXiv 1505.00475; research.vu.nl "The forecast combination puzzle: a simple theoretical explanation"; econweb.ucsd.edu/~gelliott/Combination.pdf; arXiv 1709.08221; arXiv 1701.08055.
+
+## Outcome (round 332)
+Screen run in ensemble_ambiguity.py. Only trend Kalman passes on ambiguity, and its disagreement has no signal. Rule revised to ambiguity >= 2x pair AND signal corr >= 0.05. No results-only member passes.

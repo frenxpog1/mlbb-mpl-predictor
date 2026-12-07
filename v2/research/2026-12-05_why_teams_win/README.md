@@ -2409,3 +2409,86 @@ Added the section "Update, rounds 311-329" to the research summary doc: adjusted
 ## 376. Round 331: meta-review 20 (2026-12-07)
 Rounds 324-330: Ramadan null, RAPM hero ratings worse, watch_score tool, MY upset audit (genuine), data check, forecast-combination lit dive, summary doc refresh. Scoreboard unchanged (65.5 / 71.7 / 62.8), 12 adopted.
 Queue: R332 ambiguity screen (Krogh-Vedelsby: out-of-sample ambiguity of Glicko, trend Kalman, gold-margin Elo, player Elo vs the Elo+EB-Kalman pool; rule = only test members with >=2x pair ambiguity); R333 data check (M8 draw, S19); R334 lit dive 17 (esports-specific prediction literature 2024-26, MOBA draft and in-game models); R335 brainstorm "new information" members passing the screen; R336 test the best brainstorm idea; R337 data check + site status; R338 GitHub/summary housekeeping; R339 meta-review 21. Dated items: M8 Swiss draw re-check Dec 12-16 then seeded m8_sim; mlbb.io re-check Dec 14; M8 runbook from Dec 17.
+
+## 377. Round 332: ensemble ambiguity screen (2026-12-07)
+ensemble_ambiguity.py -> out_ensemble_ambiguity.json. 3,492 rolling out-of-sample series. The Elo/EB-Kalman pair has logit corr 0.93 and ambiguity 0.00127. Of 7 saved candidate members (plain Kalman, EB calibrated, transfer-prior Elo/EB-Kalman, trend Kalman 1.6e-4 / 4e-5, asymmetric-K EB-Kalman), only trend Kalman q=1.6e-4 passes the 2x ambiguity rule (2.37x), but its disagreement with the pool carries no signal (corr with the pool residual 0.003), and a 3-member equal pool is worse (+0.0005 LL). The best signal is plain Kalman (0.026, 3-pool -0.0003). Lesson: ambiguity alone is not enough. Screen rule revised: ambiguity >= 2x pair AND signal corr >= 0.05. No results-only member passes; this confirms saturation. Descriptive only, nothing adopted.
+
+## 378. Round 333: data check (2026-12-07 19:50Z)
+Nothing new. No M8 Swiss draw found by web search (the M7 draw came about 5 days before the event, so expect it around Dec 12-16). Newest Mac snapshot is still mac_update_2026-12-06b, and the latest ranked snapshot is 2026-12-07.csv (the 6-hourly task). MLBBHub is reachable (200), with no new season expected before S19.
+
+## 379. Round 334: lit dive 17, esports prediction (2026-12-07)
+notes/LITERATURE_ESPORTS_2026-12.md. Draft counters > hero strength, player-champion mastery matters only in ranked, and pre-match pro models sit near 60-70% with odds as the ceiling. All of this matches our results. The extra signal sources in the literature (betting odds, minute-level telemetry) are unavailable under our rules. New-information idea: ranked hero win rates from the mlbb.io snapshots as a draft prior. It needs 30+ days of snapshots (~Jan 5) and is on the watch list.
+
+## 380. Round 335: brainstorm of non-results signals (2026-12-07)
+notes/BRAINSTORM_R335.md: 10 signals scored. Most are closed by earlier rounds (box scores, transfers, staff, schedule, patches, stakes, experience). On watch: ranked hero rates (Jan), player age (needs a Mac fetch). Chosen for R336: cross-region imports. The EB prior's 'imp' column uses league-relative strength, so the PH-to-MY/SG/ID level gap is invisible. Test splits imp into from-PH count/strength vs other.
+
+## 381. Round 336: PH-import level shift in the season-start prior (2026-12-07)
+import_gap.py -> out_import_gap.json. Only 1-5 MY/SG/ID team-seasons a year have a player arriving from MPL PH (31 in 2022-26). (A) Pre-registered split prior [core, mover, imp_other, imp_ph, ph_n]: much worse (ensemble +0.0074 LL, EB-Kalman +0.037 early phase). The 2023 fit explodes (imp_ph coef 59.6 on ~3 cases), so it overfits. Screen: diverse (2.9x) but no signal (0.009). (B) Exploratory, ph_n only on top of imp: -0.00013 LL, n.s. (CI -0.00067..0.00037), +0.2 pt accuracy. SG better, ID/MY slightly worse, 2026 worse. Not adopted. Imports are too rare to estimate a league gap from season-start data; the existing imp column already absorbs most of it.
+
+## 382. Round 337: data check + site status (2026-12-07 20:03Z)
+Nothing new: the snapshot is still mac_update_2026-12-06b and the ranked snapshot is 2026-12-07. I skipped the web search because the last check was 13 minutes earlier, and the M8 draw is expected Dec 12-16. Site dataset research_status updated to v5 (337 rounds / 278 tests / 12 adopted; site_r337/).
+
+## 383. Round 338: housekeeping (2026-12-07)
+Summary doc section "Update, rounds 330-337" added. Player-age feasibility (notes/PLAYER_AGE_FEASIBILITY.md): there are no birth dates in any cloud layer. Raw player pages exist only on the Mac (~/mlbb_data/player_cache). Next Mac session: count non-empty birth_date for MPL roster slots; test only if coverage >= 60%. No folder access was requested while Frenx is away.
+
+## 384. Round 339: meta-review 21 (2026-12-07)
+Rounds 332-338: ensemble ambiguity screen (no results-only member passes; rule = ambiguity >= 2x AND signal >= 0.05), esports lit dive (we sit where results+draft models end; ranked hero rates on the watch list for Jan), brainstorm of 10 non-results signals, PH-import level shift null, data check, site v5, summary doc, player-age feasibility (Mac-only birth dates). Scoreboard unchanged; 278 tests, 12 adopted.
+Duplicate check: TrueSkill/player Bayesian (R238), Murphy decomposition (R273), first pick x draft (round 47), same-day upset waves (R201-207) and changepoint lit (R~250) are already done, so they are dropped.
+Queue:
+- R340: side advantage by patch. Does the blue/red edge vary by patch beyond noise (random-effects variance), and does a per-patch side term help the live map model?
+- R341: hindsight-gap decomposition. The share of (model LL - hindsight LL) by phase, league and year, to direct effort.
+- R342: lit dive 18 on crowd forecasts (pick'em, fan polls) as free new information, and whether any MLBB pick'em percentages are public.
+- R343: the test chosen by R342, or else map length as a strength-gap signal pre-match (check for duplicates first).
+- R344: data check.
+- R345: brainstorm 2 (reframed questions).
+- R346: GitHub rows 332-345 + site status.
+- R347: meta-review 22.
+Dated: M8 draw Dec 12-16, mlbb.io Dec 14, M8 runbook Dec 17.
+
+## 385. Round 340: side advantage by patch (side_patch.py, 2026-12-07)
+5,971 maps with known side, 2021-26, 44 patches with 20+ maps. Blue wins 51.7% overall. Per-patch rates are exactly as spread as binomial noise predicts: chi-square 43.4 on 43 df (p 0.46), and the between-patch SD is 0.4 pts. A walk-forward per-patch side term (shrunk to the running rate, k 20/60/150) changes live-map LL by -0.00002 to +0.00004 (CIs span 0), and its coefficient is negative. NULL. The side edge is a constant ~1.7 pts, already in the model's global side term. Patches don't move it.
+
+## 386. Round 341: where the remaining error sits (gap_decomposition.py, 2026-12-07)
+3,492 OOS series (2019-26). The ensemble LL is 0.6207 and the hindsight LL is 0.5973 (leave-one-series-out season BT, an upper bound), so the gap is 0.0233.
+- **By phase:** early thirds of a tournament carry 67% of the gap (0.046/series), mid 38%, late -4% (the model matches hindsight at season end).
+- **By closeness:** series that hindsight calls 80%+ lopsided carry 53%.
+- **Combined:** early x lopsided alone is 53% of the whole gap (446 series; model 75.8% vs hindsight 83.9% accuracy).
+- **By year:** 2019-20 account for 55% (warm-up years with little history); 2021-26 average 0.0074-0.019.
+- **By league:** PH 49%, MY 37%, ID 27%. SG is negative (small tournaments make the leave-one-out BT noisy).
+- **Calibration:** the early phase is calibrated (2021-26 slope 0.98; mid 0.85, late 0.83). The early gap is missing information, not miscalibration, so rescaling cannot fix it.
+
+Direction: the only big lever left is knowing at season start which teams are clearly stronger or weaker. That needs pre-season information about rosters, scrims and form that results don't hold. It confirms finding 6 with LL shares across all leagues.
+
+## 387. Round 342: lit dive 18, crowds and experts (2026-12-07)
+notes/LITERATURE_CROWDS_2026-12.md. Crowds roughly match markets and models. Their extra value is at regime changes, i.e. our early-season gap. Small expert panels beat big crowds. MLBB pick'em percentages are not public. Pre-season power rankings are published per season (ONE Esports, thegame.ph, Hotspawn, dugout.ph and others), readable article by article via WebFetch. Rule note: rankings are human opinion, so they are research only and adoption needs Frenx's OK. R343: collect PH pre-season rankings S11-S18 and test the residual over the EB prior.
+
+## 388. Round 343: expert pre-season power rankings (preseason_rank.py, 2026-12-07)
+I read articles one at a time with WebFetch (no scraping) and found only three MPL PH seasons with a full ranking published before week 1, 2022-26: S10 (GosuGamers), S15 (Hotspawn) and S17 (Hotspawn + thegame.ph, averaged). S11's preview is unranked, S16's ranking came after week 1, and S9's list is truncated. That gives 24 team-seasons, stored as ranks + URLs only in preseason_rankings_ph.csv.
+- **Experts vs the truth:** expert rank vs hindsight season strength gives Spearman 0.53 (team-bootstrap CI 0.12..0.73). Our EB prior scores 0.50 (0.15..0.73).
+- **Experts vs our prior:** the two agree 0.74-0.91 per season.
+- **Beyond the prior:** expert rank vs the residual after our prior is 0.28 (CI -0.14..0.56). That meets the size bar (0.25) but not the CI bar, with tiny n.
+- **Per season:** S17 is where the experts beat us (0.60 vs 0.24).
+
+Verdict: suggestive, not shown. Experts mostly know what our prior knows, plus maybe a little more. Research only (opinion data). Watch item: log the S19 pre-season ranking prospectively when published (~Feb 2027). R345 brainstorm: find ID/MY pre-season rankings to raise n.
+
+## 389. Round 344: pre-season rankings, ID + MY added (2026-12-07)
+I added pre-week-1 rankings for ID S10 and S12 (S12 is tiered) and MY S10, S11 and S17 (GosuGamers, Hotspawn), read one article at a time with WebFetch. preseason_rankings.csv now holds 8 league-seasons, 69 team-seasons. preseason_rank.py is generalised to all three leagues, with a season-block bootstrap.
+- **Experts vs the truth:** Spearman 0.47 (CI 0.26..0.63), vs 0.38 (0.16..0.58) for our EB prior. Experts are somewhat better at ranking a new season.
+- **Beyond the prior:** expert rank vs the residual after our prior is 0.22. The team CI is -0.01..0.42 and the season-block CI -0.03..0.46.
+- **By league:** PH 0.34, ID 0.55 (n 17), MY 0.02.
+
+The pre-registered bar (>= 0.25 with the CI excluding 0) is **not met**, but it is close. Two RRQ/RED keys were ambiguous; the choices are noted in the csv. Verdict: suggestive. This is the first non-results signal that points the right way on the season-start gap (R341). No adoption (opinion data). Watch item: log S19/MY S18/ID S19 pre-season rankings prospectively.
+
+## 390. Round 345: data check + brainstorm 2 (2026-12-07)
+Data: nothing new. notes/BRAINSTORM_R345.md lists the candidate expert inputs: off-season events, transfers, org history, pedigree, coaches. All were tested earlier and are null out of sample (R7, R219, R26/R87-90, R120, R97, R176, R182, R33, R5). Note that R341 partly repeats R213. Chosen for R346: decompose expert rank on our prior plus those proxies, to tell whether experts use public signals (already rejected) or private information (scrims), which would make the gap a data problem.
+
+## 391. Round 346: what drives expert pre-season rankings? (expert_decomp.py, 2026-12-07)
+69 ranked team-seasons in 8 league-seasons, all values standardised within season.
+- **What experts track:** our EB prior explains 48% of expert rank. Adding public proxies (org's last-season strength, best returning player's carried strength, off-season international results, roster continuity) raises that to 57% (partial R2 0.19). Experts lean on continuity (coef 0.26) and star carry (0.18) beyond our prior.
+- **Do those proxies predict anything?** Barely. Against the truth residual they score |rho| <= 0.12, matching the earlier null tests.
+- **What's left over:** after removing prior + proxies from both, expert residual vs truth residual is 0.20 (season-block CI 0.007..0.345). That is the part of expert judgment that is not in public results and that does predict the season.
+
+Reading: experts partly re-weight public signals, which doesn't help, and partly know something private (scrims, bootcamps), which does. Small n, and the CI barely excludes 0, so it is suggestive. It confirms the season-start gap is a data problem, not a modelling one. Action: prospective logging of pre-season rankings (watch list). Research only.
+
+## 392. Round 347: housekeeping (2026-12-07)
+GitHub rows 332-347 + safe-file list sent (/mnt/project-files/github_publish/research_rows_332-347.md). I flagged preseason_rankings.csv: it holds third-party ranks + URLs, no text. Site research_status is now v6: 347 rounds / 282 tests (+R340, R343, R344, R346) / 12 adopted (site_r347/).

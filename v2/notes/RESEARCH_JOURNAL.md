@@ -1,5 +1,53 @@
 # Research journal (running, newest first)
 
+## Round 347 (2026-12-07) housekeeping
+GitHub rows 332-347 sent. Site status v6 (347/282/12).
+
+## Round 346 (2026-12-07) expert decomposition
+Experts partly re-weight public signals (continuity, stars; partial R2 0.19), but those don't predict the season. Their leftover judgment does predict it (0.20, CI 0.007..0.345), which points to private information. The season-start gap is a data problem.
+
+## Round 345 (2026-12-07) data check + brainstorm 2
+No new data. Every public proxy for expert judgment was already tested and failed. R346 decomposes expert rank to see whether their edge is public signals or private information.
+
+## Round 344 (2026-12-07) pre-season rankings with ID/MY: close, not passed
+69 team-seasons over 8 league-seasons. Experts rank new seasons better than our prior (0.47 vs 0.38). Residual over the prior is 0.22 with the CI just touching 0. Below the bar. This is the best non-results lead so far; log future rankings prospectively.
+
+## Round 343 (2026-12-07) expert pre-season rankings: suggestive
+Only 3 PH seasons have a pre-week-1 ranking (24 team-seasons). Experts track season strength about as well as our prior (0.53 vs 0.50) and largely agree with it. Residual signal is 0.28 with a CI spanning 0. Watch: S19 ranking, prospectively. More data: ID/MY rankings.
+
+## Round 342 (2026-12-07) lit dive 18: crowds and experts
+Expert pre-season power rankings are the free source most likely to hold the missing season-start information. They are published per season, and pick'em data is not public. R343 tests PH S11-S18 rankings against the EB-prior residual. Research only; adoption would need Frenx's OK (rankings are opinion).
+
+## Round 341 (2026-12-07) gap decomposition
+Half of the remaining gap to hindsight is early-season lopsided series (model 75.8% vs hindsight 83.9%). Late-season gap is ~0. The early phase is calibrated, so the gap is missing pre-season information, not a fixable bias. Future effort goes to season-start information.
+
+## Round 340 (2026-12-07) side edge by patch: null
+Blue wins 51.7%. Per-patch variation is pure binomial noise (chi2 43.4/43 df, tau 0.4 pts), and a per-patch side term adds nothing (+-0.00004 LL).
+
+## Round 339 (2026-12-07) meta-review 21
+Rounds 332-338: nothing adopted. Results-only models are saturated (ambiguity screen), and non-results signals are rare or Mac-only. Next 8: side x patch, hindsight-gap decomposition, crowd-forecast literature/test, data check, brainstorm 2, GitHub rows, meta-review 22.
+
+## Round 338 (2026-12-07) housekeeping
+Summary doc updated for rounds 330-337. Player age: birth dates exist only in raw Mac player pages. Coverage count deferred to the next Mac session (test if >= 60%).
+
+## Round 337 (2026-12-07) data check + site status
+Nothing new. Site research_status v5: 337 rounds, 278 tests, 12 adopted.
+
+## Round 336 (2026-12-07) PH-import level shift: null
+Only ~31 team-seasons (2022-26) outside PH have a player arriving from MPL PH. The pre-registered split prior overfit badly (+0.0074 LL). A ph_n-only variant was -0.00013 n.s. Not adopted. Too rare to learn from.
+
+## Round 335 (2026-12-07) brainstorm: signals not from results
+Ten candidates; seven are closed by earlier rounds. Next test (R336): Filipino imports. The season-start prior counts an import's old-team strength relative to their old league, so it misses the gap between leagues. Watch: ranked hero rates, player age.
+
+## Round 334 (2026-12-07) lit dive 17: esports prediction
+The published MOBA/esports results agree with ours: counters over hero strength, mastery effects only in ranked, pre-match ~60-70%. The extra signal sources (odds, telemetry) are unavailable. Queued: ranked-meta hero win rate (mlbb.io) as a draft prior once 30+ snapshots exist; added to the watch list.
+
+## Round 333 (2026-12-07) data check: nothing new
+No M8 draw yet; the snapshots are unchanged. Next draw check is Dec 12-16.
+
+## Round 332 (2026-12-07) ensemble ambiguity screen
+Seven saved candidate members vs the Elo+EB-Kalman pool (3,492 OOS series). Only trend Kalman (q 1.6e-4) is diverse enough (2.37x pair ambiguity), but its disagreement is noise (signal corr 0.003; a 3-pool is +0.0005 LL). The best signal (plain Kalman, 0.026) is far too weak. Revised screen: ambiguity >= 2x AND signal >= 0.05. Results-only engines are saturated, as rounds 3 and 309 suggested.
+
 ## Round 331 (2026-12-07) meta-review 20
 Rounds 324-330 all null or descriptive; scoreboard unchanged. Next: ambiguity screen for pool members (R332), data check, lit dive 17 on esports prediction, brainstorm of new-information members, test, data check, housekeeping, meta-review 21. GitHub rows 324-331 sent.
 

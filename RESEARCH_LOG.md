@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-331: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-347: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -370,6 +370,22 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 329 | Literature dive 16: the forecast combination puzzle | Explains why stacking kept failing: an equal-weight pool is the textbook answer | Notes only (r649) |
 | 330 | Summary doc refresh | Summary updated for rounds 311-329 | Summary doc (r651) |
 | 331 | Meta-review 20 | Next ideas queued, starting with an ambiguity screen | Review (r653) |
+| 332 | Ensemble diversity screen (Krogh-Vedelsby ambiguity) | No saved rating model adds anything to Elo + EB-Kalman; new rule for future members: ambiguity at least 2x and signal at least 0.05 | Not adopted |
+| 333 | Data check | Nothing new | No change |
+| 334 | Literature dive 17: esports/MOBA prediction | Our results match the published ones; ranked hero win rates queued | Notes only |
+| 335 | Brainstorm: signals that aren't past results | Chose the "PH imports" level shift to test | Notes only |
+| 336 | Filipino imports in the MY/SG/ID season-start prior | Full version overfits (+0.0074 log loss); simple version not significant | Not adopted |
+| 337 | Data check + site status | Nothing new | No change |
+| 338 | Summary doc + player-age feasibility | Birth dates exist only in raw player pages | Parked |
+| 339 | Meta-review 21 | Next ideas queued | Review |
+| 340 | Blue/red side edge by patch | Blue wins 51.7%; per-patch differences are coin-flip noise (p .46) | Not adopted |
+| 341 | Where the gap to the hindsight ceiling comes from | Lopsided early-season series are 53% of the gap; early-season odds are calibrated | Descriptive |
+| 342 | Literature dive 18: crowds and experts | Pre-season power rankings are the free expert signal to test | Notes only |
+| 343 | Expert pre-season rankings, MPL PH | Leftover signal beyond our prior .28, not significant (24 team-seasons) | Research only |
+| 344 | Expert rankings, adding MPL ID and MY | Experts rank new seasons better than our prior (.47 vs .38); leftover .22 (CI -.03 to .46) | Research only |
+| 345 | Data check + brainstorm 2 | Public proxies for expert knowledge were all tested earlier | Notes only |
+| 346 | What expert rankings know | Public proxies explain part of the experts' ranks but not results; leftover expert signal .20 (CI .007 to .345), likely private info such as scrims | Descriptive |
+| 347 | Housekeeping | Public log rows and website status updated | No change |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

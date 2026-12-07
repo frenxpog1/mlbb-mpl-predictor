@@ -829,3 +829,19 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 2026-12-07 R329 lit dive 16 forecast combination (notes only). ZIP r649.
 2026-12-07 R330 summary doc refresh rounds 311-329. ZIP r651.
 2026-12-07 R331 meta-review 20; GitHub rows 324-331 sent. ZIP r653.
+2026-12-07 R332 ensemble ambiguity screen: no member passes (trend Kalman diverse but no signal). ZIP r655.
+2026-12-07 R333 data check nothing new. ZIP r657.
+2026-12-07 R334 lit dive esports prediction; ranked-meta prior on watch list. ZIP r659.
+2026-12-07 R335 brainstorm non-results signals; chose PH-import level shift. ZIP r661.
+2026-12-07 R336 PH-import level shift null (split overfit; ph_n-only n.s.). ZIP r663.
+2026-12-07 R337 data check nothing new; site research_status v5. ZIP r665.
+2026-12-07 R338 summary doc 330-337; player-age feasibility note. ZIP r667.
+2026-12-07 R339 meta-review 21; queue R340-347. ZIP r669.
+2026-12-07 R340 side x patch null (no overdispersion). ZIP r671.
+2026-12-07 R341 gap decomposition: early x lopsided = 53% of gap; late ~0. ZIP r673.
+2026-12-07 R342 lit dive crowds/experts; R343 = pre-season power rankings test. ZIP r675.
+2026-12-07 R343 pre-season power rankings: residual rho .28 n.s. (n 24); S19 watch item. ZIP r677.
+2026-12-07 R344 pre-season rankings ID/MY added: residual .22, CI touches 0. ZIP r679.
+2026-12-07 R345 data check nothing new; brainstorm 2 -> expert-rank decomposition. ZIP r681.
+2026-12-07 R346 expert decomposition: public proxies explain part of experts but not truth; leftover private signal .20 (CI .007-.345). ZIP r683.
+2026-12-07 R347 GitHub rows 332-347; site research_status v6. ZIP r685.

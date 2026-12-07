@@ -1,0 +1,651 @@
+{
+ "n_team_seasons": 69,
+ "seasons": [
+  "MPL ID Season 10",
+  "MPL ID Season 12",
+  "MPL MY Season 10",
+  "MPL MY Season 11",
+  "MPL MY Season 17",
+  "MPL PH Season 10",
+  "MPL PH Season 15",
+  "MPL PH Season 17"
+ ],
+ "per_season": {
+  "MPL PH Season 10": {
+   "expert_vs_truth": 0.357,
+   "prior_vs_truth": 0.405,
+   "expert_vs_prior": 0.762
+  },
+  "MPL PH Season 15": {
+   "expert_vs_truth": 0.667,
+   "prior_vs_truth": 0.667,
+   "expert_vs_prior": 0.905
+  },
+  "MPL PH Season 17": {
+   "expert_vs_truth": 0.595,
+   "prior_vs_truth": 0.238,
+   "expert_vs_prior": 0.738
+  },
+  "MPL ID Season 10": {
+   "expert_vs_truth": 0.929,
+   "prior_vs_truth": 0.857,
+   "expert_vs_prior": 0.929
+  },
+  "MPL ID Season 12": {
+   "expert_vs_truth": 0.533,
+   "prior_vs_truth": 0.6,
+   "expert_vs_prior": 0.3
+  },
+  "MPL MY Season 10": {
+   "expert_vs_truth": 0.43,
+   "prior_vs_truth": -0.006,
+   "expert_vs_prior": 0.152
+  },
+  "MPL MY Season 11": {
+   "expert_vs_truth": 0.03,
+   "prior_vs_truth": 0.03,
+   "expert_vs_prior": 0.709
+  },
+  "MPL MY Season 17": {
+   "expert_vs_truth": -0.071,
+   "prior_vs_truth": -0.071,
+   "expert_vs_prior": 0.762
+  }
+ },
+ "pooled": {
+  "expert_vs_truth": [
+   0.471,
+   [
+    0.258,
+    0.632
+   ]
+  ],
+  "prior_vs_truth": [
+   0.381,
+   [
+    0.156,
+    0.584
+   ]
+  ],
+  "expert_vs_residual": [
+   0.221,
+   [
+    -0.008,
+    0.418
+   ]
+  ],
+  "expert_vs_residual_season_block_ci": [
+   -0.026,
+   0.462
+  ]
+ },
+ "by_league": {
+  "MPL PH": {
+   "n": 24,
+   "expert_vs_residual": 0.336
+  },
+  "MPL ID": {
+   "n": 17,
+   "expert_vs_residual": 0.547
+  },
+  "MPL MY": {
+   "n": 28,
+   "expert_vs_residual": 0.015
+  }
+ },
+ "note": "PH: S10/S15/S17 only (S11 unranked, S16 after week 1, S9 truncated). ID S10, S12 (tiers). MY S10, S11, S17. Season-block CI is the honest one.",
+ "rows": [
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 10",
+   "team": "blacklist international",
+   "rank": 1.0,
+   "y": 0.776,
+   "prior": 0.186
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 10",
+   "team": "rsg philippines",
+   "rank": 2.0,
+   "y": 0.354,
+   "prior": 0.496
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 10",
+   "team": "omega esports",
+   "rank": 3.0,
+   "y": 0.073,
+   "prior": 0.042
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 10",
+   "team": "tnc pro team",
+   "rank": 4.0,
+   "y": -0.917,
+   "prior": 0.108
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 10",
+   "team": "nexplay evos",
+   "rank": 5.0,
+   "y": -0.909,
+   "prior": -0.095
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 10",
+   "team": "echo",
+   "rank": 6.0,
+   "y": 0.472,
+   "prior": 0.045
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 10",
+   "team": "bren esports",
+   "rank": 7.0,
+   "y": 0.223,
+   "prior": -0.167
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 10",
+   "team": "onic philippines",
+   "rank": 8.0,
+   "y": -0.073,
+   "prior": 0.0
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 15",
+   "team": "onic philippines",
+   "rank": 1.0,
+   "y": 0.896,
+   "prior": 0.808
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 15",
+   "team": "team falcons ph",
+   "rank": 2.0,
+   "y": 0.411,
+   "prior": 0.262
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 15",
+   "team": "team liquid ph",
+   "rank": 3.5,
+   "y": 0.961,
+   "prior": -0.002
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 15",
+   "team": "aurora gaming ph",
+   "rank": 3.5,
+   "y": 0.611,
+   "prior": 0.325
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 15",
+   "team": "omega esports",
+   "rank": 5.0,
+   "y": -1.059,
+   "prior": -0.136
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 15",
+   "team": "tnc pro team",
+   "rank": 6.0,
+   "y": -0.211,
+   "prior": -0.16
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 15",
+   "team": "ap.bren",
+   "rank": 7.0,
+   "y": -0.941,
+   "prior": -0.042
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 15",
+   "team": "twisted minds ph",
+   "rank": 8.0,
+   "y": -0.668,
+   "prior": -0.423
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 17",
+   "team": "aurora gaming ph",
+   "rank": 1.25,
+   "y": -0.232,
+   "prior": 0.461
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 17",
+   "team": "team liquid ph",
+   "rank": 1.75,
+   "y": 1.545,
+   "prior": 0.419
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 17",
+   "team": "team falcons ph",
+   "rank": 3.0,
+   "y": 0.995,
+   "prior": -0.215
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 17",
+   "team": "tnc pro team",
+   "rank": 5.0,
+   "y": -1.153,
+   "prior": -0.089
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 17",
+   "team": "onic philippines",
+   "rank": 5.0,
+   "y": 0.561,
+   "prior": 0.262
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 17",
+   "team": "twisted minds ph",
+   "rank": 5.0,
+   "y": -0.591,
+   "prior": -0.129
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 17",
+   "team": "omega esports",
+   "rank": 7.25,
+   "y": -0.232,
+   "prior": -0.19
+  },
+  {
+   "league": "MPL PH",
+   "season": "MPL PH Season 17",
+   "team": "ap.bren",
+   "rank": 7.75,
+   "y": -0.892,
+   "prior": -0.327
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 10",
+   "team": "onic esports",
+   "rank": 1.0,
+   "y": 0.653,
+   "prior": 0.301
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 10",
+   "team": "rrq hoshi",
+   "rank": 2.0,
+   "y": 0.274,
+   "prior": 0.589
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 10",
+   "team": "aura fire",
+   "rank": 3.0,
+   "y": -0.056,
+   "prior": 0.267
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 10",
+   "team": "alter ego",
+   "rank": 4.0,
+   "y": 0.012,
+   "prior": 0.052
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 10",
+   "team": "evos legends",
+   "rank": 5.0,
+   "y": -0.247,
+   "prior": 0.064
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 10",
+   "team": "bigetron alpha",
+   "rank": 6.0,
+   "y": -0.091,
+   "prior": -0.112
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 10",
+   "team": "geek fam id",
+   "rank": 7.0,
+   "y": -0.298,
+   "prior": -0.126
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 10",
+   "team": "rebellion zion",
+   "rank": 8.0,
+   "y": -0.248,
+   "prior": -0.123
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 12",
+   "team": "onic",
+   "rank": 1.0,
+   "y": 0.836,
+   "prior": 0.737
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 12",
+   "team": "rrq hoshi",
+   "rank": 2.0,
+   "y": 1.537,
+   "prior": 0.0
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 12",
+   "team": "evos legends",
+   "rank": 3.0,
+   "y": -0.399,
+   "prior": -0.204
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 12",
+   "team": "alter ego",
+   "rank": 4.0,
+   "y": -0.47,
+   "prior": -0.126
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 12",
+   "team": "bigetron alpha",
+   "rank": 5.0,
+   "y": -0.045,
+   "prior": 0.036
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 12",
+   "team": "aura fire",
+   "rank": 6.0,
+   "y": -0.571,
+   "prior": -0.224
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 12",
+   "team": "geek fam id",
+   "rank": 7.0,
+   "y": 0.179,
+   "prior": 0.026
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 12",
+   "team": "rebellion zion",
+   "rank": 8.0,
+   "y": -0.413,
+   "prior": -0.29
+  },
+  {
+   "league": "MPL ID",
+   "season": "MPL ID Season 12",
+   "team": "dewa united esports",
+   "rank": 9.0,
+   "y": -0.449,
+   "prior": 0.019
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 10",
+   "team": "todak",
+   "rank": 1.0,
+   "y": 0.654,
+   "prior": 0.297
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 10",
+   "team": "team smg",
+   "rank": 2.0,
+   "y": 0.176,
+   "prior": -0.034
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 10",
+   "team": "rsg malaysia",
+   "rank": 3.0,
+   "y": 0.386,
+   "prior": -0.028
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 10",
+   "team": "orange esports",
+   "rank": 4.0,
+   "y": 0.673,
+   "prior": 0.035
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 10",
+   "team": "suhaz esports",
+   "rank": 5.0,
+   "y": -1.131,
+   "prior": 0.0
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 10",
+   "team": "red esports my",
+   "rank": 6.0,
+   "y": -0.147,
+   "prior": 0.11
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 10",
+   "team": "team haq",
+   "rank": 7.0,
+   "y": 0.681,
+   "prior": -0.098
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 10",
+   "team": "team caracal",
+   "rank": 8.0,
+   "y": -0.716,
+   "prior": -0.051
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 10",
+   "team": "homebois",
+   "rank": 9.0,
+   "y": -0.044,
+   "prior": 0.058
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 10",
+   "team": "team lunatix",
+   "rank": 10.0,
+   "y": -0.532,
+   "prior": 0.0
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 11",
+   "team": "todak",
+   "rank": 1.0,
+   "y": 1.664,
+   "prior": 0.367
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 11",
+   "team": "team haq",
+   "rank": 2.0,
+   "y": -0.784,
+   "prior": 0.372
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 11",
+   "team": "rsg slate my",
+   "rank": 3.0,
+   "y": -0.03,
+   "prior": 0.053
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 11",
+   "team": "team secret",
+   "rank": 4.0,
+   "y": -2.833,
+   "prior": 0.195
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 11",
+   "team": "homebois",
+   "rank": 5.0,
+   "y": 0.943,
+   "prior": 0.148
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 11",
+   "team": "red esports my",
+   "rank": 6.0,
+   "y": 0.273,
+   "prior": -0.112
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 11",
+   "team": "team smg",
+   "rank": 7.0,
+   "y": 1.48,
+   "prior": 0.266
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 11",
+   "team": "team lunatix",
+   "rank": 8.0,
+   "y": 0.319,
+   "prior": -0.119
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 11",
+   "team": "red giants esports",
+   "rank": 9.0,
+   "y": 0.172,
+   "prior": -0.037
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 11",
+   "team": "madness esports",
+   "rank": 10.0,
+   "y": -0.334,
+   "prior": -0.054
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 17",
+   "team": "selangor red giants",
+   "rank": 1.0,
+   "y": 1.196,
+   "prior": 1.277
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 17",
+   "team": "ac esports",
+   "rank": 2.0,
+   "y": -0.378,
+   "prior": 0.306
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 17",
+   "team": "rrq tora",
+   "rank": 3.0,
+   "y": -0.474,
+   "prior": -0.073
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 17",
+   "team": "team flash",
+   "rank": 4.0,
+   "y": -1.479,
+   "prior": 0.512
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 17",
+   "team": "invictus gaming",
+   "rank": 5.0,
+   "y": 0.356,
+   "prior": 0.01
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 17",
+   "team": "bigetron my by vit",
+   "rank": 6.0,
+   "y": 0.171,
+   "prior": 0.059
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 17",
+   "team": "team vamos",
+   "rank": 7.0,
+   "y": 0.611,
+   "prior": -0.251
+  },
+  {
+   "league": "MPL MY",
+   "season": "MPL MY Season 17",
+   "team": "team rey",
+   "rank": 8.0,
+   "y": -0.003,
+   "prior": -0.105
+  }
+ ]
+}

@@ -6,6 +6,7 @@
 | [MLBBDex / achedon12/mlbb](https://github.com/achedon12/mlbb) | Early esports and patch data | MIT for code/text; its data is Liquipedia and Mobile Legends community wiki material under CC BY-SA | Yes: `v2/data/external/dex/` with the original LICENSE, NOTICE and PROVENANCE |
 | [Mobile Legends community wiki](https://mobilelegends.fandom.com) and Liquipedia patch pages | Patch history | CC BY-SA | Yes: `v2/data/patches/` |
 | **MLBBHub** ([mpl.mlbbhub.com](https://mpl.mlbbhub.com/)) public MPL API | Per-game lineups, box scores, drafts for MPL PH/ID/MY S17-S18 | Used with the owner's permission, credit required: **Data: MLBBHub (mpl.mlbbhub.com)** | Aggregate research results only; fetch raw data with `v2/tools/mlbbhub_fetch.py` |
+| Pre-season power rankings (GosuGamers, Hotspawn, thegame.ph articles) | Expert-ranking tests, rounds 343-346 | Editorial content of each outlet | Only our transcribed team ranks with source name and article URL (`preseason_rankings*.csv`); no article text |
 | id-mpl.com (MPL Indonesia official match pages) | Per-map lineups, gold and kills, S9-S18 | No redistribution grant | Not published; aggregate research results only |
 | mlbb.io hero statistics | Ranked hero snapshots | No published terms | Not published; `v2/tools/mlbbio_snapshot.py` |
 | Official MPL PH stats pages and older v1 scraped CSVs | v1 model and early v2 evidence recovery | No redistribution grant | Not published |

@@ -1,6 +1,6 @@
 {
   "framework": null,
-  "buildCommand": "",
-  "installCommand": "",
+  "installCommand": "echo skip install",
+  "buildCommand": "echo static site, nothing to build",
   "outputDirectory": "site"
 }

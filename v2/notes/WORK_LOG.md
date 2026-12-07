@@ -793,3 +793,6 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-07 R293: strength-control audit, R286/R287 nulls hold with strength proxy; ZIP r577.
 - 2026-12-07 R294: pick-sequence weights with strength not confirmed (343 maps); istlesports not useful; ZIP r579.
 - 2026-12-07 R295: S19 season-start pre-registration addendum (S1-S3); ZIP r581.
+- 2026-12-07 R296: lit dive 13 draft AI (nothing new); ZIP r583.
+- 2026-12-07 R297: M8 viewing pack 'Reading a draft' section; ZIP r585.
+- 2026-12-07 R298: data check, nothing new; mlbb.io only 1 distinct update so far; ZIP r587.

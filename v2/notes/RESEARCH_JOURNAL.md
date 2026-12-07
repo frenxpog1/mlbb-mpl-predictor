@@ -1,5 +1,20 @@
 # Research journal (running, newest first)
 
+## Round 298 (2026-12-07) data check + ranked snapshot count
+14:54Z: M8 schedule only, seasons 17-18, /live empty, snapshot 12-06b. mlbb.io: 3 daily files but ONE distinct update
+(created_at 2026-12-06 03:04Z; identical rows). At this rate the R198 pro-vs-ranked test (needs ~10 distinct updates)
+cannot run by 12-21; re-check 12-14, and if still <=3 distinct by 12-21, move it to watch-only.
+
+## Round 297 (2026-12-07) M8 viewing pack: reading a draft
+M8_VIEWING_PACK.md (frenx_vs_model) + picks/m8_viewing_pack.py now end with "Reading a draft": draft ~1 pt/map, ~5 in
+deciders; 70%+ favourite with agreeing draft 83.5% vs 64.9%; last two bans target open roles (75% vs 42%); final
+counter pick = colour only (not confirmed with strength).
+
+## Round 296 (2026-12-07) lit dive 13 draft AI
+notes/LITERATURE_DRAFTAI_2026-12.md: draft-only outcome accuracy is 55-57% across published pro data (KPL, MSC 2025),
+matching ours (55.1%); draft AI (MCTS, JueWu, DraftRec) optimises picks against predictors no better than ours; next-pick
+and personalised ideas already null here (R104, R286, R16, R236). Nothing new to test.
+
 ## Round 295 (2026-12-07) S19 season-start pre-registration
 PREREGISTERED_S19.md season-start addendum: S1 transfer-filled priors (transfer_prior_rolling.py), S2 two-season memory
 (two_season.py ens_two), S3 experienced-core index on first-5 subset; scored on each team's first 5 S19 series,

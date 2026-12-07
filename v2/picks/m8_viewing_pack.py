@@ -37,7 +37,16 @@ def main():
                          f"{float(r['bo5_p_a']):.0%} ({float(r['bo5_p_a_sd75']):.0%}) | {s5} |")
     lines += ['', 'Ratings used: ' + ', '.join(f"{n} {float(teams[n]['rating']):.0f}" for n in names),
               '', 'Live during a series: `python picks/live_model.py` (score, previous map minutes, draft) beats these',
-              'pre-series lines once map 1 is played (round 54: ~79% after G1).']
+              'pre-series lines once map 1 is played (round 54: ~79% after G1).',
+              '', '## Reading a draft (rounds 177, 243, 281, 288, 294)',
+              '- The draft is a small edge on top of team strength: about 1 point per map on average, about 5 points in a',
+              '  decider (1-1 in Bo3, 2-2 in Bo5), where it matters most.',
+              '- Favourite (70%+) whose draft also looks better won 83.5% of domestic maps; with a worse-looking draft',
+              '  64.9% (draft_agreement_cheatsheet.md).',
+              '- The last two bans of each team usually hit a role the opponent has not filled yet (75% vs 42% by chance):',
+              '  they tell you what each side fears for the final picks.',
+              "- The final counter pick (red's last) weighed most in older draft-only data, but this was not confirmed once",
+              '  team strength is included (too few maps). Treat it as colour, not a signal.']
     open(a.out, 'w').write('\n'.join(lines) + '\n'); print('\n'.join(lines[:20])); print('...', len(lines), 'lines ->', a.out)
 
 if __name__ == '__main__':

@@ -2273,3 +2273,21 @@ notes/PREREGISTERED_S19.md gains a season-start addendum written before any S19 
 e8921aa37a76c6c8fe0b0ebcc5bb5a3f), S3 experienced-core index (item 1) on the first-5 subset. Scope: each team's first 5
 MPL S19 regular-season series (PH/ID/MY), series log loss vs the then-current ensemble, one-sided tournament bootstrap,
 cumulative across seasons (R210 rule). Not added: R255 mixture, R103 hierarchical start, newcomer discount (retired).
+
+## 341. Round 296: lit dive 13, draft AI and pick evaluation (2026-12-07)
+notes/LITERATURE_DRAFTAI_2026-12.md. Art of Drafting (MCTS), JueWu-Draft, DraftRec, BPCoach (KPL 2022: RF draft-only
+56.4%, AUC .572), Draft-Analysis of the Ancients, MSC 2025 MLBB RF/XGBoost (draft 57%; in-game 88% uses same-game stats).
+Published draft-only accuracy 55-57% matches ours (R282 55.1%); no paper values pick position with strength controlled.
+Next-pick / personalised ideas already tested null (R16, R104, R236, R286). No new test.
+
+## 342. Round 297: M8 viewing pack, reading a draft (2026-12-07)
+picks/m8_viewing_pack.py appends a plain-language "Reading a draft" section (kept on regeneration); the current
+/mnt/project-files/frenx_vs_model/M8_VIEWING_PACK.md was patched in place (copy in notes/). Content: draft edge ~1 pt per
+map, ~5 pts in deciders (R243); 70%+ favourite with agreeing draft 83.5% of domestic maps vs 64.9% against (R177);
+phase-2 bans hit opponent's open roles 75% vs 42% (R281); final counter pick not confirmed with strength (R288/R294).
+
+## 343. Round 298: data check + ranked snapshot count (2026-12-07 14:54Z)
+No new data (MLBBHub M8 matches 0, seasons 17-18, /live empty; snapshot 12-06b; M8 rosters still name fallback).
+/mnt/project-files/ranked_snapshots: 2026-12-05/06/07 files, 133 heroes each, all the same source update (created_at
+2026-12-06T03:04Z, identical pick/win/ban rates). One distinct mlbb.io update in ~3 days, so R198's pro-vs-ranked test
+(~10 distinct updates) is not reachable by 12-21 at this pace. Plan: re-check 12-14; if <=3 distinct by 12-21, watch-only.

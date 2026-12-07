@@ -1,5 +1,104 @@
 # Research journal (running, newest first)
 
+## Round 376 (2026-12-07) housekeeping
+
+GitHub rows 362-376 sent; site status 376/289/12.
+
+## Round 375 (2026-12-07) brainstorm 5: new information sources
+
+No free, rule-respecting source left with plausible early-season value. Patch text is parked, earnings are redundant, popularity needs API keys, social media and solo-queue ranks are unavailable or ruled out, scrims are private, and age waits for the Mac. Focus moves to prospective scoring plus learning-path and repo material.
+
+## Round 374 (2026-12-07) literature dive 22: series formats
+
+Momentum findings in other esports match ours: strength information, already in the live model via the score and the stomp term. Everything else is covered. Nothing queued.
+
+## Round 373 (2026-12-07) data check
+
+Nothing new.
+
+## Round 372 (2026-12-07) learning curve
+
+The curve is flat:
+- Halving the prior's data costs about +0.0005 LL.
+- A prior from the last 2-3 years only is as good as one from all history.
+- Longer tuning windows are slightly worse (n.s.).
+
+More history or leagues won't pay; results-only information is the limit. No change.
+
+## Round 371 (2026-12-07) robustness to data errors
+
+- **Wrong map winners:** each 1% costs about 0.0015 LL (10%: +0.016, -1.9 pt). Our measured error rate (about 0.1%) costs about 0.0002, which is negligible.
+- **Roster noise:** hurts EB-Kalman (+0.005), but the ensemble only by +0.001 to +0.002.
+
+Cleaning data further won't buy accuracy. The ensemble's two halves fail differently.
+
+## Round 370 (2026-12-07) simplicity ladder
+
+| Rung | Accuracy | Log loss |
+|---|---|---|
+| Coin flip | 50% | 0.693 |
+| Prior only | 58.8% | 0.666 |
+| Win % | 64.9% | 0.656 |
+| Plain Elo | 64.6% | 0.636 |
+| Tuned Elo + carry | 65.3% | 0.625 |
+| EB-Kalman | 65.6% | 0.622 |
+| Ensemble | 65.5% | 0.621 |
+
+EB-Kalman alone is within 0.002 of the ensemble, so it is the minimal model. Plain in-season updating gives about 80% of the total gain. notes/SIMPLICITY_LADDER.md.
+
+## Round 369 (2026-12-07) meta-review 25: reframe
+
+The early-season lever is mined out. The new block asks how solid, simple and data-hungry the current model is:
+- R370 simplicity ladder;
+- R371 label-noise robustness;
+- R372 learning curve;
+- R373 data check (Dec 12);
+- R374 literature dive on series formats in other esports;
+- R375 brainstorm 5;
+- R376 housekeeping;
+- R377 meta-review 26.
+
+Selective picking, bands and biggest misses were done earlier.
+
+## Round 368 (2026-12-07) literature dive 21: in-season learning rates
+
+GAS, Glicko-2 and changepoint literature all map to earlier rounds. A binary GAS update is Elo, and inverse-Fisher scaling is the Kalman gain. Nothing new is queued.
+
+## Round 367 (2026-12-07) summary doc update
+
+The summary doc has a new section covering rounds 352-366.
+
+## Round 366 (2026-12-07) data check
+
+Nothing new.
+
+## Round 365 (2026-12-07) bought core vs retained core: NULL
+
+The EB prior's core feature was split by whether the core stayed with its org (206 since 2019) or moved to another org (72 since 2019).
+
+- **Coefficients:** almost equal (0.707 vs 0.688).
+- **Rolling ensemble:** +0.0018 LL, worse in every league.
+
+Players carry their strength regardless of org. Closed.
+
+## Round 364 (2026-12-07) stacked first-5 hints: watch item
+
+R27 two-season start blend plus R358 early duration weighting in one Elo.
+
+- **Ensemble, all series:** -0.0009 LL (CI -0.0020..+0.0004).
+- **First-5 series:** -0.0025 (CI excludes 0), accuracy 64.6% to 65.0%.
+- **By period:** both negative, but 2023-26 is weak (-0.0006 overall, -0.0007 first-5).
+
+Gate not met. The S19 watch item is now the stacked version.
+
+## Round 363 (2026-12-07) meta-review 24
+
+Rounds 355-362: 0 adopted, 1 watch item (R358), 2 nulls. TwoElo (start blend) and FastElo (step size) combine cleanly in one subclass. Queue: R364 stacked first-5 hints, R365 bought-core prior, R366 data check (Dec 12), R367 summary doc, R368 literature dive 21, R369 meta-review 25.
+
+## Round 362 (2026-12-07) brainstorm 4
+
+notes/BRAINSTORM_R362.md: 8 early-season ideas, 4 duplicates, 2 low-value. Picks: R364 stacks the first-5 hints (R27 + R358); R365 tests a bought-core vs retained-core flag in the EB prior.
+
 ## Round 361 (2026-12-07) housekeeping
 
 GitHub rows 348-361 sent via a file; site status set to 361 rounds, 284 tests, 12 adopted.

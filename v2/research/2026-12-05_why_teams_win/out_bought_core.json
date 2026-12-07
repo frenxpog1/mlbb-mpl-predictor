@@ -1,0 +1,132 @@
+{
+ "elo": {
+  "n": 3492,
+  "d_ll": 0.0,
+  "ci": [
+   0.0,
+   0.0
+  ],
+  "acc": [
+   0.6523,
+   0.6523
+  ],
+  "by_year": {
+   "2019": 0.0,
+   "2020": 0.0,
+   "2021": 0.0,
+   "2022": 0.0,
+   "2023": 0.0,
+   "2024": 0.0,
+   "2025": 0.0,
+   "2026": 0.0
+  },
+  "by_league": {
+   "MPL ID": 0.0,
+   "MPL MY": 0.0,
+   "MPL PH": 0.0,
+   "MPL SG": 0.0
+  },
+  "changed": 0
+ },
+ "ensemble": {
+  "n": 3492,
+  "d_ll": 0.00181,
+  "ci": [
+   -0.00037,
+   0.005
+  ],
+  "acc": [
+   0.6546,
+   0.6544
+  ],
+  "by_year": {
+   "2019": 0.01641,
+   "2020": 0.0,
+   "2021": 0.00012,
+   "2022": 0.00016,
+   "2023": 5e-05,
+   "2024": -2e-05,
+   "2025": 9e-05,
+   "2026": 0.00012
+  },
+  "by_league": {
+   "MPL ID": 0.0028,
+   "MPL MY": 0.00026,
+   "MPL PH": 0.00262,
+   "MPL SG": 0.00051
+  },
+  "changed": 3023
+ },
+ "eb_calibrated": {
+  "n": 3492,
+  "d_ll": 0.00392,
+  "ci": [
+   -0.00091,
+   0.01114
+  ],
+  "acc": [
+   0.6561,
+   0.6532
+  ],
+  "by_year": {
+   "2019": 0.0363,
+   "2020": -0.0,
+   "2021": -0.00013,
+   "2022": -3e-05,
+   "2023": 8e-05,
+   "2024": -4e-05,
+   "2025": 0.00014,
+   "2026": 0.00045
+  },
+  "by_league": {
+   "MPL ID": 0.00594,
+   "MPL MY": 0.00028,
+   "MPL PH": 0.00608,
+   "MPL SG": 0.00106
+  },
+  "changed": 3093
+ },
+ "counts": {
+  "bought_2019plus": 72,
+  "retained_2019plus": 206,
+  "bought_all": 80,
+  "by": {
+   "MPL ID|pre|bought": 1,
+   "MPL ID|pre|none": 17,
+   "MPL ID|pre|retained": 2,
+   "MPL ID|19+|bought": 16,
+   "MPL ID|19+|none": 49,
+   "MPL ID|19+|retained": 78,
+   "MPL MY|pre|bought": 3,
+   "MPL MY|pre|none": 20,
+   "MPL MY|19+|bought": 21,
+   "MPL MY|19+|none": 97,
+   "MPL MY|19+|retained": 44,
+   "MPL PH|pre|bought": 4,
+   "MPL PH|pre|none": 17,
+   "MPL PH|19+|bought": 22,
+   "MPL PH|19+|none": 51,
+   "MPL PH|19+|retained": 66,
+   "MPL SG|19+|bought": 13,
+   "MPL SG|19+|none": 76,
+   "MPL SG|19+|retained": 18
+  },
+  "coefs_all_years": {
+   "core_ret": 0.707,
+   "core_buy": 0.688,
+   "mover": 0.739,
+   "imp": 0.735,
+   "const": -0.085
+  },
+  "examples": [
+   "MPL/MYSG/Season 2|bigetron singapore",
+   "MPL/MYSG/Season 2|flash tyrants",
+   "MPL/MYSG/Season 2|geek fam mystic",
+   "MPL/Indonesia/Season 2|aerowolf roxy",
+   "MPL/Philippines/Season 2|aether main",
+   "MPL/Philippines/Season 2|bren esports",
+   "MPL/Philippines/Season 2|cignal ultra",
+   "MPL/Philippines/Season 2|execration"
+  ]
+ }
+}

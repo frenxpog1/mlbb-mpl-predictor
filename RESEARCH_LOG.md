@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-361: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-376: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -400,6 +400,21 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 359 | Start-of-season variance by roster turnover and league parity | +0.0003 log loss, not significant | Null |
 | 360 | Data check | Nothing new | No change |
 | 361 | Housekeeping | Public log rows and website status updated | No change |
+| 362 | Brainstorm 4: early-season strength | 8 ideas, 4 already tested; picked rounds 364 and 365 | Notes only |
+| 363 | Meta-review 24 | Next ideas queued | Review |
+| 364 | Stacking two early-season hints (two-season player blend + weighting fast early wins) | First 5 series -0.0025 log loss (CI excludes 0); overall -0.0009, not significant, weak in 2023-26 | Watch item |
+| 365 | Bought vs retained roster core in the season-start prior | Same value per player (0.69 vs 0.71); splitting them +0.0018 log loss | Null |
+| 366 | Data check | Nothing new | No change |
+| 367 | Summary doc update | Rounds 352-366 | Summary doc |
+| 368 | Literature dive 20: in-season learning rates | Score-driven models = Elo, uncertainty scaling = Kalman; all already covered | Notes only |
+| 369 | Meta-review 25 | Reframed the next questions: simplicity, robustness, data needs | Review |
+| 370 | Simplicity ladder: how much each layer adds | Coin 50% -> pre-season prior only 58.8% -> in-season win % 64.9% -> plain Elo 64.6% -> Elo + player carry 65.3% -> EB-Kalman 65.6% -> ensemble 65.5%; EB-Kalman alone is within 0.002 log loss | Descriptive |
+| 371 | Robustness to data errors | 1% wrong map results costs 0.0015 log loss; measured ~0.1% error rate = ~0.0002; roster noise absorbed by the ensemble | Descriptive |
+| 372 | Learning curve: would more data help? | No: half the prior data costs 0.0005 log loss; the last 2-3 years work as well as all history | Descriptive |
+| 373 | Data check | Nothing new | No change |
+| 374 | Literature dive 21: series formats in other esports | CS/Dota map-1 momentum is strength information, already used | Notes only |
+| 375 | Brainstorm 5: new information sources | No free, rule-respecting source with value left; focus on prospective tests (M8, S19) | Notes only |
+| 376 | Housekeeping | Public log rows and website status updated | No change |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

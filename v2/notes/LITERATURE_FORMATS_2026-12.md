@@ -1,28 +1,22 @@
-# Literature dive 8: forecasting Swiss and double-elimination formats (round 244, 2026-12-07)
+# Literature dive 22: series formats in other esports (Round 374, 2026-12-07)
 
-Sources skimmed:
-- Sziklai, Biró, Csató, "The efficacy of tournament designs" (arXiv 2103.06023): compares round-robin, knockout and Swiss
-  designs by how often the strongest team wins / rankings match strength, via Monte Carlo on Elo-like strengths.
-- "The efficacy-competitiveness frontier in the Swiss system" (arXiv 2610.01997): pairing rules trade off how reliably
-  the best teams advance against how many matches are competitive.
-- major-pickems-sim (docs.rs crate): community CS2 Major Swiss simulator - Buchholz/seed-based pairing, Bo1 except
-  advancement/elimination Bo3, rating-based win chances.
-- Monte Carlo simulation of chess tournament classification systems (academia.edu): tie-break rules matter for final
-  places, little for who clears a threshold.
+Question: do Bo1/Bo3/Bo5 findings from Dota 2, LoL and CS suggest anything untested for MLBB?
 
-What they recommend, and how picks/m8_sim.py compares:
-1. Parameter uncertainty: simulate with uncertain strengths, not point ratings (the 'frozen ratings' trap) - m8_sim
-   already draws one rating shock per team per simulation (sd 150, R58; R242 Swiss check: sd 75-150 best on M6).
-2. Pairing: real Swiss events pair within the same record by seed or Buchholz (strength of schedule); m8_sim pairs at
-   random within record groups. The designs papers show pairing changes *how often the strongest teams meet early*;
-   its effect on a single team's 3-0/3-3 odds is second-order next to rating uncertainty, mainly for the top seeds
-   (seeded pairing protects them a little early). Worth adding only if the M8 Swiss seeding is published.
-3. Bo1 variance: Bo1 rounds dominate Swiss uncertainty; m8_sim already uses Bo1 except Bo3 at 2 wins or 2 losses
-   (M7 rule). Our intl Bo1 predictability is ~61% (R82) - matches what the sim implies.
-4. Double elimination: the main lever is again rating uncertainty; bracket placement matters most for the final
-   seeds - m8_sim shuffles the 8 qualifiers (actual M-series uses Swiss record seeding). Minor.
+## Sources
+- Bayes Esports analysis, reported by SBC News (2020). CS:GO and Dota 2 Bo3s, controlling for strength with betting odds or datdota Elo. Winning map 1 raises the map-2 win chance (marginal effect +28% CS, +34% Dota, p < .05). In CS, overtime on map 1 matters but the round margin does not. https://sbcnews.co.uk/europe/2020/12/18/match-momentum-esports-really-exist/
+- Kokkinakis et al. (2021), "Metagaming and metagames in esports", IJE: conceptual, no format numbers. https://eprints.whiterose.ac.uk/179913/1/51_1_486_1_10_20210808.pdf
+- Practitioner pieces on Bo1/Bo3 volatility and CS2 underdogs: https://abiosgaming.com/press/cs2-underdog-upsets/ , https://bo3.gg/news/predicting-cs2-series-lengths-1xbit-odds-for-best-of-series , https://tl.net/blogs/340134-best-of-x
 
-Changes before M8: none required. Optional: seeded first-round Swiss pairing and record-based knockout seeding once
-the M8 page shows seeds (no new fetch now; the cached M7 data has match results, not the pairing rules).
-Data-fix queue (from R242): M7 Swiss has one team under two keys (srg.og / selangor red giants, dfyg /
-dianfengyaoguai) with < 3 shared roster players - fix identity linking before using M7 in intl tests.
+## Mapping
+| Idea | Status here |
+|---|---|
+| Momentum: map-1 winner more likely to win map 2, given pre-match strength | Seen here too: +3.6 pts next map (R7-era). It disappears once ratings update per map, so it is strength information, not a streak. Our live model uses the score, which is the same information. |
+| Margin of the previous map (CS overtime / round margin) | R101-102: MLBB "stomp" (fast win) term, adopted in the live model |
+| Bo1 more volatile than Bo3 | R65, R82, R105 (Bo1 calibration and internationals) |
+| Maps independent given strength | R1 (rho about 0 given season strength); R127 Bo3 urn: sweep rate 59.0% vs 53.8% independent, urn 58.0% (this is the same momentum/updating effect) |
+| Series-length (exact-score) prediction | R111 margins, R127 beta exact-score in live_model |
+| Map veto / map pool | Not applicable: MLBB has one map. Side choice R340 (blue 51.7%, no patch effect) |
+| Format design (Swiss, double elimination) | Descriptive only; M8 Swiss simulation exists (m8_sim) |
+
+## Conclusion
+Everything maps to earlier work. The Bayes Esports momentum result agrees with ours once you note that their pre-match skill estimates are not updated after map 1. No new test is queued.

@@ -2634,3 +2634,189 @@ Nothing new. The newest ranked snapshot is 2026-12-07.csv and the newest Mac sna
 ## 406. Round 361: housekeeping
 
 GitHub rows 348-361 are in github_publish/research_rows_348-361.md. Site research_status updated to 361 rounds, 284 tests, 12 adopted.
+
+## 407. Round 362: brainstorm 4 (notes/BRAINSTORM_R362.md)
+
+Eight early-season ideas were checked against README. Four are duplicates: week-1 opponents (R224), league intercepts, venue (R26/R80), and partly playoff weighting (R67). Two are low-value: a variance bump at mid-season moves, and per-league prior slopes (overfit risk after R336/R359).
+
+Picks:
+- **R364:** stack the two first-5 hints (R27 two-season player blend plus R358 first-5 margin weighting).
+- **R365:** a bought-core flag in the EB prior, separating a core bought from another org from a retained core.
+
+## 408. Round 363: meta-review 24
+
+Rounds 355-362: 0 adopted, 1 watch item (R358 first-5 margin weighting), 2 nulls (R357 by prior evidence, R359), plus literature dive 20 and brainstorm 4.
+
+Running count: 284 tests, 12 adopted, 0 adopted since R200. The early-season lever stays the only open front.
+
+Combination check for R364: two_season.TwoElo changes only `team()` (the start blend) and first5_margin.FastElo changes only `update()` (the step size). One subclass can carry both. The grid is k x regress x w x m x n, so to keep it small, fix n = 6 and use m in {0, 1, 1.5} and w in {1, 0.75, 0.5}.
+
+Queue:
+- R364: stacked first-5 hints.
+- R365: bought-core flag in the EB prior.
+- R366: data check, date-gated to Dec 12.
+- R367: summary doc update, rounds 352-366.
+- R368: literature dive 21.
+- R369: meta-review 25.
+
+## 409. Round 364: stacked first-5 hints (first5_stack.py, out_first5_stack.json) NOT ADOPTED, watch item
+
+Setup: one Elo carries both the R27 two-season player start blend (w) and the R358 duration-weighted steps in a team's first 6 maps of a tournament (m). Grid: k x regress x w {1, 0.75, 0.5} x m {0, 1, 1.5}. Settings were chosen per league and year on the previous two years, then the model was paired with EB-Kalman and tested rolling 2019-26 over 3,492 series.
+
+| Slice | Ensemble LL change | CI | Accuracy |
+|---|---|---|---|
+| All series | -0.0009 | -0.0020..+0.0004 | 65.5 -> 65.5% |
+| First-5 series (n 1,373) | -0.0025 | -0.0047..-0.0002 | 64.6 -> 65.0% |
+| All, 2019-22 | -0.0011 | n.s. | |
+| All, 2023-26 | -0.0006 | n.s. | |
+| First 5, 2019-22 | -0.0047 | -0.0090..-0.0009 | |
+| First 5, 2023-26 | -0.0007 | -0.0032..+0.0019 | |
+
+Elo alone: -0.0014 overall, -0.0043 on first-5 series. w = 0.5 was chosen for 57% of series and m = 1.5 for 54%.
+
+Gate: the overall CI must exclude 0 and both periods must have the same sign. The signs match, but the overall CI includes 0, so the stack is **not a candidate**. Stacking roughly adds the two hints (-0.0011 and -0.0015 on first-5 series, -0.0025 together), but the gain is again concentrated in 2019-22. The R358 watch item becomes the stacked version: score it on S19 weeks 1-2, cumulatively.
+
+## 410. Round 365: bought core vs retained core (bought_core.py, out_bought_core.json) NULL
+
+The EB prior's 'core' feature (3+ players from the same previous team) was split two ways:
+- **retained:** the previous team is the same org, by normalised team name;
+- **bought:** another org.
+
+Counts from 2019 on: 72 bought-core and 206 retained-core team-seasons. Some "bought" cases are really sponsor renames, so the split is noisy.
+
+Fitted on all years, the two coefficients are almost equal: retained 0.707, bought 0.688 (mover 0.739, import 0.735). A carried player's strength is worth the same whichever org owns him.
+
+Rolling 2019-26:
+
+| Model | LL change | CI |
+|---|---|---|
+| Ensemble | +0.0018 | -0.0004..+0.0050 |
+| eb_calibrated | +0.0039 | n.s. |
+
+Both are worse, in every league. The extra coefficient is unstable in the early years, when bought cores are few. Consistent with R120 (org history adds nothing) and R336 (prior splits overfit). Closed.
+
+## 411. Round 366: data check
+
+Nothing new. Ranked snapshot 2026-12-07, Mac snapshot 2026-12-06b, MLBBHub M8 0 matches (results_published false).
+
+## 412. Round 367: summary doc update
+
+The Claude Doc summary gained "Update, rounds 352-366": one lever, its value (oracle about +3 pts, experts about +0.4), the cold-start ideas tested, and the stacked first-5 watch item. Next anchor: mpy6dzx40n6.28233.
+
+## 413. Round 368: literature dive 21, in-season learning rates
+
+notes/LITERATURE_LEARNRATE_2026-12.md covers score-driven (GAS) ratings, Koopman & Lit, adaptive Glicko-2 and changepoints. Every idea maps to something already done:
+- a binary-outcome GAS update is Elo;
+- inverse-Fisher scaling is the Kalman gain;
+- margin outcomes were R8, R43, R358 and R364;
+- RD/volatility and season shocks were R28, R35, R157, R359 and the Kalman bump;
+- changepoints were R249/R255, and whole-history smoothing R99.
+
+Nothing is queued for R370 from this dive.
+
+## 414. Round 369: meta-review 25, reframe
+
+The early-season lever is mined out (R341-R368). The oracle cap is about +3 pts, experts add about +0.4, every cheap prior and step-size idea has been tested, and only the stacked first-5 watch item is left. Following the standing rule (no standby, go deeper), the next block changes the question from "what adds accuracy" to "how solid, how simple and how data-hungry is what we have".
+
+Duplicate check of the candidates:
+- **Selective picking / abstention:** done (R50, R51).
+- **Accuracy and standings bands:** done (R58, R157, R167, R220).
+- **Biggest misses:** done.
+- **Model simplification, label-noise robustness, learning curve:** untested.
+- **Cross-game rating literature:** partly covered (R139 MOBA dive, R98 CS:GO pressure).
+
+Queue:
+- **R370: simplicity ladder.** Plain Elo, Elo + player carry, EB-Kalman, ensemble, then each adopted piece in turn. Find the smallest model within 0.002 LL of the full one. This helps the GitHub repo and the learning path.
+- **R371: label-noise robustness.** Flip 1/2/5/10% of map results, or swap a share of roster players, and measure how fast rolling LL degrades. This shows how much data errors could be costing.
+- **R372: learning curve.** Accuracy vs the number of past seasons used to fit the prior and tune settings (1, 2, 3, all). This tells us whether more history (older or other leagues) could still pay.
+- **R373:** data check, date-gated to Dec 12.
+- **R374:** literature dive 22, Bo3/Bo5 variance and series-format results from Dota/LoL/CS.
+- **R375:** brainstorm 5 from the R370-372 results.
+- **R376:** housekeeping (GitHub rows, site).
+- **R377:** meta-review 26.
+
+## 415. Round 370: simplicity ladder (simplicity_ladder.py, out_simplicity_ladder.json, notes/SIMPLICITY_LADDER.md)
+
+Rolling 2019-26, 3,492 series. Log loss and accuracy for each rung, with the gap to the ensemble and its tournament-bootstrap CI:
+
+| Rung | Log loss | Accuracy | Gap to ensemble (CI) |
+|---|---|---|---|
+| Coin flip | 0.693 | 50% | +0.073 |
+| Pre-season prior only (EB mean, no learning) | 0.666 | 58.8% | +0.046 |
+| In-season map win % (shrunk) | 0.656 | 64.9% | +0.036 |
+| Plain Elo k=32, no carry | 0.636 | 64.6% | +0.015 |
+| Tuned Elo + player carry | 0.625 | 65.3% | +0.005 (0.002..0.008) |
+| EB-Kalman | 0.622 | 65.6% | +0.0017 (-0.0013..+0.0045) |
+| Ensemble | 0.621 | 65.5% | 0 |
+
+Plain in-season updating gives about 80% of the gain over a coin flip. Player carry adds 0.010, Kalman 0.003 and the ensemble 0.002.
+
+**The smallest model within 0.002 LL of the ensemble is EB-Kalman alone.** That suits the GitHub repo and the learning path. The pre-season prior alone is weak (58.8%), but in the first 5 series it beats in-season win % (0.659 vs 0.687).
+
+## 416. Round 371: robustness to data errors (label_noise.py, out_label_noise.json)
+
+Method: corrupt the history the models learn from, and score them against the true series results.
+- Fixed settings: Elo k=24, regress 0.7 with player carry; EB-Kalman scale 1, q 0.001, with the prior refit per year on the noisy data. The ensemble is the mean logit.
+- Rolling 2019-26, 3,568 series, 3 seeds per noise level.
+- Clean baseline: ensemble 0.6203 / 65.6%.
+
+| Noise | Elo LL | EB-Kalman LL | Ensemble LL | Ensemble accuracy |
+|---|---|---|---|---|
+| 1% of map winners flipped | +0.0009 | +0.0021 | +0.0015 | -0.4 pt |
+| 2% flipped | +0.0020 | +0.0023 | +0.0025 | -0.6 pt |
+| 5% flipped | +0.0051 | +0.0047 | +0.0059 | -0.7 pt |
+| 10% flipped | +0.0138 | +0.0142 | +0.0157 | -1.9 pt |
+| 5% of roster players replaced by unknowns | +0.0001 | +0.0046 | +0.0012 | 0.0 |
+| 20% of roster players replaced | +0.0010 | +0.0055 | +0.0018 | 0.0 |
+
+Seed spread is about 0.001-0.002, and up to 0.009 for EB-Kalman at 10%.
+
+Reading:
+- **Result errors cost about 0.0015 LL per 1% of wrong map winners.** Cross-checks found about 0.1-0.15% disagreements (1/688 id-mpl, 0/846 official PH). That implies about 0.0002 LL lost to result errors: negligible, so more data cleaning won't buy accuracy.
+- **Roster errors hurt EB-Kalman's prior** (+0.005), but the ensemble absorbs most of it, because Elo's in-season learning does not depend on rosters.
+
+This is one more reason the equal-weight ensemble is a sensible default: its two halves fail in different ways.
+
+## 417. Round 372: learning curve (learning_curve.py, out_learning_curve.json)
+
+Would more history help? Variants of rolling_eval were scored on 2022-26 (2,339 series; official ensemble 65.7%). Each row gives the ensemble LL change vs official, its CI and accuracy:
+
+| Variant | Ensemble LL change (CI) | Accuracy |
+|---|---|---|
+| EB prior fitted on the last 1 year only | +0.0006 (-0.0012..+0.0026) | 65.6% |
+| Prior on the last 2 years | -0.0001 (±0.0016) | 66.1% |
+| Prior on the last 3 years | -0.0001 (±0.0013) | 65.9% |
+| Prior with 25% of teams dropped (3 seeds) | +0.0016, -0.0001, +0.0007 (mean +0.0007) | |
+| Prior with 50% of teams dropped (3 seeds) | +0.0020, -0.0005, -0.0002 (mean +0.0004) | |
+| Settings tuned on 1 year | -0.0011 (-0.0035..+0.0013) | 65.8% |
+| Settings tuned on 3 years | +0.0009 (n.s.) | |
+| Settings tuned on 4 years | +0.0015 (n.s.) | 65.4% |
+
+Reading: the curve is flat. Halving the data behind the season-start prior costs about +0.0005 LL on average. A prior from only the last 2-3 years does as well as all history. Longer tuning windows drift slightly worse (n.s.), so recent seasons matter more than old ones.
+
+More seasons, more old history or more leagues would not pay. This matches the R7/R13 multi-league nulls and R371 (data quality is not the bottleneck either). The model is limited by the information content of results, not by the amount of data. No change: the 2-year tuning window and the all-history prior stay.
+
+## 418. Round 373: data check
+
+Nothing new. Ranked snapshot 2026-12-07, Mac snapshot 06b, MLBBHub M8 0 matches.
+
+## 419. Round 374: literature dive 22, series formats in other esports
+
+notes/LITERATURE_FORMATS_2026-12.md. Bayes Esports (CS:GO/Dota 2 Bo3s) finds that winning map 1 raises map-2 chances given pre-match strength. That matches our +3.6 pts, which disappears once ratings update per map (strength information, not a streak), and the live model already uses it via the score. The other ideas all map to earlier rounds: previous-map margin (R101-102 stomp, adopted live), Bo1 volatility (R65/R82/R105), map independence (R1, R127 urn), exact scores (R111/R127) and sides (R340). MLBB has no map veto. Nothing queued.
+
+## 420. Round 375: brainstorm 5, new information sources (notes/BRAINSTORM_R375.md)
+
+Free public sources not yet used were each checked for availability, rules and likely value:
+- **Patch-note text:** parked behind a signed API (R158/R160).
+- **Liquipedia earnings:** redundant with results.
+- **YouTube/Twitch popularity:** needs developer keys; value speculative.
+- **Social media:** terms forbid scraping.
+- **Solo-queue ranks:** no public source.
+- **Scrims:** private.
+- **Player age:** queued for the next Mac session.
+
+Bottom line: no free, rule-respecting source plausibly adds early-season information. The remaining headroom is mostly private information. Focus shifts to prospective scoring (M8 from Dec 17, S19), the pre-season ranking log, and the learning-path and repo material.
+
+## 421. Round 376: housekeeping
+
+GitHub rows 362-376 are in github_publish/research_rows_362-376.md, sent to the repo thread with SIMPLICITY_LADDER.md suggested as a README section. Site research_status (v8) now reads 376 rounds, 289 tests, 12 adopted (site_r376/).

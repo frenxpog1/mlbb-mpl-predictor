@@ -858,3 +858,16 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-07 R358 first-5 margin speed: first-5 -0.0015 LL (CI excl 0) but fades 2023-26, n.s. overall; watch item.
 - 2026-12-07 R359 start variance by turnover/parity: NULL (+0.0003 LL).
 - 2026-12-07 R360 data check nothing new; R361 GitHub rows 348-361 + site status.
+- 2026-12-07 R362 brainstorm 4: picks R364 stacked first-5 hints, R365 bought-core prior flag.
+- 2026-12-07 R363 meta-review 24: queue R364-369.
+- 2026-12-07 R364 stacked first-5 hints: -0.0009 overall n.s., first-5 -0.0025 (CI excl 0); watch item replaces R358's.
+- 2026-12-07 R365 bought vs retained core: NULL (coefs .707/.688, ensemble +0.0018).
+- 2026-12-07 R366 data check nothing new; R367 summary doc 352-366 (next anchor mpy6dzx40n6.28233).
+- 2026-12-07 R368 lit dive 21 learning rates: all covered; nothing queued.
+- 2026-12-07 R369 meta-review 25: reframe to simplicity/robustness/learning curve (R370-377).
+- 2026-12-07 R370 simplicity ladder: EB-Kalman alone within 0.002 LL of ensemble; plain Elo = 80% of gain.
+- 2026-12-07 R371 label noise: ~0.0015 LL per 1% wrong map winners; measured error rate ~0.0002 LL; roster noise mostly absorbed by ensemble.
+- 2026-12-07 R372 learning curve: flat (half the prior data +0.0005 LL; 2-3y prior = all); data saturated.
+- 2026-12-07 R373 data check nothing; R374 lit 22 formats: all covered.
+- 2026-12-07 R375 brainstorm 5: no new free source with value; shift to prospective + learning material.
+- 2026-12-07 R376 housekeeping: GitHub rows 362-376, site v8.

@@ -45,6 +45,22 @@ This is a personal research project by Frenx. It started as an MPL Philippines w
 
 Read the full story in **[RESEARCH_LOG.md](RESEARCH_LOG.md)**: one row per round with what was tried, what came out and what it changed.
 
+## How much does each part of the model add?
+
+Walk-forward test on 3,492 domestic MPL series (PH, ID, MY, SG, 2019-26). Log loss: lower is better, 0.693 is a coin flip.
+
+| Model | What it knows | Accuracy | Log loss |
+| --- | --- | --- | --- |
+| Coin flip | nothing | 50.0% | 0.693 |
+| Pre-season prior only | last season's strength of each team's players, never updated | 58.8% | 0.666 |
+| In-season map win % | this tournament's results only | 64.9% | 0.656 |
+| Plain Elo | results, every team starts equal | 64.6% | 0.636 |
+| Elo + player carry | ratings follow players between seasons | 65.3% | 0.625 |
+| EB-Kalman alone | player-based prior plus uncertainty-aware updates | **65.6%** | 0.622 |
+| Ensemble (official) | average of Elo and EB-Kalman | 65.5% | **0.621** |
+
+About 80% of the total gain over a coin flip comes from simply updating a rating after each result. More history doesn't help (the last 2-3 years do as well as everything), and the measured ~0.1% error rate in the results data costs almost nothing. Details: [SIMPLICITY_LADDER.md](v2/notes/SIMPLICITY_LADDER.md).
+
 ## Repository layout
 
 | Path | What it is |

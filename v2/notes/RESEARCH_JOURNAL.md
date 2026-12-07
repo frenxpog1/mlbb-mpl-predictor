@@ -1,5 +1,26 @@
 # Research journal (running, newest first)
 
+## Round 301 (2026-12-07) summary doc + GitHub rows
+Summary doc has "Update, rounds 295-300". Round-log rows 299-301 and safe files sent to the GitHub publishing thread.
+
+## Round 300 (2026-12-07) milestone review
+notes/MILESTONE_R300.md. reproduce_scoreboard.py reruns all numbers (no mismatches): pre-match 65.2 -> 65.5% (LL .6252
+-> .6207), live series 71.0 -> 71.7% (.5571 -> .5531), live map 61.7 -> 62.8% (.6529 -> .6451). ~260 tests, 12 adopted
+(draft family carries the gains), none since R225. Waiting on M8, S19, snapshots, ranked history.
+
+## Round 299 (2026-12-07) meta-review 16
+R293-R298: 0 adopted (strength audit holds nulls, pick-sequence with strength not confirmed, S19 season-start prereg,
+lit dive 13, viewing pack draft guide, data check). ~260 tests, 12 adopted, none since R225. Public GitHub mirror exists
+(other thread publishes; rows sent through 298). Map-length forecasting skipped (R111/R172 null). Queue:
+- R300 milestone review (as R200): improvement vs the 2026-12-05 baseline, what worked by family, what is left;
+  rerun tools/reproduce_scoreboard.py to confirm the numbers.
+- R301 summary doc update (rounds 295-300) + new round-log rows to the GitHub publishing thread.
+- R302 M8 Swiss seeding: if seeds/pairing rules are published, seeded m8_sim run; else data check.
+- R303 brainstorm: 10 untested hypotheses, each grep-checked against README; pick the top 2.
+- R304-R305 run the top 2 from R303.
+- R306 data check.
+- R307 meta-review 17.
+
 ## Round 298 (2026-12-07) data check + ranked snapshot count
 14:54Z: M8 schedule only, seasons 17-18, /live empty, snapshot 12-06b. mlbb.io: 3 daily files but ONE distinct update
 (created_at 2026-12-06 03:04Z; identical rows). At this rate the R198 pro-vs-ranked test (needs ~10 distinct updates)

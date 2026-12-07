@@ -125,7 +125,7 @@ for i in range(14):
             b += f'<circle cx="{cx}" cy="{cy}" r="3" fill="#ffffff" opacity="{0.06 + 0.03*((i+j)%4)}"/>'
 b += t(64, 112, "MLBB Pro Match Predictor", 52, "#ffffff", weight="700")
 b += t(66, 156, "Who wins pro Mobile Legends matches, and why: an open research log", 22, "#c8d8f5")
-stats = [("65.5%", "pre-match"), ("71.7%", "live, with draft"), ("290+", "research rounds"), ("12", "ideas adopted")]
+stats = [("65.5%", "pre-match"), ("71.7%", "live, with draft"), ("300+", "research rounds"), ("12", "ideas adopted")]
 for i, (v, l) in enumerate(stats):
     x = 66 + i * 250
     b += t(x, 226, v, 36, "#ffffff", weight="700") + t(x, 254, l, 16, "#c8d8f5")

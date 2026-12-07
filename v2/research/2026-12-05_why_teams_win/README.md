@@ -2291,3 +2291,25 @@ No new data (MLBBHub M8 matches 0, seasons 17-18, /live empty; snapshot 12-06b; 
 /mnt/project-files/ranked_snapshots: 2026-12-05/06/07 files, 133 heroes each, all the same source update (created_at
 2026-12-06T03:04Z, identical pick/win/ban rates). One distinct mlbb.io update in ~3 days, so R198's pro-vs-ranked test
 (~10 distinct updates) is not reachable by 12-21 at this pace. Plan: re-check 12-14; if <=3 distinct by 12-21, watch-only.
+
+## 344. Round 299: meta-review 16 (2026-12-07)
+R293-R298 0 adopted. Tally ~260 tests, 12 adopted, none since R225; scoreboard pre 65.5 / live series 71.7 / live map
+62.8%. Queue:
+- R300 milestone review (as R200): improvement vs the 2026-12-05 baseline, what worked by family, what is left;
+  rerun tools/reproduce_scoreboard.py to confirm the numbers.
+- R301 summary doc update (rounds 295-300) + new round-log rows to the GitHub publishing thread.
+- R302 M8 Swiss seeding: if seeds/pairing rules are published, seeded m8_sim run; else data check.
+- R303 brainstorm: 10 untested hypotheses, each grep-checked against README; pick the top 2.
+- R304-R305 run the top 2 from R303.
+- R306 data check.
+- R307 meta-review 17.
+
+## 345. Round 300: milestone review (2026-12-07)
+notes/MILESTONE_R300.md. tools/reproduce_scoreboard.py (32 s, mismatches none): pre-match acc .6546 / LL .6207 (Elo
+.6523 / .6252), live series .7171 / .5531 (base .7099 / .5571), live map .6277 / .6451 (base .6170 / .6529), stomp
+-0.00197. ~260 tests, 12 adopted, none since R225; draft family is the only consistent new skill; people/context/
+external families 0 adoptions. Remaining: M8 prospective test, S19 pre-registered scoring, ranked history, snapshots.
+
+## 346. Round 301: summary doc update + public log rows (2026-12-07)
+Summary Claude Doc gains "Update, rounds 295-300" (milestone scoreboard, S19 season-start prereg, lit dive 13, M8 draft
+guide, ranked snapshot pace). Round-log rows 299-301 sent to the GitHub publishing thread (public rules applied).

@@ -796,3 +796,6 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-07 R296: lit dive 13 draft AI (nothing new); ZIP r583.
 - 2026-12-07 R297: M8 viewing pack 'Reading a draft' section; ZIP r585.
 - 2026-12-07 R298: data check, nothing new; mlbb.io only 1 distinct update so far; ZIP r587.
+- 2026-12-07 R299: meta-review 16, queue R300-R307; ZIP r589.
+- 2026-12-07 R300: milestone review (notes/MILESTONE_R300.md), scoreboard reproduced; ZIP r591.
+- 2026-12-07 R301: summary doc rounds 295-300; rows 299-301 to GitHub thread; ZIP r593.

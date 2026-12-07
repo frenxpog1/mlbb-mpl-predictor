@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="MLBB Pro Match Predictor: 65.5% pre-match, 71.7% live with draft, 290+ research rounds, 12 ideas adopted" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="MLBB Pro Match Predictor: 65.5% pre-match, 71.7% live with draft, 300+ research rounds, 12 ideas adopted" width="100%"></p>
 
 <p align="center">
 <a href="RESEARCH_LOG.md"><b>Research log</b></a> ·
@@ -39,7 +39,7 @@ This is a personal research project by Frenx. It started as an MPL Philippines w
 - **The locked draft is the one new signal that works**: hero form in the current patch plus team-wide hero counters. It is a live signal only, because drafting well is not a stable team skill.
 - **A team that just got stomped** (lost a map in under ~13 minutes) wins the next map only about a third of the time; this is in the live model.
 - **Pick selectively**: model calls at 70%+ domestically, or 65%+ at internationals, hit about 77%.
-- About 290 rounds and 250+ tested ideas, 12 adopted. The null results are documented as carefully as the wins: each one rules out a reason teams win that the ratings don't already capture.
+- Over 300 rounds and about 260 tested ideas, 12 adopted. The null results are documented as carefully as the wins: each one rules out a reason teams win that the ratings don't already capture.
 
 <p align="center"><img src="assets/idea_families.svg" alt="Ideas tested in rounds 1-122 by kind: draft and heroes 6 of 29 adopted, in-game 1 of 6, past results 3 of 35, rosters 1 of 31, schedule 0 of 17, outside data 0 of 4" width="760"></p>
 

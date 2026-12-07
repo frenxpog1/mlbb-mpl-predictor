@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-298: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-301: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -337,6 +337,9 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 296 | Literature dive 13: draft AI | Published draft-only accuracy (55-57%) matches ours; nothing new to test | r583 |
 | 297 | M8 viewing pack: how to read a draft | Plain-language draft-reading section added for M8 | r585 |
 | 298 | Data check + ranked snapshot count | Nothing new; the ranked hero source updated only once in 3 days | r587 |
+| 299 | Meta-review 16 | 0 adopted in rounds 293-298; next ideas queued (milestone review next) | r589 |
+| 300 | Milestone review | Scoreboard reproduced exactly (pre-match 65.5%, live series 71.7%, live map 62.8%); ~260 tests, 12 adopted; the draft is the only consistent new skill | r591 |
+| 301 | Summary doc update | Research summary brought up to round 300 | r593 |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

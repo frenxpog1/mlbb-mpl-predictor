@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-323: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-331: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -362,6 +362,14 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 321 | Literature dive 15: adjusted plus-minus | Adjusting hero stats matters in ranked play, little among pros | r633 |
 | 322 | Biggest live-model misses 2025-26 | 80%+ map calls lost 8.5% of the time (16.6% expected); misses cluster in game 2 after a game-1 win and when the draft disagrees | r635 |
 | 323 | Meta-review 19 | 5 tests, 0 adopted (~272 tests, 12 adopted overall); next ideas queued | r637 |
+| 324 | Ramadan schedule effect (fasting-month matches in MPL ID/MY) | Null | Not adopted (r639) |
+| 325 | RAPM-style regularised hero ratings | Worse (+0.0015 log loss) | Not adopted (r641) |
+| 326 | Watch-list scorer | Built tools/watch_score.py to score the watch-list ideas on data after the cutoff, no refitting | Ready for M8/S19 (r643) |
+| 327 | MPL Malaysia upset audit | The upsets are genuine; Selangor Red Giants are calibrated (31 wins vs 29.9 expected) | Descriptive (r645) |
+| 328 | Data check + site status | Nothing new | No change (r647) |
+| 329 | Literature dive 16: the forecast combination puzzle | Explains why stacking kept failing: an equal-weight pool is the textbook answer | Notes only (r649) |
+| 330 | Summary doc refresh | Summary updated for rounds 311-329 | Summary doc (r651) |
+| 331 | Meta-review 20 | Next ideas queued, starting with an ambiguity screen | Review (r653) |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

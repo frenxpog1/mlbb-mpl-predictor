@@ -821,3 +821,11 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 2026-12-07 R321 lit dive 15 adjusted plus-minus (notes/LITERATURE_ADJUST_2026-12.md); queued R325. ZIP r633.
 2026-12-07 R322 biggest misses 2025-26 (biggest_misses.py, BIGGEST_MISSES_2025_26.md). ZIP r635.
 2026-12-07 R323 meta-review 19; queue R324-R331; GitHub rows 314-323 sent. ZIP r637.
+2026-12-07 R324 Ramadan league-level (ramadan.py): null; map length DiD +1.0 min n.s. ZIP r639.
+2026-12-07 R325 RAPM-style hero ratings (hero_rapm.py): worse +0.0015. ZIP r641.
+2026-12-07 R326 tools/watch_score.py + runbook 7b. ZIP r643.
+2026-12-07 R327 MY upset audit: genuine, SRG calibrated. ZIP r645.
+2026-12-07 R328 data check nothing new; site research_status v4. ZIP r647.
+2026-12-07 R329 lit dive 16 forecast combination (notes only). ZIP r649.
+2026-12-07 R330 summary doc refresh rounds 311-329. ZIP r651.
+2026-12-07 R331 meta-review 20; GitHub rows 324-331 sent. ZIP r653.

@@ -62,3 +62,9 @@ Maps 2025-26: 2366. Calls of 80%+: 106, lost 9 (8.5%); a calibrated model expect
 - Most big map misses come in game 2 after the favourite already won game 1 (7 of 9 misses, while game 2 makes up 51% of all 80%+ calls). The trailing team adjusts, so a bounce-back after losing game 1 is the typical upset.
 - Big misses happen about twice as often when the draft disagrees with the favourite (44% of misses vs 25% of calls). Watch the draft at 80%+.
 - The series misses are dominated by MPL MY S17-18, with Selangor Red Giants losing as a 94-96% favourite twice and AC Esports pulling three upsets. The Singapore and Malaysia favourites have been overrated before (rounds 21 and 151).
+
+## Audit of the MPL MY upsets (round 327)
+- **Data:** the S18 upsets match MLBBHub exactly: RRQ Tora 2-1 SRG on 2026-09-04 and Team Vamos 2-0 SRG on 2026-10-16. MLBBHub has no MY S17, so the S17 upsets rest on Liquipedia alone, and their scores agree with the rest of the season's results. No data errors were found.
+- **Was SRG overrated?** No. Across 36 SRG series in 2025-26 the model expected 29.9 wins and SRG won 31. When SRG was favoured by 85% or more, it was expected to win 19.0 of 21 and won 18. SRG won S17 and S18 while losing very few series, so 94-96% was a fair reading of how dominant they were. Their roster changes in 2026 were academy moves and a substitute, nothing in the main lineup.
+- **League check:** all MPL MY favourites at 85%+ in 2025-26 won 86.1% against 90.7% expected (36 series). That is a slight overreach but within noise, in the same direction as the earlier finding that MY/SG favourites are a little overrated (rounds 21 and 151).
+- **Verdict:** these were genuine upsets. A 95% favourite should still lose about 1 in 20, and SRG played enough series for that to happen twice.

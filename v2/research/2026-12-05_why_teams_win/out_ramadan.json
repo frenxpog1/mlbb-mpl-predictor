@@ -1,0 +1,74 @@
+{
+ "ID_MY": {
+  "n_ramadan": 209,
+  "n_other_same_years": 1371,
+  "ramadan_years": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "fav_resid_ramadan_pts": 1.34,
+  "ci_ramadan": [
+   -6.41,
+   9.33
+  ],
+  "fav_resid_other_pts": 0.51,
+  "acc_ramadan": 0.6651,
+  "acc_other": 0.6557,
+  "slope_ramadan": 0.955,
+  "slope_other": 0.99,
+  "diff_resid_pts_ci": [
+   -8.15,
+   9.44
+  ]
+ },
+ "PH_SG": {
+  "n_ramadan": 227,
+  "n_other_same_years": 966,
+  "ramadan_years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "fav_resid_ramadan_pts": 1.8,
+  "ci_ramadan": [
+   -5.14,
+   10.28
+  ],
+  "fav_resid_other_pts": -3.71,
+  "acc_ramadan": 0.696,
+  "acc_other": 0.6346,
+  "slope_ramadan": 0.989,
+  "slope_other": 0.823,
+  "diff_resid_pts_ci": [
+   -2.2,
+   14.87
+  ]
+ },
+ "map_length": {
+  "cells": {
+   "IDMY_other": 3750,
+   "IDMY_ram": 529,
+   "PHSG_other": 2470,
+   "PHSG_ram": 613
+  },
+  "mean_min": {
+   "IDMY_ram": 17.43,
+   "IDMY_other": 16.47,
+   "PHSG_ram": 16.94,
+   "PHSG_other": 17.0
+  },
+  "did_min": 1.031,
+  "ci": [
+   -0.165,
+   2.363
+  ]
+ }
+}

@@ -1,5 +1,29 @@
 # Research journal (running, newest first)
 
+## Round 331 (2026-12-07) meta-review 20
+Rounds 324-330 all null or descriptive; scoreboard unchanged. Next: ambiguity screen for pool members (R332), data check, lit dive 17 on esports prediction, brainstorm of new-information members, test, data check, housekeeping, meta-review 21. GitHub rows 324-331 sent.
+
+## Round 330 (2026-12-07) summary doc refresh
+Research summary doc now covers rounds 311-329 (new section after the 301-310 update). Scoreboard unchanged.
+
+## Round 329 (2026-12-07) lit dive 16: forecast combination
+The forecast-combination puzzle (simple averages beat estimated weights because weight noise outweighs the bias) matches our nulls: R20, R113, R218, R259. Our equal Elo+EB-Kalman pool is the recommended design. More gain needs a member with different information, not better weights. Idea queued: an ambiguity/diversity screen before new pool members. See notes/LITERATURE_COMBINE_2026-12.md.
+
+## Round 328 (2026-12-07) data check: nothing new; site status refreshed
+Next: R329 lit dive 16 (forecast combination / BMA).
+
+## Round 327 (2026-12-07) MY upset audit: genuine upsets
+No data errors (hub agrees); SRG calibrated (31 wins vs 29.9 expected); MY 85%+ favs 86.1 vs 90.7% (n 36). Next: R328 data check.
+
+## Round 326 (2026-12-07) tools/watch_score.py
+Watch-item scorer (frozen pre-date coefficients, one-sided bootstrap); adjusted hero stats automated, others manual; S19 maps only. Pseudo run (not a test) -0.0012, p .145. Runbook step 7b. Next: R327 MY upset audit.
+
+## Round 325 (2026-12-07) RAPM-style hero ratings: worse
+Strength offset + ridge hero ratings: vs form+counter +0.0015 LL (worse, CI excl 0), lam 0 chosen. Same as R272. Adjusted-hero family closed (watch item stays). Next: R326 watch_score.py.
+
+## Round 324 (2026-12-07) Ramadan (league-level calendar): null
+ID/MY favourites in Ramadan +1.3 pts vs +0.5 other days (CIs wide); slopes 0.96 vs 0.99; map length DiD +1.0 min (CI spans 0, maybe season phase). Nothing to model. Next: R325 RAPM-style ridge hero model.
+
 ## Round 323 (2026-12-07) meta-review 19
 R316-R322: 5 tests, 0 adopted, 1 watch item (adjusted hero stats). ~272 tests, 12 adopted. Queue: R324 Ramadan, R325 RAPM ridge heroes, R326 watch_score.py, R327 MY upset audit vs MLBBHub, R328 data check, R329 lit dive 16 BMA, R330 summary doc, R331 meta-review 20.
 

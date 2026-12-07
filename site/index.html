@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why MLBB teams win: an open pro-match predictor</title>
+<meta name="description" content="An open research project predicting professional Mobile Legends: Bang Bang (MPL) matches. 65.5% before the match, 71.7% once the draft is locked, 300 research rounds, failures included.">
+<meta property="og:title" content="Why MLBB teams win: an open pro-match predictor">
+<meta property="og:description" content="300 research rounds on what actually decides MPL matches. Drafts matter, most narratives don't.">
+<meta property="og:image" content="/assets/accuracy_ladder.png">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232563eb'/><path d='M7 22l6-7 5 4 7-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<style>
+:root{--ink:#16181d;--muted:#5b616e;--line:#e4e6eb;--bg:#fafafa;--card:#fff;--accent:#2563eb;--accent-ink:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--accent-ink)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{padding:56px 0 28px}
+.eyebrow{font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 14px;letter-spacing:-.01em}
+.lede{font-size:19px;color:var(--muted);margin:0 0 26px;max-width:640px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{filter:brightness(.96)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:34px 0 8px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.kpi b{display:block;font-size:30px;line-height:1.1;letter-spacing:-.01em}
+.kpi span{font-size:14px;color:var(--muted)}
+section{padding:30px 0;border-top:1px solid var(--line)}
+h2{font-size:24px;margin:0 0 12px}
+figure{margin:18px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:var(--muted);padding:6px 6px 2px}
+.find{display:grid;gap:12px;margin:16px 0 0;padding:0;list-style:none}
+.find li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.find b{display:block;margin-bottom:2px}
+.callout{background:#eff4ff;border:1px solid #cfdcfb;border-radius:14px;padding:16px 18px}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line)}
+th{background:#f3f4f6;font-weight:600}
+footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+code{background:#eef0f3;padding:1px 5px;border-radius:5px;font-size:.92em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="eyebrow">Mobile Legends: Bang Bang · pro esports · open research</p>
+  <h1>Why do MLBB pro teams win?</h1>
+  <p class="lede">A student research project that predicts MPL matches (Philippines, Indonesia, Malaysia, Singapore, MSC and the M-series), tests one idea at a time, and publishes every result, including the ideas that failed.</p>
+  <div class="btns">
+    <a class="btn primary" href="https://github.com/frenxpog1/mlbb-mpl-predictor">Code and data on GitHub</a>
+    <a class="btn" href="https://github.com/frenxpog1/mlbb-mpl-predictor/blob/main/RESEARCH_LOG.md">Read the research log</a>
+    <a class="btn" href="#findings">Jump to findings</a>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>65.5%</b><span>series called right before the match</span></div>
+    <div class="kpi"><b>71.7%</b><span>live, once the draft is locked</span></div>
+    <div class="kpi"><b>~77%</b><span>when the model is 70%+ confident</span></div>
+    <div class="kpi"><b>300+</b><span>research rounds, about 260 ideas tested</span></div>
+  </div>
+</header>
+
+<section>
+  <h2>How often the model calls the winner</h2>
+  <p>Every number is a rolling, out-of-sample test: the model only sees matches played before the one it predicts. 3,492 MPL series across four leagues, 2019 to 2026.</p>
+  <figure><img src="assets/accuracy_ladder.svg" alt="Coin flip 50%, pre-match model 65.5%, live with draft 71.7%, confident picks 76.8%, after game 1 79.2%" width="760" height="330"><figcaption>Series accuracy by situation.</figcaption></figure>
+</section>
+
+<section id="findings">
+  <h2>What we found</h2>
+  <ul class="find">
+    <li><b>Getting stomped carries over.</b>A team that loses a map in under about 13 minutes wins the next map only about a third of the time, worse than the two teams' strength alone would suggest.</li>
+    <li><b>Most narratives add nothing.</b>Form streaks, fatigue, rest days, coaching changes, patches, travel and crowds didn't predict anything beyond a plain season-strength rating.</li>
+    <li><b>The draft is the one live signal that works.</b>Hero form in the current patch plus team-wide counters lift live series accuracy from 71.0% to 71.7%. Drafting well isn't a stable team skill, so it only helps once picks are locked.</li>
+    <li><b>Pick order doesn't seem to matter.</b>It added nothing to predictions, at least in the ~3,300 older maps where it was recorded.</li>
+    <li><b>Be selective.</b>Model calls at 70%+ in domestic leagues, or 65%+ at internationals, land about 77% of the time.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>How predictable is MPL, really?</h2>
+  <p>Even knowing each team's true season strength in hindsight, only about 64 to 74% of series are predictable. Indonesia's model is already at that ceiling. In the other leagues, most of the gap sits in each team's first few series of a season, before results show how good a reshuffled roster is.</p>
+  <figure><img src="assets/league_ceiling.svg" alt="Model vs hindsight ceiling by league: Philippines 69.7 vs 73.8, Malaysia 67.8 vs 73.6, Singapore 62.9 vs 67.3, Indonesia 63.8 vs 64.1" width="760" height="330" loading="lazy"><figcaption>Model accuracy against the hindsight ceiling, by league.</figcaption></figure>
+</section>
+
+<section>
+  <h2>Ideas tested, and which ones stuck</h2>
+  <p>Only 12 ideas out of roughly 260 made it into the model. Each null result rules out a reason teams win that the ratings don't already capture.</p>
+  <figure><img src="assets/idea_families.svg" alt="Ideas tested by kind: draft and heroes 6 of 29 adopted, in-game 1 of 6, past results 3 of 35, rosters 1 of 31, schedule 0 of 17, outside data 0 of 4" width="760" height="330" loading="lazy"><figcaption>Rounds 1 to 122, grouped by the kind of idea.</figcaption></figure>
+</section>
+
+<section>
+  <h2>How the research works</h2>
+  <table>
+    <tr><th>Rule</th><th>Why</th></tr>
+    <tr><td>Chronological only</td><td>Each prediction uses only information from before the series starts.</td></tr>
+    <tr><td>One idea per round</td><td>Compared with the current model on log loss and accuracy, with bootstrap intervals by tournament.</td></tr>
+    <tr><td>Correct for luck</td><td>With hundreds of tests some look good by chance, so promising ideas are frozen and scored on future seasons.</td></tr>
+    <tr><td>No leakage</td><td>End-of-game stats (gold, towers, KDA) describe a result, they don't forecast it.</td></tr>
+  </table>
+  <p class="callout" style="margin-top:18px"><b>Next up:</b> the M8 World Championship (17 Dec 2026 to 23 Jan 2027) is the first truly forward-looking test, followed by MPL Season 19. Results will be added to the <a href="https://github.com/frenxpog1/mlbb-mpl-predictor/blob/main/RESEARCH_LOG.md">research log</a> as they come in.</p>
+</section>
+
+<section>
+  <h2>Use it yourself</h2>
+  <p>Everything runs with Python 3.12. <code>python3 v2/tools/reproduce_scoreboard.py</code> rebuilds every number on this page in about 20 seconds, and <code>v2/picks/live_model.py</code> gives live series odds from a score and a locked draft.</p>
+  <div class="btns"><a class="btn primary" href="https://github.com/frenxpog1/mlbb-mpl-predictor">Open the repository</a></div>
+</section>
+
+<footer>
+  <p>Made by Frenx, a CS student and MPL fan. Data: Liquipedia Mobile Legends contributors (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>) and MLBBHub (<a href="https://mpl.mlbbhub.com/">mpl.mlbbhub.com</a>). Mobile Legends: Bang Bang is a trademark of Moonton; this project is independent and not affiliated with Moonton, MPL or any team.</p>
+  <p>This site counts visits with Vercel Web Analytics, which uses no cookies and stores no personal data.</p>
+</footer>
+</div>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

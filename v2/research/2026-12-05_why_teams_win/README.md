@@ -3206,3 +3206,65 @@ per-year stability of the stack (sign by year, leave-one-league-out), R419 fourt
 (early-tournament maps only, frozen live coefs), R421 how much of the R349 pre-season-information oracle gap the stack
 closes, R422 lit dive 25 (winner's curse when stacking selected effects; shrinkage of combined candidates), R423 site
 research_status v10 + GitHub rows 416-423, R424 meta-review 32.
+
+## 460. Round 417: anatomy of the season-start stack (stack_anatomy.py)
+
+918 early series 2022-26. Each part works where its mechanism says it should (division of labour):
+- Transfer priors (S1) carry their gain on the 20% of series with the biggest transfer fill (-0.0178, CI excl 0; 89% of
+  S1's gain) and on low-continuity teams (known < .6: -0.0109); ~0 elsewhere.
+- R384 feedback carries its gain on stable rosters (known >= .6: -0.0029, CI excl 0) and second splits (-0.0029);
+  ~0 for high-turnover teams.
+- Two-season memory (S2) is spread thin, mostly first splits (-0.0031, CI excl 0).
+- The stack gains when the favourite wins (-0.0118) and is neutral on upsets (+0.0002); R384 alone costs a little on
+  upsets (+0.0042, CI touches 0): it sharpens, it does not foresee upsets.
+- By league: MY -0.0131 and SG -0.0106 (CI excl 0), ID -0.0036 and PH -0.0023 (n.s.). PH gains least (most stable,
+  most predictable league). No part significantly hurts any subgroup.
+
+## 461. Round 418: stability of the season-start stack (stack_stability.py)
+
+Early series 2022-26: negative in 5/5 years (2023 -0.0132 and 2024 -0.0147 CI excl 0; 2022 -0.0021, 2025 -0.0020,
+2026 -0.0062), 22/29 league-year cells negative; leave-one-league-out -0.0055..-0.0093 and leave-one-year-out
+-0.0058..-0.0093, all CIs exclude 0. Broad, not one lucky league or year (2023-24 strongest). All series: 4/5 years
+negative, LOYO all <= -0.0017. Pre-selection years 2019-21 (R384's c tuned there): early -0.0021 n.s. (2019 +0.0019),
+all ~0; the gain is a 2022+ phenomenon, in line with R400 (feedback effect grew) and denser transfer records later.
+Verdict: robust within the modern era; S4 pre-registration stands.
+
+## 462. Round 419: experienced-core index as a fourth stack part (stack_core.py)
+
+Item 1 term computed by score_preregistered.py's own loop (in memory, file untouched); its coefficients were fit on
+2019-23, so 2022-23 is in-sample. Early series 2022-26: core alone -0.0005 (n.s.), stack -0.0077, stack+core -0.0079
+(wider CI). All series: core -0.0016 (n.s.), stack -0.0027, stack+core -0.0040 (CI excl 0); out-of-sample 2024-26 all
+series core -0.0008 (n.s.), stack+core -0.0041 vs stack -0.0035. Deltas nearly uncorrelated (r .07-.08), additive.
+Verdict: the core index is a whole-season signal, not a season-start one; it adds nothing on early series, so S4
+stays three parts. Item 1 remains its own pre-registered item (scored on all S19 series).
+
+## 463. Round 420: S4 stack as the live model's prior (live_stack.py)
+
+Simple live map model (live_r384.py form; score coefficient b 0.15 tuned 2019-21 with the ensemble prior, frozen).
+Replacing the ensemble prior by the S4 stack, 2022-26: all maps -0.0013 LL (CI -0.0024..-0.0003, n 6,088), early-series
+maps -0.0041 (CI -0.0065..-0.0020, n 2,176); series winner after game 1: early series 82.9 -> 83.1%, LL -0.0025
+(CI excl 0), all series 79.4 -> 79.6% (-0.0007 n.s.). The season-start gain carries into live play, mostly at game 1
+and fades as maps are played. Same signal as S4, not independent evidence; added to PREREGISTERED_S19.md as S4-live
+(scored with S4). Live tools unchanged.
+
+## 464. Round 421: how much of the season-start gap S4 closes (stack_gap.py) + S4-live scorer
+
+Hindsight oracle as R341 (leave-one-series-out Bradley-Terry within the tournament). 2022-26 early series: ensemble
+LL 0.6203, S4 0.6126, hindsight 0.5923 -> S4 closes 27.5% of the early gap (accuracy 65.7 -> 66.2%, hindsight 69.4%).
+Most of it in lopsided matchups (hindsight 65-80%: 38.5% closed; 80+: 24.5%); close matchups have no gap to close.
+Later series: gap only 0.0024, S4 changes ~nothing. Overall S4 gain = 0.87x the R349 value of expert-level pre-season
+information, from results and transfers alone. tools/watch_first5.py gains key s4_live (frozen live_stack.py form);
+pseudo-check 2026-01-15 (NOT a test): early maps -0.0030 (p .041), all maps -0.0013.
+
+## 465. Round 422: winner's curse for the season-start stack (winners_curse.py, lit dive 25)
+
+notes/LITERATURE_WINNERSCURSE_2026-12.md. Each S4 part was kept because it looked good on 2022-26, so its gain is
+inflated. Conditional (truncated-normal) MLE given selection z > c: c 1.0 -> stack early -0.0052 (raw -0.0077),
+one-year power .33 (2 years .56, 3 years .73); c 1.5 -> -0.0020, power ~.1-.17; c 2.0 collapses to ~0. Realistic
+expected true early gain: about 30-70% of the raw figure (-0.002 to -0.005). S4 stays frozen, scored cumulatively;
+the one-year power quoted in R411 (.64) is optimistic, expect a verdict after 2-3 years.
+
+## 466. Round 423: site research_status v10 + GitHub rows 416-423
+
+Showcase site dataset research_status -> v10 (423 rounds, ~304 tests, 12 adopted; open: S4 season-start stack
+pre-registered), CSV in site_r423/. GitHub rows 417-423 sent (github_publish/research_rows_416-423.md).

@@ -1,5 +1,38 @@
 # Research journal (running, newest first)
 
+## Round 423 (2026-12-13): site v10 + GitHub rows
+
+research_status v10 (423/304/12); GitHub rows 417-423 sent.
+
+## Round 422 (2026-12-13): winner's curse for S4
+
+Selection-corrected S4 early gain ~-0.002..-0.005 (30-70% of raw -0.0077); one-year power .1-.33 (not .64). Keep
+frozen, cumulative scoring; expect a verdict after 2-3 years.
+
+## Round 421 (2026-12-13): gap closed by S4
+
+S4 closes 27.5% of the early-series gap to hindsight (most in lopsided games), worth ~0.87x expert pre-season info.
+watch_first5.py key s4_live added.
+
+## Round 420 (2026-12-13): S4 in the live model
+
+Stack prior in live map model: early maps -0.0041, all maps -0.0013 (CI excl 0); after-G1 early 82.9 -> 83.1%.
+Corollary of S4, pre-registered as S4-live. Live tools unchanged.
+
+## Round 419 (2026-12-13): core index as fourth part
+
+Core index adds nothing on early series (-0.0005 n.s.), only whole-season (-0.0016 n.s., additive). S4 stays 3 parts;
+item 1 stays separate.
+
+## Round 418 (2026-12-13): stack stability
+
+S4 early gain negative 5/5 years 2022-26, LOLO/LOYO all CI excl 0; 2019-21 ~0 (modern-era effect). Robust; S4 stands.
+
+## Round 417 (2026-12-13): stack anatomy
+
+Parts divide the work: transfer priors fix high-turnover teams, R384 fixes stable rosters/second splits, two-season
+memory first splits. Gains on MY/SG, least on PH. Stack sharpens favourites, neutral on upsets. No subgroup harmed.
+
 ## Round 415 (2026-12-13): meta-review 31
 
 1 candidate (S4 stack), 1 null, power study, lit dive. GitHub rows 406-415 sent. Queue R416 data check Dec 16, R413 M8

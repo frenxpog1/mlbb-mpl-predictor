@@ -1,0 +1,83 @@
+{
+ "all_2022_26": {
+  "n": 2339,
+  "ll_ens": 0.6208,
+  "ll_s4": 0.6182,
+  "ll_hind": 0.6084,
+  "gap": 0.0124,
+  "gap_closed": 0.214,
+  "acc_ens": 0.6571,
+  "acc_s4": 0.6605,
+  "acc_hind": 0.6866
+ },
+ "early": {
+  "n": 918,
+  "ll_ens": 0.6203,
+  "ll_s4": 0.6126,
+  "ll_hind": 0.5923,
+  "gap": 0.028,
+  "gap_closed": 0.275,
+  "acc_ens": 0.6569,
+  "acc_s4": 0.6623,
+  "acc_hind": 0.6939
+ },
+ "later": {
+  "n": 1421,
+  "ll_ens": 0.6212,
+  "ll_s4": 0.6217,
+  "ll_hind": 0.6188,
+  "gap": 0.0024,
+  "gap_closed": -0.25,
+  "acc_ens": 0.6573,
+  "acc_s4": 0.6594,
+  "acc_hind": 0.6819
+ },
+ "early_by_closeness": {
+  "<55": {
+   "n": 87,
+   "ll_ens": 0.6772,
+   "ll_s4": 0.6797,
+   "ll_hind": 0.6865,
+   "gap": -0.0093,
+   "gap_closed": null,
+   "acc_ens": 0.5632,
+   "acc_s4": 0.5747,
+   "acc_hind": 0.6092
+  },
+  "55-65": {
+   "n": 202,
+   "ll_ens": 0.6683,
+   "ll_s4": 0.671,
+   "ll_hind": 0.6832,
+   "gap": -0.015,
+   "gap_closed": null,
+   "acc_ens": 0.6089,
+   "acc_s4": 0.6188,
+   "acc_hind": 0.5693
+  },
+  "65-80": {
+   "n": 298,
+   "ll_ens": 0.6854,
+   "ll_s4": 0.6799,
+   "ll_hind": 0.671,
+   "gap": 0.0144,
+   "gap_closed": 0.385,
+   "acc_ens": 0.5839,
+   "acc_s4": 0.5906,
+   "acc_hind": 0.6409
+  },
+  "80+": {
+   "n": 331,
+   "ll_ens": 0.5174,
+   "ll_s4": 0.4987,
+   "ll_hind": 0.4412,
+   "gap": 0.0763,
+   "gap_closed": 0.245,
+   "acc_ens": 0.7764,
+   "acc_s4": 0.7764,
+   "acc_hind": 0.8399
+  }
+ },
+ "r349_reference": "expert-level pre-season info ~-0.003 ensemble LL overall (+0.4 pt); S4 overall gain vs that below",
+ "s4_vs_r349_expert_overall": 0.87
+}

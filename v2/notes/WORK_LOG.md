@@ -907,3 +907,10 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-13 15:0xZ R412: watch_first5.py key s4, runbook/watchlist; ZIP r805.
 - 2026-12-13 15:0xZ R414: summary doc 395-413; ZIP r807.
 - 2026-12-13 15:0xZ R415: meta-review 31, GitHub rows 406-415 sent, queue R417-R424; ZIP r809.
+- 2026-12-13 15:1xZ R417: stack_anatomy.py, parts divide by turnover; MY/SG carry; ZIP r811.
+- 2026-12-13 15:1xZ R418: stack_stability.py broad 2022-26, ~0 2019-21; ZIP r813.
+- 2026-12-13 15:1xZ R419: stack_core.py, core index no early gain; S4 unchanged; ZIP r815.
+- 2026-12-13 15:2xZ R420: live_stack.py, stack prior early maps -0.0041; S4-live prereg; ZIP r817.
+- 2026-12-13 15:2xZ R421: stack_gap.py 27.5% early gap closed; s4_live scorer; ZIP r819.
+- 2026-12-13 15:2xZ R422: winners_curse.py, S4 expected gain ~half raw, power 1y .1-.33; ZIP r821.
+- 2026-12-13 15:2xZ R423: site research_status v10, GitHub rows 417-423; ZIP r823.

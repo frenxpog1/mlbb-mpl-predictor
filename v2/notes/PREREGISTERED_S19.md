@@ -58,3 +58,4 @@ Data needed: S19 roster cards (Liquipedia snapshot) and results (MLBBHub via too
 Scope: early series (either team < 5 series in the tournament) of MPL PH/ID/MY/SG regular seasons from S19, cumulative,
 same pass rule. Caveat: S1, S2 and R384 were each picked from ~300 tests; the stack is only a pre-registration, not
 evidence by itself. Scorer: extend tools/watch_first5.py with key s4 (R412+).
+| S4-live | S4 stack as live-map prior (r420) | live_stack.py: map chance = inverse of S4 series p, + 0.15 x score diff (frozen) vs same with ensemble prior | 2022-26 early-series maps -0.0041 (CI excl 0), all maps -0.0013; same signal as S4, scored alongside it |

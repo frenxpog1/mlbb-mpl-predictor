@@ -13,7 +13,10 @@ Round 412 adds key s4: the pre-registered season-start stack (PREREGISTERED_S19.
 3bd85855, column 's12+r384' vs plain ensemble), early series only (main) + all series, same PASS rule. Steps on a new
 snapshot, from research/2026-12-05_why_teams_win/: (1) python3 -I rolling_eval.py; (2) python3 -I rolling_eval_transfer.py
 /tmp/r88 && cp /tmp/r88/out_rolling_predictions.csv out_rolling_predictions_transfer_r88.csv (S1); (3) nothing for S2
-(two_season.py is re-run inside season_start_stack.py); then this script. If the transfer csv lacks new sids, s4 says so."""
+(two_season.py is re-run inside season_start_stack.py); then this script. If the transfer csv lacks new sids, s4 says so.
+Round 421 adds key s4_live: S4 as the prior of the simple live map model (live_stack.py, frozen b = 0.15 score coef):
+map log loss on maps of early series (main) and all maps (secondary), S4 prior vs ensemble prior, same PASS rule
+(>= 60 maps)."""
 import sys, os, argparse, json, math, random, collections, csv
 from pathlib import Path
 RD = Path(__file__).resolve().parents[1] / 'research' / '2026-12-05_why_teams_win'
@@ -91,4 +94,18 @@ V4 = [dict(t=r['t'], y=r['y'], old=sg(r['ens']), new=sg(r['s12+r384']), early=r[
 miss = sum(1 for s in R if day.get(s, '') >= AFTER) - len(V4)
 out['s4'] = dict(item='S4 season-start stack (transfer priors + two-season memory + R384), frozen', missing_in_transfer_or_two_season=miss,
                  early=verdict([r for r in V4 if r['early']], 30), all_series=verdict(V4, 60))
+# Round 421: S4-live (frozen live_stack.py form, b = 0.15)
+srm = (RD / 'residual_margin.py').read_text(); gm = {'__name__': 'rm', '__file__': str(RD / 'residual_margin.py')}
+os.chdir(RD)
+try: exec(srm[:srm.index('rows = []; last = {}')], gm)
+finally: os.chdir(cwd)
+inv = gm['inv']; ST4 = g4['rows']; ML = []
+for e in ev:
+    s = e['sid']
+    if s not in ST4 or e['day'] < AFTER or e['s1'] == e['s2'] or not e['maps']: continue
+    n = max(e['s1'], e['s2']); qe = inv(round(sg(ST4[s]['ens']), 4), n); qs = inv(round(sg(ST4[s]['s12+r384']), 4), n); sd = 0
+    for w in e['maps']:
+        if w not in (1, 2): break
+        ML.append(dict(t=R[s]['tournament'], y=int(w == 1), old=sg(lg(qe) + .15 * sd), new=sg(lg(qs) + .15 * sd), early=ST4[s]['early'])); sd += 1 if w == 1 else -1
+out['s4_live'] = dict(item='S4 stack as live map prior (frozen)', early_maps=verdict([r for r in ML if r['early']], 60), all_maps=verdict(ML, 120))
 (RD / 'out_watch_first5.json').write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))

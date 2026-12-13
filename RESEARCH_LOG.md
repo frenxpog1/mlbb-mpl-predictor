@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-415: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-423: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -454,6 +454,13 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 413 | M8 day 1 | Scheduled 17 Dec | Pending |
 | 414 | Summary doc update | Rounds 395-413 | Summary doc |
 | 415 | Meta-review 31 | Next ideas queued: stack anatomy, per-league, live priors, a fourth part, expert oracle | Review |
+| 417 | Anatomy of the season-start stack | The parts split the work: transfer priors fix high-turnover teams, round 384 helps stable rosters, two-season memory helps the first matches; MY/SG gain most, PH least; no subgroup is harmed | Diagnostic |
+| 418 | Stability of the stack | Early-season gain is negative (better) in 5 of 5 years 2022-26; leave-one-league-out and leave-one-year-out all have CIs excluding 0; ~0 in 2019-21 | Diagnostic |
+| 419 | Experienced-core index as a fourth part | No early-series gain (a whole-season signal only); the stack stays at 3 parts | Null |
+| 420 | Stack as the live model's prior | Early-season maps -0.0041 log loss, all maps -0.0013 (CI excludes 0); after game 1 in early series 82.9% -> 83.1%; pre-registered as a live corollary | Candidate (corollary) |
+| 421 | How much of the early-season gap the stack closes | 27.5% of the gap to hindsight; about 0.87x the value of expert pre-season information | Diagnostic |
+| 422 | Literature dive 25: winner's curse | After correcting for selecting the best of many ideas, the expected gain is ~30-70% of the raw one; one season gives power .1-.33, so a verdict likely needs 2-3 years | Notes only |
+| 423 | Website research status | 423 rounds, ~304 tests, 12 adopted | No change |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

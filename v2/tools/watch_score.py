@@ -17,12 +17,8 @@ sys.path.insert(0, str(RD)); sys.path.insert(0, str(Path(__file__).resolve().par
 import prospective_test as pt
 ap = argparse.ArgumentParser(); ap.add_argument('--after', default='2026-12-07'); ap.add_argument('--pseudo-after'); ap.add_argument('--checkpoint')
 a = ap.parse_args(); AFTER = a.pseudo_after or a.after; PSEUDO = bool(a.pseudo_after)
-src = (RD / 'hero_adjusted_all.py').read_text()
-src = src[:src.index('\ndef roll_t')]          # builds X rows (live map states with raw z and adjusted pr), no output
-g = {'__file__': str(RD / 'hero_adjusted_all.py'), '__name__': 'watch'}
-cwd = os.getcwd(); os.chdir(RD)
-try: exec(compile(src, 'hero_adjusted_all.py', 'exec'), g)
-finally: os.chdir(cwd)
+sys.path.insert(0, str(RD.parents[1])); import mlbbpred as mp   # round 479: md5-pinned, no ad-hoc exec
+g = mp.run_frozen('hero_adjusted_all.py', '\ndef roll_t', name='watch')   # builds X rows (live map states), no output
 np, fit, ll, X = g['np'], g['fit'], g['ll'], g['X']
 X = [dict(x, day=g['E'][x['sid']]['day'], t=g['E'][x['sid']]['tournament']) for x in X if x['year'] >= 2021 and g['E'][x['sid']].get('maps_known', True)]
 tr = [x for x in X if x['day'] < AFTER]; te = [x for x in X if x['day'] >= AFTER]

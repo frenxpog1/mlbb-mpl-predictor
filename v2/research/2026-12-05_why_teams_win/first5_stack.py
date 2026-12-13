@@ -6,50 +6,9 @@ import backtest as bt
 sg = lambda x: 1 / (1 + math.exp(-x)); lg = lambda p: math.log(p / (1 - p))
 
 
-from draft_features import SNAP, rd
-DUR = collections.defaultdict(dict)
-for m in rd(SNAP / 'maps.csv'):
-    if m['duration'] and ':' in m['duration'] and m['winner'] in ('1', '2'):
-        try: DUR[m['series_id']][int(m['game_number'])] = float(m['duration'].split(':')[0]) + float(m['duration'].split(':')[1]) / 60
-        except ValueError: pass
-
-
-class StackElo(bt.Engine):
-    """two_season.TwoElo start blend + first5_margin.FastElo early duration weighting (code copied)."""
-    def __init__(self, m=0., n=6, w=1., **kw):
-        super().__init__(scope='league', **kw); self.m = m; self.n = n; self.w = w
-        self.cnt = collections.Counter(); self.prev, self.ptm = {}, {}
-
-    def team(self, e, i):
-        t = e['teams'][i]
-        if t not in self.base:
-            h = e['homes'][i]; vals = []
-            for p in e['players'][i]:
-                if p in self.carry:
-                    last = self.carry[p][0] + self.off[self.carry[p][1]] - self.off[h]
-                    prv = self.prev.get(p, last)
-                    vals.append(self.w * last + (1 - self.w) * prv)
-            start = sum(vals) / len(vals) if len(vals) >= 3 else 0.
-            self.base[t], self.home[t] = self.regress * start, h
-        return self.base[t] + self.off[self.home[t]]
-
-    def update(self, e):
-        if not self.uses(e): return
-        for i in (0, 1):
-            for p in e['players'][i]:
-                if p in self.ptm and self.ptm[p] != e['teams'][i] and p in self.carry:
-                    self.prev[p] = self.carry[p][0] + self.off[self.carry[p][1]]
-                self.ptm[p] = e['teams'][i]
-        a, b = e['teams']; t = e['tournament']
-        for g, w in enumerate(e['maps'], 1):
-            res = (w == 1) - bt.expect(self.team(e, 0), self.team(e, 1))
-            d = DUR.get(e['sid'], {}).get(g)
-            f = min(2., max(.5, (16. / d) ** self.m)) if d else 1.
-            fa = f if self.cnt[(t, a)] < self.n else 1.; fb = f if self.cnt[(t, b)] < self.n else 1.
-            self.base[a] += self.k * fa * res; self.base[b] -= self.k * fb * res
-            self.cnt[(t, a)] += 1; self.cnt[(t, b)] += 1
-        for i in (0, 1):
-            for p in e['players'][i]: self.carry[p] = (self.base[e['teams'][i]], self.home[e['teams'][i]])
+# Round 479: DUR and StackElo moved to v2/mlbbpred/engines.py (imported, not exec'd; unknown map order handled).
+import sys as _sys; _sys.path.insert(0, str(HERE.parents[1]))
+from mlbbpred.engines import DUR, StackElo  # noqa: E402
 
 
 ev = events(); tour = {e['sid']: e['tournament'] for e in ev}

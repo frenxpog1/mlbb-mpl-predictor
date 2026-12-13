@@ -59,6 +59,32 @@ def test_no_future_home_league():
     assert 'k[2] < t0' in src                      # only domestic tournaments that started earlier
 
 
+def test_mlbbpred_reexports_are_the_same_objects():
+    sys.path.insert(0, str(V))
+    import mlbbpred as mp, backtest as bt, kalman_ml, season_start
+    assert mp.Engine is bt.Engine and mp.Kalman is kalman_ml.Kalman and mp.EBKalman is season_start.EBKalman
+    assert abs(mp.series_p(mp.inv_series(0.7, 2), 3) - 0.7) < 1e-6
+
+
+def test_run_frozen_refuses_changed_or_unknown_files():
+    sys.path.insert(0, str(V))
+    import mlbbpred.frozen as fz
+    try: fz.run_frozen('rolling_eval.py', 'x'); assert False
+    except ValueError: pass
+    old = fz.FROZEN['persistent_anchor.py']; fz.FROZEN['persistent_anchor.py'] = '00000000'
+    try: fz.run_frozen('persistent_anchor.py', 'out = dict('); assert False
+    except RuntimeError: pass
+    finally: fz.FROZEN['persistent_anchor.py'] = old
+
+
+def test_frozen_md5s_match_preregistration():
+    import hashlib
+    sys.path.insert(0, str(V))
+    from mlbbpred.frozen import FROZEN
+    from mlbbpred.paths import RD
+    for f, m in FROZEN.items(): assert hashlib.md5((RD / f).read_bytes()).hexdigest().startswith(m), f
+
+
 if __name__ == '__main__':
     for n, f in list(globals().items()):
         if n.startswith('test_'): f(); print('ok', n)

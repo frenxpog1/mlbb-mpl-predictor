@@ -1,5 +1,12 @@
 # Research journal (running, newest first)
 
+## Round 479 (2026-12-13): audit P1, consolidate engines
+v2/mlbbpred/ package = one import point (loader, Engine/Kalman/EBKalman/StackElo, inv_series, prospective test,
+run_frozen). watch_first5.py and watch_score.py no longer exec research sources; frozen scripts run only through
+md5-checked mlbbpred.run_frozen. Live slices now skip unknown-order maps (10 maps in 2026). 9 tests pass;
+reproduce_scoreboard identical in fixed and legacy modes. Remaining exec use is confined to archived research scripts.
+All audit P0 and P1 items done; P2 (lineups, player-hero, sequential draft, prospective vs baselines) is next.
+
 ## Rounds 477-478 (2026-12-13): audit fixes, P1
 - R477 exact vs series (confirmed: Bo3 at 0-1, pre .7: series 38.7% but 2-1 37.3%). exact_reconcile.py: keep the
   urn's score shape, rescale A-win/B-win scores to the series chance. Bo3 2023-26: exact-score LL same as the urn

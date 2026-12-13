@@ -32,16 +32,14 @@ import prospective_test as pt
 ap = argparse.ArgumentParser(); ap.add_argument('--after', default='2026-12-07'); ap.add_argument('--pseudo-after')
 ap.add_argument('--checkpoint', help='name of a scheduled checkpoint from PREREGISTERED_S19.md; without it results are interim')
 a = ap.parse_args(); AFTER = a.pseudo_after or a.after; PSEUDO = bool(a.pseudo_after)
-src = (RD / 'first5_stack.py').read_text(); src = src[:src.index('ev = events()')]   # DUR + StackElo class only
-g = {'__file__': str(RD / 'first5_stack.py'), '__name__': 'watch'}
-cwd = os.getcwd(); os.chdir(RD)
-try:
-    exec(compile(src, 'first5_stack.py', 'exec'), g)
-    from common import events, LEAGUES, ll
-    import backtest as bt
-    ev = events(); R = {r['sid']: r for r in csv.DictReader(open(RD / 'out_rolling_predictions.csv'))}
-finally: os.chdir(cwd)
-StackElo = g['StackElo']; sg = lambda x: 1 / (1 + math.exp(-x)); lg = lambda p: math.log(p / (1 - p))
+cwd = os.getcwd()
+sys.path.insert(0, str(RD.parents[1]))
+import mlbbpred as mp                       # round 479: canonical imports, no exec of research sources
+from mlbbpred.engines import StackElo
+from common import events, LEAGUES, ll
+import backtest as bt
+ev = events(); R = {r['sid']: r for r in csv.DictReader(open(RD / 'out_rolling_predictions.csv'))}
+sg = lambda x: 1 / (1 + math.exp(-x)); lg = lambda p: math.log(p / (1 - p))
 Y = int(AFTER[:4]); tune = (str(Y - 2), str(Y - 1)) if AFTER[5:] <= '06-30' else (str(Y - 1), str(Y))
 tune_ok = lambda d: d[:4] in tune and d < AFTER
 GRID = [(k, g_) for k in (16, 24, 32, 48) for g_ in (.5, .7, .9)]
@@ -89,25 +87,17 @@ out = dict(item='R364 stacked first-5 hints', after=AFTER, tune_years=tune,
            label='PSEUDO - NOT A TEST (old data shaped the item)' if PSEUDO else 'confirmatory',
            first5=verdict([rows[s] for s in rows if s in F5], 30), all_series=verdict(V, 60), r384=item384)
 # Round 412: S4 season-start stack. Execute season_start_stack.py up to its scoring section (no re-tuning, no output).
-src4 = (RD / 'season_start_stack.py').read_text(); src4 = src4[:src4.index('def boot(')]
-g4 = {'__file__': str(RD / 'season_start_stack.py'), '__name__': 'watch_s4'}
-os.chdir(RD)
-try: exec(compile(src4, 'season_start_stack.py', 'exec'), g4)
-finally: os.chdir(cwd)
+g4 = mp.run_frozen('season_start_stack.py', 'def boot(', name='watch_s4')   # md5-checked frozen S4
 day = {e['sid']: e['day'] for e in ev}
 V4 = [dict(t=r['t'], y=r['y'], old=sg(r['ens']), new=sg(r['s12+r384']), early=r['early']) for s, r in g4['rows'].items() if day.get(s, '') >= AFTER]
 miss = sum(1 for s in R if day.get(s, '') >= AFTER) - len(V4)
 out['s4'] = dict(item='S4 season-start stack (transfer priors + two-season memory + R384), frozen', missing_in_transfer_or_two_season=miss,
                  early=verdict([r for r in V4 if r['early']], 30), all_series=verdict(V4, 60))
 # Round 421: S4-live (frozen live_stack.py form, b = 0.15)
-srm = (RD / 'residual_margin.py').read_text(); gm = {'__name__': 'rm', '__file__': str(RD / 'residual_margin.py')}
-os.chdir(RD)
-try: exec(srm[:srm.index('rows = []; last = {}')], gm)
-finally: os.chdir(cwd)
-inv = gm['inv']; ST4 = g4['rows']; ML = []
+inv = mp.inv_series; ST4 = g4['rows']; ML = []
 for e in ev:
     s = e['sid']
-    if s not in ST4 or e['day'] < AFTER or e['s1'] == e['s2'] or not e['maps']: continue
+    if s not in ST4 or e['day'] < AFTER or e['s1'] == e['s2'] or not e['maps'] or not e.get('maps_known', True): continue
     n = max(e['s1'], e['s2']); qe = inv(round(sg(ST4[s]['ens']), 4), n); qs = inv(round(sg(ST4[s]['s12+r384']), 4), n); sd = 0
     for w in e['maps']:
         if w not in (1, 2): break
@@ -115,12 +105,8 @@ for e in ev:
 out['s4_live'] = dict(item='S4 stack as live map prior (frozen)', early_maps=verdict([r for r in ML if r['early']], 60), all_maps=verdict(ML, 120))
 # Round 443: A441 persistent prior anchor (frozen persistent_anchor.py md5 98f5d8cf: w 0.1 once both teams have >= 10
 # series in the tournament). Late series only; scored vs S4 and vs the plain ensemble.
-spa = (RD / 'persistent_anchor.py').read_text().split('out = dict(')[0]
-spa = spa.replace("V.append(dict(t=r['t'],", "V.append(dict(sid=s, ens=r['ens'], t=r['t'],")
-g5 = {'__file__': str(RD / 'persistent_anchor.py'), '__name__': 'watch_a441'}
-os.chdir(RD)
-try: exec(compile(spa, 'persistent_anchor.py', 'exec'), g5)
-finally: os.chdir(cwd)
+g5 = mp.run_frozen('persistent_anchor.py', 'out = dict(', name='watch_a441',
+                   replacements=[("V.append(dict(t=r['t'],", "V.append(dict(sid=s, ens=r['ens'], t=r['t'],")])   # md5-checked frozen A441
 VA = [r for r in g5['V'] if day.get(r['sid'], '') >= AFTER and r['n'] >= 10]
 anc = lambda r: .9 * r['s4'] + .1 * r['pr']
 out['a441'] = dict(item='A441 persistent prior anchor (w .1 from 10 series, frozen), late series',
@@ -130,7 +116,7 @@ out['a441'] = dict(item='A441 persistent prior anchor (w .1 from 10 series, froz
 SA = {r['sid']: r for r in g5['V']}; MLA = []
 for e in ev:
     s = e['sid']; r = SA.get(s)
-    if r is None or e['day'] < AFTER or r['n'] < 10 or e['s1'] == e['s2'] or not e['maps']: continue
+    if r is None or e['day'] < AFTER or r['n'] < 10 or e['s1'] == e['s2'] or not e['maps'] or not e.get('maps_known', True): continue
     n = max(e['s1'], e['s2']); qs = inv(round(sg(r['s4']), 4), n); qa = inv(round(sg(anc(r)), 4), n); sd = 0
     for w in e['maps']:
         if w not in (1, 2): break

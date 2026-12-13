@@ -71,6 +71,7 @@ About 80% of the total gain over a coin flip comes from simply updating a rating
 | [v2/research/2026-12-05_why_teams_win/](v2/research/2026-12-05_why_teams_win/) | One script per research round, its `out_*.json` results, and a numbered [README](v2/research/2026-12-05_why_teams_win/README.md) with full numbers |
 | [v2/notes/](v2/notes/) | Research journal, scoreboard, reliability audit, literature reviews, pre-registered tests for the next season |
 | [v2/picks/](v2/picks/) | Usable tools: live in-series model, draft helper, M8 World Championship simulator and scorer, "Frenx vs the model" pick log |
+| [v2/mlbbpred/](v2/mlbbpred/) | The core package: data loader, rating engines, probability helpers, prospective test (`pytest v2/tests` runs its regression tests) |
 | [v2/tools/](v2/tools/) | Data fetchers and `reproduce_scoreboard.py` |
 | [v2/](v2/) | The v2 pipeline: data import and admission checks, rating models, evaluation, tests |
 | [v2/data/](v2/data/) | Liquipedia-derived match, draft, roster and transfer data (CC BY-SA, see below) |

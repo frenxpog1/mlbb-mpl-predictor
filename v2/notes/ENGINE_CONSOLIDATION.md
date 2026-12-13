@@ -20,4 +20,18 @@ with split/replace and exec it (e.g. season_view.py, watch_first5.py).
 4. Tests: tests/test_reproduce.py (scoreboard), tests/test_prospective.py (one-tournament case -> insufficient),
    tests/test_freeze.py (tamper detection), tests/test_loader.py (maps_known, bo_inferred, home cutoff).
 5. Mark research/ scripts as archive (read-only history); new research imports mlbbpred only.
-Status: step 0 done (this inventory); steps 1-5 queued after the P1 checks, before any new research round.
+Status (round 479, 2026-12-13):
+- Step 1 DONE: v2/mlbbpred/ (loader, engines, probability, prospective, frozen). Re-exports are the same objects as the
+  research modules (tested), so results are identical. StackElo and DUR now live in mlbbpred.engines (first5_stack.py
+  imports them); StackElo handles unknown map order like Engine.
+- Step 2/3 DONE for the live tools: tools/watch_first5.py and tools/watch_score.py no longer read/cut/exec research
+  sources themselves. Byte-frozen scripts (season_start_stack, persistent_anchor, live_anchor, transfer_prior_rolling)
+  and the pinned watch item hero_adjusted_all run only through mlbbpred.run_frozen, which checks their md5 first
+  (refuses if a frozen file changed). Output of both tools is identical to before except 10 live maps in 2026 with
+  unknown map order, which are now skipped (intended).
+- Step 4 DONE: tests/test_audit_fixes.py (9 tests: prospective test, freeze ledger, loader flags, order-independent
+  updates, home-league cutoff, re-export identity, run_frozen refusal, frozen md5s). reproduce_scoreboard.py checks
+  every headline number (fixed and MLBB_LEGACY=1).
+- Step 5 (policy): research/ is history; ~33 research scripts still exec other research scripts. They are not used by
+  the scoreboard or the shipped tools and are left as written (rewriting them would change history). New work
+  imports mlbbpred.

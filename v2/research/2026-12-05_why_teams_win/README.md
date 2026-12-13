@@ -3536,3 +3536,7 @@ One consistent live distribution (urn shape rescaled to the series chance; same 
 inferred from the score where missing (869 series). New scoreboard: pre-match 65.52% / 0.6207; live series 71.92%,
 map 62.37% on 4,797 states. Draft order unverified but unused by adopted models; same-day cutoff documented; engine
 consolidation planned (notes/ENGINE_CONSOLIDATION.md); tests/test_audit_fixes.py.
+
+## 514. Round 479: engines consolidated into v2/mlbbpred/ (audit P1)
+Live tools import canonical code; frozen scripts run only via md5-checked run_frozen; 9 regression tests;
+scoreboard reproduces exactly (fixed and legacy). See notes/ENGINE_CONSOLIDATION.md.

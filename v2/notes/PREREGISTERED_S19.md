@@ -59,3 +59,11 @@ Scope: early series (either team < 5 series in the tournament) of MPL PH/ID/MY/S
 same pass rule. Caveat: S1, S2 and R384 were each picked from ~300 tests; the stack is only a pre-registration, not
 evidence by itself. Scorer: extend tools/watch_first5.py with key s4 (R412+).
 | S4-live | S4 stack as live-map prior (r420) | live_stack.py: map chance = inverse of S4 series p, + 0.15 x score diff (frozen) vs same with ensemble prior | 2022-26 early-series maps -0.0041 (CI excl 0), all maps -0.0013; same signal as S4, scored alongside it |
+
+## Anchor addendum (2026-12-13, round 442; written before any S19 data; items above unchanged)
+| A441 | Persistent prior anchor (r441-442) | persistent_anchor.py (md5 98f5d8cf...) frozen w 0.1, k 10: logit = 0.9 x S4 logit + 0.1 x prior-only series logit (transfer-filled engine rating at each team's first series of the tournament) once both teams have played >= 10 series in the tournament; otherwise S4 | tuned 2019-21 (best of 15 configs); 2022-26 late series -0.0068 (CI -0.0111..-0.0025, n 645), all -0.0019 (CI excl 0); every leave-one-league/year-out CI excl 0; same on the plain ensemble; prior without transfers equal; not explained by a slope rescale (-0.0014 n.s.) |
+Scope: late series (both teams >= 10 series in the tournament) of MPL PH/ID/MY/SG S19 onward (regular season and
+playoffs), scored vs S4 (and vs the then-default ensemble), tournament bootstrap, one-sided, cumulative. Power at the
+observed effect ~.46 after one year, ~.71 after two, ~.85 after three; winner's curse (best of 15 configs) means the
+real effect is likely smaller. Scorer: tools/watch_first5.py key a441 (R443).
+| A441-live | A441 as live-map prior (r448) | live_anchor.py (md5 57368680...): map chance = inverse of the A441 series p, + 0.15 x score diff (frozen), vs same with S4 prior | 2022-26 late-series maps -0.0021 (CI -0.0033..-0.0008, n 1,956), all maps -0.0007 (CI excl 0); same signal as A441, scored alongside it |

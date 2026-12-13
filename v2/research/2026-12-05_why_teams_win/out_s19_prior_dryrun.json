@@ -1,0 +1,434 @@
+{
+ "transfers_file": "data/multi_league/mac_update_2026-12-06/transfers/transfers.csv",
+ "events_last_day": "2026-11-08",
+ "leagues": {
+  "MPL PH": {
+   "s18_last_day": "2026-10-25",
+   "teams": [
+    {
+     "team": "aurora gaming ph",
+     "s18_end_rating": 199.1,
+     "s19_prior": 179.2,
+     "kept": [
+      "Nathzz",
+      "Koyl",
+      "Yue",
+      "Domeng",
+      "Light"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "team liquid ph",
+     "s18_end_rating": 159.6,
+     "s19_prior": 143.7,
+     "kept": [
+      "Sanford",
+      "KarlTzy",
+      "Sanji",
+      "teddyqt",
+      "Jaypee"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "team falcons ph",
+     "s18_end_rating": 159.0,
+     "s19_prior": 143.1,
+     "kept": [
+      "FlapTzy",
+      "KyleTzy",
+      "Hadji",
+      "SUPER MARCO",
+      "Owgwen"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "onic philippines",
+     "s18_end_rating": -8.8,
+     "s19_prior": -8.0,
+     "kept": [
+      "Kirk",
+      "K1NGKONG",
+      "Super Frince",
+      "Savero",
+      "Brusko"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "omega esports",
+     "s18_end_rating": -16.3,
+     "s19_prior": -14.6,
+     "kept": [
+      "Louis",
+      "Raizen",
+      "minguin",
+      "cull",
+      "Perkz"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "tnc pro team",
+     "s18_end_rating": -64.7,
+     "s19_prior": -58.2,
+     "kept": [
+      "Ryota",
+      "Zaida",
+      "VIN",
+      "Jowm",
+      "kyureem"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "ap.bren",
+     "s18_end_rating": -112.0,
+     "s19_prior": -100.8,
+     "kept": [
+      "JM",
+      "Jamespangks",
+      "Shizou",
+      "SpiderMilez"
+     ],
+     "left": [
+      "LanceCy"
+     ],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 4
+    },
+    {
+     "team": "twisted minds ph",
+     "s18_end_rating": -238.8,
+     "s19_prior": -214.9,
+     "kept": [
+      "Lansu",
+      "kayn",
+      "sionnn",
+      "Tracy"
+     ],
+     "left": [
+      "Bennyqt"
+     ],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 4
+    }
+   ],
+   "n_teams": 8,
+   "n_with_prior": 8,
+   "n_changed": 2
+  },
+  "MPL ID": {
+   "s18_last_day": "2026-11-08",
+   "teams": [
+    {
+     "team": "bigetron by vitality",
+     "s18_end_rating": 140.3,
+     "s19_prior": 126.3,
+     "kept": [
+      "shogun",
+      "Nnael",
+      "Moreno",
+      "EMANN",
+      "Finn"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "natus vincere",
+     "s18_end_rating": 137.8,
+     "s19_prior": 124.0,
+     "kept": [
+      "Karss",
+      "coolfire",
+      "jizeezeze",
+      "Zeonn",
+      "aprho"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "team liquid id",
+     "s18_end_rating": 111.7,
+     "s19_prior": 100.6,
+     "kept": [
+      "Aran",
+      "jooooo",
+      "drichel",
+      "jull",
+      "lyoni"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "alter ego",
+     "s18_end_rating": 48.4,
+     "s19_prior": 43.5,
+     "kept": [
+      "Nino",
+      "yazukee",
+      "Hijumee",
+      "Arfy",
+      "alekk"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "evos",
+     "s18_end_rating": 19.8,
+     "s19_prior": 17.8,
+     "kept": [
+      "rendyy",
+      "Alberttt",
+      "ryzaa",
+      "Erlan",
+      "muezza"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "onic",
+     "s18_end_rating": -8.3,
+     "s19_prior": -7.5,
+     "kept": [
+      "Lutpiii",
+      "Kairi",
+      "killuaa",
+      "Kelra",
+      "Kiboy"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "rrq hoshi",
+     "s18_end_rating": -43.1,
+     "s19_prior": -38.8,
+     "kept": [
+      "lynchh",
+      "Faviannn",
+      "Rinz",
+      "Sutsujin",
+      "Idok"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "geek fam id",
+     "s18_end_rating": -52.6,
+     "s19_prior": -47.4,
+     "kept": [
+      "marcel",
+      "Maykids",
+      "A B O Y",
+      "KennzyySkie",
+      "frenzyy"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "dewa united esports",
+     "s18_end_rating": -72.1,
+     "s19_prior": -64.9,
+     "kept": [
+      "qinn",
+      "Hazle",
+      "Octa",
+      "Maybeee",
+      "shane"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    }
+   ],
+   "n_teams": 9,
+   "n_with_prior": 9,
+   "n_changed": 0
+  },
+  "MPL MY": {
+   "s18_last_day": "2026-11-01",
+   "teams": [
+    {
+     "team": "selangor red giants",
+     "s18_end_rating": 294.5,
+     "s19_prior": 265.1,
+     "kept": [
+      "Kramm",
+      "Sekys",
+      "Stormie",
+      "Innocent",
+      "Yums"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [
+      "rebecca"
+     ],
+     "n_rated": 5
+    },
+    {
+     "team": "team rey",
+     "s18_end_rating": 223.8,
+     "s19_prior": 165.4,
+     "kept": [
+      "Sepat",
+      "dolynn",
+      "Kyym",
+      "pinnn",
+      "NovaXcobar"
+     ],
+     "left": [],
+     "joined": [
+      "Loleal"
+     ],
+     "joined_no_rating": [],
+     "n_rated": 6
+    },
+    {
+     "team": "team vamos",
+     "s18_end_rating": 132.7,
+     "s19_prior": 119.4,
+     "kept": [
+      "Sizkaa",
+      "Error 404",
+      "Claw Kun",
+      "Natco",
+      "Zqeef"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "bigetron my by vit",
+     "s18_end_rating": 56.5,
+     "s19_prior": 50.8,
+     "kept": [
+      "Jeymz",
+      "Chibi",
+      "zieyy",
+      "CikuGais",
+      "gr"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "ac esports",
+     "s18_end_rating": 39.8,
+     "s19_prior": 35.8,
+     "kept": [
+      "Momo",
+      "Zahyed",
+      "Izanami",
+      "Nets",
+      "reyzar"
+     ],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 5
+    },
+    {
+     "team": "team flash",
+     "s18_end_rating": 17.9,
+     "s19_prior": 16.1,
+     "kept": [
+      "UK1R",
+      "Vanix",
+      "Xorn"
+     ],
+     "left": [
+      "3MarTzy",
+      "Garyy"
+     ],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 3
+    },
+    {
+     "team": "rrq tora",
+     "s18_end_rating": -16.1,
+     "s19_prior": -6.8,
+     "kept": [
+      "Super Kenn",
+      "Yehezkiel",
+      "jinzhao"
+     ],
+     "left": [
+      "Smooth",
+      "Loleal"
+     ],
+     "joined": [
+      "Garyy"
+     ],
+     "joined_no_rating": [],
+     "n_rated": 4
+    },
+    {
+     "team": "ig",
+     "s18_end_rating": 24.5,
+     "s19_prior": null,
+     "kept": [],
+     "left": [],
+     "joined": [],
+     "joined_no_rating": [],
+     "n_rated": 0
+    }
+   ],
+   "n_teams": 8,
+   "n_with_prior": 7,
+   "n_changed": 4
+  }
+ }
+}

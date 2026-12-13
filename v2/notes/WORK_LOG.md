@@ -927,3 +927,16 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-13 16:1xZ R436: standings_s4.py S4 table forecasts n.s.; ZIP r845.
 - 2026-12-13 16:0xZ R431: meta-review 33; ZIP r847.
 - 2026-12-13 16:0xZ R437: GitHub rows 424-436 sent; ZIP r849.
+- 2026-12-13 16:0xZ R438: summary doc 429-437; ZIP r851.
+- 2026-12-13 16:1xZ R439: s19_prior_dryrun.py works end-to-end; runbook line; ZIP r853.
+- 2026-12-13 16:1xZ R440: lit dive 27 (LITERATURE_DYNPC); R441 anchor queued; ZIP r855.
+- 2026-12-13 16:2xZ R441: persistent_anchor.py CANDIDATE late -0.0068; ZIP r857.
+- 2026-12-13 16:2xZ R442: anchor_robust.py holds; A441 pre-registered; ZIP r859.
+- 2026-12-13 16:3xZ R443: watch_first5.py key a441; ZIP r861.
+- 2026-12-13 16:2xZ R444: brainstorm 9; ZIP r863.
+- 2026-12-13 16:3xZ R446: late_k_vs_anchor.py, anchor not a k fix; ZIP r865.
+- 2026-12-13 16:3xZ R447: anchor_curve.py, A441 stays; ZIP r867.
+- 2026-12-13 16:3xZ R448: live_anchor.py passes; A441-live prereg + key; ZIP r869.
+- 2026-12-13 16:3xZ R445: meta-review 34; ZIP r871.
+- 2026-12-13 16:4xZ R449: season_view.py combined -0.0045; ZIP r873.
+- 2026-12-13 16:4xZ R450: GitHub rows 437-449; ZIP r875.

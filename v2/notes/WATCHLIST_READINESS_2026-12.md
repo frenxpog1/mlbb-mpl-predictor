@@ -69,6 +69,11 @@ R210 addendum says) and expect a verdict only by ~2029 unless the effect is larg
 three years).
 
 | S4 season-start stack (transfer priors + two-season memory + R384, frozen) | R411/R412 | S19 early series (domestic) | ~Mar 2027 | tools/watch_first5.py key s4 (automated, R412) | early series: dLL < 0, one-sided tournament-bootstrap p < .05, >= 30 series; nothing tuned | rolling_eval.py, then rolling_eval_transfer.py /tmp/r88 + copy csv, then `tools/watch_first5.py --after 2026-12-07` |
+| A441 persistent prior anchor (0.9 x S4 + 0.1 x roster prior, from 10 series, frozen) | R441/R443 | S19 late series (domestic, incl. playoffs) | ~Apr 2027 | tools/watch_first5.py key a441 (automated, R443) | late series: dLL < 0 vs S4, one-sided tournament-bootstrap p < .05, >= 40 series; nothing tuned | same as S4 |
 
 S4 code-path check (NOT a test, 2026 data shaped the item): --pseudo-after 2026-01-15 early -0.0062 (p .038, n 175),
 all -0.0023 (p .12). Power ~.64 after one year (R411).
+
+R422 winner's-curse correction: expected true S4 early gain about half the raw (-0.002..-0.005); one-year power .1-.33, two years up to .56, three up to .73. Expect a verdict after 2-3 years of cumulative scoring.
+
+Round 443: watch_first5.py key a441 added. Code-path check on old data (NOT a test; 2026 is inside the evidence period): --pseudo-after 2026-01-01 gives late series vs S4 -0.0077 (p .09, n 154), vs ensemble -0.0095 (p .009). Power ~.46 after one year.

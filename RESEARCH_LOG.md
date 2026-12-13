@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-436: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-449: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -473,6 +473,19 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 434 | Calibration of the stack on early series | Slope 1.03 (CI .87-1.19) vs ensemble 1.02, same calibration error; no shrinking needed | Diagnostic |
 | 435 | What the stack changes in practice | Flips the favourite on 4.7% of early series and is right 55.8% of those times; the gain sits in regular-season Bo3 (CI excludes 0); playoffs and Bo5 are too few to tell | Diagnostic |
 | 436 | Stack in season standings forecasts | 25 seasons: rank correlation +0.008, playoff-qualification Brier -0.002, both CIs include 0 | Null |
+| 437 | Public log update | Rows 424-436 published here | No change |
+| 438 | Summary doc update | Rounds 429-437 | Summary doc |
+| 439 | S19 transfer-prior dry run | The pipeline runs end to end (priors for PH 8/8, ID 9/9, MY 7/8 teams); transfer data ends 4 Dec, re-run in January | Readiness |
+| 440 | Literature dive 27: dynamic paired comparisons with covariates | All covered except a pre-season rating that keeps some weight all season (as in KenPom) | Notes only |
+| 441 | Persistent pre-season anchor | Keep 10% weight on the roster-based pre-season prior once both teams have 10+ series (tuned on 2019-21): 2022-26 late series -0.0068 log loss, all series -0.0019 (CI excludes 0); beats plain shrinkage | Candidate |
+| 442 | Robustness of the anchor | Every league/year left out keeps the CI below 0; same on the plain ensemble; not just a slope fix; a prior without transfers works equally | **Candidate, pre-registered for S19** |
+| 443 | Automatic S19 scorer for the anchor | Added to tools/watch_first5.py | Tool updated |
+| 444 | Brainstorm 9 | Chose learning-rate, weight-curve and live tests | Notes only |
+| 445 | Meta-review 34 | The stack covers early season, the anchor late season; next ideas queued | Review |
+| 446 | Is the anchor just a too-high late-season learning rate? | No: a lower late K gains nothing, the anchor adds -0.0068 on top, and late residual autocorrelation is ~0 | Diagnostic |
+| 447 | One prior-weight curve across the season | A per-bucket fit zigzags (noise); a smooth fit is a constant 10%; anchor unchanged | Null |
+| 448 | Anchor in the live map model | Late-series maps -0.0021, all maps -0.0007 (CI excludes 0); pre-registered as a live corollary | Candidate (corollary) |
+| 449 | Stack + anchor together, season view | Against the current ensemble 2022-26: -0.0045 log loss (CI excludes 0), 65.7% -> 66.1%; gains at series 0-4 and 10-14 of a season | Diagnostic |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

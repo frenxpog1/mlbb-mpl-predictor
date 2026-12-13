@@ -14,6 +14,8 @@ Round 412 adds key s4: the pre-registered season-start stack (PREREGISTERED_S19.
 snapshot, from research/2026-12-05_why_teams_win/: (1) python3 -I rolling_eval.py; (2) python3 -I rolling_eval_transfer.py
 /tmp/r88 && cp /tmp/r88/out_rolling_predictions.csv out_rolling_predictions_transfer_r88.csv (S1); (3) nothing for S2
 (two_season.py is re-run inside season_start_stack.py); then this script. If the transfer csv lacks new sids, s4 says so.
+Round 448 adds key a441_live (A441 as live map prior, late-series maps).
+Round 443 adds key a441: persistent prior anchor (PREREGISTERED_S19.md A441), late series vs S4 and vs ensemble.
 Round 421 adds key s4_live: S4 as the prior of the simple live map model (live_stack.py, frozen b = 0.15 score coef):
 map log loss on maps of early series (main) and all maps (secondary), S4 prior vs ensemble prior, same PASS rule
 (>= 60 maps)."""
@@ -108,4 +110,27 @@ for e in ev:
         if w not in (1, 2): break
         ML.append(dict(t=R[s]['tournament'], y=int(w == 1), old=sg(lg(qe) + .15 * sd), new=sg(lg(qs) + .15 * sd), early=ST4[s]['early'])); sd += 1 if w == 1 else -1
 out['s4_live'] = dict(item='S4 stack as live map prior (frozen)', early_maps=verdict([r for r in ML if r['early']], 60), all_maps=verdict(ML, 120))
+# Round 443: A441 persistent prior anchor (frozen persistent_anchor.py md5 98f5d8cf: w 0.1 once both teams have >= 10
+# series in the tournament). Late series only; scored vs S4 and vs the plain ensemble.
+spa = (RD / 'persistent_anchor.py').read_text().split('out = dict(')[0]
+spa = spa.replace("V.append(dict(t=r['t'],", "V.append(dict(sid=s, ens=r['ens'], t=r['t'],")
+g5 = {'__file__': str(RD / 'persistent_anchor.py'), '__name__': 'watch_a441'}
+os.chdir(RD)
+try: exec(compile(spa, 'persistent_anchor.py', 'exec'), g5)
+finally: os.chdir(cwd)
+VA = [r for r in g5['V'] if day.get(r['sid'], '') >= AFTER and r['n'] >= 10]
+anc = lambda r: .9 * r['s4'] + .1 * r['pr']
+out['a441'] = dict(item='A441 persistent prior anchor (w .1 from 10 series, frozen), late series',
+                   vs_s4=verdict([dict(t=r['t'], y=r['y'], old=sg(r['s4']), new=sg(anc(r))) for r in VA], 40),
+                   vs_ensemble=verdict([dict(t=r['t'], y=r['y'], old=sg(r['ens']), new=sg(anc(r))) for r in VA], 40))
+# Round 448: A441-live (A441 anchored S4 as live map prior, frozen live_anchor.py form, b 0.15), late-series maps.
+SA = {r['sid']: r for r in g5['V']}; MLA = []
+for e in ev:
+    s = e['sid']; r = SA.get(s)
+    if r is None or e['day'] < AFTER or r['n'] < 10 or e['s1'] == e['s2'] or not e['maps']: continue
+    n = max(e['s1'], e['s2']); qs = inv(round(sg(r['s4']), 4), n); qa = inv(round(sg(anc(r)), 4), n); sd = 0
+    for w in e['maps']:
+        if w not in (1, 2): break
+        MLA.append(dict(t=r['t'], y=int(w == 1), old=sg(lg(qs) + .15 * sd), new=sg(lg(qa) + .15 * sd))); sd += 1 if w == 1 else -1
+out['a441_live'] = dict(item='A441 as live map prior (frozen), late-series maps vs S4 prior', late_maps=verdict(MLA, 120))
 (RD / 'out_watch_first5.json').write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))

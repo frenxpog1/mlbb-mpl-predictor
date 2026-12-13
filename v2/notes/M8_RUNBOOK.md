@@ -23,6 +23,7 @@ Jan 23. Everything below was dry-run on 2026-12-07 with snapshot mac_update_2026
 
 ## After the final (Jan 23)
 7. Score the frozen items: `cd research/2026-12-05_why_teams_win && python3 score_preregistered.py --after 2026-12-07`
+7b. Score the watch items (round 326; MPL domestic maps, so S19 rather than M8): from v2/ `python3 -I tools/watch_score.py --after 2026-12-07` -> out_watch_score.json (adjusted hero stats automated; other watch items listed as manual).
    (rerun rolling_eval.py on the new snapshot first; see its docstring). Below 30 series / 60 maps it says
    "not enough data yet". International variants are judged by m8_score.py.
 8. Score Frenx's title pick (Team Falcons PH, model 10.9% then) from frenx_vs_model/m8_title_picks.csv.
@@ -47,6 +48,9 @@ New viewing aid: frenx_vs_model/exact_score_sheet.md (round 193).
 ## S19 pre-season (round 207)
 When a snapshot has the MPL S19 pages (teams + rosters): `python3 picks/s19_preseason.py --season "MPL/Philippines/Season 19" --out s19_ph.csv`
 (same for Indonesia/Malaysia). Dry run on S18 (data before S18 only): Spearman PH 0.95, MY 0.74, ID -0.03.
+Off-season transfer view (round 439): from research/2026-12-05_why_teams_win/ run s19_prior_dryrun.py (S18 lineups + dated
+transfers after S18 -> per-team prior, out_s19_prior_dryrun.json). Re-run after the Mac updater refreshes Player Transfers
+(point transfer_prior.TR at the newest snapshot via a copy, not by editing frozen scripts).
 
 S19 (when MLBBHub lists S19 before the Mac snapshot has it):
 1. Fetch + flatten (step 3a).
@@ -57,3 +61,9 @@ S19 (when MLBBHub lists S19 before the Mac snapshot has it):
    hero_alias.canon_maps. Credit: Data: MLBBHub (mpl.mlbbhub.com).
 
 See notes/M8_MONITORING_PLAN.md (round 275) for how to read the running M8 record: accuracy bands by checkpoint and the anytime-valid E >= 20 rule.
+
+
+## S19 watch-item scorers (round 379)
+After rolling_eval.py on the S19 snapshot: `python3 -I tools/watch_score.py --after 2026-12-07` (live-map items) and `python3 -I tools/watch_first5.py --after 2026-12-07` (R364 stacked first-5, pre-match). Frozen tests: `score_preregistered.py --after 2026-12-07`.
+S4 season-start stack (round 412, key s4 in out_watch_first5.json): before watch_first5.py, from research/2026-12-05_why_teams_win/ run `python3 -I rolling_eval_transfer.py /tmp/r88 && cp /tmp/r88/out_rolling_predictions.csv out_rolling_predictions_transfer_r88.csv` (after rolling_eval.py). Two-season memory needs nothing extra.
+A441 persistent prior anchor (round 443, key a441): scored by the same watch_first5.py run on late series (both teams >= 10 series), vs S4 and vs ensemble; needs the same S4 inputs, nothing extra. Expect a verdict only after S19 late weeks (~Apr 2027) and likely 2-3 seasons.

@@ -1,5 +1,66 @@
 # Research journal (running, newest first)
 
+## Round 450 (2026-12-13): GitHub rows 437-449
+
+Sent research_rows_437-449.md.
+
+## Round 449 (2026-12-13): S4 + A441 season view
+
+Combined vs ensemble 2022-26: all -0.0045 LL (CI excl 0), 65.7 -> 66.1%; gains at 0-4 and 10-14 series, nothing at 5-9.
+MY and PH carry it. Diagnostic; S19 decides.
+
+## Round 445 (2026-12-13): meta-review 34
+
+A441 is the second live candidate (late season), S4 the first (early). Queue R449 combined season view, R450 GitHub rows
+437-448, R451 summary doc, R452 site v11, R453 brainstorm 10, R454 meta-review 35.
+
+## Round 448 (2026-12-13): live anchor
+
+A441 prior in the live map model: late maps -0.0021 (CI excl 0), all maps -0.0007. Pre-registered A441-live; scorer key
+a441_live. Next R445 meta-review 34.
+
+## Round 447 (2026-12-13): season curve w(n)
+
+Bucket fit zigzags (noise); smooth fit = constant .1 = A441. Gain lives at 10-14 series; MY strongest. A441 unchanged.
+
+## Round 446 (2026-12-13): late learning rate vs anchor
+
+Lower late k: no gain (-0.0006 n.s.); anchor adds -0.0068 on top either way; late residual autocorr ~0. Anchor = roster
+information, not a k fix. Next R447 w(n) season curve.
+
+## Round 444 (2026-12-13): brainstorm 9
+
+Next: R446 learning rate vs anchor, R447 season curve w(n), R448 live anchor (conditional), then R445 meta-review 34.
+
+## Round 443 (2026-12-13): A441 scorer
+
+watch_first5.py key a441 (late series vs S4 and ensemble); pseudo 2026 -0.0077 vs S4 (not a test). Runbook + watchlist.
+
+## Round 442 (2026-12-13): anchor robustness - holds
+
+LOLO/LOYO all CI excl 0; same on plain ensemble; not a slope fix; transfers not needed (carried player prior is the
+signal); regular and playoff alike. Pre-registered A441 (late series). Power .46/.71/.85 at 1/2/3 years. Next R443
+watch_first5.py key a441.
+
+## Round 441 (2026-12-13): persistent prior anchor - CANDIDATE
+
+Blend 10% of the roster-based pre-season prior into S4 once both teams have 10+ series (tuned 2019-21): test 2022-26
+late -0.0068 LL (CI excl 0), all -0.0019 (CI excl 0); beats plain shrink; every year and league. Robustness next (R442).
+
+## Round 440 (2026-12-13): lit dive 27 dynamic paired comparisons
+
+All covered except KenPom's "preseason rating stays useful all season": queued R441 persistent prior anchor. R442
+brainstorm 9, R443 meta-review 34.
+
+## Round 439 (2026-12-13): S19 transfer-prior dry run
+
+s19_prior_dryrun.py runs end-to-end (PH 8/8, ID 9/9, MY 7/8 priors); few off-season moves yet (transfers end Dec 4).
+Re-run in January after the transfer pages refresh. No claims.
+
+## Round 438 (2026-12-13): summary doc 429-437
+
+Summary doc section added; scoreboard unchanged, S4 still candidate.
+
 ## Round 437 (2026-12-13): GitHub rows 424-436
 
 Sent research_rows_424-436.md (413/416/430 pending, CASE_STUDY_S4 internal).

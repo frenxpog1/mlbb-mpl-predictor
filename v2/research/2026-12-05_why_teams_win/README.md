@@ -3365,3 +3365,73 @@ needed; the half-shrink diagnostic is moot (and equals R426's weight 0.5, which 
 ## 479. Round 437: GitHub rows 424-436
 - /mnt/project-files/github_publish/research_rows_424-436.md sent to the GitHub thread (rows 424-429, 431-436 + safe files). Rounds 413, 416, 430 not yet run; next batch.
 
+## 480. Round 438: summary doc update, rounds 429-437
+- Section "Update, rounds 429-437" added to the research summary doc (R432, R434-436, R431). Scoreboard unchanged.
+
+## 481. Round 439: S19 transfer-prior dry run (s19_prior_dryrun.py) Pipeline works
+- Runs the round-87 transfer-filled engine over the whole snapshot, then projects each MPL PH/ID/MY S18 team into S19 from its last S18 lineup plus dated transfers after the S18 final day. Output out_s19_prior_dryrun.json.
+- Runs end-to-end: PH 8/8 teams get a prior, ID 9/9, MY 7/8 (IG has fewer than 3 rated players). Moves picked up so far: PH 2 departures (AP.Bren, Twisted Minds), ID none, MY 4 teams changed (e.g. Loleal RRQ Tora -> Team Rey, Garyy Team Flash -> RRQ Tora). One joining player has no rating.
+- Gap: the transfers snapshot ends 2026-12-04, before the main off-season window (after M8, Jan-Feb 2027), so this table is not an S19 forecast. Re-run after the Mac updater refreshes Player Transfers pages in January, and when S19 team pages list rosters. No claims.
+
+## 482. Round 440: literature dive 27, dynamic paired comparisons with covariates (notes/LITERATURE_DYNPC_2026-12.md)
+- Glicko/Glickman-Stern, Cattelan-Varin-Firth, Koopman-Lit, spectral/covariate BT and KenPom/TeamRankings/EvanMiya preseason methods are all covered by earlier rounds.
+- One untested idea: KenPom finds the preseason rating keeps value late in the season. Our models use the prior only as a starting state. Queued R441 persistent prior anchor (mean-revert toward the S4 pre-season prior). Brainstorm 9 -> R442, meta-review 34 -> R443.
+
+## 483. Round 441: persistent prior anchor (persistent_anchor.py) CANDIDATE
+- Idea (lit dive 27, KenPom): keep the pre-season rating in the forecast all season, not only as the starting state. Prior = round-87 transfer-filled engine rating at each team's first series of the tournament (player carries + transfers, no results of that tournament). Anchored logit = (1 - w) S4 + w prior-only logit once both teams have played >= k series.
+- Tuned 2019-21 over w {0,.05,.1,.2,.3} x k {0,5,10}: best w 0.1, k 10. Test 2022-26 vs S4: all series -0.0019 LL (CI -0.0031..-0.0007), late series (both >= 10 played, n 645) -0.0068 (CI -0.0111..-0.0025); early unchanged by construction. Fixed w .1 from series 1: all -0.0020 (CI excl 0), early -0.0010 n.s.
+- Not just shrinkage: plain 10% shrink of the S4 logit gives -0.0029 late on test and ~0 on 2019-21, the anchor -0.0068 / -0.0027. Late gain negative every test year 2022-26 (-0.011..-0.003) and in PH, ID, MY. Late accuracy 66.4 -> 66.7%, all 66.05 -> 66.14%.
+- Reading: in-season ratings drift too far from what the roster says; pulling 10% back toward the roster prior helps once the season is under way. Next R442 robustness (leave-one-league/year, w/k surface, on the plain ensemble, overlap with the late-season overconfidence of round 9, power), then pre-registration decision. Brainstorm 9 -> R443, meta-review 34 -> R444.
+
+## 484. Round 442: robustness of the persistent prior anchor (anchor_robust.py) HOLDS, pre-registered A441
+- Frozen w .1 from 10 series, late series 2022-26: leave-one-league-out -0.0049..-0.0084, leave-one-year-out -0.0056..-0.0077, all CI excl 0.
+- Surface (all test series): every w 0.05-0.3 x k 0-10 negative (-0.0009..-0.0038); k 15 fades (~-0.0003). Larger w with k 10 looks better on test (w .3 -0.0038) but w stays frozen at the 2019-21 choice.
+- On the plain ensemble: late -0.0068, all -0.0019 (same as on S4, so independent of S4).
+- Not a calibration fix: late slope rescale tuned 2019-21 (b .96) gives -0.0014 n.s.; anchor + rescale -0.0056 (rescale adds nothing).
+- Regular late -0.0068 (n 444, CI excl 0), playoffs -0.0066 (n 201, CI just incl 0).
+- Prior without transfer fill (plain carried player ratings): identical (-0.0067), so the signal is the roster-based prior itself, not the transfers.
+- Power at the observed effect: .46 after one year, .71 after two, .85 after three; winner's curse applies (best of 15 configs).
+- Pre-registered as A441 in notes/PREREGISTERED_S19.md (late series, cumulative). Note: earlier 'PL' substring flag bug avoided here (sid codes contain 'MPL'; use endswith).
+
+## 485. Round 443: automatic S19 scorer for A441 (tools/watch_first5.py key a441)
+- Late series (both teams >= 10 series in the tournament) after --after, scored vs S4 and vs the plain ensemble, >= 40 series, one-sided tournament bootstrap; frozen persistent_anchor.py data step.
+- Code-path check, NOT a test (2026 is inside the evidence period): --pseudo-after 2026-01-01 vs S4 -0.0077 (p .09, n 154, 70.1 -> 71.4%), vs ensemble -0.0095 (p .009).
+- Runbook and WATCHLIST_READINESS updated (copies in frenx_vs_model/).
+
+## 486. Round 444: brainstorm 9 (notes/BRAINSTORM_R444.md)
+- Chosen next: R446 is the anchor just a too-high late learning rate (lower late k / process noise vs anchor), R447 one prior-weight curve w(n) over the season (+ anchor by roster stability/league, + standings view), R448 anchor in the live map model (only if R447 holds); then R445 meta-review 34. Dropped: anchor at internationals.
+
+## 487. Round 446: is the anchor just a too-high late learning rate? (late_k_vs_anchor.py) No
+- Own-league Elo with k x m (m 1/.75/.5) once both teams have 10+ series, (k, regress, m) picked per league-year as rolling_eval.py does (m = 1 reproduces the csv Elo exactly). Lower late k is often chosen (m .5 in 16 of 29 league-years) but the swapped ensemble gains nothing on late series 2022-26 (-0.0006, CI -0.0025..+0.0011).
+- The A441 anchor adds the same on top of the late-k ensemble (-0.0068, CI excl 0) as on the plain one (-0.0068).
+- Late residual lag-1 autocorrelation (ensemble, within team-tournament) -0.027 (se .031): no late form to protect, no over-reaction pattern either.
+- Reading: the anchor is not a learning-rate fix. The roster prior carries information that a season of results does not fully replace (consistent with persistence 0.97 in PH/ID: last season's roster is still informative in week 8).
+
+## 488. Round 447: one prior-weight curve over the season (anchor_curve.py) A441 stays
+- Bucket weights tuned 2019-21 zigzag (0-4: .2, 5-9: 0, 10-14: .2, 15+: 0); test 2022-26 all -0.0032 vs S4 but only -0.0014 (CI incl 0) vs A441, and the zigzag is not credible (noise in the tuning years).
+- Smooth w(n) = w_inf(1 - exp(-n/tau)) tuned 2019-21 lands on w_inf .1, tau 1 (= a constant 10% from the second series): test equal to A441 (+0.0001).
+- Where the anchor works (frozen A441): n 10-14 -0.0073 (CI excl 0), 15+ -0.0047 (n 139, n.s.); early buckets have no anchor gain beyond S4. By league late: MY -0.0155 (CI excl 0), PH -0.0049, ID -0.0049 (both CI just incl 0), SG has almost no late series (n 3).
+- Verdict: no simpler or better curve; A441 frozen as pre-registered. Next R448 anchor in the live map model.
+
+## 489. Round 448: A441 anchor in the live map model (live_anchor.py) passes through, pre-registered A441-live
+- Live map model of R420 (inverse series p + 0.15 x score difference, frozen) with the A441-anchored prior vs the S4 prior, 2022-26: late-series maps -0.0021 (CI -0.0033..-0.0008, n 1,956, acc 60.6 -> 60.7%), all maps -0.0007 (CI excl 0).
+- Added A441-live to notes/PREREGISTERED_S19.md and key a441_live to tools/watch_first5.py (pseudo 2026, NOT a test: -0.0013, p .16, n 465).
+
+## 490. Round 445: meta-review 34
+- Rounds 437-448: second candidate found. A441 persistent prior anchor (R441) keeps 10% of the roster-based pre-season prior in the forecast once both teams have 10+ series: robust across leagues/years and on the plain ensemble (R442), not a learning-rate fix (R446), no better weight curve (R447), passes into the live map model (R448). Pre-registered A441 and A441-live with automatic scorers. S4 covers the start of a season, A441 the second half.
+- Scoreboard unchanged (nothing adopted until S19 evidence).
+- Queue: R449 S4 + A441 combined season view (LL/accuracy by season phase vs ensemble, one table), R450 GitHub rows 437-448, R451 summary doc 438-448, R452 site research_status v11, R453 brainstorm 10, R454 meta-review 35. Scheduled R416 (Dec 16 00:30Z), R413 (Dec 17 01:00Z), R430 after M8 day 1.
+
+## 491. Round 449: S4 + A441 combined, season view (season_view.py) DIAGNOSTIC
+- 2022-26, 2,339 series, combined (S4 early, A441 anchor from 10 series) vs the current default ensemble:
+  - 0-4 series: LL 0.6203 -> 0.6126 (-0.0077, CI excl 0), acc 65.7 -> 66.2%
+  - 5-9: 0.6075 -> 0.6090 (+0.0015, n.s.), acc 65.5 -> 65.6% (the gap between the two items; S4's R384 part is off and the anchor not yet on)
+  - 10-14: 0.6439 -> 0.6360 (-0.0079, CI excl 0), acc 65.6 -> 66.0%
+  - 15+: 0.6145 -> 0.6095 (-0.0050, n 139, n.s.), acc 67.6 -> 69.1%
+  - All: 0.6208 -> 0.6163 (-0.0045, CI -0.0069..-0.0023), acc 65.7 -> 66.1%
+- By league (all phases): MY -0.0092 (CI excl 0), PH -0.0042 (CI excl 0), SG -0.0048 and ID -0.0009 (n.s.).
+- Both parts were selected from many tests; realistic gain is smaller (R422 winner's curse). Site table: site_r449/season_view.csv. Not adopted; S19 decides.
+
+## 492. Round 450: GitHub rows 437-449
+- /mnt/project-files/github_publish/research_rows_437-449.md sent to the GitHub thread (413/416/430 pending).
+

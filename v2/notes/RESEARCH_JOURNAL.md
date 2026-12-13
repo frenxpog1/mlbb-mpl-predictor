@@ -1,5 +1,68 @@
 # Research journal (running, newest first)
 
+## Rounds 405-406 (2026-12-13): data check + GitHub rows
+
+Nothing new; rows 392-405 sent to the GitHub mirror. Next R407 meta-review 30.
+
+## Round 404 (2026-12-13): day of week
+
+Null: 96% of series on Fri-Sun; weekend term = global shrink, -0.0007 n.s. Next R405 data check, R406 GitHub rows.
+
+## Round 403 (2026-12-13): R384 asymmetry
+
+No variant beats R384 reliably: sign asymmetry does not replicate; squared-magnitude (k 2, c .3) -0.0014 vs R384 n.s.
+R384 unchanged. Next R404 day of week.
+
+## Round 402 (2026-12-13): brainstorm 7
+
+Most non-strength angles already tested. Next R403 R384 asymmetry, R404 day of week.
+
+## Round 401 (2026-12-13): M8 readiness
+
+All M8 tools dry-run clean; outputs reproduce; copies identical. Rosters still blank on Dec 6 snapshot. Next R402
+brainstorm 7.
+
+## Round 400 (2026-12-13): whiteness diagnostic
+
+2019-21 residuals white at c .1-.2; 2022-26 need c ~.3 (effect grew). Frozen c .1 kept for S19 (conservative); re-tune
+only after a pass. Recursive = plain. Next R401 M8 readiness.
+
+## Round 399 (2026-12-13): meta-review 29
+
+3 tests, all null/n.s.; R384 only open candidate. Queue R400 whiteness diagnostic, R401 M8 readiness, R402 brainstorm 7,
+R403-404 tests, R405 data check Dec 16+, R406 GitHub rows 392-405, R407 meta-review 30.
+
+## Round 398 (2026-12-13): data check
+
+Nothing new (no M8 draw/matches, no S19, no newer snapshot); mlbb.io 2nd update saved. Next R399 meta-review 29.
+
+## Round 397 (2026-12-13): lit dive 23 rating lag
+
+Literature: lag-1 innovation autocorr short-lived -> AR(1) innovation term (= R384), not more process noise (matches our
+nulls). Queue R400 whiteness diagnostic. Next R398 data check.
+
+## Round 396 (2026-12-13): site status v9
+
+396 rounds / 296 tests / 12 adopted on the site. Next R397 lit dive 23.
+
+## Round 395 (2026-12-13): summary doc 382-394
+
+Section added. Next R396 site research_status v9.
+
+## Round 394 (2026-12-13): R384 in live map model
+
+Same sign, n.s.: all-maps c .1 -0.00046 (CI touches 0), G1-only weaker. No live-tool change. Next R395 summary doc.
+
+## Round 393 (2026-12-07, written up 2026-12-13): R384 at internationals
+
+Null: intl 2019-21 tunes c to 0, frozen c .1 slightly worse on 2022-26 (9 events). R384 stays domestic-only.
+Session gap Dec 8-13 (API errors); 6-hourly runs queued but not executed.
+
+## Round 392 (2026-12-07): SG sign
+
+SG has no pre-2022 data to tune a league sign; its yearly autocorr flips (-.24, +.12, -.04, -.23, +.02) -> no SG item.
+ID tunes c .2 (beats pooled -0.0028); c .1 looks conservative everywhere else. Keep frozen pooled c .1. Next R393.
+
 ## Round 391 (2026-12-07): meta-review 28
 
 R384 small candidate frozen; R364 superseded; mechanism narrowed (last series, early, within tournament); SG reverses.

@@ -1,0 +1,130 @@
+{
+ "plain_c0": {
+  "2019_21": {
+   "lag1": 0.038,
+   "null_mean": 0.0093,
+   "excess": 0.0287,
+   "p_one_sided": 0.17,
+   "early_ll": 0.65708
+  },
+  "2022_26": {
+   "lag1": 0.0796,
+   "null_mean": 0.0177,
+   "excess": 0.0619,
+   "p_one_sided": 0.001,
+   "early_ll": 0.6203
+  }
+ },
+ "plain_c0.1": {
+  "2019_21": {
+   "lag1": 0.0175,
+   "null_mean": 0.0011,
+   "excess": 0.0164,
+   "p_one_sided": 0.284,
+   "early_ll": 0.65636
+  },
+  "2022_26": {
+   "lag1": 0.0597,
+   "null_mean": 0.0102,
+   "excess": 0.0495,
+   "p_one_sided": 0.015,
+   "early_ll": 0.6182
+  }
+ },
+ "plain_c0.2": {
+  "2019_21": {
+   "lag1": -0.0027,
+   "null_mean": -0.0069,
+   "excess": 0.0042,
+   "p_one_sided": 0.43,
+   "early_ll": 0.65646
+  },
+  "2022_26": {
+   "lag1": 0.04,
+   "null_mean": 0.0028,
+   "excess": 0.0371,
+   "p_one_sided": 0.047,
+   "early_ll": 0.61679
+  }
+ },
+ "plain_c0.3": {
+  "2019_21": {
+   "lag1": -0.0225,
+   "null_mean": -0.0147,
+   "excess": -0.0079,
+   "p_one_sided": 0.601,
+   "early_ll": 0.65734
+  },
+  "2022_26": {
+   "lag1": 0.0206,
+   "null_mean": -0.0043,
+   "excess": 0.0249,
+   "p_one_sided": 0.121,
+   "early_ll": 0.61604
+  }
+ },
+ "recursive_c0": {
+  "2019_21": {
+   "lag1": 0.038,
+   "null_mean": 0.0093,
+   "excess": 0.0287,
+   "p_one_sided": 0.17,
+   "early_ll": 0.65708
+  },
+  "2022_26": {
+   "lag1": 0.0796,
+   "null_mean": 0.0177,
+   "excess": 0.0619,
+   "p_one_sided": 0.001,
+   "early_ll": 0.6203
+  }
+ },
+ "recursive_c0.1": {
+  "2019_21": {
+   "lag1": 0.0176,
+   "null_mean": 0.0012,
+   "excess": 0.0163,
+   "p_one_sided": 0.286,
+   "early_ll": 0.6563
+  },
+  "2022_26": {
+   "lag1": 0.0597,
+   "null_mean": 0.0103,
+   "excess": 0.0494,
+   "p_one_sided": 0.016,
+   "early_ll": 0.61821
+  }
+ },
+ "recursive_c0.2": {
+  "2019_21": {
+   "lag1": -0.0026,
+   "null_mean": -0.0064,
+   "excess": 0.0038,
+   "p_one_sided": 0.434,
+   "early_ll": 0.6562
+  },
+  "2022_26": {
+   "lag1": 0.0399,
+   "null_mean": 0.0032,
+   "excess": 0.0367,
+   "p_one_sided": 0.047,
+   "early_ll": 0.61681
+  }
+ },
+ "recursive_c0.3": {
+  "2019_21": {
+   "lag1": -0.0223,
+   "null_mean": -0.0137,
+   "excess": -0.0087,
+   "p_one_sided": 0.609,
+   "early_ll": 0.65676
+  },
+  "2022_26": {
+   "lag1": 0.0204,
+   "null_mean": -0.0036,
+   "excess": 0.024,
+   "p_one_sided": 0.125,
+   "early_ll": 0.6161
+  }
+ }
+}

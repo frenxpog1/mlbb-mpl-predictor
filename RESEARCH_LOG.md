@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-391: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-405: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -430,6 +430,20 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 389 | Off-season turnover x feedback; persistence by league | No turnover interaction; gain largest for stable rosters; SG early autocorrelation -0.09 | Null / descriptive |
 | 390 | Data check | Nothing new (M8 not started, no S19 yet) | No change |
 | 391 | Meta-review 28 | Next ideas queued | Review |
+| 392 | Does the round-384 effect differ by league? (is MPL SG mean-reverting?) | SG's sign flips by year and there is no pre-2022 SG data to tune on; ID prefers a stronger term (c .2); the pooled c .1 is kept | Null |
+| 393 | Round-384 effect at internationals (MSC / M-series) | Tuning picks c = 0; the frozen c .1 is slightly worse on 2022-26 (9 events) | Null |
+| 394 | Round-384 effect inside the live map model | All maps, c .1: -0.0005 log loss (CI touches 0) | Not significant |
+| 395 | Summary doc update | Rounds 382-394 | Summary doc |
+| 396 | Website research status | 396 rounds, ~296 tests, 12 adopted | No change |
+| 397 | Literature dive 22: rating lag vs genuine form | Short-lived residual autocorrelation calls for an AR(1) innovation term (what round 384 is), not more process noise | Notes only |
+| 398 | Data check | Nothing new (M8 not started) | No change |
+| 399 | Meta-review 29 | Next ideas queued | Review |
+| 400 | Whiteness diagnostic for round 384 | 2019-21 residuals are white at c .1-.2; 2022-26 would need c ~.3 (the effect grew); the frozen c .1 is kept | Diagnostic |
+| 401 | M8 tools readiness | All dry runs pass | No change |
+| 402 | Brainstorm 7: angles beyond team strength | 10 ideas, 7 already tested | Notes only |
+| 403 | Asymmetric / size-dependent version of round 384 | The win/loss asymmetry doesn't replicate; a squared-magnitude version -0.0014 vs round 384, not significant | Null |
+| 404 | Day of the week | 96% of series are Friday-Sunday; a weekend term acts like global shrinkage, not significant | Null |
+| 405 | Data check | Nothing new | No change |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

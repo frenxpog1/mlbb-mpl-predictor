@@ -885,3 +885,17 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-07 22:3xZ R389: residual_turnover.py - turnover interaction c1=0; gain largest for stable rosters; SG negative autocorr; ZIP r761.
 - 2026-12-07 22:3xZ R390: data check, nothing new; ZIP r763.
 - 2026-12-07 22:4xZ R391: meta-review 28, queue R392-399; GitHub rows 377-391 sent; ZIP r765.
+- 2026-12-07 22:4xZ R392: residual_sg.py - SG sign unstable, no train years; ID c .2 hint; keep c .1; ZIP r767.
+- 2026-12-13 14:0xZ R393: intl_r384.py - R384 null at internationals; ZIP r769. (Gap Dec 8-13: session cut off by API errors.)
+- 2026-12-13 14:1xZ R394: live_r384.py - R384 in live map model -0.00046 n.s.; ZIP r771.
+- 2026-12-13 14:1xZ R395: summary doc section rounds 382-394; ZIP r773.
+- 2026-12-13 14:1xZ R396: site research_status v9 (396/296/12); ZIP r775.
+- 2026-12-13 14:2xZ R397: lit dive 23 rating lag (notes/LITERATURE_RATINGLAG_2026-12.md); ZIP r777.
+- 2026-12-13 14:2xZ R398: data check, nothing new; ZIP r779.
+- 2026-12-13 14:2xZ R399: meta-review 29, queue R400-R407; ZIP r781.
+- 2026-12-13 14:3xZ R400: whiteness_r384.py - 2022-26 needs c ~.3 to whiten, 2019-21 c .1-.2; frozen c .1 kept; ZIP r783.
+- 2026-12-13 14:3xZ R401: M8 readiness re-run all pass; ZIP r785.
+- 2026-12-13 14:3xZ R402: brainstorm 7 (notes/BRAINSTORM_R402.md); ZIP r787.
+- 2026-12-13 14:3xZ R403: residual_asym.py - no variant beats R384 (k=2 hint n.s.); ZIP r789.
+- 2026-12-13 14:3xZ R404: day_of_week.py null (96% Fri-Sun); ZIP r791.
+- 2026-12-13 14:3xZ R405-406: data check nothing new; GitHub rows 392-405 sent; ZIP r793.

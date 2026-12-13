@@ -3003,3 +3003,130 @@ Queue: R392 SG mean-reversion (league-sign term tuned 2019-21 only; watch item i
 (early Swiss/group series, MSC/M-series), R394 R384 inside the live map model (series-level residual as a G1 prior
 shift), R395 summary doc section 382-394, R396 site research_status v9, R397 lit dive 23 (rating lag vs genuine form,
 "hot hand" in rating systems), R398 data check (Dec 12+ items), R399 meta-review 29.
+
+## 437. Round 392: league-specific sign of the R384 feedback (residual_sg.py) NULL for SG
+
+Per-league c tuned on 2019-21 (grid -.3..+.3), scored on early series 2022-26 (tournament bootstrap).
+- MPL SG has no 2019-21 data (league starts 2022 in our set), so no SG-specific c can be tuned honestly; it falls back
+  to the pooled .1. SG early lag-1 autocorrelation by year: 2022 -.24, 2023 +.12, 2024 -.04, 2025 -.23, 2026 +.02.
+  The sign flips, so it is not a stable mean-reversion pattern. Pre-registration rule (negative c on 2019-21 AND same
+  sign on 2022-26) cannot be met: no SG watch item.
+- ID tunes to c .2 on 2019-21: -0.0062 vs base, -0.0028 vs pooled c .1 (CI excl 0). MY and PH tune to .1 (= pooled).
+  Per-league c overall vs pooled: -0.0007 (CI -0.0014..-0.0000), driven by ID alone.
+- On 2022-26 every league except SG would have liked c .3 (descriptive only, test-set choice): the frozen c .1 is
+  conservative, not overfit.
+- ID/MY/PH autocorrelation positive in 13 of 15 league-years 2022-26 (excluding SG).
+Decision: keep the single frozen c .1 for all leagues (one hypothesis, no per-league forking). Note the ID c .2 hint in
+the watch list as secondary, unscored.
+
+## 438. Round 393: R384 early residual feedback at internationals (intl_r384.py) NULL
+
+Walk-forward intl series odds from the R93 NL engine (pooled k32, regress .9, k_off 16). Residuals per team inside each
+MSC/M event; early = either team < 3 (or < 5) series in the event. Train 2019-21: 198 series; test 2022-26: 394 series in
+9 events.
+- c tuned on intl 2019-21: 0 for both E=3 and E=5 (no gain in training).
+- Frozen domestic c .1 on 2022-26: all +0.0003 (E3) / +0.0005 (E5), early slice +0.0013 / +0.0011; one-sided p .61-.74.
+The effect does not travel to internationals (also consistent with R83-84: intl Elo already over-reacts inside an
+event). No M8 watch item; R384 stays domestic-only (S19).
+
+## 439. Round 394: R384 inside a live map model (live_r384.py) same sign, not significant
+
+Map rows from map winners (2019-21 train 2,874 maps, 2022-26 test 6,088). Baseline live map model = pre-series map chance
+(inverted from the ensemble series p) + 0.15 * score difference (tuned 2019-21). Draft/stomp terms left out (orthogonal
+to pre-series strength, R143/R354).
+- G1 only: c .2 tuned, -0.0003 all maps (CI spans 0), early maps -0.0009.
+- All maps: c .1 tuned (= frozen domestic c), -0.00046 all maps (CI -0.0009..+0.00004), early maps -0.0013 (CI spans 0).
+Applying the nudge at every map beats G1 only, so the score state does not fully absorb it, but the gain is too small
+to call. No live-tool change; when R384 is scored on S19 (watch_first5.py), the live map slice can be added later.
+
+## 440. Round 395: summary doc section "Update, rounds 382-394"
+
+Plain-language section added to the summary doc (R384 candidate, pre-registration, stress tests R386-R394, data status,
+session gap Dec 8-13, scoreboard unchanged). Next anchor: its last paragraph.
+
+## 441. Round 396: showcase site research_status v9
+
+datasets/research_status -> v9: 396 rounds, ~296 tests (+7: R384, R386, R388, R389, R392, R393, R394), 12 adopted,
+next event M8 (Dec 17). CSV in site_r396/research_status.csv.
+
+## 442. Round 397: literature dive 23, rating lag vs genuine form (notes/LITERATURE_RATINGLAG_2026-12.md)
+
+Kalman innovation-whiteness tuning, coloured process noise (arXiv 2604.21644), score-driven ratings, hot-hand studies.
+Positive lag-1 innovation autocorrelation = filter too slow OR coloured noise; when short-lived (lag-1 only, R386) the
+right fix is an AR(1) innovation term = R384, not a bigger Q (R22/R359/R388 nulls agree). Nothing new to test; queued a
+whiteness diagnostic (R400: lag-1 autocorr of R384-adjusted residuals at c .1 vs .3, diagnostic only).
+
+## 443. Round 398: data check (2026-12-13 14:18Z), nothing new
+
+MLBBHub /events/m8: matches [], results_published False. Hub seasons 17-18 only. mlbb.io: second distinct update
+(created 2026-12-12 20:04Z) saved as ranked_snapshots/2026-12-13.csv. Newest data-thread ZIP still r142. Web: no M8
+wildcard or Swiss draw published (format only: 10-team wildcard Bangkok from Dec 17, 16-team Swiss Jan 3-10).
+M8 self-wake Dec 17 01:00Z stays as is.
+
+## 444. Round 399: meta-review 29
+
+R392-R398: 3 tests (R392 SG sign null, R393 internationals null, R394 live map same sign n.s.), summary doc 382-394,
+site v9, lit dive 23 (R384 = AR(1) innovation fix; nothing new), data check (nothing new). Scoreboard unchanged
+(pre 65.5, live series 71.7, live map 62.8). R384 remains the only open candidate, frozen for S19 (domestic).
+Queue: R400 whiteness diagnostic (lag-1 autocorr of R384-adjusted early residuals at c .1/.2/.3, diagnostic only),
+R401 M8 readiness re-run before Dec 17, R402 brainstorm 7 (non-strength angles; duplicate check), R403-R404 top two,
+R405 data check Dec 16+, R406 GitHub rows 392-405, R407 meta-review 30.
+
+## 445. Round 400: whiteness diagnostic for R384 (whiteness_r384.py) DIAGNOSTIC
+
+Lag-1 autocorrelation of each team's consecutive early-series residuals after the R384 nudge, minus a within-team
+permutation null (1000 reps). Excess autocorrelation / p / early-series LL:
+| c | 2019-21 | 2022-26 |
+|---|---|---|
+| 0 | +.029 / .17 / .6571 | +.062 / .001 / .6203 |
+| .1 | +.016 / .28 / .6564 | +.050 / .015 / .6182 |
+| .2 | +.004 / .43 / .6565 | +.037 / .047 / .6168 |
+| .3 | -.008 / .60 / .6573 | +.025 / .12 / .6160 |
+- In 2019-21 (the tuning years) the autocorrelation was small and c .1-.2 already whitens it; in 2022-26 it is twice as
+  strong and only c ~.3 whitens it (and gives the best early LL). The effect has grown over time, so the frozen c .1 is
+  conservative for current seasons.
+- Recursive feedback (residuals of the adjusted prediction) = plain feedback to 4 decimals.
+Diagnostic only: c stays frozen at .1 for the S19 test (changing it now would use the test years). If R384 passes on
+S19, re-tune c on 2022-26+S19 before any adoption.
+
+## 446. Round 401: M8 readiness re-run (2026-12-13), all pass
+
+On snapshot mac_update_2026-12-06b: m8_model.py reproduces m8_teams.csv / m8_matrix.csv byte for byte (6 LOW-confidence
+teams still unrated, rosters blank); m8_sim.py runs (3,000-sim check; shipped 20,000-sim m8_sim.csv restored);
+m8_score.py reports no M8 series yet (expected); dryrun_m7.py pick-log scorer runs; m8_live.py --replay on an S18 hub
+Bo5 walks map by map with draft and exact-score odds; watch_first5.py (R364 + R384 items) and score_preregistered.py
+report not enough data. frenx_vs_model copies of live/draft/M8 tools identical. No fixes needed.
+
+## 447. Round 402: brainstorm 7, non-strength angles (notes/BRAINSTORM_R402.md)
+
+10 ideas; 7 duplicates (fatigue R69, same-day waves R201-207, rest R4, slot R163, patches R6/R9/R160/R340, side
+R109/R179/R340, stakes R178, Bo5/7 states R251). Picks: R403 asymmetric / magnitude-dependent R384 feedback, R404 day
+of week. Parked: surprise weighted by opponent rating certainty (needs per-team variance output).
+
+## 448. Round 403: asymmetric / magnitude-dependent R384 feedback (residual_asym.py) NULL vs R384
+
+Each team's own last residual r enters through f(r); tuned 2019-21, scored on 918 early series 2022-26.
+- (a) sign split: 2019-21 picks positive surprises only (c_pos .3, c_neg 0): -0.0028 vs base (CI spans 0), -0.0007 vs
+  R384 (n.s.). On 2022-26 the best split is symmetric (.3/.3), so the asymmetry does not replicate.
+- (b) magnitude power: c .3, k 2 (big surprises weigh more): -0.0034 vs base (CI just excl 0), -0.0014 vs R384
+  (CI -0.0028..+0.0002). Best hint of the three, but ~60 variants were searched.
+- (c) big vs small split: big .1 / small .2: +0.0001 vs R384.
+Nothing beats the frozen R384 reliably; R384 unchanged. The k=2 hint and R400's c ~.3 point the same way (stronger
+feedback on current data); revisit only if R384 passes on S19.
+
+## 449. Round 404: day of week (day_of_week.py) NULL
+
+95.6% of domestic series 2019-26 are played Fri-Sun (Fri 798, Sat 1,371, Sun 1,170; Mon-Thu 153), so "weekend vs weekday"
+is not a usable split. Favourites: Fri won 65.7% vs 66.3% predicted (slope .97), Sat 64.6% vs 65.9% (slope .87), Sun
+66.1% vs 67.1% (slope .88); Mon-Thu 67.3% vs 65.1% (n 153).
+Weekend term logit*(1+b*weekend): b -.1 tuned on 2019-21 = an almost global shrink (the R21/R132 overconfidence family);
+2022-26 -0.0007 (CI -0.0023..+0.0010), no league significant. Null; Saturday's lower slope is descriptive only.
+
+## 450. Round 405: data check (2026-12-13 14:37Z), nothing new
+
+MLBBHub /events/m8: 0 matches; newest data-thread ZIP r142; mlbb.io snapshots unchanged since 12-13.
+
+## 451. Round 406: GitHub rows 392-405
+
+github_publish/research_rows_392-405.md written and sent to the GitHub mirror thread (safe files: residual_sg, intl_r384,
+live_r384, whiteness_r384, residual_asym, day_of_week + outputs; BRAINSTORM_R402, LITERATURE_RATINGLAG_2026-12).

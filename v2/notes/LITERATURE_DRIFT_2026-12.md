@@ -1,34 +1,24 @@
-# Literature dive 9: forecasting under concept drift (round 249, 2026-12-07)
+# Literature dive 28 (round 459, 2026-12-13): in-season rating drift and over-reaction relative to priors
 
-Question: do sports/esports methods for non-stationary strength suggest anything we have not tested?
+Question: what does the literature say about ratings drifting away from pre-season priors during a season, and is
+there an idea R441-458 has not covered?
 
-## Sources read
-- Bayesian weighted discrete-time dynamic models for football (arXiv 2508.05891). Each team and period gets its own
-  precision for borrowing from the previous period (commensurate prior, spike-and-slab hyperprior), so a team
-  "carries" last period only as far as the data justify. Gains vs fixed random-walk dynamics are small and mixed
-  (Brier usually within 0.01, RPS a few thousandths), one season of evaluation.
-- Adaptive Glicko-2 for football (arXiv 2607.01722). Fixed "structural shocks" to rating/RD/volatility at season starts
-  and transfer windows: shocks alone improve Brier by 0.33%; most of the 4% gain is home advantage and margin.
-  Market still better. Same idea as our Kalman season-variance bump (adopted in research candidate, R7) and
-  EB-Kalman (R2).
-- Changepoint detection in player metrics (arXiv 2510.25961). Likelihood-ratio changepoint + split-sample check;
-  controls false alarms but shows no forecasting gain.
-- Late patches in LoL Worlds (arXiv 2610.07427), Nerfs/buffs impact (WPI LoL crawler): patches move hero win rates,
-  which our hero-form term already follows (R14, R160).
+| Source | Finding | Our rounds | Status |
+|---|---|---|---|
+| KenPom, "Preseason ratings: why weight?" (kenpom.com/blog/preseason-ratings-why-weight/, also ?p=354) | blending the preseason rating back in improves predictions through the whole season, with a weight that shrinks but stays above zero | A441 (R441-448): 10% from series 10; R447 weight curve | covered (this is A441) |
+| Lopez, Matthews & Baumer, "How often does the best team win?" (arXiv 1701.05976, AoAS 2018) | state-space team strengths with season-to-season autoregression; between-season carry-over differs by sport | EB-Kalman, S2, persistence (round 1: PH/ID .97) | covered |
+| NFL preseason results and the betting market (Yahoo/Ringer coverage of research) | even preseason games carry signal markets underweight | not applicable (MLBB has no preseason games) | n/a |
+| Soccer odds over-reaction (Kurz-Kim? JQAS 2019 "Profiting from overreaction in soccer betting odds"; LSE eprint 115490); NBA/NFL market studies (J. Sports Econ 9(5) 2008; NBER f92072) | markets over-react to recent results, especially streaks | R384 found the opposite early (models under-react, lag-1 +.06); R446 late autocorrelation ~0; momentum vanishes once ratings update (Dec 4 round) | covered, consistent |
+| Stern (1991) NFL point-spread model; Glickman & Stern (1998) | team strength evolves as AR(1) toward a mean between and within seasons | A441 is an AR(1) pull toward the roster prior (mean reversion target = prior) | covered |
 
-## Compared with what we tested
-| Idea | Our test | Result |
-|---|---|---|
-| Season-start variance bump / structural shock | Kalman bump (2026-12-04), EB-Kalman R2, ensemble R3 | adopted as ensemble member; small gain |
-| Fixed exponential forgetting / decay | A2, R2, R54 memory lengths, R218 grid averaging | flat |
-| Meta/patch change detection | R6 JS-divergence detector, R9/R160 patches | null |
-| Uncertainty-scaled updates | R157 | null |
-| Transfer-informed priors | R87-R89 | n.s. |
+## Possibly new
+- **Anchor strength by prior certainty.** In a Bayesian reading, the pull toward the prior should be stronger when the
+  prior is more certain (stable roster, many carried players) and weaker for rebuilt teams. R389 tested turnover only
+  for R384. Queued **R466**: A441 gain split by roster continuity (share of carried players) and a w that scales with
+  it, tuned 2019-21. Research only; A441 stays frozen.
 
-## Untested (queued)
-1. Per-team two-regime season start: each team-season starts as a mixture of "same team" (carried rating) and "new
-   team" (league-mean prior); the mixture weight is updated by the team's first results (and roster retention as a
-   prior). This is the discrete version of the per-team commensurate prior. It targets the gap found in R213 (returning
-   teams' first 5-10 series). Queue as R255.
-
-Nothing else is new: the literature's gains come from shocks/home advantage/margin, all already tested here.
+Sources: https://kenpom.com/blog/preseason-ratings-why-weight/ , https://kenpom.com/blog/?p=354 ,
+https://ar5iv.labs.arxiv.org/html/1701.05976 , https://www.degruyterbrill.com/document/doi/10.1515/jqas-2019-0009/pdf ,
+https://researchonline.lse.ac.uk/id/eprint/115490 , https://ideas.repec.org/a/sae/jospec/v9y2008i5p488-503.html ,
+https://conference.nber.org/conf_papers/f92072/f92072.pdf ,
+https://au.sports.yahoo.com/want-to-beat-vegas-dont-ignore-nfl-preseason-results-175804061.html

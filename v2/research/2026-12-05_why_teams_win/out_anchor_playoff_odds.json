@@ -1,0 +1,297 @@
+{
+ "brier_q_a441_minus_s4": {
+  "n_seasons": 21,
+  "diff": -0.0001,
+  "ci": [
+   -0.0017,
+   0.0014
+  ],
+  "better": 10,
+  "worse": 10
+ },
+ "spearman_a441_minus_s4": {
+  "n_seasons": 21,
+  "diff": -0.0022,
+  "ci": [
+   -0.0136,
+   0.007
+  ],
+  "better": 1,
+  "worse": 1
+ },
+ "seasons": {
+  "MPL/Indonesia/Season 10": {
+   "n_teams": 8,
+   "cut": 41,
+   "n_left": 15,
+   "s4": {
+    "brier_q": 0.1403,
+    "spearman": 0.833
+   },
+   "a441": {
+    "brier_q": 0.1446,
+    "spearman": 0.738
+   }
+  },
+  "MPL/Indonesia/Season 11": {
+   "n_teams": 8,
+   "cut": 39,
+   "n_left": 17,
+   "s4": {
+    "brier_q": 0.0832,
+    "spearman": 0.952
+   },
+   "a441": {
+    "brier_q": 0.0827,
+    "spearman": 0.952
+   }
+  },
+  "MPL/Indonesia/Season 12": {
+   "n_teams": 10,
+   "cut": 46,
+   "n_left": 26,
+   "s4": {
+    "brier_q": 0.1251,
+    "spearman": 0.83
+   },
+   "a441": {
+    "brier_q": 0.1238,
+    "spearman": 0.879
+   }
+  },
+  "MPL/Indonesia/Season 13": {
+   "n_teams": 9,
+   "cut": 45,
+   "n_left": 27,
+   "s4": {
+    "brier_q": 0.125,
+    "spearman": 0.867
+   },
+   "a441": {
+    "brier_q": 0.1263,
+    "spearman": 0.867
+   }
+  },
+  "MPL/Indonesia/Season 14": {
+   "n_teams": 9,
+   "cut": 45,
+   "n_left": 27,
+   "s4": {
+    "brier_q": 0.0459,
+    "spearman": 0.983
+   },
+   "a441": {
+    "brier_q": 0.0489,
+    "spearman": 0.983
+   }
+  },
+  "MPL/Indonesia/Season 15": {
+   "n_teams": 9,
+   "cut": 45,
+   "n_left": 27,
+   "s4": {
+    "brier_q": 0.065,
+    "spearman": 0.867
+   },
+   "a441": {
+    "brier_q": 0.0637,
+    "spearman": 0.867
+   }
+  },
+  "MPL/Indonesia/Season 16": {
+   "n_teams": 9,
+   "cut": 45,
+   "n_left": 27,
+   "s4": {
+    "brier_q": 0.127,
+    "spearman": 0.95
+   },
+   "a441": {
+    "brier_q": 0.1353,
+    "spearman": 0.95
+   }
+  },
+  "MPL/Indonesia/Season 18": {
+   "n_teams": 9,
+   "cut": 47,
+   "n_left": 25,
+   "s4": {
+    "brier_q": 0.0449,
+    "spearman": 0.983
+   },
+   "a441": {
+    "brier_q": 0.0383,
+    "spearman": 0.983
+   }
+  },
+  "MPL/Malaysia/Season 10": {
+   "n_teams": 10,
+   "cut": 50,
+   "n_left": 15,
+   "s4": {
+    "brier_q": 0.0026,
+    "spearman": 0.927
+   },
+   "a441": {
+    "brier_q": 0.0031,
+    "spearman": 0.927
+   }
+  },
+  "MPL/Malaysia/Season 17": {
+   "n_teams": 8,
+   "cut": 40,
+   "n_left": 16,
+   "s4": {
+    "brier_q": 0.0229,
+    "spearman": 0.929
+   },
+   "a441": {
+    "brier_q": 0.0252,
+    "spearman": 0.929
+   }
+  },
+  "MPL/Malaysia/Season 18": {
+   "n_teams": 8,
+   "cut": 41,
+   "n_left": 15,
+   "s4": {
+    "brier_q": 0.0008,
+    "spearman": 0.976
+   },
+   "a441": {
+    "brier_q": 0.0009,
+    "spearman": 0.976
+   }
+  },
+  "MPL/Malaysia/Season 9": {
+   "n_teams": 10,
+   "cut": 50,
+   "n_left": 15,
+   "s4": {
+    "brier_q": 0.0307,
+    "spearman": 0.915
+   },
+   "a441": {
+    "brier_q": 0.0285,
+    "spearman": 0.915
+   }
+  },
+  "MPL/Philippines/Season 10": {
+   "n_teams": 8,
+   "cut": 41,
+   "n_left": 15,
+   "s4": {
+    "brier_q": 0.0,
+    "spearman": 0.738
+   },
+   "a441": {
+    "brier_q": 0.0,
+    "spearman": 0.738
+   }
+  },
+  "MPL/Philippines/Season 11": {
+   "n_teams": 8,
+   "cut": 40,
+   "n_left": 16,
+   "s4": {
+    "brier_q": 0.0826,
+    "spearman": 0.976
+   },
+   "a441": {
+    "brier_q": 0.0812,
+    "spearman": 0.976
+   }
+  },
+  "MPL/Philippines/Season 12": {
+   "n_teams": 8,
+   "cut": 40,
+   "n_left": 16,
+   "s4": {
+    "brier_q": 0.0037,
+    "spearman": 0.738
+   },
+   "a441": {
+    "brier_q": 0.0038,
+    "spearman": 0.738
+   }
+  },
+  "MPL/Philippines/Season 13": {
+   "n_teams": 8,
+   "cut": 40,
+   "n_left": 16,
+   "s4": {
+    "brier_q": 0.0003,
+    "spearman": 0.976
+   },
+   "a441": {
+    "brier_q": 0.0002,
+    "spearman": 0.976
+   }
+  },
+  "MPL/Philippines/Season 14": {
+   "n_teams": 8,
+   "cut": 41,
+   "n_left": 15,
+   "s4": {
+    "brier_q": 0.0485,
+    "spearman": 0.976
+   },
+   "a441": {
+    "brier_q": 0.0543,
+    "spearman": 0.976
+   }
+  },
+  "MPL/Philippines/Season 15": {
+   "n_teams": 8,
+   "cut": 40,
+   "n_left": 16,
+   "s4": {
+    "brier_q": 0.075,
+    "spearman": 0.929
+   },
+   "a441": {
+    "brier_q": 0.0747,
+    "spearman": 0.929
+   }
+  },
+  "MPL/Philippines/Season 16": {
+   "n_teams": 8,
+   "cut": 38,
+   "n_left": 18,
+   "s4": {
+    "brier_q": 0.1648,
+    "spearman": 0.881
+   },
+   "a441": {
+    "brier_q": 0.158,
+    "spearman": 0.881
+   }
+  },
+  "MPL/Philippines/Season 17": {
+   "n_teams": 8,
+   "cut": 42,
+   "n_left": 14,
+   "s4": {
+    "brier_q": 0.038,
+    "spearman": 1.0
+   },
+   "a441": {
+    "brier_q": 0.0303,
+    "spearman": 1.0
+   }
+  },
+  "MPL/Philippines/Season 18": {
+   "n_teams": 8,
+   "cut": 40,
+   "n_left": 16,
+   "s4": {
+    "brier_q": 0.0029,
+    "spearman": 0.976
+   },
+   "a441": {
+    "brier_q": 0.003,
+    "spearman": 0.976
+   }
+  }
+ }
+}

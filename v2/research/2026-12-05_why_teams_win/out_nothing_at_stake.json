@@ -1,0 +1,48 @@
+{
+ "n_series_tagged": 1471,
+ "seasons_skipped": 3,
+ "tag_counts": {
+  "live": 2502,
+  "clin": 372,
+  "elim": 68
+ },
+ "one_dead": {
+  "n": 182,
+  "mean_resid": -0.0202,
+  "ci": [
+   -0.0876,
+   0.0467
+  ]
+ },
+ "eliminated_vs_live": {
+  "n": 22,
+  "mean_resid": 0.0589,
+  "ci": [
+   -0.1622,
+   0.2811
+  ]
+ },
+ "clinched_vs_live": {
+  "n": 160,
+  "mean_resid": -0.031,
+  "ci": [
+   -0.098,
+   0.0325
+  ]
+ },
+ "one_dead_acc": {
+  "model": 0.7088
+ },
+ "cv_shift_dll": 0.00437,
+ "full_sample_shift": -0.1,
+ "both_dead": {
+  "n": 129,
+  "model_acc": 0.6202,
+  "mean_abs_resid": 0.444
+ },
+ "both_live": {
+  "n": 1160,
+  "model_acc": 0.6681,
+  "mean_abs_resid": 0.4315
+ }
+}

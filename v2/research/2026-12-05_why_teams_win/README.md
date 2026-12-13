@@ -3435,3 +3435,84 @@ needed; the half-shrink diagnostic is moot (and equals R426's weight 0.5, which 
 ## 492. Round 450: GitHub rows 437-449
 - /mnt/project-files/github_publish/research_rows_437-449.md sent to the GitHub thread (413/416/430 pending).
 
+## 493. Round 451: summary doc update, rounds 438-450
+- Section "Update, rounds 438-450" added (S19 dry run, lit 27, A441 anchor, combined season view). Scoreboard unchanged.
+
+## 494. Round 452: site research_status v11
+- Showcase site dataset research_status -> v11 (452 rounds, ~316 tests, 12 adopted; open: S4 and A441 pre-registered for S19). CSV site_r452/research_status.csv.
+
+## 495. Round 453: brainstorm 10 (notes/BRAINSTORM_R453.md)
+- Next: R455 is the 5-9 series hole noise, R456 better prior inside the anchor (EB-Kalman start mean, S2 memory blend), R457 anchor in late-season playoff odds; then R454 meta-review 35. Dropped: SG/MDL anchor. January transfers refresh stays with the January data check.
+
+## 496. Round 455: the 5-9 series hole (gap_5_9.py) REAL, not noise
+- Anchor w .1 on the 5-9 slice slightly hurts in both periods (2019-21 +0.0024, 2022-26 +0.0009, both n.s.).
+- Bootstrapping the R447 bucket fit on 2019-21 (200 tournament resamples): 5-9 gets w 0 in 82% of resamples (mean w .01), 15+ in 96% (mean .003), while 0-4 (mean .21) and 10-14 (mean .20) almost never get 0. The zigzag is stable, not noise.
+- On 5-9 S4 = S12 exactly (R384 is off from 5 series on), and S12 / S1 / S2 are all slightly worse than the ensemble there (+0.0015 / +0.0010 / +0.0005, n.s.).
+- Reading: the pre-season prior is informative at the very start and again around series 10-14, but not at 5-9 or 15+. Open question for R458: what happens at 10-14 (second round-robin leg / rematches, mid-season break, patches, roster changes)? A441 stays frozen (its k 10 start fits this shape).
+
+## 497. Round 456: which prior inside the anchor? (anchor_prior.py) A441's prior is best or tied
+- Late series, anchor form frozen (w .1 from 10 series); dLL vs S4, 2019-21 / 2022-26:
+  - TP transfer-filled pooled engine (A441): -0.0027 / -0.0068 (2022-26 CI excl 0)
+  - plain pooled engine: -0.0024 / -0.0067
+  - previous edition's final rating of the same team name: -0.0025 / -0.0060
+  - TP with regress .7: -0.0023 / -0.0056
+  - own-league engine (regress .7): -0.0017 / -0.0055
+- Every reasonable roster/team prior works; the pooled player-carry prior with light regression (A441) is best. EB-Kalman and two-season-memory priors skipped (not cheaply exposed). A441 unchanged.
+
+## 498. Round 457: A441 in late-season playoff odds (anchor_playoff_odds.py) No change
+- 21 MPL PH/ID/MY regular seasons 2022-26, simulated from the point where both teams have 10+ series (earlier results fixed), 20,000 runs, A441-anchored vs S4 probabilities.
+- Playoff-qualification Brier -0.0001 (CI -0.0017..+0.0014; lower in 10, higher in 10 seasons); Spearman of final wins -0.002 (CI -0.014..+0.007; the json 'better/worse' counts for Spearman are sign-reversed, 1 and 1 seasons differ).
+- Reading: by the time the anchor switches on, the table is mostly decided; its per-series gain does not move playoff odds. Diagnostic only.
+
+## 499. Round 458: why does the prior help at 10-14 series? (anchor_why.py) Not explained by schedule tags
+- 2019-26, n >= 5. Anchor dLL vs S4: 5-9 +0.0014 (n 1,184), 10-14 -0.0065 (CI excl 0, n 752), 15+ -0.0014 (n 172). Results fall on the prior's side of S4 at 10-14 (toward-prior +0.046), not at 5-9 (-0.009).
+- The 10-14 gain is present in every subset: rematches (-0.0061, CI excl 0) and first meetings (-0.0097), long gaps (-0.0079) and none (-0.0061, CI excl 0), after a patch (-0.0073, CI excl 0) and without (-0.0062, CI excl 0), regular (-0.0061, CI excl 0) and playoff (-0.0096, CI excl 0). At 5-9 none of the subsets show a gain.
+- Reading: no schedule, break or patch story. Simplest account: by 10-14 series S4 has drifted furthest from the roster prior on first-half results (the anchor pulls back), while at 5-9 the drift is still small. Left as an open description; A441 unchanged.
+
+## 500. Round 454: meta-review 35
+- Rounds 449-458 characterised the S4 + A441 pair: combined -0.0045 LL vs ensemble on 2022-26 (R449). The prior is useful at 0-4 and 10-14 series but not at 5-9 or 15+, a stable shape (R455) that schedule, breaks and patches don't explain (R458). A441's roster prior is the best of five (R456). No effect on late playoff odds (R457).
+- Scoreboard unchanged; both items await S19.
+- Queue: R459 lit dive 28 (in-season rating drift / over-reaction vs priors), R461 smoke test of reproduce_scoreboard + watch scripts on the current snapshot, R462 internal case study notes/CASE_STUDY_A441.md (learning path, not GitHub until January), R463 brainstorm 11, R464 meta-review 36. R460 = the scheduled R416 data check (Dec 16 00:30Z); R413 M8 day 1 (Dec 17 01:00Z) unchanged.
+
+## 501. Round 465 (Frenx's idea): do teams with nothing at stake play differently? (nothing_at_stake.py) No measurable effect
+- Fact check: in our Liquipedia snapshot (to Dec 6) Team Falcons Academy won MDL PH Season 8 (final 4-1 vs Team Fuego, Oct 30) with no forfeit or disqualification recorded. A disqualification after the snapshot, or in another event, can't be checked from here yet.
+- MPL PH/ID/MY regular seasons 2019-26: each team tagged before every series as eliminated / clinched / live from results so far and the remaining schedule (series wins only, approximate).
+- 182 series with exactly one team out of contention: that team won 2.0 points less often than the model said (CI -8.8..+4.7), n.s. Eliminated teams (n 22): +5.9 points (CI -16..+28). Clinched teams (n 160): -3.1 (CI -9.8..+3.3). A cross-validated shift for "nothing at stake" makes log loss worse (+0.0044).
+- Dead-rubber series (both teams decided, n 129) are a little less predictable (model right 62.0% vs 66.8% when both are live, n.s. at this size).
+- Verdict: no usable effect in MPL. Eliminated-team samples are tiny because most teams qualify (6 of 8 or 8 of 9). MDL and the Falcons case need newer data.
+
+## 502. Round 459: literature dive 28, in-season drift vs priors (notes/LITERATURE_DRIFT_2026-12.md)
+- KenPom's preseason-weight finding is A441; state-space AR(1) strength (Lopez-Matthews-Baumer, Glickman-Stern) covered by EB-Kalman/S2/A441; market over-reaction studies agree with our R384/R446 findings (no late over-reaction in our models).
+- One idea queued: R466 anchor strength by prior certainty (roster continuity), research only.
+
+## 503. Round 461: smoke test of the S19 scorers
+- reproduce_scoreboard.py: csv identical, no mismatches (20 s). watch_first5.py --after 2026-12-07: every key incl. s4, s4_live, a441, a441_live "not enough data yet" (6 s). watch_score.py: n_test 0 (7 s). score_preregistered.py: 11 items "not enough data yet", international variants via picks/m8_score.py (5 s).
+- Only snag: score_preregistered.py fails under python -I (common.py not on the path); runbook now says how to run it. No code changes.
+
+## 504. Round 466: anchor strength by roster continuity (anchor_continuity.py) Null
+- Continuity = share of a team's first-series roster with a carried rating (test mean .72; 2019-21 tercile cuts .6/.8). A441 late gain by the lower continuity of the two teams, 2022-26: low -0.0098, mid -0.0059, high -0.0062 (only high CI excl 0, largest n); 2019-21 shows no clear order either.
+- Split weights tuned 2019-21 (w .1 low/mid, .25 high): test -0.0099 vs S4, but a uniform w .25 does better (-0.0128) and the split is worse than it (+0.0030, n.s.). So continuity is not what matters; the test years simply like a larger w than 2019-21 chose.
+- A441 stays frozen at w .1 (choosing w on 2022-26 would be peeking); noted that the frozen weight may be conservative, which S19-S21 will show.
+
+## 505. Round 462: internal case study notes/CASE_STUDY_A441.md
+- Learning-path case study for the anchor (idea from KenPom, test design, alternative explanations, 5-9 hole, pre-registration, power, exercises with checked answers). Pointer in notes/LEARNING_PATH_DRAFT.md. Internal until January.
+
+## 506. Round 463: brainstorm 11
+notes/BRAINSTORM_R463.md. Next: R467 MDL anchor replication (out-of-domain check of A441's idea), R468 A441b
+(w .25) exploratory watch key, R469 M8 scoring list, then R464 meta-review 36.
+
+## 507. Round 467: MDL anchor replication (mdl_anchor.py, out_mdl_anchor.json)
+Out-of-domain check of A441 on MDL ID/PH: frozen w .1 from 10 series hurts late series +0.0029 LL (CI +0.00001..
++0.0062, n 193); tuned w .5 worse (+0.023). MDL Elo keeps little across seasons (regress .3), so the start prior is
+uninformative there. Anchor = league-specific roster information, not a general rating fix; A441 unchanged.
+
+## 508. Round 468: exploratory watch key a441b (tools/watch_first5.py)
+Anchor w .25, reported beside frozen A441, never a pass criterion (chosen after seeing 2022-26). Pseudo 2026 -0.0144
+vs S4 (p .11, not a test). PREREGISTERED_S19.md exploratory appendix + WATCHLIST_READINESS row.
+
+## 509. Round 469: notes/M8_SCORING_LIST.md
+One-page list of M8-scorable items (commands, min n) and domestic-only items that are N/A at M8. Scripts verified.
+
+## 510. Round 464: meta-review 36
+0 adopted since R454; scoreboard unchanged. GitHub rows 450-469 sent. Queue R470 summary doc, R471 site v12, R472 lit
+dive 29 transportability, R473 brainstorm 12, R474 prior carry by league-year, R475 meta-review 37.

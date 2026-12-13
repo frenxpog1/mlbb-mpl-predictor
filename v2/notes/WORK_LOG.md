@@ -940,3 +940,21 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-13 16:3xZ R445: meta-review 34; ZIP r871.
 - 2026-12-13 16:4xZ R449: season_view.py combined -0.0045; ZIP r873.
 - 2026-12-13 16:4xZ R450: GitHub rows 437-449; ZIP r875.
+- 2026-12-13 16:4xZ R451: summary doc 438-450; ZIP r877.
+- 2026-12-13 16:5xZ R452: site research_status v11; ZIP r879.
+- 2026-12-13 16:5xZ R453: brainstorm 10; ZIP r881.
+- 2026-12-13 16:5xZ R455: gap_5_9.py hole is real; R458 queued; ZIP r883.
+- 2026-12-13 17:0xZ R456: anchor_prior.py, A441 prior best/tied; ZIP r885.
+- 2026-12-13 17:0xZ R457: anchor_playoff_odds.py null; ZIP r887.
+- 2026-12-13 17:0xZ R458: anchor_why.py no tag explains 10-14; ZIP r889.
+- 2026-12-13 17:0xZ R454: meta-review 35; ZIP r891.
+- 2026-12-13 17:1xZ R465: nothing_at_stake.py null (Frenx idea); ZIP r893.
+- 2026-12-13 17:1xZ R459: lit dive 28 drift; R466 queued; ZIP r895.
+- 2026-12-13 17:1xZ R461: scorer smoke test ok; ZIP r897.
+- 2026-12-13 17:2xZ R466: anchor_continuity.py null; ZIP r899.
+- 2026-12-13 17:2xZ R462: CASE_STUDY_A441.md (internal); ZIP r901.
+- 2026-12-13 17:2xZ R463: brainstorm 11 (notes/BRAINSTORM_R463.md); next R467-469; ZIP r903.
+- 2026-12-13 17:3xZ R467: mdl_anchor.py - anchor does not replicate on MDL (+0.0029 LL late, n 193); ZIP r905.
+- 2026-12-13 17:3xZ R468: watch_first5 key a441b (exploratory w .25); ZIP r907.
+- 2026-12-13 17:3xZ R469: notes/M8_SCORING_LIST.md; ZIP r909.
+- 2026-12-13 17:3xZ R464: meta-review 36; GitHub rows 450-469 sent; ZIP r911.

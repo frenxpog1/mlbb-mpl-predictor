@@ -77,3 +77,5 @@ all -0.0023 (p .12). Power ~.64 after one year (R411).
 R422 winner's-curse correction: expected true S4 early gain about half the raw (-0.002..-0.005); one-year power .1-.33, two years up to .56, three up to .73. Expect a verdict after 2-3 years of cumulative scoring.
 
 Round 443: watch_first5.py key a441 added. Code-path check on old data (NOT a test; 2026 is inside the evidence period): --pseudo-after 2026-01-01 gives late series vs S4 -0.0077 (p .09, n 154), vs ensemble -0.0095 (p .009). Power ~.46 after one year.
+
+| a441b (exploratory, R468) | tools/watch_first5.py key a441b | late series vs S4, >= 40 series | exploratory only, no pass criterion; pseudo 2026 -0.0144 (p .11, not a test) |

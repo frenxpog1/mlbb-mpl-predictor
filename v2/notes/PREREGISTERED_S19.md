@@ -67,3 +67,10 @@ playoffs), scored vs S4 (and vs the then-default ensemble), tournament bootstrap
 observed effect ~.46 after one year, ~.71 after two, ~.85 after three; winner's curse (best of 15 configs) means the
 real effect is likely smaller. Scorer: tools/watch_first5.py key a441 (R443).
 | A441-live | A441 as live-map prior (r448) | live_anchor.py (md5 57368680...): map chance = inverse of the A441 series p, + 0.15 x score diff (frozen), vs same with S4 prior | 2022-26 late-series maps -0.0021 (CI -0.0033..-0.0008, n 1,956), all maps -0.0007 (CI excl 0); same signal as A441, scored alongside it |
+
+## Exploratory appendix (Round 468, 2026-12-13) - NOT a frozen item
+- **a441b**: anchor weight .25 (instead of A441's .1), from 10 series, otherwise identical. Chosen after seeing that
+  2022-26 test years preferred a larger weight (R466), so it is a forking-path choice: reported next to A441 by
+  tools/watch_first5.py (key a441b) for learning only and never used to call a pass or to adopt anything.
+- Caveat (R467): the anchor idea did not replicate on MDL ID/PH (late series +0.0029 LL worse), so its value depends on
+  an informative pre-season prior.

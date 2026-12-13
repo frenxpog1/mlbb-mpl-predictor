@@ -15,6 +15,7 @@ snapshot, from research/2026-12-05_why_teams_win/: (1) python3 -I rolling_eval.p
 /tmp/r88 && cp /tmp/r88/out_rolling_predictions.csv out_rolling_predictions_transfer_r88.csv (S1); (3) nothing for S2
 (two_season.py is re-run inside season_start_stack.py); then this script. If the transfer csv lacks new sids, s4 says so.
 Round 448 adds key a441_live (A441 as live map prior, late-series maps).
+Round 468 adds EXPLORATORY key a441b (w .25, never a pass criterion).
 Round 443 adds key a441: persistent prior anchor (PREREGISTERED_S19.md A441), late series vs S4 and vs ensemble.
 Round 421 adds key s4_live: S4 as the prior of the simple live map model (live_stack.py, frozen b = 0.15 score coef):
 map log loss on maps of early series (main) and all maps (secondary), S4 prior vs ensemble prior, same PASS rule
@@ -133,4 +134,11 @@ for e in ev:
         if w not in (1, 2): break
         MLA.append(dict(t=r['t'], y=int(w == 1), old=sg(lg(qs) + .15 * sd), new=sg(lg(qa) + .15 * sd))); sd += 1 if w == 1 else -1
 out['a441_live'] = dict(item='A441 as live map prior (frozen), late-series maps vs S4 prior', late_maps=verdict(MLA, 120))
+# Round 468: EXPLORATORY key a441b (w .25). Chosen after seeing 2022-26 (R466: test years liked a larger weight), so it
+# is never a pass criterion; reported only next to the frozen A441. Caveat R467: the anchor did not replicate on MDL.
+anc_b = lambda r: .75 * r['s4'] + .25 * r['pr']
+_vb = verdict([dict(t=r['t'], y=r['y'], old=sg(r['s4']), new=sg(anc_b(r))) for r in VA], 40)
+if 'result' in _vb and _vb['result'] in ('PASS', 'fail'): _vb['result'] = 'exploratory (no pass/fail): ' + _vb['result']
+out['a441b'] = dict(item='EXPLORATORY a441b: anchor w .25 from 10 series, chosen after seeing 2022-26 (R466), never a pass criterion; '
+                    'anchor did not replicate on MDL (R467)', vs_s4=_vb)
 (RD / 'out_watch_first5.json').write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))

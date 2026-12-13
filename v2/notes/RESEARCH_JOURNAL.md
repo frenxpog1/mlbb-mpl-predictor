@@ -1,5 +1,100 @@
 # Research journal (running, newest first)
 
+## Round 464 (2026-12-13): meta-review 36
+Since R454: R459 lit drift (covered), R461 scorer smoke test ok, R462 A441 case study (internal), R463 brainstorm 11,
+R465 nothing-at-stake null, R466 continuity null, R467 anchor does not replicate on MDL, R468 a441b exploratory key,
+R469 M8 scoring list. 0 adopted; scoreboard unchanged (pre 65.5, live series 71.7, live map 62.8). Pre-registered
+pending: S4, S4-live, A441, A441-live (+ older frozen items). R467 narrows A441's claim to leagues with informative
+priors. GitHub rows 450-469 sent (github_publish/research_rows_450-469.md).
+Queue: R470 summary doc 451-469 (anchor mpy6dzx40n6.36313), R471 site research_status v12, R472 lit dive 29
+(external validity / transportability of rating priors across tiers), R473 brainstorm 12, R474 when do priors carry
+(MPL vs MDL regress by league-year, descriptive), R475 meta-review 37. R460 = R416 data check stays on Dec 16 00:30Z;
+R413 M8 day 1 Dec 17.
+
+## Round 469 (2026-12-13): M8 scoring list
+notes/M8_SCORING_LIST.md (copy in frenx_vs_model/): everything M8 can score (pre-match model + variants via m8_score.py,
+after-G1, live model incl. stomp/exact, draft signal at internationals, title TRPS, watch items, Frenx's title pick),
+with commands and what ~67 series can and cannot show; domestic-only items (S4, A441, a441b, R384, frozen S19 items)
+listed as N/A at M8. All referenced scripts exist.
+
+## Round 468 (2026-12-13): A441b exploratory watch key
+tools/watch_first5.py key a441b: anchor w .25 from 10 series, late series vs S4, labelled exploratory (chosen after seeing
+2022-26 in R466, never a pass criterion; R467 caveat: no MDL replication). Its result string never says PASS. Pseudo
+2026 check (not a test): a441b -0.0144 LL vs S4 (p .11), frozen A441 -0.0077 (p .09). Notes added as an exploratory
+appendix in PREREGISTERED_S19.md and a WATCHLIST_READINESS row (copies in frenx_vs_model/). Smoke run ok.
+
+## Round 467 (2026-12-13): MDL out-of-domain check of the anchor - does not replicate
+mdl_anchor.py on liquipedia_extra MDL ID (2020-26) and MDL PH (2023-26), played non-qualifier series. Walk-forward
+series Elo (tuned on MDL ID <2022: k 48, season regress .3, i.e. MDL teams keep little from season to season), prior =
+carried rating at a team's first series of the tournament. Frozen A441 spec (w .1 from 10 series) on test late series
+(n 193): +0.0029 LL worse (CI +0.00001..+0.0062), accuracy 64.3 -> 64.8%; ID +0.0016 (CI spans 0), PH +0.0072. Larger w
+is worse still (w .5, which the small tune set picked, +0.023). Only 193 late series: MDL tournaments are short and
+2025-26 seasons never reach 10 series per team. Reading: the anchor is not a universal rating fix; in MDL, where
+rosters churn and the carried team rating is weak (regress .3), the pre-season prior carries no lasting information.
+In MPL the prior is strong (stable orgs, TP roster prior) - consistent with R446 (anchor = roster info, not a k fix).
+A441 stays pre-registered unchanged; this narrows its claim to leagues with informative priors.
+
+## Round 463 (2026-12-13): brainstorm 11
+Options: M8 prospective items, A441b larger weight, MDL out-of-domain anchor check, data checks. Chosen: R467 MDL
+anchor replication (Elo + start-of-season prior .9/.1 after 10 series, tune MDL ID 2020-21), R468 A441b w .25 as an
+exploratory secondary key only (chosen after seeing 2022-26, never used to call a pass), R469 one-page M8 scoring
+list. Then R464 meta-review 36. Notes: notes/BRAINSTORM_R463.md.
+
+## Round 462 (2026-12-13): A441 case study
+
+notes/CASE_STUDY_A441.md (internal), exercises verified.
+
+## Round 466 (2026-12-13): anchor by continuity
+
+Null: uniform w .25 beats a continuity split; test years prefer larger w than 2019-21 chose. A441 frozen at .1.
+
+## Round 461 (2026-12-13): scorer smoke test
+
+All four scorers run (20/6/7/5 s) and report no data yet; runbook note on running score_preregistered.py.
+
+## Round 459 (2026-12-13): lit dive 28 drift
+
+All covered; queued R466 anchor by roster continuity.
+
+## Round 465 (2026-12-13): nothing at stake (Frenx's idea)
+
+Snapshot shows Falcons Academy won MDL PH S8, no DQ recorded. MPL 2019-26: teams with nothing at stake -2.0 pts vs model
+(n.s., n 182); eliminated n 22 only; CV shift hurts. Dead rubbers slightly less predictable (62.0 vs 66.8%, n.s.). Null.
+
+## Round 454 (2026-12-13): meta-review 35
+
+S4 + A441 fully characterised. Queue R459 lit 28, R461 smoke test, R462 CASE_STUDY_A441 (internal), R463 brainstorm 11,
+R464 meta 36. Scheduled R416 (Dec 16), R413 (Dec 17).
+
+## Round 458 (2026-12-13): why 10-14
+
+Gain at 10-14 holds in every subset (rematch, gap, patch, playoff); none at 5-9. No schedule story. Next R454 meta 35.
+
+## Round 457 (2026-12-13): anchor and playoff odds
+
+No change in late-season playoff odds (Brier -0.0001, Spearman -0.002, 21 seasons). Next R458 why 10-14.
+
+## Round 456 (2026-12-13): anchor prior quality
+
+All five priors help late (-0.0055..-0.0068 on 2022-26); A441's TP prior best/tied. A441 unchanged.
+
+## Round 455 (2026-12-13): 5-9 hole
+
+Real: bucket bootstrap gives w 0 at 5-9 (82%) and 15+ (96%), ~.2 at 0-4 and 10-14. S12 parts slightly worse than ens at
+5-9. Queued R458: what is special about series 10-14 (rematch leg, mid-season break, patches).
+
+## Round 453 (2026-12-13): brainstorm 10
+
+Next R455 5-9 hole, R456 anchor prior quality, R457 late playoff odds, R454 meta-review 35.
+
+## Round 452 (2026-12-13): site v11
+
+research_status v11 (452/316/12).
+
+## Round 451 (2026-12-13): summary doc 438-450
+
+Section added.
+
 ## Round 450 (2026-12-13): GitHub rows 437-449
 
 Sent research_rows_437-449.md.

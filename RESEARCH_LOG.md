@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-449: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-469: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -486,6 +486,25 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 447 | One prior-weight curve across the season | A per-bucket fit zigzags (noise); a smooth fit is a constant 10%; anchor unchanged | Null |
 | 448 | Anchor in the live map model | Late-series maps -0.0021, all maps -0.0007 (CI excludes 0); pre-registered as a live corollary | Candidate (corollary) |
 | 449 | Stack + anchor together, season view | Against the current ensemble 2022-26: -0.0045 log loss (CI excludes 0), 65.7% -> 66.1%; gains at series 0-4 and 10-14 of a season | Diagnostic |
+| 450 | Public log update | Rows 437-449 published here | No change |
+| 451 | Summary doc update | Rounds 438-450 | Summary doc |
+| 452 | Website research status | 452 rounds, ~316 tests, 12 adopted | No change |
+| 453 | Brainstorm 10 | Chose the "5-9 series hole", prior quality and playoff-odds tests | Notes only |
+| 454 | Meta-review 35 | Next ideas queued | Review |
+| 455 | Is the "5-9 series hole" in the anchor's gain just noise? | It's real: the bootstrap picks zero weight at series 5-9 in 82% of resamples | Diagnostic |
+| 456 | Which pre-season prior makes the best anchor? | All five candidate priors help late in the season; the roster-based prior is best or tied | Diagnostic |
+| 457 | Anchor and late-season playoff odds | No change in playoff odds | Null |
+| 458 | Why the gain at series 10-14? | Present in every subset (rematches, rating gaps, patches, playoff races); no schedule explanation | Diagnostic |
+| 459 | Literature dive 28: rating drift | Already covered; queued an anchor split by roster continuity | Notes only |
+| 461 | Scorer smoke test | All scorers run; no data after 7 Dec yet | Tool check |
+| 462 | Case study of the anchor | Internal learning note (published later) | No change |
+| 463 | Brainstorm 11 | Chose an MDL replication, an exploratory 0.25-weight anchor and the M8 scoring list | Notes only |
+| 464 | Meta-review 36 | Next ideas queued | Review |
+| 465 | "Nothing at stake": teams already eliminated or clinched | -2.0 pts vs the model (CI -8.8 to +4.7, 182 series); a cross-validated term is worse | Null |
+| 466 | Anchor by roster continuity | No continuity split; test years prefer a bigger weight than the frozen 0.1 (not changed) | Null |
+| 467 | Anchor in MDL Indonesia/Philippines (out of domain) | Late series +0.0029 log loss, worse (193 series); MDL priors are weak | Null (no replication) |
+| 468 | Exploratory anchor at weight 0.25 | Reported beside the frozen version, never used as a pass rule | Tool updated |
+| 469 | M8 scoring list | What M8 can and cannot test, with the commands | Notes only |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

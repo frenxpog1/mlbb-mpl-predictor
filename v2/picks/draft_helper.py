@@ -23,7 +23,23 @@ from draft_features import load_maps, walk, lg, SNAP  # noqa: E402
 sg = lambda x: 1 / (1 + math.exp(-x))
 
 
+LIVE_FORMATS = (1, 3, 5, 7)
+
+
+def check_live(pre, bo, sa=0, sb=0):
+    """Round 482 (audit 2 bug 7): reject impossible inputs instead of printing 100%: pre must be strictly between
+    0 and 1, best-of one of 1/3/5/7, scores whole numbers >= 0 that do not already decide the series."""
+    if isinstance(pre, bool) or not isinstance(pre, (int, float)) or pre != pre or not 0 < pre < 1:
+        raise ValueError(f'pre-series chance must be strictly between 0 and 1, got {pre!r}')
+    if bo not in LIVE_FORMATS: raise ValueError(f'best-of must be one of {LIVE_FORMATS}, got {bo!r}')
+    if any(not isinstance(x, int) or isinstance(x, bool) or x < 0 for x in (sa, sb)): raise ValueError(f'bad score {sa!r}-{sb!r}')
+    need = bo // 2 + 1
+    if sa >= need or sb >= need: raise ValueError(f'score {sa}-{sb} already decides a Bo{bo}')
+    return need
+
+
 def series_p(p, bo):
+    if bo not in LIVE_FORMATS: raise ValueError(f'best-of must be one of {LIVE_FORMATS}, got {bo!r}')
     need = bo // 2 + 1
     return sum(math.comb(need - 1 + k, k) * p ** need * (1 - p) ** k for k in range(need))
 
@@ -35,6 +51,8 @@ def win_from(p, na, nb):
 
 
 def map_p(ps, bo):
+    check_live(ps, bo)
+    if bo == 1: return ps  # Bo1: the series is the map (round 482)
     lo, hi = 1e-4, 1 - 1e-4
     for _ in range(60):
         mid = (lo + hi) / 2

@@ -3560,3 +3560,10 @@ ensemble, same 610 eligible series 2024-26 (2023 skipped: no earlier eligible ye
 -0.0017 and MY +0.0014 rest on 1-2 tournaments (insufficient evidence). Coverage 610 of 1,406 domestic 2024-26
 series (none for PH/MY before 2026, none for SG). Verdict: negative, recorded; replicates R154/R235.
 
+## 517. Round 482: second audit by Frenx - 10 bugs confirmed and fixed (notes/AUDIT2_FIXES.md)
+Bo1/Bo2 series maths, M8 live Bo1 lookup (was 50% for all 342 pairs), checkpoint validation (no fake PASS), ledger
+enforced in the M8 scorer (hash + event), illegal map orders quarantined (1 series), frozen-only M8 aggregates, live
+input validation, configurable P2 data paths, missing-ledger verify, test runner. 20 regression tests. Scoreboard:
+ensemble 65.55% / 0.6205 (was 65.52 / 0.6207); Elo 65.15 / 0.6254; PH ens 66.89 / 0.6024, Elo 67.58 / 0.6077;
+live series 71.95% / 0.5519 on 4,795 states. Legacy mode still byte-identical to r913.
+

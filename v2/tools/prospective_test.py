@@ -64,8 +64,47 @@ def holm(results):
     return results
 
 
+PROSPECTIVE_START = '2026-12-07'
+CHECKPOINTS = {'C1-S19': '19', 'C2-S20': '20', 'C3-2028': None}   # PREREGISTERED_S19.md "Evaluation schedule"
+DESCRIPTIVE_ONLY = {'C0-M8'}
+_VALIDATED = None
+
+
+def _is_playoff(sid):
+    parts = sid.split('-')
+    return len(parts) > 1 and parts[1].endswith('PL')
+
+
+def validate_checkpoint(name, after, pseudo, events, today=None):
+    """Round 482 (audit 2 bug 3): a verdict needs a REAL scheduled checkpoint that has been reached, on the fixed
+    prospective window. Unknown names (e.g. 'banana'), C0-M8 (descriptive only), pseudo runs, a moved --after, or a
+    checkpoint whose seasons are not finished all stop the run. Returns the name, or None when no checkpoint is given."""
+    global _VALIDATED
+    import datetime
+    if not name: _VALIDATED = None; return None
+    if name in DESCRIPTIVE_ONLY: raise SystemExit(f'{name} is descriptive only: nothing can pass or fail there')
+    if name not in CHECKPOINTS: raise SystemExit(f'unknown checkpoint {name!r}; scheduled: {sorted(CHECKPOINTS)}')
+    if pseudo: raise SystemExit('a pseudo (development-data) run can never be a checkpoint')
+    if after != PROSPECTIVE_START: raise SystemExit(f'checkpoints use the fixed window from {PROSPECTIVE_START}, not --after {after}')
+    today = today or datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    season = CHECKPOINTS[name]
+    if season is None:
+        if today < '2029-01-01': raise SystemExit(f'{name} is only reached after the end of 2028 (today {today})')
+    else:
+        for lg in ('MPL PH', 'MPL ID', 'MPL MY'):
+            S = sorted((e['day'], e['order'], e['sid']) for e in events
+                       if e.get('league') == lg and str(e.get('season')) == season and e['day'] >= PROSPECTIVE_START)
+            if not S: raise SystemExit(f'{name} not reached: no {lg} Season {season} series in the data')
+            if not _is_playoff(S[-1][2]) or S[-1][0] >= today:
+                raise SystemExit(f'{name} not reached: {lg} Season {season} has no finished playoffs in the data (last {S[-1][2]} on {S[-1][0]})')
+    _VALIDATED = name
+    return name
+
+
 def label(r, checkpoint, pseudo=False, exploratory=False):
-    """Final wording for one item, after holm()."""
+    """Final wording for one item, after holm(). A checkpoint wording needs validate_checkpoint() first (round 482)."""
+    if checkpoint and checkpoint != _VALIDATED:
+        raise SystemExit(f'checkpoint {checkpoint!r} was not validated (call validate_checkpoint first)')
     if r.get('status') != 'ok':
         return r.get('status', 'insufficient evidence')
     p = r.get('p_holm', r['p_one_sided']); good = r['dLL'] < 0 and p < ALPHA

@@ -15,10 +15,14 @@ V2 = Path(__file__).resolve().parents[1]; R = V2 / 'research/2026-12-05_why_team
 sys.path.insert(0, str(R))
 norm = lambda s: re.sub(r'[^a-z0-9]', '', re.sub(r'^(page|name):', '', s.strip(), flags=re.I).lower())
 D = lambda s: datetime.date.fromisoformat(s[:10])
+import os
+LINEUPS = os.environ.get('MLBB_LINEUPS', '/mnt/project-files/research_state/p2_lineups/lineups.csv')  # round 482: configurable
+HUB_PLAYERS = Path(os.environ.get('MLBB_HUB_DIR', '/mnt/project-files/mlbbhub/2026-12-07')) / 'players.csv'
 LEAGUE = {'MPL ID': 'MPL ID', 'MPL PH': 'MPL PH', 'MPL MY': 'MPL MY'}
 
 def load(lineups):
     from common import events
+    if not Path(lineups).exists(): raise SystemExit(f'missing {lineups}: build it with tools/p2_lineups.py --out DIR (needs MLBBHub + id-mpl.com data), or set MLBB_LINEUPS')
     E = [e for e in events() if e.get('kind') == 'domestic']
     rows = [r for r in csv.DictReader(open(lineups)) if r['date'] and r['status'] not in ('incomplete', 'undated', 'label_swap_suspect', 'foreign_lineup_suspect')]
     return E, rows
@@ -48,7 +52,8 @@ def link(E, rows):
     return out, stat
 
 def lane_coverage():
-    P = list(csv.DictReader(open('/mnt/project-files/mlbbhub/2026-12-07/players.csv')))
+    if not HUB_PLAYERS.exists(): return 'unavailable (set MLBB_HUB_DIR)'
+    P = list(csv.DictReader(open(HUB_PLAYERS)))
     c = collections.Counter((r['region'], r['season'], bool(r['lane'])) for r in P)
     return {f'{a} S{b}': round(c[(a, b, True)] / max(1, c[(a, b, True)] + c[(a, b, False)]), 3) for a, b in sorted({(a, b) for a, b, _ in c})}
 
@@ -87,7 +92,7 @@ def audit(E, L):
     return summ, per
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--lineups', default='/mnt/project-files/research_state/p2_lineups/lineups.csv')
+    ap = argparse.ArgumentParser(); ap.add_argument('--lineups', default=LINEUPS)
     ap.add_argument('--out', default=str(V2 / 'research/2026-12-13_p2_lineups')); a = ap.parse_args()
     E, rows = load(a.lineups); L, stat = link(E, rows); summ, per = audit(E, L)
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)

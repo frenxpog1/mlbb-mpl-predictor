@@ -33,18 +33,18 @@
  },
  "all40": {
   "without_draft": {
-   "n": 4797,
+   "n": 4795,
    "map_ll": 0.6527,
-   "map_acc": 0.6164,
-   "series_ll": 0.5552,
-   "series_acc": 0.7134
+   "map_acc": 0.6169,
+   "series_ll": 0.5551,
+   "series_acc": 0.7135
   },
   "with_draft": {
-   "n": 4797,
+   "n": 4795,
    "map_ll": 0.6463,
-   "map_acc": 0.6237,
+   "map_acc": 0.6238,
    "series_ll": 0.5519,
-   "series_acc": 0.7192
+   "series_acc": 0.7195
   }
  }
 }

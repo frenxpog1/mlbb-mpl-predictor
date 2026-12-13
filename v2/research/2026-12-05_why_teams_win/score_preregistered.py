@@ -28,8 +28,9 @@ V = HERE.parents[1]
 EXTRA = V / 'data/multi_league/mac_update_2026-12-06/liquipedia_extra'
 sg = lambda x: 1 / (1 + math.exp(-x)); LL = lambda p, y: -math.log(max(p if y else 1 - p, 1e-12))
 ap = argparse.ArgumentParser(); ap.add_argument('--after', default='2026-12-07'); ap.add_argument('--pseudo-after'); ap.add_argument('--checkpoint')
-a = ap.parse_args(); AFTER = a.pseudo_after or a.after; PSEUDO = bool(a.pseudo_after)
+a = ap.parse_args(); AFTER = a.pseudo_after or a.after; PSEUDO = bool(a.pseudo_after) or (a.pseudo_after or a.after) < pt.PROSPECTIVE_START  # R482: earlier windows are development data
 ev = events(); E = {e['sid']: e for e in ev}
+pt.validate_checkpoint(a.checkpoint, AFTER, PSEUDO, ev)  # round 482 (audit 2 bug 3)
 R = {r['sid']: r for r in csv.DictReader(open(HERE / 'out_rolling_predictions.csv', newline=''))}
 def verdict(by, minimum):
     return pt.cluster_test(by, minimum)

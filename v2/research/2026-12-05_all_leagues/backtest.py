@@ -42,10 +42,19 @@ def expect(a, b):
     return 1 / (1 + 10 ** ((b - a) / 400))
 
 
+import importlib.util as _ilu
+_spec = _ilu.spec_from_file_location('_mlbb_probability', Path(__file__).resolve().parents[2] / 'mlbbpred/probability.py')
+PROB = _ilu.module_from_spec(_spec); _spec.loader.exec_module(PROB)
+
+
 def series_p(p, bo):
-    bo = bo if bo in (3, 5, 7) else 3
-    need = bo // 2 + 1
-    return sum(math.comb(need - 1 + k, k) * p ** need * (1 - p) ** k for k in range(need))
+    """Round 482 (audit 2 bug 1): delegates to mlbbpred.probability.series_p (Bo1 = p, Bo2 = decided 2-0 chance,
+    invalid formats raise). MLBB_LEGACY=1 keeps the pre-audit helper (every non-3/5/7 format as Bo3) byte for byte."""
+    if LEGACY:
+        bo = bo if bo in (3, 5, 7) else 3
+        need = bo // 2 + 1
+        return sum(math.comb(need - 1 + k, k) * p ** need * (1 - p) ** k for k in range(need))
+    return PROB.series_p(min(max(p, 1e-12), 1 - 1e-12), bo)
 
 
 def load():
@@ -74,7 +83,12 @@ def load():
         bo = int(s['best_of'] or 0); bo_inf = False
         if bo not in (1, 2, 3, 5, 7) and not LEGACY and s1 != s2:
             bo = 2 * max(s1, s2) - 1; bo_inf = True
-        ev.append(dict(day=day, order=i, sid=s['series_id'], tournament=s['tournament'], kind=s['kind'],
+        # Audit 2 fix (round 482, bug 5): counts can match while the order is impossible (MPL SG S11 2026-05-24
+        # Absolute Zero vs Sindicate 1-2 recorded B,B,A). Such series are quarantined from order-dependent work.
+        seq_flag = ''
+        if known and not LEGACY and s1 != s2 and not PROB.legal_sequence(obs, bo, s1, s2):
+            known = False; maps = [1] * s1 + [2] * s2; seq_flag = 'illegal_sequence'
+        ev.append(dict(day=day, order=i, sid=s['series_id'], map_order_flag=seq_flag, tournament=s['tournament'], kind=s['kind'],
                        league=lg_of(s['league']) if s['kind'] == 'domestic' else 'International',
                        season=s['season'], bo=bo, bo_inferred=bo_inf, s1=int(s['score1']), s2=int(s['score2']),
                        maps=maps, maps_known=known or LEGACY, teams=[f"{s['tournament']}|{(c or k).casefold()}" for c, k in

@@ -49,9 +49,13 @@ def freeze(a):
     print(json.dumps(e, indent=1))
 
 
-def verify(a):
-    led = Path(a.ledger); prev = None; bad = []
+def problems(led):
+    """All integrity problems of a ledger (chain, edited lines, changed/missing files, late freezes). Round 482:
+    a missing or empty ledger is itself a problem (audit 2 bug 9: it used to verify as clean)."""
+    led = Path(led); prev = None; bad = []
+    if not (led / 'ledger.jsonl').exists(): return [(None, 'no ledger.jsonl at ' + str(led))]
     E = entries(led)
+    if not E: return [(None, 'ledger is empty')]
     for e in E:
         if e.get('prev_hash') != prev: bad.append((e['frozen_at'], 'chain broken'))
         if line_hash(e) != e['entry_hash']: bad.append((e['frozen_at'], 'entry edited'))
@@ -59,7 +63,27 @@ def verify(a):
             if not Path(f['frozen']).exists() or sha(f['frozen']) != f['sha256']: bad.append((e['frozen_at'], 'file changed: ' + f['frozen']))
         if parse(e['frozen_at']) >= parse(e['first_match']): bad.append((e['frozen_at'], 'frozen after first match'))
         prev = e['entry_hash']
-    print(json.dumps(dict(entries=len(E), problems=bad), indent=1)); sys.exit(1 if bad else 0)
+    return bad
+
+
+def verified_files(led, event, name):
+    """Round 482 (audit 2 bug 4): frozen copies a scorer may use. Refuses to return anything unless the WHOLE ledger
+    verifies; then keeps entries of exactly this event whose file `name` still has its recorded SHA-256 and that were
+    frozen before their first match. Returns [(first_match, frozen_at, path)] sorted by first_match, frozen_at."""
+    bad = problems(led)
+    if bad: raise RuntimeError(f'ledger {led} failed verification: {bad[:5]}')
+    out = []
+    for e in entries(Path(led)):
+        if e.get('event') != event: continue
+        for f in e['files']:
+            if Path(f['frozen']).name == name and sha(f['frozen']) == f['sha256'] and parse(e['frozen_at']) < parse(e['first_match']):
+                out.append((e['first_match'], e['frozen_at'], f['frozen']))
+    return sorted(out)
+
+
+def verify(a):
+    bad = problems(a.ledger)
+    print(json.dumps(dict(entries=len(entries(Path(a.ledger))), problems=bad), indent=1)); sys.exit(1 if bad else 0)
 
 
 def usable(a):

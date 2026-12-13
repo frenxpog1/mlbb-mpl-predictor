@@ -74,7 +74,7 @@ class KE(bt.Engine):
 class KENL(NL, KE): pass
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--tournament', default='M8 World Championship')
-    ap.add_argument('--out', default='/mnt/project-files/frenx_vs_model'); ap.add_argument('--ledger', default='/mnt/project-files/forecast_ledger'); a = ap.parse_args(); out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    ap.add_argument('--out', default='/mnt/project-files/frenx_vs_model'); ap.add_argument('--ledger', default='/mnt/project-files/forecast_ledger'); ap.add_argument('--event', default='M8'); a = ap.parse_args(); out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     ev = bt.load(); T = [e for e in ev if e['tournament'] == a.tournament and e['s1'] != e['s2'] and e['maps'] and e.get('maps_known', True)]
     if not T: print(f'no played series of {a.tournament} in the data yet'); return
     start = min(e['day'] for e in T); kw = dict(scope='pooled', k=32, regress=0.9, k_off=16)
@@ -92,17 +92,19 @@ def main():
     # (tools/freeze_predictions.py ledger): the latest freeze whose first_match date is on or before the series day.
     # Series with no such freeze use the frozen pre-event engine and are flagged 'not_frozen' (they do not count as
     # prospective evidence). The live picks/m8_teams.csv is never read here, so later refreshes cannot leak.
-    ledger = Path(a.ledger) / 'ledger.jsonl'; FZ = []
-    if ledger.exists():
-        for l in ledger.read_text().splitlines():
-            if not l.strip(): continue
-            en = json.loads(l)
-            for f in en['files']:
-                if Path(f['frozen']).name == 'm8_teams.csv' and Path(f['frozen']).exists():
-                    FZ.append((en['first_match'][:10], en['frozen_at'], f['frozen']))
-    FZ.sort(); cache = {}
+    # Round 482 (audit 2 bug 4/6): only copies that pass tools/freeze_predictions.verified_files (whole ledger
+    # verifies, same --event, file hash unchanged, frozen before its first match). A series uses the latest such
+    # freeze whose first match is on or before the series day. Anything else is 'not_frozen' and is reported
+    # separately as retrospective, never in the prospective summary.
+    import importlib.util as _iu
+    _s = _iu.spec_from_file_location('freeze_predictions', V / 'tools/freeze_predictions.py'); FP = _iu.module_from_spec(_s); _s.loader.exec_module(FP)
+    FZ = []
+    if a.tournament.startswith('M8'):
+        try: FZ = FP.verified_files(a.ledger, a.event, 'm8_teams.csv')
+        except RuntimeError as err: sys.exit(f'refused: {err}')
+    cache = {}
     def m8_for(day):
-        ok = [x for x in FZ if x[0] <= day]
+        ok = [x for x in FZ if x[0][:10] <= day]
         if not ok: return None, {}
         fz = ok[-1]
         if fz[2] not in cache: cache[fz[2]] = {r['team'].casefold(): float(r['rating']) for r in csv.DictReader(open(fz[2], encoding='utf-8'))}
@@ -128,17 +130,24 @@ def main():
     def summ(R, k):
         R = [r for r in R if r[k] is not None]
         return (len(R), sum((r[k] > .5) == r['a_won'] for r in R) / len(R), sum(ll(r[k], r['a_won']) for r in R) / len(R)) if R else (0, 0, 0)
+    # Round 482 (audit 2 bug 6): aggregates use frozen rows only; the rest is printed as retrospective.
+    PRO = [r for r in rows if r['frozen_at'] != 'not_frozen' and r['rating_source'] == 'm8_teams']
+    RETRO = [r for r in rows if r not in PRO]
     daily = []
-    for day, _ in itertools.groupby(rows, key=lambda r: r['day']):
-        R = [r for r in rows if r['day'] <= day]; row = dict(day=day, series=len(R))
+    for day, _ in itertools.groupby(PRO, key=lambda r: r['day']):
+        R = [r for r in PRO if r['day'] <= day]; row = dict(day=day, series=len(R))
         for k in ('p_pre', 'p_sd75', 'p_roll', 'p_ke', 'p_after_g1'):
             n, acc, l = summ(R, k); row[f'{k}_acc'] = round(acc, 3); row[f'{k}_ll'] = round(l, 4)
         daily.append(row)
-    with open(out / f'{tag}_scoreboard_daily.csv', 'w', newline='', encoding='utf-8') as f:
-        w = csv.DictWriter(f, fieldnames=list(daily[0])); w.writeheader(); w.writerows(daily)
-    print(f'{a.tournament}: {len(rows)} series from {start}')
-    for k in ('p_pre', 'p_sd75', 'p_roll', 'p_ke', 'p_after_g1'):
-        n, acc, l = summ(rows, k); print(f'  {k:11s} n={n:3d} acc={acc:.1%} logloss={l:.4f}')
+    if daily:
+        with open(out / f'{tag}_scoreboard_daily.csv', 'w', newline='', encoding='utf-8') as f:
+            w = csv.DictWriter(f, fieldnames=list(daily[0])); w.writeheader(); w.writerows(daily)
+    print(f'{a.tournament}: {len(rows)} series from {start}; prospective (frozen) {len(PRO)}, retrospective {len(RETRO)}')
+    for lab, RR in (('PROSPECTIVE (frozen before the match)', PRO), ('RETROSPECTIVE (not frozen: not evidence)', RETRO)):
+        print(' ', lab)
+        for k in ('p_pre', 'p_sd75', 'p_roll', 'p_ke', 'p_after_g1'):
+            n, acc, l = summ(RR, k); print(f'    {k:11s} n={n:3d} acc={acc:.1%} logloss={l:.4f}')
+    rows = PRO  # every breakdown below is prospective only
     for lab, R in (('openers', [r for r in rows if r['opener']]), ('later', [r for r in rows if not r['opener']])):
         n, acc, l = summ(R, 'p_pre'); fav = sum(max(r['p_pre'], 1 - r['p_pre']) for r in R) / max(n, 1)
         print(f'  {lab:8s} n={n:3d} favourite given {fav:.1%}, won {acc:.1%}')

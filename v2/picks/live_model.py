@@ -20,7 +20,7 @@ from pathlib import Path
 
 V = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(V / 'picks'))
-from draft_helper import series_p, win_from, map_p, sg  # noqa: E402
+from draft_helper import series_p, win_from, map_p, sg, check_live  # noqa: E402
 
 
 def main():
@@ -30,8 +30,10 @@ def main():
     ap.add_argument('--prev-minutes', type=float); ap.add_argument('--last', choices=['A', 'B'])
     ap.add_argument('--exact', action='store_true'); a = ap.parse_args()
     cfg = json.loads((V / 'picks/live_model.json').read_text())
-    sa, sb = (int(x) for x in a.score.split('-')); need = a.bo // 2 + 1
-    if sa >= need or sb >= need: sys.exit('series already decided')
+    try:
+        sa, sb = (int(x) for x in a.score.split('-')); need = check_live(a.pre, a.bo, sa, sb)
+    except ValueError as err: sys.exit(f'invalid input: {err}')
+    if bool(a.a) != bool(a.b): sys.exit('give the locked draft of both sides (--a and --b, 5 heroes each), or neither')
     if (a.prev_minutes is None) != (a.last is None): sys.exit('give both --prev-minutes and --last, or neither')
     dm = None if a.prev_minutes is None else (1 if a.last == 'B' else -1) * max(0., (16 - a.prev_minutes) / 4)
     sfx = '' if dm is None else '_prev_map'

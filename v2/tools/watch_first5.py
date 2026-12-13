@@ -31,7 +31,7 @@ sys.path.insert(0, str(RD)); sys.path.insert(0, str(Path(__file__).resolve().par
 import prospective_test as pt
 ap = argparse.ArgumentParser(); ap.add_argument('--after', default='2026-12-07'); ap.add_argument('--pseudo-after')
 ap.add_argument('--checkpoint', help='name of a scheduled checkpoint from PREREGISTERED_S19.md; without it results are interim')
-a = ap.parse_args(); AFTER = a.pseudo_after or a.after; PSEUDO = bool(a.pseudo_after)
+a = ap.parse_args(); AFTER = a.pseudo_after or a.after; PSEUDO = bool(a.pseudo_after) or (a.pseudo_after or a.after) < pt.PROSPECTIVE_START  # R482: earlier windows are development data
 cwd = os.getcwd()
 sys.path.insert(0, str(RD.parents[1]))
 import mlbbpred as mp                       # round 479: canonical imports, no exec of research sources
@@ -39,6 +39,7 @@ from mlbbpred.engines import StackElo
 from common import events, LEAGUES, ll
 import backtest as bt
 ev = events(); R = {r['sid']: r for r in csv.DictReader(open(RD / 'out_rolling_predictions.csv'))}
+pt.validate_checkpoint(a.checkpoint, AFTER, PSEUDO, ev)  # round 482 (audit 2 bug 3)
 sg = lambda x: 1 / (1 + math.exp(-x)); lg = lambda p: math.log(p / (1 - p))
 Y = int(AFTER[:4]); tune = (str(Y - 2), str(Y - 1)) if AFTER[5:] <= '06-30' else (str(Y - 1), str(Y))
 tune_ok = lambda d: d[:4] in tune and d < AFTER

@@ -16,10 +16,11 @@ RD = Path(__file__).resolve().parents[1] / 'research' / '2026-12-05_why_teams_wi
 sys.path.insert(0, str(RD)); sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prospective_test as pt
 ap = argparse.ArgumentParser(); ap.add_argument('--after', default='2026-12-07'); ap.add_argument('--pseudo-after'); ap.add_argument('--checkpoint')
-a = ap.parse_args(); AFTER = a.pseudo_after or a.after; PSEUDO = bool(a.pseudo_after)
+a = ap.parse_args(); AFTER = a.pseudo_after or a.after; PSEUDO = bool(a.pseudo_after) or (a.pseudo_after or a.after) < pt.PROSPECTIVE_START  # R482: earlier windows are development data
 sys.path.insert(0, str(RD.parents[1])); import mlbbpred as mp   # round 479: md5-pinned, no ad-hoc exec
 g = mp.run_frozen('hero_adjusted_all.py', '\ndef roll_t', name='watch')   # builds X rows (live map states), no output
 np, fit, ll, X = g['np'], g['fit'], g['ll'], g['X']
+pt.validate_checkpoint(a.checkpoint, AFTER, PSEUDO, list(g['E'].values()))  # round 482
 X = [dict(x, day=g['E'][x['sid']]['day'], t=g['E'][x['sid']]['tournament']) for x in X if x['year'] >= 2021 and g['E'][x['sid']].get('maps_known', True)]
 tr = [x for x in X if x['day'] < AFTER]; te = [x for x in X if x['day'] >= AFTER]
 out = dict(after=AFTER, label='PSEUDO - NOT A TEST (old data shaped the item)' if PSEUDO else 'confirmatory', n_train=len(tr), n_test=len(te), items={})

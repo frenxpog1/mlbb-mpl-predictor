@@ -6,18 +6,26 @@ V = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(V / 'tools')); sys.path.insert(0, str(V / 'research/2026-12-05_why_teams_win'))
 
 
+def _fake_s19_events():
+    return [dict(league=lg, season='19', day='2027-05-01', order=i, sid=f'lp1-X{lg[-2:]}S19PL-r1m1') for i, lg in enumerate(('MPL PH', 'MPL ID', 'MPL MY'))]
+
+
 def test_one_tournament_is_insufficient():
     import prospective_test as pt
     r = pt.cluster_test({'t1': [-0.00017] * 30}, 30)
     assert r['status'] == 'insufficient evidence'
+    pt.validate_checkpoint('C1-S19', pt.PROSPECTIVE_START, False, _fake_s19_events(), today='2027-12-01')
     assert pt.label(r, checkpoint='C1-S19') == 'insufficient evidence'
+    pt.validate_checkpoint(None, pt.PROSPECTIVE_START, False, [])
 
 
 def test_no_pass_without_checkpoint():
     import prospective_test as pt
     r = pt.cluster_test({f't{i}': [-0.05 + 0.001 * i, -0.04] * 20 for i in range(6)}, 30); pt.holm({'a': r})
     assert 'PASS' not in pt.label(r, checkpoint=None)
+    pt.validate_checkpoint('C1-S19', pt.PROSPECTIVE_START, False, _fake_s19_events(), today='2027-12-01')
     assert pt.label(r, checkpoint='C1-S19') == 'PASS'
+    pt.validate_checkpoint(None, pt.PROSPECTIVE_START, False, [])
 
 
 def test_freeze_tamper_and_late_freeze():
@@ -85,11 +93,6 @@ def test_frozen_md5s_match_preregistration():
     for f, m in FROZEN.items(): assert hashlib.md5((RD / f).read_bytes()).hexdigest().startswith(m), f
 
 
-if __name__ == '__main__':
-    for n, f in list(globals().items()):
-        if n.startswith('test_'): f(); print('ok', n)
-
-
 def test_exact_scores_sum_to_printed_series_odds():
     """Round 480: every exact-score table (live tools and the M8 viewing pack) sums to the printed series chance."""
     import sys, os
@@ -101,3 +104,117 @@ def test_exact_scores_sum_to_printed_series_odds():
             assert abs(sum(v for k, v in e.items() if k[0] > k[1]) - ser) < 1e-12 and abs(sum(e.values()) - 1) < 1e-12
     src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'picks', 'm8_viewing_pack.py')).read()
     assert "series=float(r['bo3_p_a'])" in src and "series=float(r['bo5_p_a'])" in src
+
+
+# ---- Round 482: regression tests for every bug in Frenx's second audit (2026-12-13) ----
+def _expect_exit(fn, *a, **k):
+    try: fn(*a, **k)
+    except (SystemExit, ValueError, RuntimeError): return True
+    raise AssertionError(f'{fn.__name__} accepted {a} {k}')
+
+
+def test_bug1_bo1_series_is_the_map():
+    sys.path.insert(0, str(V)); from mlbbpred import probability as P
+    import backtest as bt
+    for p in (.6, .7, .8, .9):
+        assert P.series_p(p, 1) == p and abs(bt.series_p(p, 1) - p) < 1e-12
+        assert abs(P.series_p(p, 3) - (p * p * (3 - 2 * p))) < 1e-12
+        assert abs(P.series_p(p, 2) - p * p / (p * p + (1 - p) ** 2)) < 1e-12
+    for bad in ((.6, 4), (.6, 0), (1.4, 3), (-0.1, 1), (float('nan'), 3)): _expect_exit(P.series_p, *bad)
+
+
+def test_bug2_m8_live_bo1_uses_map_column():
+    import csv, importlib.util as u
+    sp = u.spec_from_file_location('m8l', V / 'picks/m8_live.py'); m = u.module_from_spec(sp); sp.loader.exec_module(m)
+    mx = m.load_matrix(V / 'picks/m8_matrix.csv'); rows = list(csv.DictReader(open(V / 'picks/m8_matrix.csv')))
+    assert rows
+    for r in rows:
+        p, w = m.pre_odds(mx, r['team_a'], r['team_b'], 1); assert w == '' and abs(p - float(r['map_p_a'])) < 1e-12
+        p, w = m.pre_odds(mx, r['team_b'], r['team_a'], 1); assert abs(p - (1 - float(r['map_p_a']))) < 1e-12
+    _expect_exit(m.pre_odds, mx, rows[0]['team_a'], rows[0]['team_b'], 4)
+
+
+def test_bug3_checkpoints_cannot_be_faked():
+    import prospective_test as pt
+    ev = _fake_s19_events(); S = pt.PROSPECTIVE_START
+    _expect_exit(pt.validate_checkpoint, 'banana', S, False, ev, today='2027-12-01')
+    _expect_exit(pt.validate_checkpoint, 'C0-M8', S, False, ev, today='2027-12-01')
+    _expect_exit(pt.validate_checkpoint, 'C1-S19', S, True, ev, today='2027-12-01')          # pseudo run
+    _expect_exit(pt.validate_checkpoint, 'C1-S19', '2019-01-01', False, ev, today='2027-12-01')  # moved window
+    _expect_exit(pt.validate_checkpoint, 'C1-S19', S, False, ev[:2], today='2027-12-01')    # MY S19 missing
+    _expect_exit(pt.validate_checkpoint, 'C1-S19', S, False, [dict(e, sid='lp1-XS19RS-r1m1') for e in ev], today='2027-12-01')  # no playoffs
+    _expect_exit(pt.validate_checkpoint, 'C3-2028', S, False, ev, today='2028-06-01')
+    pt.validate_checkpoint(None, S, False, [])
+    r = dict(status='ok', dLL=-0.1, p_one_sided=0.001)
+    _expect_exit(pt.label, r, 'C1-S19')                                                          # not validated
+    out = subprocess.run([sys.executable, str(V / 'tools/watch_first5.py'), '--after', '2023-01-01', '--checkpoint', 'banana'], capture_output=True, text=True, cwd=V)
+    assert out.returncode != 0 and 'PASS' not in out.stdout
+
+
+def test_bug4_scorer_refuses_tampered_or_foreign_freezes():
+    import freeze_predictions as FP
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / 'm8_teams.csv'; f.write_text('team,rating\nA,0\nB,0\n')
+        run = lambda *a: subprocess.run([sys.executable, '-I', str(V / 'tools/freeze_predictions.py'), *a, '--ledger', d + '/L'], capture_output=True, text=True)
+        assert run('freeze', '--event', 'M8', '--first-match', '2099-01-01T00:00:00Z', '--files', str(f)).returncode == 0
+        assert run('freeze', '--event', 'other', '--first-match', '2099-01-01T00:00:00Z', '--files', str(f)).returncode == 0
+        assert len(FP.verified_files(d + '/L', 'M8', 'm8_teams.csv')) == 1           # the foreign event is not used
+        next(Path(d, 'L').glob('*_000/m8_teams.csv')).write_text('team,rating\nA,400\nB,0\n')
+        _expect_exit(FP.verified_files, d + '/L', 'M8', 'm8_teams.csv')                # tampered -> refused
+        out = subprocess.run([sys.executable, '-I', str(V / 'picks/m8_score.py'), '--ledger', d + '/L', '--out', d + '/o'], capture_output=True, text=True)
+        assert out.returncode != 0 or 'no played series' in out.stdout
+
+
+def test_bug5_impossible_map_order_is_quarantined():
+    sys.path.insert(0, str(V)); from mlbbpred import probability as P
+    assert not P.legal_sequence([2, 2, 1], 3, 1, 2) and P.legal_sequence([1, 2, 2], 3, 1, 2) and P.legal_sequence([1], 1, 1, 0)
+    assert not P.legal_sequence([1, 1, 1, 2], 5, 3, 1) and P.legal_sequence([2, 1, 1, 1], 5, 3, 1)
+    from common import events
+    e = [x for x in events() if x['sid'] == 'lp18588-MPLSGS11CS-r3m1']
+    assert e and not e[0]['maps_known'] and e[0]['map_order_flag'] == 'illegal_sequence'
+
+
+def test_bug6_scoreboard_aggregates_frozen_rows_only():
+    src = (V / 'picks/m8_score.py').read_text()
+    assert "PRO = [r for r in rows if r['frozen_at'] != 'not_frozen'" in src and 'rows = PRO' in src
+
+
+def test_bug7_live_inputs_are_validated():
+    sys.path.insert(0, str(V / 'picks')); from draft_helper import check_live, map_p
+    for bad in ((1.4, 3), (.6, 4), (0., 3), (.6, 2)): _expect_exit(check_live, *bad)
+    _expect_exit(check_live, .6, 3, 2, 0); _expect_exit(check_live, .6, 3, -1, 0)
+    assert map_p(.7, 1) == .7
+    run = lambda *a: subprocess.run([sys.executable, '-I', str(V / 'picks/live_model.py'), *a], capture_output=True, text=True)
+    assert run('--pre', '1.4', '--bo', '4').returncode != 0
+    assert run('--pre', '0.6', '--a', 'a,b,c,d,e').returncode != 0                     # one-sided draft
+    assert '70.' in run('--pre', '0.7', '--bo', '1').stdout
+
+
+def test_bug8_p2_paths_are_configurable():
+    import os
+    env = dict(os.environ, MLBB_LINEUPS='/nonexistent/lineups.csv')
+    out = subprocess.run([sys.executable, str(V / 'tools/p2_player_model.py')], capture_output=True, text=True, env=env)
+    assert out.returncode != 0 and 'MLBB_LINEUPS' in out.stderr
+
+
+def test_bug9_missing_ledger_fails_verification():
+    with tempfile.TemporaryDirectory() as d:
+        out = subprocess.run([sys.executable, '-I', str(V / 'tools/freeze_predictions.py'), 'verify', '--ledger', d + '/none'], capture_output=True, text=True)
+        assert out.returncode != 0
+
+
+def test_bug10_direct_runner_runs_every_test():
+    out = subprocess.run([sys.executable, str(Path(__file__)), '--list'], capture_output=True, text=True)
+    names = [n for n in globals() if n.startswith('test_')]
+    assert out.stdout.split() == sorted(names), out.stdout
+
+
+if __name__ == '__main__':   # round 482: at the END of the file so every test is defined (audit 2 bug 10)
+    tests = sorted((n, f) for n, f in globals().items() if n.startswith('test_') and callable(f))
+    if '--list' in sys.argv: print('\n'.join(n for n, _ in tests)); sys.exit(0)
+    failed = 0
+    for n, f in tests:
+        try: f(); print('ok', n)
+        except Exception as err: failed += 1; print('FAIL', n, repr(err))
+    print(f'{len(tests) - failed}/{len(tests)} passed'); sys.exit(1 if failed else 0)
+

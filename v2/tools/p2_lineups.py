@@ -21,7 +21,16 @@ Usage (from v2/): python3 -I tools/p2_lineups.py [--out /mnt/project-files/resea
 import argparse, collections, csv, hashlib, json, re
 from pathlib import Path
 V2 = Path(__file__).resolve().parents[1]
-HUB = Path('/mnt/project-files/mlbbhub/2026-12-07'); IDM = V2 / 'data/multi_league/idmpl_2026-12-05'
+import os
+# Round 482 (audit 2 bug 8): paths are configurable. MLBBHub data: run tools/mlbbhub_fetch.py + mlbbhub_flatten.py
+# (free API, credit 'Data: MLBBHub (mpl.mlbbhub.com)'); id-mpl.com pages: v2/idmpl_import.py. Neither is in the public repo.
+HUB = Path(os.environ.get('MLBB_HUB_DIR', '/mnt/project-files/mlbbhub/2026-12-07'))
+IDM = Path(os.environ.get('MLBB_IDMPL_DIR', str(V2 / 'data/multi_league/idmpl_2026-12-05')))
+OUT_DEFAULT = os.environ.get('MLBB_LINEUPS_DIR', '/mnt/project-files/research_state/p2_lineups')
+
+
+def need(path, how):
+    if not Path(path).exists(): raise SystemExit(f'missing input {path}\n  {how}')
 norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
 def similar(a, b):
     """Possible rename/sponsor tag (e.g. 'superkyy' vs 'kyy', 'muezza' vs 'muezzaa'): flagged for review, never merged."""
@@ -61,7 +70,9 @@ def load_idmpl():
     return out
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--out', default='/mnt/project-files/research_state/p2_lineups'); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument('--out', default=OUT_DEFAULT); a = ap.parse_args()
+    need(HUB / 'players.csv', 'set MLBB_HUB_DIR to a flattened MLBBHub snapshot (tools/mlbbhub_fetch.py, tools/mlbbhub_flatten.py)')
+    need(IDM / 'players.csv', 'set MLBB_IDMPL_DIR to the id-mpl.com import (v2/idmpl_import.py)')
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     rows = load_hub() + load_idmpl()
     key = lambda r: (r['date'], r['team'], r['opponent'], r['game'])

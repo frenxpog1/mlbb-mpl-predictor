@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="MLBB Pro Match Predictor: 65.5% pre-match, 71.9% live with draft, 300+ research rounds, 12 ideas adopted" width="100%"></p>
 
+<p align="center"><a href="https://github.com/frenxpog1/mlbb-mpl-predictor/actions/workflows/tests.yml"><img src="https://github.com/frenxpog1/mlbb-mpl-predictor/actions/workflows/tests.yml/badge.svg" alt="tests"></a></p>
+
 <p align="center">
 <a href="RESEARCH_LOG.md"><b>Research log</b></a> ·
 <a href="#what-we-learned">Findings</a> ·
@@ -23,13 +25,13 @@ This is a personal research project by Frenx. It started as an MPL Philippines w
 
 | Measure | Test | Result |
 | --- | --- | --- |
-| Pre-match series accuracy | Rolling test, 3,492 MPL series, 4 leagues, 2019-26 | **65.5%** (Elo + empirical-Bayes Kalman ensemble; log loss 0.6207 vs Elo 0.6257) |
-| Live series accuracy once the draft is locked | 2023-26 rolling, 4,797 map states | **71.9%** (from 71.3% without draft) |
-| Live single-map accuracy | same | **62.4%** (from 61.6%) |
+| Pre-match series accuracy | Rolling test, 3,492 MPL series, 4 leagues, 2019-26 | **65.55%** (Elo + empirical-Bayes Kalman ensemble; log loss 0.6205 vs Elo 0.6254) |
+| Live series accuracy once the draft is locked | 2023-26 rolling, 4,795 map states | **71.9%** (from 71.3% without draft) |
+| Live single-map accuracy | same | **62.4%** (from 61.7%) |
 | Confident pre-match picks (model 70%+) | domestic, fixed threshold, 2019-26 | **77.9%** right on the 35% of series it calls (selective, not all matches) |
 | After game 1, draft-aware | 2,577 series | **79.2%** |
 
-**> **Audited numbers.** Headline numbers were re-run after an independent audit on 13 Dec 2026 ([SCOREBOARD.md](v2/notes/SCOREBOARD.md)). The 2019-26 benchmark is development data, reused in hundreds of experiments; an improvement counts as confirmed only on prospective data at the checkpoints in [PREREGISTERED_S19.md](v2/notes/PREREGISTERED_S19.md). Selective-pick accuracy (about 77-78% on roughly a third of series) is not accuracy on all matches (65.5%).
+**> **Audited numbers.** Headline numbers were re-run after two independent audits (13-14 Dec 2026) ([SCOREBOARD.md](v2/notes/SCOREBOARD.md)). The 2019-26 benchmark is development data, reused in hundreds of experiments; an improvement counts as confirmed only on prospective data at the checkpoints in [PREREGISTERED_S19.md](v2/notes/PREREGISTERED_S19.md). Selective-pick accuracy (about 77-78% on roughly a third of series) is not accuracy on all matches (65.5%).
 
 The honest ceiling.** Even knowing each team's true season strength in hindsight, MPL series are only about 64-74% predictable depending on the league. Indonesia's model is already at its ceiling; in the other leagues the remaining gap sits almost entirely in each team's first few series of a season, before results reveal how good a reshuffled roster really is.
 
@@ -85,7 +87,8 @@ Python 3.12+ with the packages in [v2/requirements.txt](v2/requirements.txt).
 ```sh
 pip install -r v2/requirements.txt
 
-# Rebuild every number in the scoreboard (~20 s)
+# Run the regression tests, then rebuild every number in the scoreboard (~20 s)
+(cd v2 && python3 -m pytest -q tests)
 python3 v2/tools/reproduce_scoreboard.py
 
 # Live series odds from a score, a locked draft and the previous map's length

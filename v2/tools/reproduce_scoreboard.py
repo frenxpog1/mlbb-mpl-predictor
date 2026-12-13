@@ -14,7 +14,7 @@ LEGACY_EXPECT = {'pre_acc': .6546, 'pre_ll': .6207, 'pre_elo_acc': .6523, 'pre_e
           'live_series_acc': .7171, 'live_series_ll': .5531, 'live_map_acc': .6277, 'live_map_ll': .6451,
           'base_series_acc': .7099, 'base_series_ll': .5571, 'base_map_acc': .617, 'base_map_ll': .6529,
           'stomp_map_dll': -.00197}
-EXPECT_FIXED = {'pre_acc': 0.6552, 'pre_ll': 0.6207, 'pre_elo_acc': 0.6512, 'pre_elo_ll': 0.6257, 'live_series_acc': 0.7192, 'live_series_ll': 0.5519, 'live_map_acc': 0.6237, 'live_map_ll': 0.6463, 'base_series_acc': 0.7134, 'base_series_ll': 0.5552, 'base_map_acc': 0.6164, 'base_map_ll': 0.6527, 'stomp_map_dll': -0.00192}  # round 478 (P0 + best-of inference)
+EXPECT_FIXED = {'pre_acc': 0.6555, 'pre_ll': 0.6205, 'pre_elo_acc': 0.6515, 'pre_elo_ll': 0.6254, 'live_series_acc': 0.7195, 'live_series_ll': 0.5519, 'live_map_acc': 0.6238, 'live_map_ll': 0.6463, 'base_series_acc': 0.7135, 'base_series_ll': 0.5551, 'base_map_acc': 0.6169, 'base_map_ll': 0.6527, 'stomp_map_dll': -0.00192}  # round 482 (audit 2: Bo1/Bo2 maths, illegal map order quarantined)
 LEGACY = os.environ.get('MLBB_LEGACY') == '1'; EXPECT = LEGACY_EXPECT if LEGACY else EXPECT_FIXED
 ENV = dict(os.environ, MLBB_END_YEAR='2026')
 md5 = lambda p: hashlib.md5(p.read_bytes()).hexdigest()
@@ -30,5 +30,5 @@ got = {'pre_acc': ov['ensemble']['acc'], 'pre_ll': ov['ensemble']['ll'], 'pre_el
        'live_map_ll': la['with_draft']['map_ll'], 'base_series_acc': la['without_draft']['series_acc'], 'base_series_ll': la['without_draft']['series_ll'],
        'base_map_acc': la['without_draft']['map_acc'], 'base_map_ll': la['without_draft']['map_ll'], 'stomp_map_dll': sr['map']['dLL']}
 bad = {k: (EXPECT[k], got[k]) for k in EXPECT if abs(EXPECT[k] - got[k]) > 1e-3}
-out = dict(mode='legacy (pre-audit)' if LEGACY else 'fixed (rounds 476-478)', csv_identical=md5(R / 'out_rolling_predictions.csv') == csv0, numbers=got, mismatches=bad, seconds=timing, total_seconds=round(time.time() - t0, 1))
+out = dict(mode='legacy (pre-audit)' if LEGACY else 'fixed (rounds 476-482)', csv_identical=md5(R / 'out_rolling_predictions.csv') == csv0, numbers=got, mismatches=bad, seconds=timing, total_seconds=round(time.time() - t0, 1))
 print(json.dumps(out, indent=1)); sys.exit(1 if bad or (LEGACY and not out['csv_identical']) else 0)

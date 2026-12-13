@@ -1,6 +1,6 @@
 # Scoreboard: why-teams-win research (vs 2026-12-05 baseline)
 
-Updated 2026-12-13 (rounds 476-478, after Frenx's independent audit of commit 155d842). All numbers are from
+Updated 2026-12-13 (rounds 476-482; round 482 = Frenx's second audit: Bo1 series = the map, Bo2 = decided 2-0 chance, one impossible map order quarantined). All numbers are from
 `python3 tools/reproduce_scoreboard.py` on the FIXED pipeline (no future roster years in international home leagues;
 order-independent rating updates when map order is unknown; round 478: 869 series with no listed best-of now use the
 format their final score proves (1-0 Bo1, 3-x Bo5, 4-x Bo7; 2-x stays Bo3) instead of always Bo3). `MLBB_LEGACY=1` reproduces the pre-audit numbers exactly.
@@ -16,22 +16,22 @@ winners than Elo.
 
 | League | Series | Elo correct | Ensemble correct | Net | Elo log loss | Ensemble log loss | Change |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| All 4 MPLs | 3,492 | 2274 (65.12%) | 2288 (65.52%) | +14 | 0.6257 | 0.6207 | -0.0050 |
-| MPL PH | 1,027 | 693 (67.48%) | 687 (66.89%) | -6 | 0.6069 | 0.6018 | -0.0051 |
-| MPL ID | 1,148 | 737 (64.20%) | 749 (65.24%) | +12 | 0.6349 | 0.6325 | -0.0024 |
-| MPL MY | 971 | 622 (64.06%) | 632 (65.09%) | +10 | 0.6337 | 0.6251 | -0.0087 |
-| MPL SG | 346 | 222 (64.16%) | 220 (63.58%) | -2 | 0.6286 | 0.6256 | -0.0030 |
+| All 4 MPLs | 3,492 | 2275 (65.15%) | 2289 (65.55%) | +14 | 0.6254 | 0.6205 | -0.0049 |
+| MPL PH | 1,027 | 694 (67.58%) | 687 (66.89%) | -7 | 0.6077 | 0.6024 | -0.0053 |
+| MPL ID | 1,148 | 737 (64.20%) | 749 (65.24%) | +12 | 0.6348 | 0.6325 | -0.0023 |
+| MPL MY | 971 | 622 (64.06%) | 632 (65.09%) | +10 | 0.6337 | 0.6250 | -0.0087 |
+| MPL SG | 346 | 222 (64.16%) | 221 (63.87%) | -1 | 0.6239 | 0.6217 | -0.0022 |
 
-Pre-audit (r913) the same table read: all 65.23% vs 65.46% (+8), log loss 0.6252 vs 0.6207; PH 67.67% vs 66.70% (-10).
+Before round 482 (r923) the table read: all 65.12% vs 65.52%, log loss 0.6257 vs 0.6207; PH 67.48% vs 66.89%, 0.6069 vs 0.6018. Pre-audit (r913): all 65.23% vs 65.46% (+8), log loss 0.6252 vs 0.6207; PH 67.67% vs 66.70% (-10).
 The accuracy gain over Elo is small (+13 series of 3,492); the defensible gain is in log loss.
 
-## Live (in-series), 2023-26 rolling, 4,797 draft-known map states
+## Live (in-series), 2023-26 rolling, 4,795 draft-known map states
 (Was 4,606 states before round 478: series with no listed format used to be skipped by the live evaluation.)
 | Measure | Without draft | With draft | Change |
 | --- | --- | --- | --- |
-| Series accuracy | 71.34% | 71.92% | +0.6 pt |
-| Series log loss | 0.5552 | 0.5519 | -0.0033 |
-| Map accuracy | 61.64% | 62.37% | +0.7 pt |
+| Series accuracy | 71.35% | 71.95% | +0.6 pt |
+| Series log loss | 0.5551 | 0.5519 | -0.0032 |
+| Map accuracy | 61.69% | 62.38% | +0.7 pt |
 | Map log loss | 0.6527 | 0.6463 | -0.0064 |
 
 ## Selective picks (abstaining on close games) - NOT accuracy on all matches

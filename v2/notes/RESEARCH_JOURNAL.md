@@ -1,5 +1,9 @@
 # Research journal (running, newest first)
 
+## Round 482 (2026-12-13): second audit fixes
+All 10 of Frenx's findings confirmed and fixed with tests (notes/AUDIT2_FIXES.md). Bo1 now = map chance; M8 live Bo1
+no longer 50%; checkpoints validated; scorer verifies the ledger. Scoreboard 65.55% / 0.6205.
+
 ## Round 481 (2026-12-13): new priorities preregistered; availability audit; H-P1 negative
 Frenx approved player-level, playstyle and self-supervised draft priorities. Prereg notes/PREREG_NEW_PRIORITIES_R481.md.
 No announced starters anywhere; last observed lineup right 56-93% for game 1. Shrunk player Elo adds nothing over the

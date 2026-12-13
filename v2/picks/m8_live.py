@@ -16,7 +16,7 @@ from pathlib import Path
 
 V = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(V / 'picks'))
-from draft_helper import win_from, map_p, sg  # noqa: E402
+from draft_helper import win_from, map_p, sg, check_live  # noqa: E402
 import importlib.util as _iu  # noqa: E402
 _sp = _iu.spec_from_file_location('picks_live_model', V / 'picks/live_model.py'); _lm = _iu.module_from_spec(_sp); _sp.loader.exec_module(_lm)
 exact_scores = _lm.exact_scores  # picks/live_model.py (a research/ file has the same name)
@@ -53,6 +53,19 @@ def load_matrix(path):
 
 
 def pre_odds(mx, a, b, bo):
+    """Round 482 (audit 2 bug 2): Bo1 reads map_p_a (there is no bo1 column; every Bo1 used to fall back to 50%).
+    A pair that IS in the matrix but lacks the column is an error, not a 50% fallback."""
+    check_live(0.5, bo)
+    col = 'map_p_a' if bo == 1 else f'bo{bo}_p_a'
+    for r, flip in ((mx.get((norm(a), norm(b))), False), (mx.get((norm(b), norm(a))), True)):
+        if r is None: continue
+        if not r.get(col): raise ValueError(f'odds matrix has {a} vs {b} but no {col} value')
+        v = float(r[col]); check_live(v, bo)
+        return (1 - v if flip else v), ''
+    return 0.5, f'WARNING: {a} vs {b} not in odds matrix, using 50%'
+
+
+def _old_pre_odds(mx, a, b, bo):  # pre-round-482 lookup, kept only for the regression test
     col = f'bo{bo}_p_a'
     r = mx.get((norm(a), norm(b)))
     if r and r.get(col): return float(r[col]), ''
@@ -75,8 +88,8 @@ def draft_state():
 
 def live_odds(pre, bo, sa, sb, side=0, A=None, B=None, prev_min=None, last=None):
     """Same arithmetic as live_model.main(). Returns (next-map p, series p, label, exact-score dict)."""
-    need = bo // 2 + 1
-    if sa >= need or sb >= need: raise ValueError(f'score {sa}-{sb} already decides a Bo{bo}')
+    need = check_live(pre, bo, sa, sb)  # round 482: validates pre, format and score
+    if (A is None) != (B is None) or (A is not None and (len(A) != 5 or len(B) != 5)): A = B = None  # incomplete draft -> no draft
     dm = None if prev_min is None or last is None else (1 if last == 'B' else -1) * max(0., (16 - prev_min) / 4)
     sfx = '' if dm is None else '_prev_map'
     mp = map_p(pre, bo); z = math.log(mp / (1 - mp))

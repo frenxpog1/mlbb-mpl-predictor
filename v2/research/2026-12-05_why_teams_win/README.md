@@ -3268,3 +3268,100 @@ the one-year power quoted in R411 (.64) is optimistic, expect a verdict after 2-
 
 Showcase site dataset research_status -> v10 (423 rounds, ~304 tests, 12 adopted; open: S4 season-start stack
 pre-registered), CSV in site_r423/. GitHub rows 417-423 sent (github_publish/research_rows_416-423.md).
+
+## 467. Round 424: meta-review 32
+
+R415-R423: the S4 season-start stack was dissected (R417 parts fix different teams; R418 broad across 2022-26 years and
+leagues, ~0 in 2019-21; R420 carries into live early maps; R421 closes 27.5% of the early gap, ~0.87x expert
+pre-season info), one null (R419 core index as 4th part), and corrected for selection (R422: expect ~30-70% of the raw
+gain; 1-year power .1-.33). Site v10 and GitHub rows 417-423. Scoreboard unchanged (nothing adopted).
+Lessons: (1) frozen weak parts that fix different teams add up - look for complements, not new single signals;
+(2) always discount selected effects before quoting power; (3) the season-start gap remains the lever, but results,
+transfers, roles (R215), coaches (R5/R147/R217) and off-season activity (R219) are used up.
+Queue (duplicates checked): R425 S4 at internationals (2022-26 MSC/M early stage, frozen parts with intl engine as
+far as they apply), R426 shrinkage-optimal part weights (James-Stein toward 0 with the R422 correction; a frozen S4b
+only if pre-registered before S19 data), R427 notes/CASE_STUDY_S4.md (internal learning-path case study: find, check,
+correct a weak-signal stack), R428 lit dive 26 (player-value priors such as Transfermarkt-style ratings in football
+as the analogue of our transfer priors; what MLBB proxy could exist), R429 summary doc 414-428 (anchor
+mpy6dzx40n6.32278), R430 data check after M8 day 1 (Dec 18+), R431 meta-review 33. Scheduled: R416 data check Dec 16,
+R413 M8 day 1 Dec 17.
+
+## 468. Round 425: does S4 apply at internationals? (intl_stack.py) No, by construction
+
+Per international series-side 2022-26 linked to a domestic team by shared players (435 of 808), the home team had
+played a median 17 series of its current domestic tournament before the event; only 2.8% had fewer than 5, 88.5% had
+10+. S4's transfer priors and two-season memory act only in a team's first few domestic series and are ~0 later (R418),
+and R384 alone is null at internationals (R393: +0.0005, CI spans 0). Nothing to test at MSC/M; S4 stays domestic.
+
+## 469. Round 426: part weights for the S4 stack (stack_weights.py) - equal weights stay
+
+Weights fit on 2019-21 only (grid): transfer priors 1, two-season memory 0, R384 1.5 (2019-21 LL 0.6197 vs 0.6203 for
+equal weights). On 2022-26 it is slightly worse than equal weights (early +0.0009, all +0.0004, CIs span 0). Weights
+from the R422 winner's-curse ratios (.83/.10/.83; uses 2022-26 outcomes, not eligible) are worse by construction on
+2022-26 (early +0.0022). Equal weights (1,1,1) remain the best simple choice, as in the forecast-combination
+literature; no S4b pre-registered.
+
+## 470. Round 427: case study note for the learning path (internal)
+
+notes/CASE_STUDY_S4.md: the S4 season-start stack as a worked example (problem, three weak parts, stacking, checks,
+winner's-curse discount, pre-registration, power, lessons, 5 exercises; exercise 3 answer 1.79 verified). Pointer added
+to notes/LEARNING_PATH_DRAFT.md. Internal until January (not for GitHub yet).
+
+## 471. Round 428: literature dive 26, player-value priors
+
+notes/LITERATURE_PLAYERVALUE_2026-12.md: Transfermarkt vs Elo in UEFA (equal pool best, value matters for roster
+moves - matches our ensemble and transfer priors), PandaSkill role-normalised player ratings (LoL), HLTV rating. Free
+MLBB proxies: only box scores (MLBBHub S17-18, id-mpl.com ID S9-S18). Queued R432: role-normalised production-weighted
+returning share (ID, id-mpl.com) as a complement to S4 on early series (watch item since R223, now testable for ID).
+
+## 472. Round 429: summary doc update, rounds 414-428
+
+Summary doc section "Update, rounds 414-428" (what holds up, what does not, the winner's-curse discount, case study,
+ID production-continuity test queued). Next anchor mpy6dzx40n6.34583.
+
+## 473. Round 432: production-weighted returning share, MPL ID (prod_continuity.py) NULL
+
+id-mpl.com box scores (632 player-tournaments with >= 5 games). List slots are not role-ordered, so the role proxy is
+within-team gold rank (mean shares .25/.22/.19/.17/.16); production = gold + damage share above the rank mean.
+Features at each ID season start (Liquipedia roster cards, names normalised): returning production on the same team,
+returning production from anywhere in MPL ID, returning headcount. On top of the frozen S4 stack, ID early series with
+both teams having prior production (n 193; fit on 2022-23, test 2024-26 n 141): ret_same +0.0059 (CI spans 0),
+ret_any -0.0011 (CI spans 0), headcount +0.036 (worse); leave-one-season-out all positive (worse). Coefficients come out
+negative (more returning production -> slightly worse), i.e. noise. Production-weighted continuity adds nothing to S4
+in ID; the R223 watch item can be closed for ID (PH/MY still lack multi-season box scores).
+
+## 474. Round 433: brainstorm 8 (notes/BRAINSTORM_R433.md)
+
+10 ideas scored against closed families; 5 duplicates or near-duplicates. Chosen: R434 S4 calibration on early series
+(does the stack over-sharpen?), R435 S4 decision value (favourite flips) and format scope (Bo1/Bo3/Bo5, regular vs
+playoff). Candidate R436: S4 priors in the standings simulation.
+
+## 475. Round 434: is the S4 stack well calibrated early? (stack_calibration.py) Yes
+
+2022-26 early series (n 918): recalibration slope ensemble 1.02 (CI .84-1.20), S4 1.03 (CI .87-1.19); ECE .050 both;
+intercept +0.17 for both (the known team1-listing bias, pre-registered item 3). Reliability by favourite band: S4 50-60%
+pred .55/actual .58, 60-70 .65/.64, 70-80 .75/.72, 80+ .86/.89 - honest within noise. By league the slopes move
+together (ID .90/.90, MY 1.30/1.34, PH 1.18/1.18, SG .78/.80): S4 sharpens without changing calibration. No shrink
+needed; the half-shrink diagnostic is moot (and equals R426's weight 0.5, which was worse).
+
+## 476. Round 435: what does the S4 stack change in decisions, and where does it work? (stack_decisions.py)
+- Flips: on early series (2022-26, first 5 per team-season) S4 changes the favourite on 43/918 (4.7%); S4 right on 24 (55.8%, CI .41-.70). All series: 76 flips, 55.3% right. MY 20 flips at 60%; ID/PH/SG 50-56%.
+- Format, early: Bo3 -0.0066 LL (CI -0.0113..-0.0025), regular season -0.0080 (CI excl 0); playoff (n 14) and Bo5 (n 11) too small, n.s.; unknown best-of (bo=0, n 106) -0.0148 n.s.
+- Format, all series: Bo3 -0.0025 (CI excl 0), Bo5 -0.0007 n.s., Bo7 (n 51) -0.0100 (CI excl 0), regular -0.0027 (CI excl 0), playoff -0.0028 n.s.
+- Verdict: S4's value is sharpening probabilities in regular-season Bo3, not flipping picks (flips barely better than a coin). No scope restriction added to the pre-registration.
+
+## 477. Round 436: does S4 improve season standings forecasts? (standings_s4.py) No clear change
+- MPL PH/ID/MY regular seasons 2022-26 (25 seasons). Per model, one frozen strength per team fitted (ridge) on its logits for the early series, whole regular season simulated 20,000x.
+- Spearman expected vs actual wins: ens 0.617, S4 0.625 (diff +0.008, CI -0.019..+0.040; S4 strictly better in 6 seasons, worse in 5, rest tied).
+- Playoff-qualification Brier: ens 0.1543, S4 0.1522 (diff -0.0021, CI -0.0074..+0.0036; S4 lower in 17/25).
+- Later-series log loss of the frozen strengths: -0.0003 (CI -0.0051..+0.0048).
+- Verdict: direction favours S4 but season-level effect is far inside noise; the S4 gain is per-series early sharpening, it does not translate into a measurably better table. Diagnostic only (early logits are rolling for both).
+
+## 478. Round 431: meta-review 33
+- Rounds 408-436: S4 (transfer priors + two-season memory + early residual feedback) is the only live candidate. It is pre-registered for S19, scored automatically (tools/watch_first5.py keys s4, s4_live), calibrated, stable 2022-26, not useful at internationals, and works by sharpening regular-season Bo3 odds rather than flipping picks; season tables barely move (R436). Selection-corrected gain ~half the raw figure; verdict needs 2-3 seasons.
+- Scoreboard unchanged (nothing adopted).
+- Queue: R437 GitHub rows 413 + 424-436 (file + pointer), R438 summary doc 429-436, R439 S19 transfer-prior dry run on the newest transfers snapshot (pipeline readiness for S4 when S19 rosters land), R440 lit dive 27 (dynamic paired-comparison models with covariates for season starts), R441 brainstorm 9, R442 meta-review 34. Scheduled: R416 data check Dec 16 00:30Z, R413 M8 day 1 Dec 17 01:00Z; R430 data check after M8 day 1.
+
+## 479. Round 437: GitHub rows 424-436
+- /mnt/project-files/github_publish/research_rows_424-436.md sent to the GitHub thread (rows 424-429, 431-436 + safe files). Rounds 413, 416, 430 not yet run; next batch.
+

@@ -1,5 +1,65 @@
 # Research journal (running, newest first)
 
+## Round 437 (2026-12-13): GitHub rows 424-436
+
+Sent research_rows_424-436.md (413/416/430 pending, CASE_STUDY_S4 internal).
+
+## Round 431 (2026-12-13): meta-review 33
+
+S4 fully characterised (R425-436): sharpening in regular-season Bo3, no table-level gain, not at internationals. Queue
+R437 GitHub rows 413+424-436, R438 summary doc 429-436, R439 S19 transfer-prior dry run, R440 lit dive 27, R441
+brainstorm 9, R442 meta-review 34. Scheduled R416 (Dec 16), R413 (Dec 17); R430 after M8 day 1.
+
+## Round 436 (2026-12-13): S4 in standings forecasts
+Question: does S4 make season tables / playoff odds better? standings_s4.py, out_standings_s4.json.
+Result: 25 seasons; Spearman +0.008 (CI -0.019..+0.040), qualify Brier -0.0021 (CI -0.0074..+0.0036, 17/25 lower), later LL -0.0003. Direction right, size inside noise. No table-level claim for S4.
+Next: R431 meta-review 33 (R430 data check waits for M8 day 1).
+
+## Round 435 (2026-12-13): S4 decision value and format scope
+Question: does S4 change picks, and in which formats does its gain live? stack_decisions.py, out_stack_decisions.json.
+Result: flips rare (4.7% of early series) and right only 55.8% (CI .41-.70); gain sits in regular-season Bo3 (early -0.0066/-0.0080, CI excl 0); playoffs/Bo5 too small to judge. S4 = sharpening, not flipping. Pre-registration unchanged.
+Next: R436 S4 priors in the standings simulation.
+
+## Round 434 (2026-12-13): S4 calibration
+
+S4 calibrated like the ensemble on early series (slope 1.03 vs 1.02, ECE .050); no over-sharpening, no shrink.
+
+## Round 433 (2026-12-13): brainstorm 8
+
+Next R434 S4 calibration, R435 S4 decision value + format scope; candidate R436 standings sim with S4.
+
+## Round 432 (2026-12-13): ID production-weighted continuity
+
+Null on top of S4 (n 193 early ID series; LOSO worse). R223 watch item closed for ID.
+
+## Round 429 (2026-12-13): summary doc 414-428
+
+Section added; next anchor mpy6dzx40n6.34583. Next R432 ID production-weighted continuity.
+
+## Round 428 (2026-12-13): lit dive 26, player-value priors
+
+Transfermarkt/Elo, PandaSkill, HLTV. One testable idea queued: R432 role-normalised production-weighted returning share
+for MPL ID (id-mpl.com box scores) as an S4 complement.
+
+## Round 427 (2026-12-13): S4 case study
+
+notes/CASE_STUDY_S4.md written (internal learning material); pointer in LEARNING_PATH_DRAFT.md.
+
+## Round 426 (2026-12-13): S4 part weights
+
+2019-21-fit weights (1, 0, 1.5) slightly worse than equal on 2022-26 (n.s.); equal weights stay; no S4b.
+
+## Round 425 (2026-12-13): S4 at internationals
+
+Not applicable: intl teams arrive after a median 17 domestic series (2.8% < 5), where S4 is ~0; R384 null at intl.
+S4 stays domestic.
+
+## Round 424 (2026-12-13): meta-review 32
+
+S4 dissected and selection-corrected; core index null as 4th part. Queue R425 S4 at internationals, R426 shrinkage
+weights, R427 case study note, R428 lit dive 26 player-value priors, R429 summary doc, R430 data check Dec 18+, R431
+meta-review 33. Scheduled R416 (Dec 16), R413 (Dec 17).
+
 ## Round 423 (2026-12-13): site v10 + GitHub rows
 
 research_status v10 (423/304/12); GitHub rows 417-423 sent.

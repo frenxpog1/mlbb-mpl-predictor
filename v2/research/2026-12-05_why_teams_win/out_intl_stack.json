@@ -1,0 +1,18 @@
+{
+ "intl_team_entries_2022_26": 808,
+ "linked_to_domestic": 435,
+ "share_home_team_lt5_series": 0.028,
+ "share_home_team_ge10_series": 0.885,
+ "median_home_series": 17,
+ "r384_at_intl_reference": {
+  "n": 394,
+  "events": 9,
+  "d_ll": 0.00049,
+  "ci": [
+   -0.00179,
+   0.0026
+  ],
+  "p_one_sided": 0.663
+ },
+ "verdict": "S4 does not apply at internationals: entering teams are deep into their domestic tournament, where S4 is ~0 (R418); R384 alone is null there (R393). Nothing to test."
+}

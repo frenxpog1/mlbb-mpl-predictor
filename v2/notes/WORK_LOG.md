@@ -914,3 +914,16 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-13 15:2xZ R421: stack_gap.py 27.5% early gap closed; s4_live scorer; ZIP r819.
 - 2026-12-13 15:2xZ R422: winners_curse.py, S4 expected gain ~half raw, power 1y .1-.33; ZIP r821.
 - 2026-12-13 15:2xZ R423: site research_status v10, GitHub rows 417-423; ZIP r823.
+- 2026-12-13 15:3xZ R424: meta-review 32, queue R425-R431; ZIP r825.
+- 2026-12-13 15:3xZ R425: intl_stack.py, S4 not applicable at internationals; ZIP r827.
+- 2026-12-13 15:3xZ R426: stack_weights.py equal weights stay; ZIP r829.
+- 2026-12-13 15:3xZ R427: notes/CASE_STUDY_S4.md (internal); ZIP r831.
+- 2026-12-13 15:4xZ R428: lit dive 26 player value; queued R432 production-weighted continuity (ID); ZIP r833.
+- 2026-12-13 15:4xZ R429: summary doc 414-428; ZIP r835.
+- 2026-12-13 15:5xZ R432: prod_continuity.py null (ID); ZIP r837.
+- 2026-12-13 15:5xZ R433: brainstorm 8; ZIP r839.
+- 2026-12-13 15:5xZ R434: stack_calibration.py S4 calibrated; ZIP r841.
+- 2026-12-13 16:0xZ R435: stack_decisions.py S4 flips rare, gain in regular Bo3; ZIP r843.
+- 2026-12-13 16:1xZ R436: standings_s4.py S4 table forecasts n.s.; ZIP r845.
+- 2026-12-13 16:0xZ R431: meta-review 33; ZIP r847.
+- 2026-12-13 16:0xZ R437: GitHub rows 424-436 sent; ZIP r849.

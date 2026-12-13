@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-423: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-436: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -461,6 +461,18 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 421 | How much of the early-season gap the stack closes | 27.5% of the gap to hindsight; about 0.87x the value of expert pre-season information | Diagnostic |
 | 422 | Literature dive 25: winner's curse | After correcting for selecting the best of many ideas, the expected gain is ~30-70% of the raw one; one season gives power .1-.33, so a verdict likely needs 2-3 years | Notes only |
 | 423 | Website research status | 423 rounds, ~304 tests, 12 adopted | No change |
+| 424 | Meta-review 32 | Follow-ups for the season-start stack queued | Review |
+| 425 | Season-start stack at international events | Not applicable: teams arrive with a median of 17 domestic series already played | Null |
+| 426 | Weights for the three stack parts | Equal weights stay; a 2019-21 fit (1, 0, 1.5) is slightly worse out of sample | Null |
+| 427 | Case study of the stack | Internal learning note (published later) | No change |
+| 428 | Literature dive 26: player-value priors | One untested idea queued: production-weighted returning share | Notes only |
+| 429 | Summary doc update | Rounds 414-428 | Summary doc |
+| 431 | Meta-review 33 | The stack is fully characterised; next ideas queued | Review |
+| 432 | Production-weighted returning share (MPL ID box scores) | Adds nothing on top of the stack (193 early series) | Null |
+| 433 | Brainstorm 8 | Chose calibration, decision value and standings tests | Notes only |
+| 434 | Calibration of the stack on early series | Slope 1.03 (CI .87-1.19) vs ensemble 1.02, same calibration error; no shrinking needed | Diagnostic |
+| 435 | What the stack changes in practice | Flips the favourite on 4.7% of early series and is right 55.8% of those times; the gain sits in regular-season Bo3 (CI excludes 0); playoffs and Bo5 are too few to tell | Diagnostic |
+| 436 | Stack in season standings forecasts | 25 seasons: rank correlation +0.008, playoff-qualification Brier -0.002, both CIs include 0 | Null |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

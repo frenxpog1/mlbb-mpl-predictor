@@ -1,5 +1,18 @@
 # Research journal (running, newest first)
 
+## Rounds 477-478 (2026-12-13): audit fixes, P1
+- R477 exact vs series (confirmed: Bo3 at 0-1, pre .7: series 38.7% but 2-1 37.3%). exact_reconcile.py: keep the
+  urn's score shape, rescale A-win/B-win scores to the series chance. Bo3 2023-26: exact-score LL same as the urn
+  (+0.0002, CI -0.0011..+0.0013), series LL unchanged; adopted in picks/live_model.py and m8_live.py (now 2-1 38.7%).
+- R478 best-of (confirmed: 869 evaluated series had no best_of and were treated as Bo3, incl. 37 that ended 3-x).
+  backtest.load now uses the format the final score proves (1-0 Bo1, 3-x Bo5, 4-x Bo7; 2-x Bo3), flag bo_inferred.
+  Pre-match ensemble 65.52% / LL 0.6207 (Elo 65.12% / 0.6257). Live evaluation gains 191 states (4,797): with draft
+  series 71.92%, map 62.37% (LL 0.6463); without draft 71.34% / 61.64%. Draft gain map LL -0.0064 (was -0.0077).
+- Draft order: no independent source exists; adopted draft features are order-invariant (verified in code); order
+  findings R276-282 stay "inferred, unverified". Same-day cutoff documented (earlier UTC days only for ratings and
+  hero stats). notes/DRAFT_ORDER_AND_CUTOFF.md, notes/ENGINE_CONSOLIDATION.md (inventory + plan),
+  tests/test_audit_fixes.py (6 tests pass). Scoreboard and selective numbers refreshed (77.9% on 35.4% fixed 70%).
+
 ## Round 476 (2026-12-13): audit fixes, P0 (Frenx's independent audit of commit 155d842)
 New exploratory rounds paused. Each finding verified before fixing:
 - P0-1 future rosters (confirmed: build.py used domestic rosters within +-1 year, incl. the next year; 47 series in

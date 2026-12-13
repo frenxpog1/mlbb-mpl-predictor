@@ -30,7 +30,7 @@ def hbar(x, y, w, h, color):
 # 1. Accuracy ladder -------------------------------------------------------
 rows = [("Coin flip", 50.0, "baseline"),
         ("Pre-match model", 65.5, "Elo + Kalman ensemble, 3,492 MPL series"),
-        ("Live, once the draft is locked", 71.7, "series odds mid-match"),
+        ("Live, once the draft is locked", 71.9, "series odds mid-match"),
         ("Confident pre-match picks (70%+)", 77.9, "35% of series it calls"),
         ("After game 1, draft-aware", 79.2, "2,577 series")]
 W, H = 760, 330
@@ -125,7 +125,7 @@ for i in range(14):
             b += f'<circle cx="{cx}" cy="{cy}" r="3" fill="#ffffff" opacity="{0.06 + 0.03*((i+j)%4)}"/>'
 b += t(64, 112, "MLBB Pro Match Predictor", 52, "#ffffff", weight="700")
 b += t(66, 156, "Who wins pro Mobile Legends matches, and why: an open research log", 22, "#c8d8f5")
-stats = [("65.5%", "pre-match"), ("71.7%", "live, with draft"), ("300+", "research rounds"), ("12", "ideas adopted")]
+stats = [("65.5%", "pre-match"), ("71.9%", "live, with draft"), ("300+", "research rounds"), ("12", "ideas adopted")]
 for i, (v, l) in enumerate(stats):
     x = 66 + i * 250
     b += t(x, 226, v, 36, "#ffffff", weight="700") + t(x, 254, l, 16, "#c8d8f5")

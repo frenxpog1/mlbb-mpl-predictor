@@ -52,19 +52,28 @@ def main():
     if dm is not None: label += f', previous map {a.prev_minutes:g} min won by {a.last}'
     print(f'Bo{a.bo} at {sa}-{sb} ({label}): A wins next map {p:.1%}, A wins series {ser:.1%}')
     if a.exact:
-        d = exact_scores(p, mp, sa, sb, need, cfg.get('exact_kappa_bo3', 10) if a.bo == 3 else None)
+        d = exact_scores(p, mp, sa, sb, need, cfg.get('exact_kappa_bo3', 10) if a.bo == 3 else None, series=ser)
         print('Final score (A-B): ' + ', '.join(f'{x}-{y} {v:.1%}' for (x, y), v in sorted(d.items(), key=lambda t: (-t[0][0] + t[0][1]))))
 
 
-def exact_scores(p, q, sa, sb, need, kappa=None):
+def exact_scores(p, q, sa, sb, need, kappa=None, series=None):
     """Chance of each final score. Next map p; later maps independent at q, or a Beta(kappa q, kappa (1-q)) urn
-    updated by every map played (kappa given)."""
+    updated by every map played (kappa given). Round 477 (audit P1): with `series` (the printed series chance) the
+    A-win scores are rescaled to sum to it and the B-win scores to 1 - it, so the series chance and the exact scores
+    come from ONE distribution (urn shape, independent-maps series chance). Tested in
+    research/.../exact_reconcile.py: exact-score log loss same as the urn (+0.0002, CI -0.0011..+0.0013, Bo3 2023-26)
+    and series log loss unchanged."""
     out = {}
     def go(a, b, wa, wb, pr, first):
         if a == need or b == need: out[(a, b)] = out.get((a, b), 0) + pr; return
         r = p if first else (q if kappa is None else (kappa * q + wa) / (kappa + wa + wb))
         go(a + 1, b, wa + 1, wb, pr * r, False); go(a, b + 1, wa, wb + 1, pr * (1 - r), False)
-    go(sa, sb, sa, sb, 1., True); return out
+    go(sa, sb, sa, sb, 1., True)
+    if series is not None:
+        ua = sum(v for (x, y), v in out.items() if x > y); ub = 1 - ua
+        if ua > 0 and ub > 0:
+            out = {k: v * (series / ua if k[0] > k[1] else (1 - series) / ub) for k, v in out.items()}
+    return out
 
 
 if __name__ == '__main__':

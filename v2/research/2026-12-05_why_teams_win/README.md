@@ -498,8 +498,8 @@ nothing a coach says goes into the model. Readable interviews/analyses (free art
     After the game-1 draft the same rule (70%) gives 80.3% on 35.2% (2024-26). 75% overall is out of reach on every
     series, but 75%+ is reliable on the confident third.
     CORRECTION (round 476, after Frenx's audit): two different policies were mixed above. Fixed 70% threshold on all
-    series 2019-26: 77.7% on 35.6% (pre-audit) / 77.9% on 35.3% (fixed pipeline). Adaptive rule: 76.8% on 37.6% of
-    2021-26 series (pre-audit) / 76.7% on 37.5% (fixed). Neither is accuracy on all matches (65.5%): both abstain on
+    series 2019-26: 77.7% on 35.6% (pre-audit) / 77.9% on 35.4% (fixed pipeline, r478). Adaptive rule: 76.8% on 37.6% of
+    2021-26 series (pre-audit) / 76.8% on 37.6% (fixed, r478). Neither is accuracy on all matches (65.5%): both abstain on
     close games. See notes/SCOREBOARD.md.
 
 ### Round 51: selective picking at internationals (selective_intl.py)
@@ -3530,3 +3530,9 @@ checkpoints only); timestamped prediction ledger (tools/freeze_predictions.py); 
 New scoreboard (fixed pipeline): pre-match Elo 65.12% / 0.6258, ensemble 65.49% / 0.6209; live series 71.7%, live map
 62.8%. Accuracy and log loss reported separately per league in notes/SCOREBOARD.md; selective-pick claim corrected.
 MLBB_LEGACY=1 reproduces the old numbers exactly. 2019-26 is development data from now on.
+
+## 513. Rounds 477-478: audit fixes P1 (exact_reconcile.py, out_exact_reconcile.json)
+One consistent live distribution (urn shape rescaled to the series chance; same exact-score LL as the urn). Best-of
+inferred from the score where missing (869 series). New scoreboard: pre-match 65.52% / 0.6207; live series 71.92%,
+map 62.37% on 4,797 states. Draft order unverified but unused by adopted models; same-day cutoff documented; engine
+consolidation planned (notes/ENGINE_CONSOLIDATION.md); tests/test_audit_fixes.py.

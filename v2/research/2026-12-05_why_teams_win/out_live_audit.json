@@ -33,18 +33,18 @@
  },
  "all40": {
   "without_draft": {
-   "n": 4606,
-   "map_ll": 0.6528,
-   "map_acc": 0.6181,
-   "series_ll": 0.5571,
-   "series_acc": 0.7102
+   "n": 4797,
+   "map_ll": 0.6527,
+   "map_acc": 0.6164,
+   "series_ll": 0.5552,
+   "series_acc": 0.7134
   },
   "with_draft": {
-   "n": 4606,
-   "map_ll": 0.6451,
-   "map_acc": 0.6283,
-   "series_ll": 0.5532,
-   "series_acc": 0.7169
+   "n": 4797,
+   "map_ll": 0.6463,
+   "map_acc": 0.6237,
+   "series_ll": 0.5519,
+   "series_acc": 0.7192
   }
  }
 }

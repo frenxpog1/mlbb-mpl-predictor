@@ -87,7 +87,7 @@ def live_odds(pre, bo, sa, sb, side=0, A=None, B=None, prev_min=None, last=None)
         label = f'draft form {f[0]:+.2f}, counters {f[1]:+.2f}'
     if dm is not None: label += f', prev map {prev_min:.1f} min won by {last}'
     ser = p * win_from(mp, need - sa - 1, need - sb) + (1 - p) * win_from(mp, need - sa, need - sb - 1)
-    ex = exact_scores(p, mp, sa, sb, need, CFG.get('exact_kappa_bo3', 10) if bo == 3 else None)
+    ex = exact_scores(p, mp, sa, sb, need, CFG.get('exact_kappa_bo3', 10) if bo == 3 else None, series=ser)  # R477: one distribution
     return p, ser, label, ex
 
 

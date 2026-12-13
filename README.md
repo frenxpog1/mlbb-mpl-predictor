@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="MLBB Pro Match Predictor: 65.5% pre-match, 71.7% live with draft, 300+ research rounds, 12 ideas adopted" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="MLBB Pro Match Predictor: 65.5% pre-match, 71.9% live with draft, 300+ research rounds, 12 ideas adopted" width="100%"></p>
 
 <p align="center">
 <a href="RESEARCH_LOG.md"><b>Research log</b></a> ·
@@ -19,13 +19,13 @@ This is a personal research project by Frenx. It started as an MPL Philippines w
 
 ## Where it stands
 
-<p align="center"><img src="assets/accuracy_ladder.svg" alt="Accuracy ladder: coin flip 50%, pre-match 65.5%, live with draft 71.7%, confident picks 77.9%, after game 1 79.2%" width="760"></p>
+<p align="center"><img src="assets/accuracy_ladder.svg" alt="Accuracy ladder: coin flip 50%, pre-match 65.5%, live with draft 71.9%, confident picks 77.9%, after game 1 79.2%" width="760"></p>
 
 | Measure | Test | Result |
 | --- | --- | --- |
-| Pre-match series accuracy | Rolling test, 3,492 MPL series, 4 leagues, 2019-26 | **65.5%** (Elo + empirical-Bayes Kalman ensemble; log loss 0.6209 vs Elo 0.6258) |
-| Live series accuracy once the draft is locked | 2023-26 rolling, 4,606 map states | **71.7%** (from 71.0% without draft) |
-| Live single-map accuracy | same | **62.8%** (from 61.7%) |
+| Pre-match series accuracy | Rolling test, 3,492 MPL series, 4 leagues, 2019-26 | **65.5%** (Elo + empirical-Bayes Kalman ensemble; log loss 0.6207 vs Elo 0.6257) |
+| Live series accuracy once the draft is locked | 2023-26 rolling, 4,797 map states | **71.9%** (from 71.3% without draft) |
+| Live single-map accuracy | same | **62.4%** (from 61.6%) |
 | Confident pre-match picks (model 70%+) | domestic, fixed threshold, 2019-26 | **77.9%** right on the 35% of series it calls (selective, not all matches) |
 | After game 1, draft-aware | 2,577 series | **79.2%** |
 

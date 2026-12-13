@@ -68,9 +68,15 @@ def load():
         maps = obs if known else [1] * s1 + [2] * s2
         if LEGACY: maps = obs or [1] * s1 + [2] * s2  # pre-audit: partial lists kept as they were
         homes = [lg_of(h) for h in s['homes']] if s['kind'] == 'international' else [lg_of(s['league'])] * 2
+        # Audit fix (round 478): 869 evaluated series have no best_of; series_p then assumed Bo3. A decided series that
+        # ends with max score m can only be a Bo(2m-1) (m=1 Bo1, m=3 Bo5, m=4 Bo7), so that format is certain;
+        # m=2 stays Bo3 (a Bo2 2-0 would look the same; no Bo2 is listed for these leagues' main stages). Draws keep 0.
+        bo = int(s['best_of'] or 0); bo_inf = False
+        if bo not in (1, 2, 3, 5, 7) and not LEGACY and s1 != s2:
+            bo = 2 * max(s1, s2) - 1; bo_inf = True
         ev.append(dict(day=day, order=i, sid=s['series_id'], tournament=s['tournament'], kind=s['kind'],
                        league=lg_of(s['league']) if s['kind'] == 'domestic' else 'International',
-                       season=s['season'], bo=int(s['best_of'] or 0), s1=int(s['score1']), s2=int(s['score2']),
+                       season=s['season'], bo=bo, bo_inferred=bo_inf, s1=int(s['score1']), s2=int(s['score2']),
                        maps=maps, maps_known=known or LEGACY, teams=[f"{s['tournament']}|{(c or k).casefold()}" for c, k in
                                          zip(s['cards'], (s['team1_key'], s['team2_key']))],
                        players=s['players'], homes=homes))

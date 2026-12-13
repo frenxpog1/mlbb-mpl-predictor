@@ -1,5 +1,10 @@
 # Research journal (running, newest first)
 
+## Round 480 (2026-12-13): P2 batch 1, lineups + published-commit check
+Fresh clone of commit 8f46878 reproduces the scoreboard; 2027 runs. Viewing-pack exact scores now sum to printed odds.
+Lineup table from MLBBHub + id-mpl.com: 740/740 cross-source agreement; 602 dated changes; 4 foreign-lineup suspects,
+39 incomplete, 185 undated, 16 possible renames flagged. Draft order unknown in both sources. No model change.
+
 ## Round 479 (2026-12-13): audit P1, consolidate engines
 v2/mlbbpred/ package = one import point (loader, Engine/Kalman/EBKalman/StackElo, inv_series, prospective test,
 run_frozen). watch_first5.py and watch_score.py no longer exec research sources; frozen scripts run only through

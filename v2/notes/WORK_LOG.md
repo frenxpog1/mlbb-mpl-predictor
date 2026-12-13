@@ -962,3 +962,4 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-13 19:4xZ R476: audit P0 fixes (home-league leakage, map order, prospective test, freeze ledger, 2027 years, reporting); ZIP r915.
 - 2026-12-13 20:xxZ R477-478: exact/series reconciled, best-of inference, cutoff+draft-order notes, tests; ZIP r917.
 - 2026-12-13 20:xxZ R479: mlbbpred package, exec removed from live tools, 9 tests; ZIP r919.
+- 2026-12-13 19:5xZ R480: P2 lineups (tools/p2_lineups.py), viewing-pack exact fix, published 8f46878 verified, scheduled tasks moved to P2 checkpoint mode; ZIP r921.

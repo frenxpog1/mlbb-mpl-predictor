@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-479: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-480: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -509,6 +509,7 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 477 | Exact score vs series chance in the live tool | The live tool now uses one distribution (urn shape rescaled to the series chance); exact-score log loss same as before | **Fix** |
 | 478 | Best-of format audit, data cutoff, draft order, clean checkout | 869 series now use the format their score proves; pre-match ensemble 65.52% / log loss 0.6207 (Elo 65.12% / 0.6257); live series 71.92%, map 62.37% on 4,797 states; draft order is unverified but not used; a clean unzip reproduces every number | **Fix** |
 | 479 | Consolidate the rating engines | New v2/mlbbpred/ package; live tools import one canonical copy of the code; frozen experiment scripts run only through an md5-checked runner; 9 regression tests; scoreboard reproduces exactly | **Fix** |
+| 480 | Lineup table + check of the published repo | A fresh clone of the public repo reproduces the scoreboard; M8 viewing-pack exact scores now add up to the printed Bo3/Bo5 odds (test added, 10 pass). Built a per-map lineup table from two independent sources: 740/740 agree where both cover a map, 602 dated lineup changes, unknowns flagged; draft order unknown in both. Raw lineup data is not published (source terms) | No model change |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

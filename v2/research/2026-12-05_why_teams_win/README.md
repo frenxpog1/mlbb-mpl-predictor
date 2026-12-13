@@ -3540,3 +3540,11 @@ consolidation planned (notes/ENGINE_CONSOLIDATION.md); tests/test_audit_fixes.py
 ## 514. Round 479: engines consolidated into v2/mlbbpred/ (audit P1)
 Live tools import canonical code; frozen scripts run only via md5-checked run_frozen; 9 regression tests;
 scoreboard reproduces exactly (fixed and legacy). See notes/ENGINE_CONSOLIDATION.md.
+
+## 515. Round 480: P2 batch 1, verified lineups and substitutions; published-commit check
+Published commit 8f46878 (round 479) re-verified from a fresh clone: 9 tests pass, scoreboard reproduces exactly,
+MLBB_END_YEAR=2027 runs with an empty prospective block. One leftover fixed: picks/m8_viewing_pack.py printed urn
+exact scores that did not sum to its Bo3/Bo5 odds; now rescaled (max error 4e-16 over 342 pairs), test added (10 pass).
+Lineups: tools/p2_lineups.py, notes/P2_LINEUPS.md - 5,593 map lineups, cross-source agreement 740/740, 602 dated
+lineup changes, unknowns flagged. No model change.
+

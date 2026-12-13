@@ -88,3 +88,16 @@ def test_frozen_md5s_match_preregistration():
 if __name__ == '__main__':
     for n, f in list(globals().items()):
         if n.startswith('test_'): f(); print('ok', n)
+
+
+def test_exact_scores_sum_to_printed_series_odds():
+    """Round 480: every exact-score table (live tools and the M8 viewing pack) sums to the printed series chance."""
+    import sys, os
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'picks'))
+    from live_model import exact_scores
+    for q in (.3, .5, .62, .8):
+        for need, kap, ser in ((2, 10, .71), (3, None, .66), (2, 10, .2)):
+            e = exact_scores(q, q, 0, 0, need, kap, series=ser)
+            assert abs(sum(v for k, v in e.items() if k[0] > k[1]) - ser) < 1e-12 and abs(sum(e.values()) - 1) < 1e-12
+    src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'picks', 'm8_viewing_pack.py')).read()
+    assert "series=float(r['bo3_p_a'])" in src and "series=float(r['bo5_p_a'])" in src

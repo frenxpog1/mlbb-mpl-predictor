@@ -1,4 +1,4 @@
-"""Round 212: M8 viewing pack. One line per matchup among the top-N teams by m8_sim.csv title odds:
+"""Round 212: M8 viewing pack. Round 480: exact scores rescaled to the printed Bo3/Bo5 odds (audit P1, one distribution). One line per matchup among the top-N teams by m8_sim.csv title odds:
 map chance, Bo3/Bo5 series odds (plain and with sd75 rating noise from m8_matrix.csv), Bo3 exact scores from the
 beta urn (kappa 10, live_model.exact_scores) and Bo5 exact scores (independent maps, as live_model).
 Inputs are whatever m8_model.py / m8_sim.py last wrote - rerun those first when M8 rosters land (M8_RUNBOOK.md).
@@ -30,7 +30,8 @@ def main():
     for i, x in enumerate(names):
         for y in names[i + 1:]:
             r = M[(x, y)]; q = float(r['map_p_a'])
-            e3 = exact_scores(q, q, 0, 0, 2, 10); e5 = exact_scores(q, q, 0, 0, 3, None)
+            e3 = exact_scores(q, q, 0, 0, 2, 10, series=float(r['bo3_p_a']))  # R480: exact scores sum to the printed series odds
+            e5 = exact_scores(q, q, 0, 0, 3, None, series=float(r['bo5_p_a']))
             s3 = '/'.join(f'{e3[k]:.0%}' for k in [(2, 0), (2, 1), (1, 2), (0, 2)])
             s5 = '/'.join(f'{e5[k]:.0%}' for k in [(3, 0), (3, 1), (3, 2), (2, 3), (1, 3), (0, 3)])
             lines.append(f"| {x} vs {y} | {q:.0%} | {float(r['bo3_p_a']):.0%} ({float(r['bo3_p_a_sd75']):.0%}) | {s3} | "

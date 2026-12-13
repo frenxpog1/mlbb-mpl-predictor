@@ -8,7 +8,12 @@ tournament-bootstrap p < 0.05 and >= 30 first-5 series. From v2/:
     python3 -I tools/watch_first5.py --after 2026-12-07         -> research/.../out_watch_first5.json
     python3 -I tools/watch_first5.py --pseudo-after 2025-06-01  -> code-path check on OLD data, NOT A TEST
 Round 385 adds a second item under key r384: R384 early residual feedback, c=0.1 frozen (no tuning), ensemble from
-out_rolling_predictions.csv, same PASS rule (first-5 = either team < 5 series this tournament)."""
+out_rolling_predictions.csv, same PASS rule (first-5 = either team < 5 series this tournament).
+Round 412 adds key s4: the pre-registered season-start stack (PREREGISTERED_S19.md S4, season_start_stack.py md5
+3bd85855, column 's12+r384' vs plain ensemble), early series only (main) + all series, same PASS rule. Steps on a new
+snapshot, from research/2026-12-05_why_teams_win/: (1) python3 -I rolling_eval.py; (2) python3 -I rolling_eval_transfer.py
+/tmp/r88 && cp /tmp/r88/out_rolling_predictions.csv out_rolling_predictions_transfer_r88.csv (S1); (3) nothing for S2
+(two_season.py is re-run inside season_start_stack.py); then this script. If the transfer csv lacks new sids, s4 says so."""
 import sys, os, argparse, json, math, random, collections, csv
 from pathlib import Path
 RD = Path(__file__).resolve().parents[1] / 'research' / '2026-12-05_why_teams_win'
@@ -75,4 +80,15 @@ item384 = dict(item='R384 early residual feedback (c=0.1 frozen)', first5=verdic
 out = dict(item='R364 stacked first-5 hints', after=AFTER, tune_years=tune,
            label='PSEUDO - NOT A TEST (old data shaped the item)' if PSEUDO else 'confirmatory',
            first5=verdict([rows[s] for s in rows if s in F5], 30), all_series=verdict(V, 60), r384=item384)
+# Round 412: S4 season-start stack. Execute season_start_stack.py up to its scoring section (no re-tuning, no output).
+src4 = (RD / 'season_start_stack.py').read_text(); src4 = src4[:src4.index('def boot(')]
+g4 = {'__file__': str(RD / 'season_start_stack.py'), '__name__': 'watch_s4'}
+os.chdir(RD)
+try: exec(compile(src4, 'season_start_stack.py', 'exec'), g4)
+finally: os.chdir(cwd)
+day = {e['sid']: e['day'] for e in ev}
+V4 = [dict(t=r['t'], y=r['y'], old=sg(r['ens']), new=sg(r['s12+r384']), early=r['early']) for s, r in g4['rows'].items() if day.get(s, '') >= AFTER]
+miss = sum(1 for s in R if day.get(s, '') >= AFTER) - len(V4)
+out['s4'] = dict(item='S4 season-start stack (transfer priors + two-season memory + R384), frozen', missing_in_transfer_or_two_season=miss,
+                 early=verdict([r for r in V4 if r['early']], 30), all_series=verdict(V4, 60))
 (RD / 'out_watch_first5.json').write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))

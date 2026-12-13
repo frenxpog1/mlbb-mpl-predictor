@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-405: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-415: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -444,6 +444,16 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 403 | Asymmetric / size-dependent version of round 384 | The win/loss asymmetry doesn't replicate; a squared-magnitude version -0.0014 vs round 384, not significant | Null |
 | 404 | Day of the week | 96% of series are Friday-Sunday; a weekend term acts like global shrinkage, not significant | Null |
 | 405 | Data check | Nothing new | No change |
+| 406 | Public log update | Rows 392-405 published here | No change |
+| 407 | Meta-review 30 | Next ideas queued | Review |
+| 408 | Uncertainty-weighted surprise feedback (round 384 weighted by rating uncertainty) | Weighting by a team's own uncertainty is worse (+0.0014 vs round 384, CI excludes 0); opponent certainty adds 0; plain round 384 kept | Null |
+| 409 | How fast can future seasons confirm round 384? | Power .33 after one year (S19+S20), .57 after four; false-alarm rate ~.05; score cumulatively | Diagnostic |
+| 410 | Literature dive 23: early-event form in esports and sports | Form adds little beyond ratings; season starts are the lever; nothing new to test | Notes only |
+| 411 | Season-start stack: transfer priors + two-season memory + round 384, all frozen | 2022-26 early series -0.0077 log loss (CI -0.0118 to -0.0039), all series -0.0027 (CI excludes 0), accuracy 65.7% -> 66.1%; the parts add up and are uncorrelated | **Candidate, pre-registered for S19** (power ~.64 in one season) |
+| 412 | Stack added to the S19 scorer (tools/watch_first5.py) | Ready; waiting for S19 data | Tool updated |
+| 413 | M8 day 1 | Scheduled 17 Dec | Pending |
+| 414 | Summary doc update | Rounds 395-413 | Summary doc |
+| 415 | Meta-review 31 | Next ideas queued: stack anatomy, per-league, live priors, a fourth part, expert oracle | Review |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

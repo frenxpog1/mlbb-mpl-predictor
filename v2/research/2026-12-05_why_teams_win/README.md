@@ -3130,3 +3130,79 @@ MLBBHub /events/m8: 0 matches; newest data-thread ZIP r142; mlbb.io snapshots un
 
 github_publish/research_rows_392-405.md written and sent to the GitHub mirror thread (safe files: residual_sg, intl_r384,
 live_r384, whiteness_r384, residual_asym, day_of_week + outputs; BRAINSTORM_R402, LITERATURE_RATINGLAG_2026-12).
+
+## 452. Round 407: meta-review 30
+
+R400-R406: 2 tests (R403 asymmetry null, R404 day of week null), 1 diagnostic (R400 whiteness: current seasons want
+c ~.3), M8 tools ready (R401), brainstorm 7 (7 of 10 duplicates), data check, GitHub rows 392-405. Scoreboard
+unchanged; R384 the only open candidate. Results-only and non-strength angles are close to exhausted until M8/S19.
+Queue (deeper, no standby): R408 uncertainty-weighted feedback (export per-team EB-Kalman variance in the rolling run;
+weight each surprise by the team's own rating variance = Kalman-gain-like R384; parked R402#10), R409 power for R384 on
+S19/S20 (how many seasons to detect -0.002 on early series; extends R210), R410 lit dive 24 (early-event form in
+Dota/LoL/CS forecasting), R411 combined season-start stack check (R384 + transfer priors R87 + two-season memory R27,
+all frozen, 2022-26), R412 data check Dec 16, R413 M8 day-1 run (self-wake Dec 17 01:00Z), R414 summary doc
+395-413, R415 meta-review 31.
+
+## 453. Round 408: uncertainty-weighted surprise feedback (null)
+
+rolling_eval_var.py reproduces the EB-Kalman leg of the rolling run exactly (3,492/3,492 series, 0 mismatches at 5
+decimals) and records each team's posterior variance at prediction time (out_rolling_var.csv; median .18, p10-p90
+.11-.33). residual_var.py weights each stored R384 surprise by (own variance/mean)^g and (mean/opponent variance)^h.
+Tuned on 2019-21 the best is g = h = 0 (plain R384, c .15 vs frozen .1: 2022-26 early -0.0008 vs R384, CI
+-0.0018..+0.0002). Own-variance weighting hurts (g 1: +0.0014, CI excludes 0); opponent certainty adds nothing (h 1:
+-0.0001). So the surprise signal is not a Kalman-gain gap (the filter already scales by variance); it is the AR(1)
+noise found in R397/R400. R384 vs none on these 918 early series: -0.0021 (CI -0.0040..-0.0001). Nothing changes; c
+stays frozen at .1 for S19.
+
+## 454. Round 409: power of the R384 check
+
+r384_power.py resamples 2022-26 tournaments per league into pseudo-years (2 MPL seasons per league per year, ~185 early
+series) and applies watch_first5.py's rule (dLL < 0, one-sided tournament-bootstrap p < .05). At the observed early
+effect (-0.0021) power is .33 after 1 year, .41 after 2, .48 after 3, .57 after 4; at -0.0013 .21-.33; at -0.0008
+~.15; at 0 the false-alarm rate is .04-.08. Effect -0.0030 reaches .80 after 3 years. The R384 item is real-sized but
+too small to confirm quickly: keep scoring cumulatively, and treat an S19 fail as uninformative.
+
+## 455. Round 410: literature dive 24, early-event form
+
+notes/LITERATURE_EARLYFORM_2026-12.md: score-driven ratings (margin updates), adaptive Glicko-2 for football (form
+adds ~0.005% Brier; RD raised at season starts/transfers), LoL psychological momentum (72.0 -> 72.1%), EsportsBench,
+Aldous on Elo lag (too-small K -> autocorrelated errors, the R384 mechanism), Elo-history trend features. All covered
+by earlier rounds (R8/R9, R22, R43, R117, R309, R359, R388, R408). Nothing queued.
+
+## 456. Round 411: season-start stack (season_start_stack.py) CANDIDATE, pre-registered as S4
+
+On 2022-26 domestic series, no retuning: S1 transfer-filled priors (R87-88), S2 two-season memory (R27, two_season.py
+unchanged, md5 e8921aa3), R384 feedback (c .1). Each alone vs the ensemble on early series: S1 -0.0040 (CI excl 0),
+S2 -0.0017 (n.s.), R384 -0.0021. Stacked (logit deltas added, R384 on the stack's own residuals): early -0.0077
+(CI -0.0118..-0.0039, one-sided p < .001, n 918), all series -0.0027 (CI -0.0048..-0.0006); accuracy 65.7 -> 66.1%
+(all). The three gains add up almost exactly (sum of singles -0.0078 early, -0.0027 all) and their early deltas are
+uncorrelated (|r| <= .05): they fix different teams. Power for the stack on early series: ~.48 after half a year,
+~.64 after one year (S19+S20), ~.88 after two. Caveat: each part was selected from ~300 tests, so this is a stronger
+pre-registration (notes/PREREGISTERED_S19.md item S4), not an adoption. Default model unchanged.
+
+## 457. Round 412: S4 added to the S19 scorer
+
+tools/watch_first5.py now scores the pre-registered S4 season-start stack under key s4 (early series main, all
+series secondary, same PASS rule, frozen season_start_stack.py md5 3bd85855 executed up to its scoring section).
+Extra step on a new snapshot: rolling_eval_transfer.py /tmp/r88 and copy its csv to
+out_rolling_predictions_transfer_r88.csv (runbook S19 section). Code-path check --pseudo-after 2026-01-15 (NOT a
+test): early -0.0062 (p .038), all -0.0023; --after 2026-12-07: not enough data yet.
+
+## 458. Round 414: summary doc update, rounds 395-413
+
+Summary doc section "Update, rounds 395-413" added (plain language: nulls, R409 power, R411 season-start stack
+candidate pre-registered as S4). Next anchor mpy6dzx40n6.32278.
+
+## 459. Round 415: meta-review 31
+
+R408-R414: 1 candidate (R411 season-start stack, pre-registered as S4 and wired into watch_first5.py), 1 null test
+(R408), 1 power study (R409: R384 alone needs years), 1 lit dive (R410, nothing new), summary doc 395-413. GitHub rows
+406-415 sent (github_publish/research_rows_406-415.md). Scoreboard unchanged. Lesson: weak season-start parts that fix
+different teams add up; the season-start gap (53% of pre-match headroom, R341) is still the one lever.
+Queue: R416 data check (Dec 16, scheduled), R413 M8 day 1 (Dec 17, scheduled), R417 stack anatomy (which teams/series
+gain: transfer-filled, high turnover, league, favourite vs underdog; does any part hurt a subgroup), R418 per-league and
+per-year stability of the stack (sign by year, leave-one-league-out), R419 fourth part: frozen experienced-core index
+(item 1 coefficients) added to the stack on early series, additivity check, R420 stack priors in the live map model
+(early-tournament maps only, frozen live coefs), R421 how much of the R349 pre-season-information oracle gap the stack
+closes, R422 lit dive 25 (winner's curse when stacking selected effects; shrinkage of combined candidates), R423 site
+research_status v10 + GitHub rows 416-423, R424 meta-review 32.

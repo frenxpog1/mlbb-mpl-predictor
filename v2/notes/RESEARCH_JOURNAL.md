@@ -1,5 +1,46 @@
 # Research journal (running, newest first)
 
+## Round 415 (2026-12-13): meta-review 31
+
+1 candidate (S4 stack), 1 null, power study, lit dive. GitHub rows 406-415 sent. Queue R416 data check Dec 16, R413 M8
+day 1, R417 stack anatomy, R418 stack stability, R419 core index as fourth part, R420 stack in live model, R421 oracle
+gap closed, R422 lit dive 25 winner's curse, R423 site v10 + GitHub, R424 meta-review 32.
+
+## Round 414 (2026-12-13): summary doc 395-413
+
+Section added; next anchor mpy6dzx40n6.32278. Next R415 meta-review 31; R416 data check Dec 16; R413 M8 day 1 Dec 17.
+
+## Round 412 (2026-12-13): S4 in the scorer
+
+watch_first5.py key s4 scores the season-start stack on S19 early series; runbook + watchlist updated. Data check
+moved to R416 (Dec 16).
+
+## Round 411 (2026-12-13): season-start stack CANDIDATE
+
+Transfer priors + two-season memory + R384, frozen, stacked: early series -0.0077 LL (CI excl 0), all -0.0027
+(CI excl 0), 65.7 -> 66.1%. Gains add up (uncorrelated). Pre-registered as S4 (power .64 after one year). Next:
+add S4 to watch_first5.py; summary doc; meta-review 31; data check Dec 16.
+
+## Round 410 (2026-12-13): lit dive 24, early-event form
+
+Literature agrees: form faint beyond ratings, season-start uncertainty is the lever, autocorrelated errors = slow
+early updates (R384). Nothing new queued. Notes in notes/LITERATURE_EARLYFORM_2026-12.md.
+
+## Round 409 (2026-12-13): R384 power
+
+At the observed effect, the R384 check passes with probability .33 after one year (S19+S20), .57 after four.
+Score cumulatively; an S19 fail is uninformative. Watchlist updated.
+
+## Round 408 (2026-12-13): uncertainty-weighted feedback
+
+Null. Weighting R384 surprises by the team's own EB-Kalman variance hurts (+0.0014 vs R384); opponent-certainty
+weighting adds nothing. Plain R384 stays (c frozen .1). Variance export reproduces rolling run exactly.
+
+## Round 407 (2026-12-13): meta-review 30
+
+2 tests null, 1 diagnostic. Queue R408 uncertainty-weighted feedback, R409 R384 power, R410 lit dive 24, R411 season-
+start stack, R412 data check Dec 16, R413 M8 day 1, R414 summary doc, R415 meta-review 31.
+
 ## Rounds 405-406 (2026-12-13): data check + GitHub rows
 
 Nothing new; rows 392-405 sent to the GitHub mirror. Next R407 meta-review 30.

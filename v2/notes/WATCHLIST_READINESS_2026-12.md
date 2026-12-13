@@ -52,3 +52,23 @@ tools/watch_first5.py now also scores the R384 item (key r384). Code-path check 
 ## R386 update
 
 Robustness of R384 (residual_feedback_robust.py): lag-1 early-only holds with either base; ID/MY carry it, SG opposite sign. Jointly with R364 the R384 item takes all the information, so R364 is superseded (still scored for the record). R384 stays frozen at c = 0.1.
+
+## R392 note
+
+Secondary, unscored: R384 with c .2 in MPL ID only (tuned 2019-21) beat pooled c .1 by -0.0028 on 2022-26. Not pre-registered as a separate item; mention only if the pooled R384 item passes.
+
+## R400 note
+
+Whiteness diagnostic: 2022-26 early residuals need c ~0.3 to whiten (2019-21: 0.1-0.2). The frozen S19 test keeps c = 0.1 (conservative). If it passes, re-tune c on 2022-26 + S19 before adoption.
+
+Power of the R384 item (R409, r384_power.py): pseudo-years built from 2022-26 early domestic series (2 tournaments
+per league, ~185 early series/year). If the true early effect equals the observed -0.0021, the pass rule fires with
+probability .33 after one year (S19+S20), .41 after two, .48 after three, .57 after four. At -0.0013: .21-.33; at
+-0.0008: ~.15 flat. False alarm rate at 0: .04-.08. So a fail on S19 alone says little; score cumulatively (as the
+R210 addendum says) and expect a verdict only by ~2029 unless the effect is larger than measured (-0.0030: .80 after
+three years).
+
+| S4 season-start stack (transfer priors + two-season memory + R384, frozen) | R411/R412 | S19 early series (domestic) | ~Mar 2027 | tools/watch_first5.py key s4 (automated, R412) | early series: dLL < 0, one-sided tournament-bootstrap p < .05, >= 30 series; nothing tuned | rolling_eval.py, then rolling_eval_transfer.py /tmp/r88 + copy csv, then `tools/watch_first5.py --after 2026-12-07` |
+
+S4 code-path check (NOT a test, 2026 data shaped the item): --pseudo-after 2026-01-15 early -0.0062 (p .038, n 175),
+all -0.0023 (p .12). Power ~.64 after one year (R411).

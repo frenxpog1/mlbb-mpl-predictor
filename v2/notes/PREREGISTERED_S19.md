@@ -52,3 +52,9 @@ walk-forward on pre-S19 data):
 Not added (already null or retired): carry-vs-reset mixture (r255, +0.0003), hierarchical Bayes start (r103, +0.0001),
 newcomer discount (item 4, retired as untestable), MDL/promoted-team discount (r100, part of item 4).
 Data needed: S19 roster cards (Liquipedia snapshot) and results (MLBBHub via tools/hub_to_score.py or snapshot).
+
+## Stack addendum (2026-12-13, round 411; written before any S19 data; items above unchanged)
+| S4 | Season-start stack (r411) | season_start_stack.py (md5 3bd85855...) 's12+r384': ensemble logit + (S1 - ens) + (S2 - ens) logit deltas, then R384 feedback c .1 on early series using the stacked model's own residuals | 2022-26 early series -0.0077 (CI -0.0118..-0.0039, n 918), all -0.0027 (CI -0.0048..-0.0006); singles add up (delta corr <= .05); power on early series ~.64 after one year, ~.88 after two |
+Scope: early series (either team < 5 series in the tournament) of MPL PH/ID/MY/SG regular seasons from S19, cumulative,
+same pass rule. Caveat: S1, S2 and R384 were each picked from ~300 tests; the stack is only a pre-registration, not
+evidence by itself. Scorer: extend tools/watch_first5.py with key s4 (R412+).

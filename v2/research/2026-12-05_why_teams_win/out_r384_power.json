@@ -1,0 +1,44 @@
+{
+ "observed_early_dll": -0.0021,
+ "n_early_2022_26": 918,
+ "tournaments": 40,
+ "tournaments_per_league_year": {
+  "MPL ID": 2.0,
+  "MPL MY": 2.0,
+  "MPL PH": 2.0,
+  "MPL SG": 2.0
+ },
+ "mean_early_per_tournament": 22.9,
+ "power": {
+  "observed_-0.0021": {
+   "1_years_(2_seasons)": 0.327,
+   "2_years_(4_seasons)": 0.411,
+   "3_years_(6_seasons)": 0.484,
+   "4_years_(8_seasons)": 0.574
+  },
+  "E_-0.0008": {
+   "1_years_(2_seasons)": 0.153,
+   "2_years_(4_seasons)": 0.16,
+   "3_years_(6_seasons)": 0.145,
+   "4_years_(8_seasons)": 0.153
+  },
+  "E_-0.0013": {
+   "1_years_(2_seasons)": 0.206,
+   "2_years_(4_seasons)": 0.226,
+   "3_years_(6_seasons)": 0.275,
+   "4_years_(8_seasons)": 0.33
+  },
+  "E_-0.0030": {
+   "1_years_(2_seasons)": 0.452,
+   "2_years_(4_seasons)": 0.605,
+   "3_years_(6_seasons)": 0.799,
+   "4_years_(8_seasons)": 0.883
+  },
+  "E_0_false_alarm": {
+   "1_years_(2_seasons)": 0.076,
+   "2_years_(4_seasons)": 0.052,
+   "3_years_(6_seasons)": 0.043,
+   "4_years_(8_seasons)": 0.047
+  }
+ }
+}

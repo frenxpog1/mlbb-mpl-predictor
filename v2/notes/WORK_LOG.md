@@ -899,3 +899,11 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-13 14:3xZ R403: residual_asym.py - no variant beats R384 (k=2 hint n.s.); ZIP r789.
 - 2026-12-13 14:3xZ R404: day_of_week.py null (96% Fri-Sun); ZIP r791.
 - 2026-12-13 14:3xZ R405-406: data check nothing new; GitHub rows 392-405 sent; ZIP r793.
+- 2026-12-13 14:4xZ R407: meta-review 30, queue R408-R415; ZIP r795.
+- 2026-12-13 14:5xZ R408: residual_var.py null (variance weighting hurts, opponent certainty 0); rolling_eval_var.py exact; ZIP r797.
+- 2026-12-13 14:5xZ R409: r384_power.py, power .33 (1y) to .57 (4y) at observed effect; watchlist note; ZIP r799.
+- 2026-12-13 14:5xZ R410: lit dive 24 early-event form, nothing new; ZIP r801.
+- 2026-12-13 14:5xZ R411: season_start_stack.py, stack early -0.0077 all -0.0027 (CI excl 0), pre-registered S4; ZIP r803.
+- 2026-12-13 15:0xZ R412: watch_first5.py key s4, runbook/watchlist; ZIP r805.
+- 2026-12-13 15:0xZ R414: summary doc 395-413; ZIP r807.
+- 2026-12-13 15:0xZ R415: meta-review 31, GitHub rows 406-415 sent, queue R417-R424; ZIP r809.

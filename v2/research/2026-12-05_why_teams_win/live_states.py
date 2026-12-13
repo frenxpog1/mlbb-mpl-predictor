@@ -37,7 +37,7 @@ def main():
     states = []
     for r in R:
         e = ev[r['sid']]
-        if e['bo'] not in (3, 5, 7) or not e['maps']: continue
+        if e['bo'] not in (3, 5, 7) or not e['maps'] or not e.get('maps_known', True): continue  # audit fix R476
         need = e['bo'] // 2 + 1; a = b = 0; pre = float(r['ensemble']); y = int(r['y'])
         for w in e['maps'][:-1]:
             a += w == 1; b += w == 2

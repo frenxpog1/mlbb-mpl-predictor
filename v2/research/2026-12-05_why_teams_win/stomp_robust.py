@@ -25,6 +25,7 @@ def dmv(sid, g, lastw):
     return 0. if not d else (-1 if lastw == 1 else 1) * max(0., (16 - d) / 4)
 def series_rows(sid, e, mpp, year):
     out = []; mp = lg(min(max(mpp, 1e-4), 1 - 1e-4)); need = e['bo'] // 2 + 1; sa = sb = 0; lastw = None
+    if not e.get('maps_known', True): return out  # audit fix R476: map order unknown
     for i, w in enumerate(e['maps']):
         k = (sid, i + 1)
         if sa >= need or sb >= need: break

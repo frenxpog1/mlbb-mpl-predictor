@@ -12,7 +12,7 @@ Rolling refit per test year (2023-26), tournament-bootstrap CIs.
 import csv, collections, json, math, random
 import datetime as dt
 import numpy as np
-from common import HERE, ll, events
+from common import HERE, ll, events, END_YEAR
 from live_states import map_p, win_from
 
 SNAP = HERE.parents[1] / 'data/multi_league/mac_update_2026-12-05/liquipedia_2026-12-05'
@@ -101,7 +101,7 @@ def main():
             '+bans': lambda x: x['base'] + fc(x) + [x['draft'][4] * x['draft'][6], x['draft'][5] * x['draft'][6]],
             '+first pick x draft': lambda x: x['base'] + fc(x) + [x['base'][2] * x['draft'][0], x['base'][2] * x['draft'][3]]}
     res = collections.defaultdict(list); coefs = {}
-    for yr in range(2023, 2027):
+    for yr in range(2023, END_YEAR + 1):  # R476: was 2027
         tr = [x for x in X if x['year'] < yr]; te = [x for x in X if x['year'] == yr]
         for name, f in sets.items():
             b = fit(np.array([f(x) for x in tr]), np.array([x['y'] for x in tr])); coefs[name] = [round(float(v), 3) for v in b]

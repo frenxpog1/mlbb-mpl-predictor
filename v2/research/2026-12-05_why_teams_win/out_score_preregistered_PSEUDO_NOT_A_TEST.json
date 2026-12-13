@@ -5,83 +5,131 @@
  "items": {
   "1 experienced-core index": {
    "n": 468,
-   "tournaments": 8,
+   "clusters": 8,
    "dLL": -0.00255,
-   "p_one_sided": 0.1165,
-   "result": "fail"
+   "p_t": 0.1536,
+   "p_boot": 0.1207,
+   "p_one_sided": 0.1536,
+   "status": "ok",
+   "p_holm": 0.9216,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "3 team1 intercept": {
    "n": 468,
-   "tournaments": 8,
+   "clusters": 8,
    "dLL": -0.00168,
-   "p_one_sided": 0.175,
-   "result": "fail"
+   "p_t": 0.2097,
+   "p_boot": 0.1663,
+   "p_one_sided": 0.2097,
+   "status": "ok",
+   "p_holm": 0.9216,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "4 newcomer discount": {
    "n": 468,
-   "tournaments": 8,
+   "clusters": 8,
    "dLL": -0.00025,
-   "p_one_sided": 0.0948,
-   "result": "fail"
+   "p_t": 0.1746,
+   "p_boot": 0.0973,
+   "p_one_sided": 0.1746,
+   "status": "ok",
+   "p_holm": 0.9216,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "5 hot underdog": {
    "n": 468,
-   "tournaments": 8,
+   "clusters": 8,
    "dLL": 0.00027,
-   "p_one_sided": 0.731,
-   "result": "fail"
+   "p_t": 0.726,
+   "p_boot": 0.7468,
+   "p_one_sided": 0.7468,
+   "status": "ok",
+   "p_holm": 0.9216,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "6 beta-mixed exact scores": {
    "n": 530,
-   "tournaments": 10,
+   "clusters": 10,
    "dLL": -0.00681,
-   "p_one_sided": 0.0985,
-   "result": "fail"
+   "p_t": 0.1246,
+   "p_boot": 0.095,
+   "p_one_sided": 0.1246,
+   "status": "ok",
+   "p_holm": 0.8722,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "6b Bo3 urn (live_model --exact, r127)": {
    "n": 455,
-   "tournaments": 10,
-   "dLL": -0.00866,
-   "p_one_sided": 0.0232,
-   "result": "PASS"
+   "clusters": 10,
+   "dLL": -0.00867,
+   "p_t": 0.0372,
+   "p_boot": 0.0213,
+   "p_one_sided": 0.0372,
+   "status": "ok",
+   "p_holm": 0.2976,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "2 stomp (no draft)": {
    "n": 884,
-   "tournaments": 10,
+   "clusters": 10,
    "dLL": -0.00542,
-   "p_one_sided": 0.0003,
-   "result": "PASS"
+   "p_t": 0.0172,
+   "p_boot": 0.0005,
+   "p_one_sided": 0.0172,
+   "status": "ok",
+   "p_holm": 0.1892,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "2 stomp (with draft)": {
    "n": 884,
-   "tournaments": 10,
+   "clusters": 10,
    "dLL": -0.00514,
-   "p_one_sided": 0.0013,
-   "result": "PASS"
+   "p_t": 0.0249,
+   "p_boot": 0.0018,
+   "p_one_sided": 0.0249,
+   "status": "ok",
+   "p_holm": 0.2241,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "draft terms": {
    "n": 1414,
-   "tournaments": 10,
+   "clusters": 10,
    "dLL": -0.00507,
-   "p_one_sided": 0.0043,
-   "result": "PASS"
+   "p_t": 0.0192,
+   "p_boot": 0.0043,
+   "p_one_sided": 0.0192,
+   "status": "ok",
+   "p_holm": 0.192,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "extra-event hero stats": {
    "n": 1414,
-   "tournaments": 10,
-   "dLL": -0.00092,
-   "p_one_sided": 0.2137,
-   "result": "fail"
+   "clusters": 10,
+   "dLL": -0.00091,
+   "p_t": 0.2302,
+   "p_boot": 0.21,
+   "p_one_sided": 0.2302,
+   "status": "ok",
+   "p_holm": 0.9216,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "shrink 40/10": {
    "n": 1414,
-   "tournaments": 10,
-   "dLL": -0.0004,
-   "p_one_sided": 0.1797,
-   "result": "fail"
+   "clusters": 10,
+   "dLL": -0.00041,
+   "p_t": 0.2039,
+   "p_boot": 0.176,
+   "p_one_sided": 0.2039,
+   "status": "ok",
+   "p_holm": 0.9216,
+   "result": "no clear gain (PSEUDO, not a test)"
   },
   "7 international variants": {
    "result": "scored by picks/m8_score.py (p_roll / p_ke vs frozen)"
   }
+ },
+ "_test": {
+  "rule": "tools/prospective_test.py, Holm over 11 items",
+  "checkpoint": "none (interim)"
  }
 }

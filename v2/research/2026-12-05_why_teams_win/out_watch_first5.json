@@ -1,0 +1,193 @@
+{
+ "item": "R364 stacked first-5 hints",
+ "after": "2026-01-01",
+ "tune_years": [
+  "2024",
+  "2025"
+ ],
+ "label": "PSEUDO - NOT A TEST (old data shaped the item)",
+ "first5": {
+  "n": 174,
+  "clusters": 8,
+  "dLL": 0.00063,
+  "p_t": 0.5671,
+  "p_boot": 0.5603,
+  "p_one_sided": 0.5671,
+  "status": "ok",
+  "acc_old": 0.6724,
+  "acc_new": 0.6724,
+  "p_holm": 0.5671,
+  "result": "no clear gain (PSEUDO, not a test)"
+ },
+ "all_series": {
+  "n": 468,
+  "clusters": 8,
+  "dLL": -0.00213,
+  "p_t": 0.231,
+  "p_boot": 0.2025,
+  "p_one_sided": 0.231,
+  "status": "ok",
+  "acc_old": 0.6923,
+  "acc_new": 0.6923,
+  "p_holm": 0.3429,
+  "secondary": true,
+  "result": "no clear gain (PSEUDO, not a test)"
+ },
+ "r384": {
+  "item": "R384 early residual feedback (c=0.1 frozen)",
+  "first5": {
+   "n": 175,
+   "clusters": 8,
+   "dLL": -0.00361,
+   "p_t": 0.0768,
+   "p_boot": 0.0503,
+   "p_one_sided": 0.0768,
+   "status": "ok",
+   "acc_old": 0.6743,
+   "acc_new": 0.6743,
+   "p_holm": 0.384,
+   "result": "no clear gain (PSEUDO, not a test)"
+  },
+  "all_series": {
+   "n": 468,
+   "clusters": 8,
+   "dLL": -0.00135,
+   "p_t": 0.0659,
+   "p_boot": 0.0503,
+   "p_one_sided": 0.0659,
+   "status": "ok",
+   "acc_old": 0.6923,
+   "acc_new": 0.6923,
+   "p_holm": 0.3295,
+   "secondary": true,
+   "result": "no clear gain (PSEUDO, not a test)"
+  }
+ },
+ "s4": {
+  "item": "S4 season-start stack (transfer priors + two-season memory + R384), frozen",
+  "missing_in_transfer_or_two_season": 0,
+  "early": {
+   "n": 175,
+   "clusters": 8,
+   "dLL": -0.00586,
+   "p_t": 0.0624,
+   "p_boot": 0.0387,
+   "p_one_sided": 0.0624,
+   "status": "ok",
+   "acc_old": 0.6743,
+   "acc_new": 0.6686,
+   "p_holm": 0.3744,
+   "result": "no clear gain (PSEUDO, not a test)"
+  },
+  "all_series": {
+   "n": 468,
+   "clusters": 8,
+   "dLL": -0.0022,
+   "p_t": 0.1522,
+   "p_boot": 0.1085,
+   "p_one_sided": 0.1522,
+   "status": "ok",
+   "acc_old": 0.6923,
+   "acc_new": 0.688,
+   "p_holm": 0.3429,
+   "secondary": true,
+   "result": "no clear gain (PSEUDO, not a test)"
+  }
+ },
+ "s4_live": {
+  "item": "S4 stack as live map prior (frozen)",
+  "early_maps": {
+   "n": 423,
+   "clusters": 8,
+   "dLL": -0.00288,
+   "p_t": 0.0797,
+   "p_boot": 0.04,
+   "p_one_sided": 0.0797,
+   "status": "ok",
+   "acc_old": 0.6336,
+   "acc_new": 0.6383,
+   "p_holm": 0.384,
+   "result": "no clear gain (PSEUDO, not a test)"
+  },
+  "all_maps": {
+   "n": 1229,
+   "clusters": 8,
+   "dLL": -0.00119,
+   "p_t": 0.1143,
+   "p_boot": 0.0683,
+   "p_one_sided": 0.1143,
+   "status": "ok",
+   "acc_old": 0.6412,
+   "acc_new": 0.6404,
+   "p_holm": 0.3429,
+   "secondary": true,
+   "result": "no clear gain (PSEUDO, not a test)"
+  }
+ },
+ "a441": {
+  "item": "A441 persistent prior anchor (w .1 from 10 series, frozen), late series",
+  "vs_s4": {
+   "n": 154,
+   "clusters": 6,
+   "dLL": -0.00776,
+   "p_t": 0.1205,
+   "p_boot": 0.0853,
+   "p_one_sided": 0.1205,
+   "status": "ok",
+   "acc_old": 0.7013,
+   "acc_new": 0.7143,
+   "p_holm": 0.384,
+   "result": "no clear gain (PSEUDO, not a test)"
+  },
+  "vs_ensemble": {
+   "n": 154,
+   "clusters": 6,
+   "dLL": -0.00954,
+   "p_t": 0.0694,
+   "p_boot": 0.0055,
+   "p_one_sided": 0.0694,
+   "status": "ok",
+   "acc_old": 0.7013,
+   "acc_new": 0.7143,
+   "p_holm": 0.3295,
+   "secondary": true,
+   "result": "no clear gain (PSEUDO, not a test)"
+  }
+ },
+ "a441_live": {
+  "item": "A441 as live map prior (frozen), late-series maps vs S4 prior",
+  "late_maps": {
+   "n": 465,
+   "clusters": 6,
+   "dLL": -0.0013,
+   "p_t": 0.1828,
+   "p_boot": 0.156,
+   "p_one_sided": 0.1828,
+   "status": "ok",
+   "acc_old": 0.6323,
+   "acc_new": 0.6366,
+   "p_holm": 0.384,
+   "result": "no clear gain (PSEUDO, not a test)"
+  }
+ },
+ "a441b": {
+  "item": "EXPLORATORY a441b: anchor w .25 from 10 series, chosen after seeing 2022-26 (R466), never a pass criterion; anchor did not replicate on MDL (R467)",
+  "vs_s4": {
+   "n": 154,
+   "clusters": 6,
+   "dLL": -0.0144,
+   "p_t": 0.1689,
+   "p_boot": 0.1035,
+   "p_one_sided": 0.1689,
+   "status": "ok",
+   "acc_old": 0.7013,
+   "acc_new": 0.6948,
+   "exploratory": true,
+   "result": "no clear gain (PSEUDO, not a test)"
+  }
+ },
+ "_test": {
+  "rule": "tools/prospective_test.py (>= 5 tournaments, cluster t + bootstrap, Holm over 6 primary items; secondary slices separate, context only)",
+  "checkpoint": "none (interim)"
+ }
+}

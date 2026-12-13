@@ -9,7 +9,7 @@ Also writes picks/live_model.json: coefficients fitted on all years, for both va
 """
 import collections, csv, json, math
 import numpy as np
-from common import HERE, ll, events
+from common import HERE, ll, events, END_YEAR
 from live_states import map_p, win_from
 from draft_features import load_maps, walk, lg
 
@@ -43,7 +43,7 @@ def main():
     ev = {e['sid']: e for e in events()}; X = []
     for r in csv.DictReader(open(HERE / 'out_rolling_predictions.csv', newline='')):
         e = ev[r['sid']]
-        if e['bo'] not in (3, 5, 7): continue
+        if e['bo'] not in (3, 5, 7) or not e.get('maps_known', True): continue  # audit fix R476: order unknown
         mpp = map_p(float(r['ensemble']), e['bo']); mp = lg(min(max(mpp, 1e-4), 1 - 1e-4)); need = e['bo'] // 2 + 1; sa = sb = 0
         for i, w in enumerate(e['maps']):
             k = (r['sid'], i + 1)
@@ -54,7 +54,7 @@ def main():
     out = {}
     for name in ('nod', 'dr'):
         P, Y, SP, SY = [], [], [], []
-        for yr in range(2023, 2027):
+        for yr in range(2023, END_YEAR + 1):  # R476: was 2027
             tr = [x for x in X if x['year'] < yr]; te = [x for x in X if x['year'] == yr]
             b = fit(np.array([x[name] for x in tr]), np.array([x['y'] for x in tr]))
             for x in te:

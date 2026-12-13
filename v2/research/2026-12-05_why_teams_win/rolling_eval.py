@@ -10,12 +10,12 @@ whole tournaments (series in a season are not independent).
 """
 import collections, json, math, random
 import numpy as np
-from common import HERE, LEAGUES, events, ll
+from common import HERE, LEAGUES, events, ll, END_YEAR, DEV_LAST_YEAR
 import backtest as bt
 from kalman_ml import Kalman, GRID as KGRID
 from season_start import rows_with_end, EBKalman
 
-YEARS = [str(y) for y in range(2019, 2027)]
+YEARS = [str(y) for y in range(2019, END_YEAR + 1)]  # R476: was range(2019, 2027)
 EGRID = [dict(k=k, regress=g) for k in (16, 24, 32, 48) for g in (0.5, 0.7, 0.9)]
 EBGRID = [dict(scale=s, q=q) for s in (0.5, 1, 1.5, 2) for q in (0, 0.001, 0.003)]
 
@@ -85,9 +85,11 @@ def main():
         return dict(n=len(R), acc=round(sum((r['p'] > .5) == r['y'] for r in R) / len(R), 4),
                     ll=round(sum(ll(r['p'], r['y']) for r in R) / len(R), 4)) if R else None
     models = ['elo', 'kalman', 'eb_kalman', 'ensemble', 'eb_calibrated']
-    res = dict(overall={m: summ(m, lambda r: True) for m in models},
-               by_league={lg: {m: summ(m, lambda r, lg=lg: r['league'] == lg) for m in models} for lg in LEAGUES},
-               by_phase={ph: {m: summ(m, lambda r, ph=ph: r['phase'] == ph) for m in models} for ph in ('early', 'mid', 'late')},
+    dev = lambda r: int(r['year']) <= DEV_LAST_YEAR  # R476: headline numbers = development years only
+    res = dict(overall={m: summ(m, dev) for m in models},
+               prospective={m: summ(m, lambda r: not dev(r)) for m in models},
+               by_league={lg: {m: summ(m, lambda r, lg=lg: r['league'] == lg and dev(r)) for m in models} for lg in LEAGUES},
+               by_phase={ph: {m: summ(m, lambda r, ph=ph: r['phase'] == ph and dev(r)) for m in models} for ph in ('early', 'mid', 'late')},
                by_year={y: {m: summ(m, lambda r, y=y: r['year'] == y) for m in models} for y in YEARS})
     # tournament-block bootstrap vs elo
     tours = sorted({out_rows['elo'][s]['t'] for s in sids}); bys = collections.defaultdict(list)

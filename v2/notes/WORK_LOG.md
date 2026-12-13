@@ -958,3 +958,5 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-13 17:3xZ R468: watch_first5 key a441b (exploratory w .25); ZIP r907.
 - 2026-12-13 17:3xZ R469: notes/M8_SCORING_LIST.md; ZIP r909.
 - 2026-12-13 17:3xZ R464: meta-review 36; GitHub rows 450-469 sent; ZIP r911.
+- 2026-12-13 19:0xZ R470: summary doc 451-469 (resumed after usage limit); ZIP r913.
+- 2026-12-13 19:4xZ R476: audit P0 fixes (home-league leakage, map order, prospective test, freeze ledger, 2027 years, reporting); ZIP r915.

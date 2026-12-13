@@ -69,3 +69,12 @@ S4 season-start stack (round 412, key s4 in out_watch_first5.json): before watch
 A441 persistent prior anchor (round 443, key a441): scored by the same watch_first5.py run on late series (both teams >= 10 series), vs S4 and vs ensemble; needs the same S4 inputs, nothing extra. Expect a verdict only after S19 late weeks (~Apr 2027) and likely 2-3 seasons.
 
 Smoke test (round 461, 2026-12-13): reproduce_scoreboard.py 20 s (no mismatches), watch_first5.py 6 s, watch_score.py 7 s, score_preregistered.py 5 s; all report "not enough data yet" after 2026-12-07. Note: research scripts import common.py from their folder, so run score_preregistered.py from research/2026-12-05_why_teams_win/ without -I (python3 score_preregistered.py --after 2026-12-07), or with -I via the sys.path wrapper; the tools/ scripts work with -I.
+
+## Freeze predictions before every match day (round 476, audit P0-4)
+After step 2/3 and BEFORE the first match of the day:
+`python3 -I tools/freeze_predictions.py freeze --event "M8 <stage> day N" --first-match <UTC start of first match> --code picks/m8_model.py picks/m8_sim.py picks/live_model.py --files picks/m8_teams.csv picks/m8_matrix.csv picks/m8_sim.csv`
+(ledger: /mnt/project-files/forecast_ledger/ledger.jsonl, hash-chained; refuses a freeze after the first match).
+Check with `python3 -I tools/freeze_predictions.py verify`. Send the new ledger line to the GitHub mirror thread for an
+outside timestamp. m8_score.py results count only for predictions frozen before each series' start.
+Prospective scorers (watch_first5.py, watch_score.py, score_preregistered.py) print "interim" unless run with
+--checkpoint C1-S19 / C2-S20 / C3-2028 (PREREGISTERED_S19.md "Evaluation schedule").

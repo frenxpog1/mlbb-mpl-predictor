@@ -1,5 +1,32 @@
 # Research journal (running, newest first)
 
+## Round 476 (2026-12-13): audit fixes, P0 (Frenx's independent audit of commit 155d842)
+New exploratory rounds paused. Each finding verified before fixing:
+- P0-1 future rosters (confirmed: build.py used domestic rosters within +-1 year, incl. the next year; 47 series in
+  M2, M3, MSC 2017/2021/2022 changed home league when restricted). Fix: only domestic tournaments that started
+  before the international one. International 2023-26 test unchanged (66.0%, LL 0.6194); cross-region 71.4 -> 70.7%.
+- P0-2 invented map order (confirmed: 452 series without observed map winners got [1]*s1+[2]*s2, e.g. 1-1-2 for a
+  2-1). Fix: maps_known flag; Elo/Kalman update order-independently (frozen pre-series p); game-by-game analyses skip
+  those series. Pre-match: Elo 65.23 -> 65.12%, ensemble 65.46 -> 65.49%, LL 0.6207 -> 0.6209; live unchanged within
+  0.1 pt (live analyses already needed draft rows).
+- P0-3 one-tournament PASS (confirmed with the audit's example). New tools/prospective_test.py: >= 5 tournaments
+  else 'insufficient evidence', cluster t (T-1 df) + bootstrap (larger p), Holm over primary items, PASS only at a
+  scheduled checkpoint (PREREGISTERED_S19.md "Evaluation schedule": C0-M8 descriptive, C1-S19, C2-S20, C3-2028).
+  Null simulation false-positive rate 5.5%. Wired into watch_first5.py, watch_score.py, score_preregistered.py.
+- P0-4 tools/freeze_predictions.py: hash-chained, timestamped ledger in /mnt/project-files/forecast_ledger/; refuses
+  freezes after the first match; m8_score.py now reads only frozen m8_teams.csv per match day.
+- P0-5 year ranges: common.END_YEAR (current year); rolling_eval/two_season/first5_stack/live_* now include 2027;
+  headline summaries stay on 2019-26 development data ('prospective' block for later years); tested with 2027.
+- Reporting: notes/SCOREBOARD.md now shows accuracy and log loss separately per league (PH: Elo 67.48% vs ensemble
+  66.80% accuracy, but ensemble LL 0.6019 vs 0.6069); 76.8% claim corrected (fixed 70% threshold 77.9% on 35.3% vs
+  adaptive 76.7% on 37.5% of 2021-26; neither is all-match accuracy). 2019-26 declared development data.
+- MLBB_LEGACY=1 reproduces the pre-audit scoreboard byte for byte (tools/reproduce_scoreboard.py); fixed mode is
+  deterministic. Next: P1 items.
+
+## Round 470 (2026-12-13): summary doc update, rounds 451-469
+Summary doc section "Update, rounds 451-469" added (anchor diagnostics, nothing-at-stake null, continuity null, MDL
+non-replication, exploratory a441b, M8 scoring list). Next anchor mpy6dzx40n6.39702.
+
 ## Round 464 (2026-12-13): meta-review 36
 Since R454: R459 lit drift (covered), R461 scorer smoke test ok, R462 A441 case study (internal), R463 brainstorm 11,
 R465 nothing-at-stake null, R466 continuity null, R467 anchor does not replicate on MDL, R468 a441b exploratory key,

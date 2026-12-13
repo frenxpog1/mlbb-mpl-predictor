@@ -27,11 +27,11 @@
     "tune": {
      "n": 267,
      "accuracy": 0.573,
-     "log_loss": 0.6538
+     "log_loss": 0.6539
     },
     "test": {
      "n": 512,
-     "accuracy": 0.6797,
+     "accuracy": 0.6816,
      "log_loss": 0.5995
     }
    },
@@ -68,12 +68,12 @@
     "tune": {
      "n": 256,
      "accuracy": 0.6836,
-     "log_loss": 0.5864
+     "log_loss": 0.586
     },
     "test": {
      "n": 624,
      "accuracy": 0.6298,
-     "log_loss": 0.6462
+     "log_loss": 0.6461
     }
    },
    "luck_ceiling": {
@@ -96,7 +96,7 @@
     },
     "test": {
      "n": 451,
-     "accuracy": 0.6718,
+     "accuracy": 0.6696,
      "log_loss": 0.6084
     }
    },
@@ -108,13 +108,13 @@
     },
     "tune": {
      "n": 300,
-     "accuracy": 0.6267,
-     "log_loss": 0.656
+     "accuracy": 0.6233,
+     "log_loss": 0.6562
     },
     "test": {
      "n": 451,
      "accuracy": 0.6608,
-     "log_loss": 0.6077
+     "log_loss": 0.6081
     }
    },
    "luck_ceiling": {
@@ -132,13 +132,13 @@
     },
     "tune": {
      "n": 144,
-     "accuracy": 0.6944,
-     "log_loss": 0.5777
+     "accuracy": 0.7014,
+     "log_loss": 0.5796
     },
     "test": {
      "n": 278,
      "accuracy": 0.6151,
-     "log_loss": 0.653
+     "log_loss": 0.6526
     }
    },
    "pooled_all_leagues": {
@@ -150,12 +150,12 @@
     "tune": {
      "n": 144,
      "accuracy": 0.6944,
-     "log_loss": 0.5915
+     "log_loss": 0.5932
     },
     "test": {
      "n": 278,
      "accuracy": 0.6259,
-     "log_loss": 0.6434
+     "log_loss": 0.6432
     }
    },
    "luck_ceiling": {
@@ -175,12 +175,12 @@
    "tune": {
     "n": 198,
     "accuracy": 0.702,
-    "log_loss": 0.5841
+    "log_loss": 0.584
    },
    "test": {
     "n": 394,
     "accuracy": 0.6447,
-    "log_loss": 0.6308
+    "log_loss": 0.6312
    }
   },
   "ratings_with_league_offsets": {
@@ -192,7 +192,7 @@
    "tune": {
     "n": 198,
     "accuracy": 0.7222,
-    "log_loss": 0.5808
+    "log_loss": 0.5832
    },
    "test": {
     "n": 394,
@@ -203,36 +203,36 @@
   "region_record_only": {
    "test": {
     "n": 394,
-    "accuracy": 0.5914,
-    "log_loss": 0.6411
+    "accuracy": 0.599,
+    "log_loss": 0.6409
    }
   },
   "with_offsets_cross_region_only": {
    "n": 266,
-   "accuracy": 0.7143,
-   "log_loss": 0.5897
+   "accuracy": 0.7068,
+   "log_loss": 0.5914
   },
   "learned_offsets_elo": {
-   "unknown": 182.0,
-   "MPL PH": 129.1,
-   "MPL ID": 79.5,
-   "other:mm": 62.3,
-   "other:us": 38.7,
-   "other:th": 18.5,
-   "other:cn": 13.5,
-   "other:tr": -6.6,
-   "other:mn": -8.8,
-   "other:vn": -14.0,
-   "other:jp": -15.2,
-   "other:ru": -18.3,
-   "other:peru": -19.7,
-   "other:br": -26.5,
-   "other:saudi arabia": -28.7,
-   "other:laos": -40.9,
-   "other:kh": -43.0,
-   "other:la": -54.9,
-   "MPL MY": -78.1,
-   "MPL SG": -169.0
+   "unknown": 175.4,
+   "MPL PH": 126.3,
+   "other:mm": 79.0,
+   "MPL ID": 77.1,
+   "other:us": 40.5,
+   "other:th": 17.2,
+   "other:cn": 11.0,
+   "other:tr": -6.2,
+   "other:mn": -8.4,
+   "other:vn": -14.7,
+   "other:jp": -15.7,
+   "other:ru": -20.1,
+   "other:peru": -20.2,
+   "other:br": -26.0,
+   "other:saudi arabia": -28.6,
+   "other:laos": -41.0,
+   "other:kh": -42.4,
+   "other:la": -55.6,
+   "MPL MY": -85.4,
+   "MPL SG": -162.3
   }
  },
  "ph_gate": {

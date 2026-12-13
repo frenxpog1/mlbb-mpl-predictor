@@ -1,0 +1,28 @@
+{
+ "after": "2026-01-01",
+ "label": "PSEUDO - NOT A TEST (old data shaped the item)",
+ "n_train": 4921,
+ "n_test": 1200,
+ "items": {
+  "R317-R320 adjusted hero stats (variant B, replace)": {
+   "n": 1200,
+   "clusters": 8,
+   "dLL": -0.00068,
+   "p_t": 0.1737,
+   "p_boot": 0.1437,
+   "p_one_sided": 0.1737,
+   "status": "ok",
+   "p_holm": 0.1737,
+   "result": "no clear gain (PSEUDO, not a test)"
+  }
+ },
+ "manual_items": [
+  "R171 slot counters",
+  "R173 champion hangover",
+  "R174 intl re-pick after loss",
+  "R165 lower bracket",
+  "R179 intl Bo1 blue side",
+  "R241 underdog hero uncertainty",
+  "R145 intl k_off 8"
+ ]
+}

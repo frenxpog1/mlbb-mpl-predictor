@@ -5,7 +5,7 @@ player has only one), w in 1, 0.75, 0.6, 0.5. Rolling origin per league/year, 20
 EB-Kalman vs current ensemble; first-5-series subset. Tournament bootstrap.
 """
 import collections, csv, json, math, random
-from common import HERE, LEAGUES, events, ll
+from common import HERE, LEAGUES, events, ll, END_YEAR
 import backtest as bt
 
 sg = lambda x: 1 / (1 + math.exp(-x)); lg = lambda p: math.log(p / (1 - p))
@@ -46,7 +46,7 @@ rows = {}
 for L in LEAGUES:
     want = lambda e, L=L: e['league'] == L
     runs = [{r['sid']: r for r in bt.run(ev, TwoElo(league=L, **c), want)} for c in grid]
-    for year in range(2019, 2027):
+    for year in range(2019, END_YEAR + 1):  # R476: was 2027
         tune = [str(year - 2), str(year - 1)]
         sc = []
         for i, rs in enumerate(runs):

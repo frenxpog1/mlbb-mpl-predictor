@@ -19,12 +19,18 @@ Round 468 adds EXPLORATORY key a441b (w .25, never a pass criterion).
 Round 443 adds key a441: persistent prior anchor (PREREGISTERED_S19.md A441), late series vs S4 and vs ensemble.
 Round 421 adds key s4_live: S4 as the prior of the simple live map model (live_stack.py, frozen b = 0.15 score coef):
 map log loss on maps of early series (main) and all maps (secondary), S4 prior vs ensemble prior, same PASS rule
-(>= 60 maps)."""
+(>= 60 maps).
+Round 476 (audit fix): every item uses tools/prospective_test.py: tournaments are the independent units (>= 5 needed,
+else 'insufficient evidence'), cluster t-test AND tournament bootstrap (larger p), Holm across all confirmatory items
+of the run, and results only read PASS / not passed with --checkpoint (dates in PREREGISTERED_S19.md "Evaluation
+schedule"); otherwise 'interim'. a441b is exploratory and never passes."""
 import sys, os, argparse, json, math, random, collections, csv
 from pathlib import Path
 RD = Path(__file__).resolve().parents[1] / 'research' / '2026-12-05_why_teams_win'
-sys.path.insert(0, str(RD))
+sys.path.insert(0, str(RD)); sys.path.insert(0, str(Path(__file__).resolve().parent))
+import prospective_test as pt
 ap = argparse.ArgumentParser(); ap.add_argument('--after', default='2026-12-07'); ap.add_argument('--pseudo-after')
+ap.add_argument('--checkpoint', help='name of a scheduled checkpoint from PREREGISTERED_S19.md; without it results are interim')
 a = ap.parse_args(); AFTER = a.pseudo_after or a.after; PSEUDO = bool(a.pseudo_after)
 src = (RD / 'first5_stack.py').read_text(); src = src[:src.index('ev = events()')]   # DUR + StackElo class only
 g = {'__file__': str(RD / 'first5_stack.py'), '__name__': 'watch'}
@@ -58,15 +64,11 @@ for e in ev:
 
 
 def verdict(V, minimum):
-    if len(V) < minimum: return dict(n=len(V), result='not enough data yet')
     by = collections.defaultdict(list)
     for r in V: by[r['t']].append(ll(r['new'], r['y']) - ll(r['old'], r['y']))
-    T = list(by); rnd = random.Random(379); d = sum(map(sum, by.values())) / len(V)
-    bs = [sum(sum(by[t]) for t in c) / sum(len(by[t]) for t in c) for c in ([rnd.choice(T) for _ in T] for _ in range(4000))]
-    p = sum(x >= 0 for x in bs) / len(bs)
-    return dict(n=len(V), tournaments=len(T), dLL=round(d, 5), p_one_sided=round(p, 4),
-                acc_old=round(sum((r['old'] > .5) == r['y'] for r in V) / len(V), 4), acc_new=round(sum((r['new'] > .5) == r['y'] for r in V) / len(V), 4),
-                result='PASS' if d < 0 and p < .05 else 'fail')
+    out_ = pt.cluster_test(by, minimum)
+    if V: out_.update(acc_old=round(sum((r['old'] > .5) == r['y'] for r in V) / len(V), 4), acc_new=round(sum((r['new'] > .5) == r['y'] for r in V) / len(V), 4))
+    return out_
 
 
 V = list(rows.values())
@@ -138,7 +140,26 @@ out['a441_live'] = dict(item='A441 as live map prior (frozen), late-series maps 
 # is never a pass criterion; reported only next to the frozen A441. Caveat R467: the anchor did not replicate on MDL.
 anc_b = lambda r: .75 * r['s4'] + .25 * r['pr']
 _vb = verdict([dict(t=r['t'], y=r['y'], old=sg(r['s4']), new=sg(anc_b(r))) for r in VA], 40)
-if 'result' in _vb and _vb['result'] in ('PASS', 'fail'): _vb['result'] = 'exploratory (no pass/fail): ' + _vb['result']
+_vb['exploratory'] = True
 out['a441b'] = dict(item='EXPLORATORY a441b: anchor w .25 from 10 series, chosen after seeing 2022-26 (R466), never a pass criterion; '
                     'anchor did not replicate on MDL (R467)', vs_s4=_vb)
+# Round 476: Holm across all confirmatory items of this run, then wording (interim unless --checkpoint).
+def _items(o, path=()):
+    if isinstance(o, dict):
+        if 'status' in o: yield path, o
+        else:
+            for k_, v_ in o.items(): yield from _items(v_, path + (k_,))
+_all = list(_items(out))
+# Primary (pass-deciding) slices, one per pre-registered item; Holm runs over these. Secondary slices get their own
+# Holm family and are reported for context only.
+PRIMARY = {'first5', 'r384/first5', 's4/early', 's4_live/early_maps', 'a441/vs_s4', 'a441_live/late_maps'}
+conf = {'/'.join(p_): r_ for p_, r_ in _all if '/'.join(p_) in PRIMARY}
+sec = {'/'.join(p_): r_ for p_, r_ in _all if '/'.join(p_) not in PRIMARY and not (p_ and p_[0] == 'a441b')}
+pt.holm(conf); pt.holm(sec)
+for r_ in sec.values(): r_['secondary'] = True
+for p_, r_ in _all:
+    r_['result'] = pt.label(r_, checkpoint=a.checkpoint, pseudo=PSEUDO, exploratory=bool(r_.get('exploratory')) or (p_ and p_[0] == 'a441b'))
+    if r_.get('secondary'): r_['result'] += ' [secondary slice, context only]'
+out['_test'] = dict(rule='tools/prospective_test.py (>= 5 tournaments, cluster t + bootstrap, Holm over %d primary items; secondary slices separate, context only)' % len(conf),
+                    checkpoint=a.checkpoint or 'none (interim)')
 (RD / 'out_watch_first5.json').write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))

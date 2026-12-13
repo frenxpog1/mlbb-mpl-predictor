@@ -31,7 +31,7 @@ def hbar(x, y, w, h, color):
 rows = [("Coin flip", 50.0, "baseline"),
         ("Pre-match model", 65.5, "Elo + Kalman ensemble, 3,492 MPL series"),
         ("Live, once the draft is locked", 71.7, "series odds mid-match"),
-        ("Confident pre-match picks (70%+)", 76.8, "38% of series"),
+        ("Confident pre-match picks (70%+)", 77.9, "35% of series it calls"),
         ("After game 1, draft-aware", 79.2, "2,577 series")]
 W, H = 760, 330
 L, R0, top, bh, gap = 250, 700, 78, 30, 16

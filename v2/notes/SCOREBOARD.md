@@ -1,5 +1,51 @@
 # Scoreboard: why-teams-win research (vs 2026-12-05 baseline)
 
+Updated 2026-12-13 (round 476, after Frenx's independent audit of commit 155d842). All numbers are from
+`python3 tools/reproduce_scoreboard.py` on the FIXED pipeline (no future roster years in international home leagues;
+order-independent rating updates when map order is unknown). `MLBB_LEGACY=1` reproduces the pre-audit numbers exactly.
+
+**Status of these numbers:** 2019-2026 is DEVELOPMENT data. It has been reused in hundreds of experiments, so small
+gains on it are optimistic. Only prospective data (M8, MPL Season 19 onward, frozen predictions; see
+PREREGISTERED_S19.md "Evaluation schedule") can confirm an improvement.
+
+## Pre-match, accuracy and log loss reported separately
+Rolling 2019-26, settings chosen on the two previous years only. Accuracy = winner picked right; log loss = quality of
+the probabilities (lower is better). They can disagree: in PH the ensemble has better probabilities but picks fewer
+winners than Elo.
+
+| League | Series | Elo correct | Ensemble correct | Net | Elo log loss | Ensemble log loss | Change |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| All 4 MPLs | 3,492 | 2274 (65.12%) | 2287 (65.49%) | +13 | 0.6258 | 0.6209 | -0.0049 |
+| MPL PH | 1,027 | 693 (67.48%) | 686 (66.80%) | -7 | 0.6069 | 0.6019 | -0.0050 |
+| MPL ID | 1,148 | 737 (64.20%) | 749 (65.24%) | +12 | 0.6352 | 0.6328 | -0.0024 |
+| MPL MY | 971 | 622 (64.06%) | 632 (65.09%) | +10 | 0.6338 | 0.6251 | -0.0087 |
+| MPL SG | 346 | 222 (64.16%) | 220 (63.58%) | -2 | 0.6285 | 0.6257 | -0.0028 |
+
+Pre-audit (r913) the same table read: all 65.23% vs 65.46% (+8), log loss 0.6252 vs 0.6207; PH 67.67% vs 66.70% (-10).
+The accuracy gain over Elo is small (+13 series of 3,492); the defensible gain is in log loss.
+
+## Live (in-series), 2023-26 rolling, 4,606 draft-known map states
+| Measure | Without draft | With draft | Change |
+| --- | --- | --- | --- |
+| Series accuracy | 71.02% | 71.69% | +0.7 pt |
+| Series log loss | 0.5571 | 0.5532 | -0.0039 |
+| Map accuracy | 61.81% | 62.83% | +1.0 pt |
+| Map log loss | 0.6528 | 0.6451 | -0.0077 |
+
+## Selective picks (abstaining on close games) - NOT accuracy on all matches
+- Fixed 70% threshold, every domestic series 2019-26: 77.9% right on the 35.3% of series where the model is 70%+ sure
+  (1,233 picks). On all series the model is 65.5%.
+- Adaptive rule (lowest threshold that reached 75% in earlier years; it settles on 70% from 2022): 76.7% right on
+  37.5% of 2021-26 series (1,034 picks). The earlier README mixed the fixed-threshold wording with this adaptive
+  result (then 76.8%); both are now stated separately.
+
+## Experimental, not adopted (waiting for prospective data)
+S4 + A441 (round 449): 2022-26 retrospective log loss -0.0045 vs the ensemble. Pre-registered; scored only at the
+checkpoints in PREREGISTERED_S19.md.
+
+---
+## Earlier version (2026-12-06, round 77; pre-audit pipeline)
+
 Updated 2026-12-06 (round 77 audit; every number below re-run from scratch on the r142 tree, matching earlier output).
 
 | Measure | Test set | Baseline 2026-12-05 | Now 2026-12-06 | Change |

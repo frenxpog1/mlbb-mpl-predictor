@@ -8,12 +8,12 @@ After 295 rounds since 5 Dec 2026, the model calls pre-match series 65.5% right 
 
 Each round tests one idea the same way: predict every series using only information from before it, then check if the idea beats the current model on 3,492 MPL series (PH, ID, MY, SG, 2019-26) or on international events. An idea counts only if the gain holds across years and is bigger than chance. Each row below says what was tried, what came out, and what it changed.
 
-| Measure | Start (5 Dec) | Now (round 295) |
+| Measure | Start (5 Dec) | Now (re-run after the 13 Dec audit, round 476) |
 | --- | --- | --- |
-| Pre-match series accuracy | 65.2% (Elo) | 65.5% (Elo + Kalman ensemble) |
+| Pre-match series accuracy | 65.1% (Elo) | 65.5% (Elo + Kalman ensemble; log loss 0.6209 vs 0.6258) |
 | Live series accuracy, once the draft is known | 71.0% | 71.7% |
 | Live single-map accuracy | 61.7% | 62.8% |
-| Confident pre-match picks (model 70%+, 38% of series) | not measured | 76.8% |
+| Confident pre-match picks (model 70%+, 35% of series) | not measured | 77.9% (selective, not all matches) |
 | After game 1, draft-aware | 79.1% (game-1-winner rule) | 79.2% |
 
 The hard ceiling: even knowing each team's true season strength in hindsight, series are only about 64-74% predictable depending on the league, so pre-match accuracy can't go much higher with results-only data.
@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-469: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-476: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -505,6 +505,7 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 467 | Anchor in MDL Indonesia/Philippines (out of domain) | Late series +0.0029 log loss, worse (193 series); MDL priors are weak | Null (no replication) |
 | 468 | Exploratory anchor at weight 0.25 | Reported beside the frozen version, never used as a pass rule | Tool updated |
 | 469 | M8 scoring list | What M8 can and cannot test, with the commands | Notes only |
+| 476 | Fixes after an independent audit | Removed future roster years from international home leagues (47 series, 5 events); replaced invented map orders with order-independent rating updates (452 series); the prospective test now needs 5+ tournaments, clustered tests and Holm correction, at fixed checkpoints only; added a timestamped prediction ledger. Pre-match Elo 65.12% / log loss 0.6258, ensemble 65.49% / 0.6209; live numbers unchanged. Accuracy and log loss are now reported separately (in PH, Elo picks more winners while the ensemble gives better probabilities). 2019-26 is treated as development data | **Fix** |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

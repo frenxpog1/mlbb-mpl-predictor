@@ -12,7 +12,7 @@ only by domestic leagues (see carry_fix.py). Prediction uses the variance-adjust
 p = sigmoid(d / sqrt(1 + pi*(va+vb)/8)).
 """
 import collections, datetime as dt, itertools, json, math, random
-from common import HERE, LEAGUES, events, ll
+from common import HERE, LEAGUES, events, ll, END_YEAR
 import backtest as bt
 
 
@@ -54,13 +54,24 @@ class Kalman:
             return
         for i in (0, 1): self._init(e, i)
         a, b = e['teams']
-        for w in e['maps']:
-            p = sig(self.m[a] - self.m[b]); h = p * (1 - p)
-            S = h * h * (self.v[a] + self.v[b]) + h
-            r = (w == 1) - p
-            ka, kb = self.v[a] * h / S, self.v[b] * h / S
-            self.m[a] += ka * r; self.m[b] -= kb * r
-            self.v[a] -= self.v[a] ** 2 * h * h / S; self.v[b] -= self.v[b] ** 2 * h * h / S
+        if e.get('maps_known', True):
+            for w in e['maps']:
+                p = sig(self.m[a] - self.m[b]); h = p * (1 - p)
+                S = h * h * (self.v[a] + self.v[b]) + h
+                r = (w == 1) - p
+                ka, kb = self.v[a] * h / S, self.v[b] * h / S
+                self.m[a] += ka * r; self.m[b] -= kb * r
+                self.v[a] -= self.v[a] ** 2 * h * h / S; self.v[b] -= self.v[b] ** 2 * h * h / S
+        else:
+            # Audit fix (round 476): map order unknown -> order-independent update. Probability frozen at the
+            # pre-series value; variance steps do not depend on outcomes, so the mean moves by the average gain
+            # times the summed residual (same total for every order of the same map counts).
+            p = sig(self.m[a] - self.m[b]); h = p * (1 - p); ga = gb = 0.; va, vb = self.v[a], self.v[b]
+            for _ in e['maps']:
+                S = h * h * (va + vb) + h; ga += va * h / S; gb += vb * h / S
+                va -= va ** 2 * h * h / S; vb -= vb ** 2 * h * h / S
+            n = max(1, len(e["maps"])); r = sum((w == 1) - p for w in e["maps"])
+            self.m[a] += ga / n * r; self.m[b] -= gb / n * r; self.v[a], self.v[b] = va, vb
         if e['kind'] == 'domestic':
             for i in (0, 1):
                 for p in e['players'][i]:

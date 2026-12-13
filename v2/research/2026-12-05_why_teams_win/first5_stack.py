@@ -1,6 +1,6 @@
 """Round 364: stacked first-5 hints = R27 two-season player start blend (w) + R358 duration-weighted steps in a team's first n=6 maps of the tournament (m). Built from first5_margin.py (template chain: duration_elo.py)."""
 import collections, csv, json, math, random
-from common import HERE, LEAGUES, events, ll
+from common import HERE, LEAGUES, events, ll, END_YEAR
 import backtest as bt
 
 sg = lambda x: 1 / (1 + math.exp(-x)); lg = lambda p: math.log(p / (1 - p))
@@ -59,7 +59,7 @@ rows = {}
 for L in LEAGUES:
     want = lambda e, L=L: e['league'] == L
     runs = [{r['sid']: r for r in bt.run(ev, StackElo(league=L, **c), want)} for c in grid]
-    for year in range(2019, 2027):
+    for year in range(2019, END_YEAR + 1):  # R476: was 2027
         tune = [str(year - 2), str(year - 1)]
         sc = []
         for i, rs in enumerate(runs):

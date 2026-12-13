@@ -13,7 +13,7 @@ candidate). Writes
 accuracy / log loss per day), prints a summary, and runs score_picks.py on frenx_picks.csv if it has rows.
 Usage (from v2/): python -I picks/m8_score.py [--tournament 'M7 World Championship'] [--out DIR]
 """
-import argparse, collections, csv, itertools, math, subprocess, sys
+import argparse, collections, csv, itertools, json, math, subprocess, sys
 from pathlib import Path
 import numpy as np
 V = Path(__file__).resolve().parents[1]
@@ -74,8 +74,8 @@ class KE(bt.Engine):
 class KENL(NL, KE): pass
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--tournament', default='M8 World Championship')
-    ap.add_argument('--out', default='/mnt/project-files/frenx_vs_model'); a = ap.parse_args(); out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
-    ev = bt.load(); T = [e for e in ev if e['tournament'] == a.tournament and e['s1'] != e['s2'] and e['maps']]
+    ap.add_argument('--out', default='/mnt/project-files/frenx_vs_model'); ap.add_argument('--ledger', default='/mnt/project-files/forecast_ledger'); a = ap.parse_args(); out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    ev = bt.load(); T = [e for e in ev if e['tournament'] == a.tournament and e['s1'] != e['s2'] and e['maps'] and e.get('maps_known', True)]
     if not T: print(f'no played series of {a.tournament} in the data yet'); return
     start = min(e['day'] for e in T); kw = dict(scope='pooled', k=32, regress=0.9, k_off=16)
     eng = Elo(**kw); roll = Elo(**kw); ke = KENL(**kw)
@@ -88,17 +88,34 @@ def main():
         for e in g:
             if e['tournament'] == a.tournament: rp[e['sid']] = (roll.team(e, 0) - roll.team(e, 1), ke.team(e, 0) - ke.team(e, 1))
         for e in g: roll.update(e); ke.update(e)
-    m8 = {}
-    if a.tournament.startswith('M8') and (V / 'picks/m8_teams.csv').exists():
-        m8 = {r['team'].casefold(): float(r['rating']) for r in csv.DictReader(open(V / 'picks/m8_teams.csv', encoding='utf-8'))}
+    # Round 476 audit fix (P0-4): ratings come from the m8_teams.csv FROZEN before each match day
+    # (tools/freeze_predictions.py ledger): the latest freeze whose first_match date is on or before the series day.
+    # Series with no such freeze use the frozen pre-event engine and are flagged 'not_frozen' (they do not count as
+    # prospective evidence). The live picks/m8_teams.csv is never read here, so later refreshes cannot leak.
+    ledger = Path(a.ledger) / 'ledger.jsonl'; FZ = []
+    if ledger.exists():
+        for l in ledger.read_text().splitlines():
+            if not l.strip(): continue
+            en = json.loads(l)
+            for f in en['files']:
+                if Path(f['frozen']).name == 'm8_teams.csv' and Path(f['frozen']).exists():
+                    FZ.append((en['first_match'][:10], en['frozen_at'], f['frozen']))
+    FZ.sort(); cache = {}
+    def m8_for(day):
+        ok = [x for x in FZ if x[0] <= day]
+        if not ok: return None, {}
+        fz = ok[-1]
+        if fz[2] not in cache: cache[fz[2]] = {r['team'].casefold(): float(r['rating']) for r in csv.DictReader(open(fz[2], encoding='utf-8'))}
+        return fz[1], cache[fz[2]]
     seen = collections.Counter(); rows = []
     for e in T:
         names = [t.split('|', 1)[1] for t in e['teams']]
+        frozen_at, m8 = m8_for(e['day']) if a.tournament.startswith('M8') else (None, {})
         r = [m8[n] if n in m8 else eng.team(e, i) for i, n in enumerate(names)]
         d = r[0] - r[1]; bo = max(e['bo'], 1); y = int(e['s1'] > e['s2']); pm = 1 / (1 + 10 ** (-d / 400))
         g1 = after_g1(pm, bo, e['maps'][0] == 1)
         rows.append(dict(day=e['day'], sid=e['sid'], team_a=names[0], team_b=names[1], best_of=bo, score=f"{e['s1']}-{e['s2']}", a_won=y,
-                         rating_source='m8_teams' if all(n in m8 for n in names) else 'frozen_engine',
+                         rating_source='m8_teams' if all(n in m8 for n in names) else 'frozen_engine', frozen_at=frozen_at or 'not_frozen',
                          p_pre=round(sp(d, bo), 4), p_sd75=round(sp(d, bo, 75), 4), p_after_g1=None if g1 is None else round(g1, 4),
                          p_roll=round(sp(rp[e['sid']][0], bo), 4), p_ke=round(sp(rp[e['sid']][1], bo, 75), 4),
                          stage='knockout' if any(k in e['sid'] for k in KO) else 'group',

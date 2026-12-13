@@ -27,6 +27,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / '2026-12-05_league_patterns'))
 import build  # noqa: E402
+LEGACY = build.LEGACY  # MLBB_LEGACY=1: pre-audit behaviour (fabricated order used as if real)
 
 LEAGUES = ('MPL PH', 'MPL ID', 'MPL MY', 'MPL SG')
 
@@ -57,13 +58,20 @@ def load():
         day = s['date'][:10] or last[s['tournament']]
         if not day:
             continue
-        maps = [int(m['winner']) for m in s['maps'] if m['winner'] in ('1', '2')] or \
-            [1] * int(s['score1']) + [2] * int(s['score2'])
+        obs = [int(m['winner']) for m in s['maps'] if m['winner'] in ('1', '2')]
+        s1, s2 = int(s['score1']), int(s['score2'])
+        # Audit fix (round 476): map order is only known when every map winner is observed and matches the score.
+        # Otherwise e['maps'] keeps a placeholder list with the right counts (team1's wins first) for code that only
+        # counts maps, and e['maps_known'] is False: rating engines then update order-independently (frozen pre-series
+        # probability), and order-dependent analyses (game 1, live states) must skip the series.
+        known = len(obs) == s1 + s2 and obs.count(1) == s1
+        maps = obs if known else [1] * s1 + [2] * s2
+        if LEGACY: maps = obs or [1] * s1 + [2] * s2  # pre-audit: partial lists kept as they were
         homes = [lg_of(h) for h in s['homes']] if s['kind'] == 'international' else [lg_of(s['league'])] * 2
         ev.append(dict(day=day, order=i, sid=s['series_id'], tournament=s['tournament'], kind=s['kind'],
                        league=lg_of(s['league']) if s['kind'] == 'domestic' else 'International',
                        season=s['season'], bo=int(s['best_of'] or 0), s1=int(s['score1']), s2=int(s['score2']),
-                       maps=maps, teams=[f"{s['tournament']}|{(c or k).casefold()}" for c, k in
+                       maps=maps, maps_known=known or LEGACY, teams=[f"{s['tournament']}|{(c or k).casefold()}" for c, k in
                                          zip(s['cards'], (s['team1_key'], s['team2_key']))],
                        players=s['players'], homes=homes))
     ev.sort(key=lambda e: (e['day'], e['order']))
@@ -96,8 +104,10 @@ class Engine:
         if not self.uses(e):
             return
         a, b = e['teams']
+        p0 = expect(self.team(e, 0), self.team(e, 1))
         for w in e['maps']:
-            res = (w == 1) - expect(self.team(e, 0), self.team(e, 1))
+            # unknown order: frozen pre-series probability -> update depends only on the map counts
+            res = (w == 1) - (expect(self.team(e, 0), self.team(e, 1)) if e.get('maps_known', True) else p0)
             self.base[a] += self.k * res; self.base[b] -= self.k * res
             ha, hb = self.home[a], self.home[b]
             if e['kind'] == 'international' and self.k_off and ha != hb:

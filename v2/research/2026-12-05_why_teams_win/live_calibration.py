@@ -7,7 +7,7 @@ Also writes picks/live_model.json: coefficients fitted on all years, for both va
 """
 import collections, csv, json, math
 import numpy as np
-from common import HERE, ll, events
+from common import HERE, ll, events, END_YEAR
 from live_states import map_p, win_from
 from draft_features import load_maps, walk, lg
 
@@ -48,7 +48,7 @@ def main():
     out = {}
     for name in ('nod', 'dr'):
         P, Y, SP, SY = [], [], [], []
-        for yr in range(2023, 2027):
+        for yr in range(2023, END_YEAR + 1):  # R476: was 2027
             tr = [x for x in X if x['year'] < yr]; te = [x for x in X if x['year'] == yr]
             b = fit(np.array([x[name] for x in tr]), np.array([x['y'] for x in tr]))
             for x in te:

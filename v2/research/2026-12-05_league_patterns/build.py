@@ -1,6 +1,10 @@
 """Shared loader for league-pattern analysis (2026-12-05): series + maps + each team's home league."""
-import collections, csv
+import collections, csv, os
 from pathlib import Path
+# Audit fix (2026-12-13, round 476): home league of an international team now uses only domestic rosters of
+# tournaments that STARTED BEFORE the international tournament started (no future roster information). Set
+# MLBB_LEGACY=1 to reproduce the pre-audit behaviour (domestic rosters within +-1 calendar year, incl. the next year).
+LEGACY = os.environ.get('MLBB_LEGACY') == '1'
 V = Path(__file__).resolve().parents[2]; ML = V / 'data/multi_league'
 def rd(p):
     with open(p, newline='', encoding='utf-8') as f: return list(csv.DictReader(f))
@@ -11,9 +15,9 @@ def load():
     P = rd(ML/'identity_2026-12-05/player_identity.csv')
     ident = {((p['roster_link'] or p['roster_name']).strip(), p['roster_flag']): p['identity'] for p in P}
     link = {(x['tournament'], x['team_key']): x['roster_card'] for x in L if x['roster_card']}
-    year = {}
+    year = {}; start = {}
     for s in S:
-        if s['date']: year.setdefault(s['tournament'], s['date'][:4])
+        if s['date']: year.setdefault(s['tournament'], s['date'][:4]); start[s['tournament']] = min(start.get(s['tournament'], '9999'), s['date'][:10])
     # player -> leagues per year from domestic main rosters
     dom = collections.defaultdict(collections.Counter)
     roster = collections.defaultdict(list)
@@ -24,13 +28,16 @@ def load():
         if r['tournament'].startswith('MPL/') and pid:
             reg = r['tournament'].split('/')[1]
             lg = {'Philippines': 'MPL PH', 'Indonesia': 'MPL ID', 'Malaysia': 'MPL MY', 'MYSG': 'MPL MY/SG', 'Singapore': 'MPL SG'}.get(reg, f'MPL {reg}')
-            dom[pid][(lg, year.get(r['tournament'], ''))] += 1
+            dom[pid][(lg, year.get(r['tournament'], ''), start.get(r['tournament'], ''))] += 1
     def home(t, card):
-        """Majority home league of the card's main players, using domestic rosters within +-1 year; else flags."""
-        y = year.get(t, '')
+        """Majority home league of the card's main players from earlier domestic rosters (see LEGACY above); else flags."""
+        y = year.get(t, ''); t0 = start.get(t, '')
         votes = collections.Counter()
         for pid, flag in roster.get((t, card), []):
-            near = [lg for (lg, yy), n in dom.get(pid, {}).items() if yy and y and abs(int(yy) - int(y)) <= 1]
+            if LEGACY:
+                near = [lg for (lg, yy) in dict.fromkeys((k[0], k[1]) for k in dom.get(pid, {})) if yy and y and abs(int(yy) - int(y)) <= 1]
+            else:  # only domestic tournaments that started before this one, from the previous calendar year onwards
+                near = [lg for (lg, yy) in dict.fromkeys((k[0], k[1]) for k in dom.get(pid, {}) if k[2] and t0 and k[2] < t0) if yy and y and int(y) - int(yy) <= 1]
             if near: votes[collections.Counter(near).most_common(1)[0][0]] += 1
             elif flag: votes[FLAG.get(flag, 'other:' + flag)] += 0.5
         if not votes: return 'unknown'

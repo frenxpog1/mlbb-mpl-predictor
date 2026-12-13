@@ -34,17 +34,17 @@
  "all40": {
   "without_draft": {
    "n": 4606,
-   "map_ll": 0.6529,
-   "map_acc": 0.617,
+   "map_ll": 0.6528,
+   "map_acc": 0.6181,
    "series_ll": 0.5571,
-   "series_acc": 0.7099
+   "series_acc": 0.7102
   },
   "with_draft": {
    "n": 4606,
    "map_ll": 0.6451,
-   "map_acc": 0.6277,
-   "series_ll": 0.5531,
-   "series_acc": 0.7171
+   "map_acc": 0.6283,
+   "series_ll": 0.5532,
+   "series_acc": 0.7169
   }
  }
 }

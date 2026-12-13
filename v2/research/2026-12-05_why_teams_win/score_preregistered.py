@@ -10,7 +10,11 @@ How to use when new data lands (S19, M8):
 PASS = mean log-loss change < 0 with one-sided bootstrap p < 0.05 (tournament clusters). With fewer than 30 series (pre-
 match items) or 60 maps (live items) the item reports 'not enough data yet'. --pseudo-after DATE runs the same code on
 older data ONLY to check the code path; such output is labelled NOT A TEST (those data shaped the candidates).
-Item 7 (international variants) is scored by picks/m8_score.py (p_roll / p_ke vs frozen), not here."""
+Item 7 (international variants) is scored by picks/m8_score.py (p_roll / p_ke vs frozen), not here.
+Round 476 audit fix: the PASS rule above is replaced by tools/prospective_test.py (>= 5 tournaments else 'insufficient
+evidence'; cluster t-test + tournament bootstrap, larger p; Holm across all items of the run; PASS / not passed only with
+--checkpoint NAME from PREREGISTERED_S19.md 'Evaluation schedule', otherwise 'interim'). Unknown-order series are
+skipped in the live map items."""
 import argparse, collections, csv, json, math, random, itertools, datetime as dt
 import numpy as np
 from common import HERE, events
@@ -19,19 +23,16 @@ from draft_features import load_maps, walk, lg
 from hero_alias import canon_maps
 from intl_name_link import NL
 import backtest as bt
+import sys as _sys; _sys.path.insert(0, str(HERE.parents[1] / 'tools')); import prospective_test as pt
 V = HERE.parents[1]
 EXTRA = V / 'data/multi_league/mac_update_2026-12-06/liquipedia_extra'
 sg = lambda x: 1 / (1 + math.exp(-x)); LL = lambda p, y: -math.log(max(p if y else 1 - p, 1e-12))
-ap = argparse.ArgumentParser(); ap.add_argument('--after', default='2026-12-07'); ap.add_argument('--pseudo-after')
+ap = argparse.ArgumentParser(); ap.add_argument('--after', default='2026-12-07'); ap.add_argument('--pseudo-after'); ap.add_argument('--checkpoint')
 a = ap.parse_args(); AFTER = a.pseudo_after or a.after; PSEUDO = bool(a.pseudo_after)
 ev = events(); E = {e['sid']: e for e in ev}
 R = {r['sid']: r for r in csv.DictReader(open(HERE / 'out_rolling_predictions.csv', newline=''))}
 def verdict(by, minimum):
-    n = sum(len(v) for v in by.values())
-    if n < minimum: return dict(n=n, result='not enough data yet')
-    d = sum(map(sum, by.values())) / n; T = list(by); rnd = random.Random(128)
-    bs = np.array([sum(sum(by[t]) for t in c) / sum(len(by[t]) for t in c) for c in ([rnd.choice(T) for _ in T] for _ in range(4000))])
-    p = float((bs >= 0).mean()); return dict(n=n, tournaments=len(T), dLL=round(d, 5), p_one_sided=round(p, 4), result='PASS' if d < 0 and p < 0.05 else 'fail')
+    return pt.cluster_test(by, minimum)
 # ---------- pre-match items 1, 3, 4, 5 (domestic, decided series) ----------
 D = lambda s: dt.date.fromisoformat(s[:10]).toordinal()
 first_card = {}; champ_day = collections.defaultdict(list); shared = collections.Counter()
@@ -144,7 +145,7 @@ for m in csv.DictReader(open(SNAP / 'maps.csv', encoding='utf-8')):
 lin = lambda c, v: sg(c[0] + sum(ci * vi for ci, vi in zip(c[1:], v)))
 L = {k: collections.defaultdict(list) for k in ('2 stomp (no draft)', '2 stomp (with draft)', 'draft terms', 'extra-event hero stats', 'shrink 40/10')}
 for e in ev:
-    if e['day'] < AFTER or e['bo'] not in (3, 5, 7) or e['s1'] == e['s2']: continue
+    if e['day'] < AFTER or e['bo'] not in (3, 5, 7) or e['s1'] == e['s2'] or not e.get('maps_known', True): continue
     pre = float(R[e['sid']]['ensemble']) if e['sid'] in R else ipre.get(e['sid'])
     if pre is None: continue
     mp = map_p(pre, e['bo']); z = lg(min(max(mp, 1e-4), 1 - 1e-4)); need = e['bo'] // 2 + 1; sa = sb = 0; lastw = None
@@ -166,5 +167,8 @@ for e in ev:
         sa += w == 1; sb += w != 1; lastw = w
 for k, by in L.items(): out['items'][k] = verdict(by, 60)
 out['items']['7 international variants'] = dict(result='scored by picks/m8_score.py (p_roll / p_ke vs frozen)')
+conf = {k: v for k, v in out['items'].items() if 'status' in v}; pt.holm(conf)
+for v in conf.values(): v['result'] = pt.label(v, checkpoint=a.checkpoint, pseudo=PSEUDO)
+out['_test'] = dict(rule='tools/prospective_test.py, Holm over %d items' % len(conf), checkpoint=a.checkpoint or 'none (interim)')
 name = 'out_score_preregistered%s.json' % ('_PSEUDO_NOT_A_TEST' if PSEUDO else '')
 (HERE / name).write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))

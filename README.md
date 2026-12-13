@@ -19,17 +19,19 @@ This is a personal research project by Frenx. It started as an MPL Philippines w
 
 ## Where it stands
 
-<p align="center"><img src="assets/accuracy_ladder.svg" alt="Accuracy ladder: coin flip 50%, pre-match 65.5%, live with draft 71.7%, confident picks 76.8%, after game 1 79.2%" width="760"></p>
+<p align="center"><img src="assets/accuracy_ladder.svg" alt="Accuracy ladder: coin flip 50%, pre-match 65.5%, live with draft 71.7%, confident picks 77.9%, after game 1 79.2%" width="760"></p>
 
 | Measure | Test | Result |
 | --- | --- | --- |
-| Pre-match series accuracy | Rolling test, 3,492 MPL series, 4 leagues, 2019-26 | **65.5%** (Elo + empirical-Bayes Kalman ensemble) |
+| Pre-match series accuracy | Rolling test, 3,492 MPL series, 4 leagues, 2019-26 | **65.5%** (Elo + empirical-Bayes Kalman ensemble; log loss 0.6209 vs Elo 0.6258) |
 | Live series accuracy once the draft is locked | 2023-26 rolling, 4,606 map states | **71.7%** (from 71.0% without draft) |
 | Live single-map accuracy | same | **62.8%** (from 61.7%) |
-| Confident pre-match picks (model 70%+) | domestic, no hindsight | **76.8%** right on 38% of series |
+| Confident pre-match picks (model 70%+) | domestic, fixed threshold, 2019-26 | **77.9%** right on the 35% of series it calls (selective, not all matches) |
 | After game 1, draft-aware | 2,577 series | **79.2%** |
 
-**The honest ceiling.** Even knowing each team's true season strength in hindsight, MPL series are only about 64-74% predictable depending on the league. Indonesia's model is already at its ceiling; in the other leagues the remaining gap sits almost entirely in each team's first few series of a season, before results reveal how good a reshuffled roster really is.
+**> **Audited numbers.** Headline numbers were re-run after an independent audit on 13 Dec 2026 ([SCOREBOARD.md](v2/notes/SCOREBOARD.md)). The 2019-26 benchmark is development data, reused in hundreds of experiments; an improvement counts as confirmed only on prospective data at the checkpoints in [PREREGISTERED_S19.md](v2/notes/PREREGISTERED_S19.md). Selective-pick accuracy (about 77-78% on roughly a third of series) is not accuracy on all matches (65.5%).
+
+The honest ceiling.** Even knowing each team's true season strength in hindsight, MPL series are only about 64-74% predictable depending on the league. Indonesia's model is already at its ceiling; in the other leagues the remaining gap sits almost entirely in each team's first few series of a season, before results reveal how good a reshuffled roster really is.
 
 <p align="center"><img src="assets/league_ceiling.svg" alt="Model vs hindsight ceiling: Philippines 69.7 vs 73.8, Malaysia 67.8 vs 73.6, Singapore 62.9 vs 67.3, Indonesia 63.8 vs 64.1" width="760"></p>
 

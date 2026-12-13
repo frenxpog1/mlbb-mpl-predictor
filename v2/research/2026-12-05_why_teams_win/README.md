@@ -497,6 +497,10 @@ nothing a coach says goes into the model. Readable interviews/analyses (free art
     that reached 75% in earlier years' picks 70% from 2022 on: 76.8% right on 37.6% of series (1,035 picks, 2021-26).
     After the game-1 draft the same rule (70%) gives 80.3% on 35.2% (2024-26). 75% overall is out of reach on every
     series, but 75%+ is reliable on the confident third.
+    CORRECTION (round 476, after Frenx's audit): two different policies were mixed above. Fixed 70% threshold on all
+    series 2019-26: 77.7% on 35.6% (pre-audit) / 77.9% on 35.3% (fixed pipeline). Adaptive rule: 76.8% on 37.6% of
+    2021-26 series (pre-audit) / 76.7% on 37.5% (fixed). Neither is accuracy on all matches (65.5%): both abstain on
+    close games. See notes/SCOREBOARD.md.
 
 ### Round 51: selective picking at internationals (selective_intl.py)
 98. 592 MSC/M-series series with the frozen international model (walk-forward): all picks 68.1%; 60%+ → 75.1% on 68%,
@@ -3516,3 +3520,13 @@ One-page list of M8-scorable items (commands, min n) and domestic-only items tha
 ## 510. Round 464: meta-review 36
 0 adopted since R454; scoreboard unchanged. GitHub rows 450-469 sent. Queue R470 summary doc, R471 site v12, R472 lit
 dive 29 transportability, R473 brainstorm 12, R474 prior carry by league-year, R475 meta-review 37.
+
+## 511. Round 470: summary doc "Update, rounds 451-469" (next anchor mpy6dzx40n6.39702)
+
+## 512. Round 476: audit fixes (P0) after Frenx's independent audit
+Future roster years removed from international home leagues; invented map orders replaced by order-independent
+updates (maps_known); new prospective test (tools/prospective_test.py: >= 5 tournaments, cluster t + bootstrap, Holm,
+checkpoints only); timestamped prediction ledger (tools/freeze_predictions.py); year ranges reach 2027 (common.END_YEAR).
+New scoreboard (fixed pipeline): pre-match Elo 65.12% / 0.6258, ensemble 65.49% / 0.6209; live series 71.7%, live map
+62.8%. Accuracy and log loss reported separately per league in notes/SCOREBOARD.md; selective-pick claim corrected.
+MLBB_LEGACY=1 reproduces the old numbers exactly. 2019-26 is development data from now on.

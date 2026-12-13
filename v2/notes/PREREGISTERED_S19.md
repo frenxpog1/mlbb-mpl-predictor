@@ -74,3 +74,37 @@ real effect is likely smaller. Scorer: tools/watch_first5.py key a441 (R443).
   tools/watch_first5.py (key a441b) for learning only and never used to call a pass or to adopt anything.
 - Caveat (R467): the anchor idea did not replicate on MDL ID/PH (late series +0.0029 LL worse), so its value depends on
   an informative pre-season prior.
+
+## Round 476 amendment (2026-12-13, after Frenx's independent audit) - applies to every item above
+**What changed in the code the frozen items run on (logic and tuned values of the items are unchanged):**
+- Shared loader: international home leagues use only domestic rosters from tournaments that started before the event
+  (was +-1 calendar year, which let 2022 rosters label a 2021 team). Affects 47 international series (M2, M3,
+  MSC 2017/2021/2022); domestic items are unaffected.
+- Shared loader + rating engines: when a series' map order is unknown (452 series, mostly older PH), ratings update
+  from the map counts with the pre-series probability frozen (order-independent), instead of an invented order;
+  game-by-game analyses skip those series.
+- Year ranges run to the current year (common.END_YEAR) instead of stopping at 2026.
+- New md5s: two_season.py 2692e390 (was e8921aa3; only the year range changed, S2 logic identical), first5_stack.py
+  4c7af5d2 (was 9ada637c; year range only). season_start_stack.py 3bd85855, persistent_anchor.py 98f5d8cf,
+  live_anchor.py 57368680 and transfer_prior_rolling.py 053d4f67 are unchanged files, but they now read the fixed
+  loader. Retrospective numbers in the table above are pre-audit; they move by less than ~0.001 log loss.
+
+**New acceptance rule (replaces "one-sided bootstrap p < 0.05") - tools/prospective_test.py:**
+1. The independent unit is the tournament. With fewer than 5 tournaments (or below the item's minimum number of
+   series/maps) the result is "insufficient evidence": never PASS, never fail.
+2. p = the larger of a cluster-robust one-sided t-test (T-1 degrees of freedom) and a tournament bootstrap.
+3. Holm correction across the primary slice of every confirmatory item scored in the same run (watch_first5.py:
+   R364 first-5, R384 first-5, S4 early, S4-live early maps, A441 vs S4, A441-live late maps; score_preregistered.py:
+   all its items). Secondary slices are context only. a441b and other exploratory keys never pass.
+4. PASS only at a scheduled checkpoint (run with --checkpoint NAME). Any other run prints "interim, not a verdict".
+
+## Evaluation schedule (fixed 2026-12-13, before any Season 19 data exists)
+| Checkpoint | When | Data | What it decides |
+| --- | --- | --- | --- |
+| C0-M8 | after the M8 final (2027-01-23) | M8 series, frozen predictions only | Descriptive + anytime-valid E-value vs a coin (M8_MONITORING_PLAN.md). No item can pass or fail at M8. |
+| C1-S19 | after the last S19 series of MPL PH, ID and MY (playoffs included) | all domestic series dated on/after 2026-12-07 | First confirmatory verdict (Holm as above). Expected power is low (S4 ~.64, A441 ~.46): "not passed" at C1 is not evidence against an item. |
+| C2-S20 | after the last S20 series of the same leagues | cumulative from 2026-12-07 | Second verdict, cumulative. |
+| C3-2028 | end of 2028 | cumulative | Final verdict; items that have not passed by then are retired. |
+Adoption needs a PASS at a checkpoint AND Frenx's OK. Interim runs are allowed (for monitoring) and never decide.
+Only predictions frozen before the match (tools/freeze_predictions.py ledger) count for M8; domestic items are
+re-computed by the frozen scripts, which only use data dated before each series.

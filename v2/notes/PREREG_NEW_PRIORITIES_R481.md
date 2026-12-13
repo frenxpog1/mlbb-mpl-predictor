@@ -1,0 +1,57 @@
+# New research priorities (Frenx, 2026-12-13 19:45Z): preregistration, round 481
+
+Rules for all three priorities:
+- Historical data (2019-2026) is development only. Nothing here changes the official model, the frozen M8/S19
+  forecasts, PREREGISTERED_S19.md or the forecast ledger. A candidate goes forward only by a written S19/S20 amendment
+  that Frenx approves, and is then judged on prospective data.
+- Each hypothesis below is fixed before it is run: data cutoff, baseline, single model spec, metric, stopping rule.
+  No grid search. Negative results are recorded.
+- Evaluation: time-ordered (anything fitted uses only earlier seasons/years), on the same eligible matches for
+  candidate and baseline. Report accuracy, log loss, calibration slope, coverage (eligible / all) and tournament-cluster
+  bootstrap 95% CI; MPL PH separately wherever PH has eligible matches.
+
+## Earlier rounds that overlap (checked before starting)
+| Priority | Earlier rounds | What they found | What is new now |
+|---|---|---|---|
+| 1 Player-level | R8 lineup changes, R154 ID player Elo (previous lineup), R233 lineup deviation (hub), R235 player Elo hub 3 leagues, R16/R236 player-hero, R13 synergy, R114 familiarity, R116 experience-core (frozen S3) | all null or n.s. (R154 blend -0.006 LL, CI spans 0; R235 +0.003) | forecast-time availability audit; shrinkage; compared on the SAME eligible series as the official ensemble; coverage reported |
+| 2 Playstyle | R31-36 style traits, R38-40 style clashes (out_style_clash.json), R257 comeback style, R286 draft discipline, R142 pace | null | profiles fitted per training window, stability check, interaction vs continuous features (not started) |
+| 3 Self-supervised draft | R159 supervised pretrain + fine-tune (nn_pretrain.py: worse, +0.0046 LL), R272 hero BT, R325 RAPM | worse | masked-hero objective on unordered drafts (no win labels in pretraining); embeddings fed to the existing locked-draft model (not started) |
+
+## Priority 1, step A: availability audit (descriptive, no model)
+What is known at forecast time (before game 1) for each domestic series:
+- announced starters: no free source publishes them (MLBBHub, id-mpl.com, Liquipedia all record players after play).
+- season roster card (Liquipedia tournament page): registration list, page revision time not stored -> "known at
+  season start, timestamp unverified".
+- last observed lineup: from tools/p2_lineups.py, dated strictly before the series day -> usable at forecast time.
+- game-1 lineup: observed only after play began -> NOT usable pre-match; used only to measure how often the last
+  observed lineup was right.
+- roles: MLBBHub 'lane' (part of 2026 only), Liquipedia transfers 'pos'; coverage reported.
+Script: tools/p2_player_audit.py.
+
+## Priority 1, step B: H-P1 one simple player model (fixed before running)
+- Ratings: player Elo on the 400 scale, k = 16 per map, start 0, carried across seasons with no regression, updated
+  only from maps with 5 dated players per side (p2_lineups.csv: id-mpl.com MPL ID S9-S18, MLBBHub PH/ID S17-18, MY
+  S18). One source per map (MLBBHub preferred where both exist; they agree 740/740).
+- Shrinkage: a player's rating used for forecasting = raw x n/(n+20), n = maps played before the series.
+- Feature: x = (mean shrunk rating of team A's last observed lineup - same for B) x ln10/400.
+- Prediction: logit p = logit(p_ensemble) + beta x; beta = logistic regression with offset, fitted on eligible series
+  from earlier calendar years only (pooled leagues). Baseline: p_ensemble from out_rolling_predictions.csv (official
+  rolling dev predictions, fixed pipeline).
+- Eligible: domestic series in out_rolling_predictions.csv, years 2023-2026, both teams with a last observed lineup
+  dated before the series day; years with no earlier eligible data for beta are skipped.
+- Primary metric: log-loss difference vs the ensemble on eligible series, tournament-cluster bootstrap CI.
+- Stopping rule: one run. If the CI is entirely below 0, it becomes a development candidate (written up, no adoption,
+  S19 amendment only with Frenx's OK). Otherwise it is recorded as negative and player-strength work waits for a new
+  kind of data (announced starters or wider lineup coverage).
+Script: tools/p2_player_model.py.
+
+## Priority 2 and 3: plans (to be fixed in full before their runs)
+- P2-S (playstyle): features only from verified per-map data available before the series (duration, kills, gold/min,
+  objective shares where present, draft role mix); z-scaling and k-means fitted inside each training window; stability
+  = same-team profile correlation across adjacent windows; added value tested as (a) continuous style differences and
+  (b) cluster x cluster interaction, both on top of ensemble + league + patch; no style names unless a cluster is
+  stable and interpretable.
+- P3-M (masked hero): train on unordered 10-hero drafts from all layers dated before each test year; mask one hero,
+  predict it from the other 9 (+ bans). Baselines: hero frequency, co-occurrence (PMI). Downstream: add the learned
+  draft-quality score to the current live locked-draft model (form + counters) on 2023-26 maps, same rows. No pick-order
+  models (order not independently verified). Draft never enters pre-match forecasts.

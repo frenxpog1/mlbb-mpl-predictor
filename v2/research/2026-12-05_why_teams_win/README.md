@@ -3548,3 +3548,15 @@ exact scores that did not sum to its Bo3/Bo5 odds; now rescaled (max error 4e-16
 Lineups: tools/p2_lineups.py, notes/P2_LINEUPS.md - 5,593 map lineups, cross-source agreement 740/740, 602 dated
 lineup changes, unknowns flagged. No model change.
 
+## 516. Round 481: new priorities (Frenx 2026-12-13) preregistered; player availability audit; H-P1 negative
+notes/PREREG_NEW_PRIORITIES_R481.md fixes rules, overlaps with earlier rounds, and the H-P1 spec before running.
+Availability (tools/p2_player_audit.py): no source has announced starters; every per-map lineup is observed after play.
+Forecast-time proxy = last lineup seen on an earlier day: available for 79-99% of series sides where per-map data exists
+(MPL ID S9-S18, PH S17-18, MY S18), exactly right for game 1 in 56-80% (ID) and 88-93% (PH/MY 2026), mean 4.4-4.9 of 5
+players right. Roster-card names match only ~3.4-4.4 of 5 game-1 starters by spelling (name linking, not absence).
+Roles: MLBBHub lane field only for MY S18. H-P1 (tools/p2_player_model.py, one run): shrunk player Elo on top of the
+ensemble, same 610 eligible series 2024-26 (2023 skipped: no earlier eligible year for beta): LL 0.6210 vs 0.6196
+(+0.0014, CI -0.0003..+0.0030), acc 67.9 vs 67.4, calibration slope .85 vs .90. ID +0.0022 (CI excl 0, worse); PH 2026
+-0.0017 and MY +0.0014 rest on 1-2 tournaments (insufficient evidence). Coverage 610 of 1,406 domestic 2024-26
+series (none for PH/MY before 2026, none for SG). Verdict: negative, recorded; replicates R154/R235.
+

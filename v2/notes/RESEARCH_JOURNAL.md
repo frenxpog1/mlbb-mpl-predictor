@@ -1,5 +1,10 @@
 # Research journal (running, newest first)
 
+## Round 481 (2026-12-13): new priorities preregistered; availability audit; H-P1 negative
+Frenx approved player-level, playstyle and self-supervised draft priorities. Prereg notes/PREREG_NEW_PRIORITIES_R481.md.
+No announced starters anywhere; last observed lineup right 56-93% for game 1. Shrunk player Elo adds nothing over the
+ensemble on the same 610 series (+0.0014 LL, CI -0.0003..+0.0030). Next: NEW-1C only where coverage allows, else NEW-2.
+
 ## Round 480 (2026-12-13): P2 batch 1, lineups + published-commit check
 Fresh clone of commit 8f46878 reproduces the scoreboard; 2027 runs. Viewing-pack exact scores now sum to printed odds.
 Lineup table from MLBBHub + id-mpl.com: 740/740 cross-source agreement; 602 dated changes; 4 foreign-lineup suspects,

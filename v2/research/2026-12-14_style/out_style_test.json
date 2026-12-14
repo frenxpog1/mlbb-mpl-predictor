@@ -1,0 +1,242 @@
+{
+ "round": 486,
+ "hypothesis": "NEW-2 step B (i) continuous style differences",
+ "label": "DEVELOPMENT DATA - not a prospective test",
+ "features": [
+  "p1_duration",
+  "p2_fast_wins",
+  "p3_loss_minus_win_dur",
+  "p4_blue_minus_red",
+  "p5_pool_breadth",
+  "p6_meta_conformity"
+ ],
+ "coef_order": [
+  "MPL PH",
+  "MPL ID",
+  "MPL MY",
+  "MPL SG",
+  "p1_duration",
+  "p2_fast_wins",
+  "p3_loss_minus_win_dur",
+  "p4_blue_minus_red",
+  "p5_pool_breadth",
+  "p6_meta_conformity"
+ ],
+ "coefs_by_year": {
+  "2023": [
+   -0.0348,
+   0.1924,
+   -0.2076,
+   -0.2647,
+   0.0046,
+   0.0279,
+   0.0235,
+   -0.0164,
+   0.0148,
+   -0.0867
+  ],
+  "2024": [
+   0.0823,
+   0.1296,
+   -0.1676,
+   -0.1081,
+   0.0005,
+   0.042,
+   0.0473,
+   0.0385,
+   0.0046,
+   -0.0793
+  ],
+  "2025": [
+   0.1394,
+   0.2176,
+   -0.1528,
+   -0.0701,
+   -0.0098,
+   0.0638,
+   0.036,
+   0.0029,
+   -0.0011,
+   -0.0521
+  ],
+  "2026": [
+   0.1474,
+   0.2179,
+   -0.0283,
+   -0.159,
+   -0.0068,
+   0.0493,
+   0.023,
+   0.0237,
+   0.0067,
+   -0.0879
+  ]
+ },
+ "coverage": {
+  "MPL ID 2023": "126/144",
+  "MPL ID 2024": "133/160",
+  "MPL ID 2025": "140/160",
+  "MPL ID 2026": "155/160",
+  "MPL MY 2023": "77/111",
+  "MPL MY 2024": "63/106",
+  "MPL MY 2025": "70/106",
+  "MPL MY 2026": "106/128",
+  "MPL PH 2023": "114/128",
+  "MPL PH 2024": "106/128",
+  "MPL PH 2025": "113/128",
+  "MPL PH 2026": "121/128",
+  "MPL SG 2023": "48/76",
+  "MPL SG 2024": "43/72",
+  "MPL SG 2025": "26/78",
+  "MPL SG 2026": "23/52"
+ },
+ "primary": {
+  "n": 1464,
+  "tournaments": 32,
+  "acc_ens": 66.05,
+  "acc_cand": 64.89,
+  "ll_ens": 0.6135,
+  "ll_cand": 0.6161,
+  "dLL": 0.00265,
+  "ci95": [
+   -0.00169,
+   0.00733
+  ],
+  "calib_slope_ens": 0.946,
+  "calib_slope_cand": 0.888,
+  "insufficient": false
+ },
+ "by_league": {
+  "MPL PH": {
+   "n": 454,
+   "tournaments": 8,
+   "acc_ens": 70.93,
+   "acc_cand": 70.26,
+   "ll_ens": 0.5679,
+   "ll_cand": 0.5695,
+   "dLL": 0.00163,
+   "ci95": [
+    -0.006,
+    0.00947
+   ],
+   "calib_slope_ens": 1.12,
+   "calib_slope_cand": 1.056,
+   "insufficient": false
+  },
+  "MPL ID": {
+   "n": 554,
+   "tournaments": 8,
+   "acc_ens": 63.18,
+   "acc_cand": 61.91,
+   "ll_ens": 0.6465,
+   "ll_cand": 0.647,
+   "dLL": 0.0005,
+   "ci95": [
+    -0.00614,
+    0.00789
+   ],
+   "calib_slope_ens": 0.835,
+   "calib_slope_cand": 0.787,
+   "insufficient": false
+  },
+  "MPL MY": {
+   "n": 316,
+   "tournaments": 8,
+   "acc_ens": 66.14,
+   "acc_cand": 63.61,
+   "ll_ens": 0.6096,
+   "ll_cand": 0.6193,
+   "dLL": 0.00969,
+   "ci95": [
+    -0.00015,
+    0.01996
+   ],
+   "calib_slope_ens": 0.946,
+   "calib_slope_cand": 0.849,
+   "insufficient": false
+  },
+  "MPL SG": {
+   "n": 140,
+   "tournaments": 8,
+   "acc_ens": 61.43,
+   "acc_cand": 62.14,
+   "ll_ens": 0.6396,
+   "ll_cand": 0.6382,
+   "dLL": -0.00142,
+   "ci95": [
+    -0.01174,
+    0.00838
+   ],
+   "calib_slope_ens": 0.731,
+   "calib_slope_cand": 0.731,
+   "insufficient": false
+  }
+ },
+ "by_year": {
+  "2023": {
+   "n": 365,
+   "tournaments": 8,
+   "acc_ens": 63.56,
+   "acc_cand": 64.11,
+   "ll_ens": 0.632,
+   "ll_cand": 0.6353,
+   "dLL": 0.00333,
+   "ci95": [
+    -0.00469,
+    0.01013
+   ],
+   "calib_slope_ens": 0.885,
+   "calib_slope_cand": 0.835,
+   "insufficient": false
+  },
+  "2024": {
+   "n": 345,
+   "tournaments": 8,
+   "acc_ens": 65.8,
+   "acc_cand": 64.64,
+   "ll_ens": 0.6203,
+   "ll_cand": 0.616,
+   "dLL": -0.00435,
+   "ci95": [
+    -0.00826,
+    -1e-05
+   ],
+   "calib_slope_ens": 1.027,
+   "calib_slope_cand": 1.014,
+   "insufficient": false
+  },
+  "2025": {
+   "n": 349,
+   "tournaments": 8,
+   "acc_ens": 64.18,
+   "acc_cand": 61.6,
+   "ll_ens": 0.6081,
+   "ll_cand": 0.6088,
+   "dLL": 0.00063,
+   "ci95": [
+    -0.00857,
+    0.01351
+   ],
+   "calib_slope_ens": 0.981,
+   "calib_slope_cand": 0.926,
+   "insufficient": false
+  },
+  "2026": {
+   "n": 405,
+   "tournaments": 8,
+   "acc_ens": 70.12,
+   "acc_cand": 68.64,
+   "ll_ens": 0.5956,
+   "ll_cand": 0.6054,
+   "dLL": 0.00976,
+   "ci95": [
+    0.00267,
+    0.01791
+   ],
+   "calib_slope_ens": 0.917,
+   "calib_slope_cand": 0.825,
+   "insufficient": false
+  }
+ },
+ "verdict": "negative: CI includes 0 or worse; recorded, no adoption"
+}

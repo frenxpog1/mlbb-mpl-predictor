@@ -1,5 +1,9 @@
 # Research journal (running, newest first)
 
+## Round 486 (2026-12-14): playstyle differences negative
+Continuous style differences on the ensemble: +0.0027 LL (CI -0.0017..+0.0073) on 1,464 series. Playstyle closed.
+Next: NEW-3 masked-hero draft learning (spec first).
+
 ## Round 485 (2026-12-14): playstyle profiles unstable
 Team style profiles barely persist across disjoint 6-month windows (r .11, ARI .00): cluster gate failed, no labels.
 Next: step B continuous profile differences only (one run).

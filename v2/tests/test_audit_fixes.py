@@ -258,6 +258,15 @@ def test_style_profiles_use_only_the_window_and_helpers_are_sane():
     X = np.random.default_rng(1).normal(size=(30, 3)); a1, _ = S.kmeans(X, 3, 5); a2, _ = S.kmeans(X, 3, 5); assert (a1 == a2).all()
 
 
+def test_style_test_offset_fit_recovers_a_known_effect():
+    """Round 486: the offset logistic used by p2_style_test recovers a planted coefficient and returns ~0 for noise."""
+    import numpy as np, p2_style_test as T
+    rng = np.random.default_rng(486); n = 20000; z0 = rng.normal(0, 1, n); X = rng.normal(0, 1, (n, 2))
+    y = (rng.random(n) < 1 / (1 + np.exp(-(z0 + 0.5 * X[:, 0])))).astype(float)
+    b = T.fit(z0, X, y); assert abs(b[0] - 0.5) < 0.05 and abs(b[1]) < 0.05
+    assert T.summ([]) is None
+
+
 if __name__ == '__main__':   # round 482: at the END of the file so every test is defined (audit 2 bug 10)
     tests = sorted((n, f) for n, f in globals().items() if n.startswith('test_') and callable(f))
     if '--list' in sys.argv: print('\n'.join(n for n, _ in tests)); sys.exit(0)

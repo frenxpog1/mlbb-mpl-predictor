@@ -3590,3 +3590,9 @@ team pairs): same-team profile r .11 vs -.02 for different teams, cluster agreem
 failed; no clusters or style labels. Only map duration (.23) and hero-pool breadth (.25) persist at all. (A first run
 on overlapping windows showed r ~.93; that was window overlap, corrected before any outcome was used.) 25 tests pass.
 
+## 521. Round 486: playstyle step B - continuous style differences add nothing (negative)
+tools/p2_style_test.py, one run: six z-scaled profile differences + league intercepts on the ensemble, fitted on
+earlier years, 2023-26 (1,464 series, 32 tournaments): LL +0.0027 (CI -0.0017..+0.0073), accuracy 64.9 vs 66.1%,
+calibration slope .89 vs .95; PH +0.0016 (CI spans 0). Playstyle priority closed: profiles are unstable (R485) and do
+not add information beyond strength. 26 tests pass.
+

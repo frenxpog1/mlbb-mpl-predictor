@@ -101,3 +101,8 @@ was re-run as written in spirit, on DISJOINT windows ([c-180, c) vs [c, c+180), 
 Result: same-team r .11 vs different-team -.02 (gap .12 < .2), median ARI .00 (< .2) -> GATE FAILED. Clusters are not
 used and no style labels are assigned. Per-feature persistence: duration .23, pool breadth .25, fast wins .14,
 loss-minus-win duration .13, side split .02, meta conformity .01. Step B keeps only (i), the continuous differences.
+
+Step B result (round 486, tools/p2_style_test.py, one run): 1,464 of 1,907 domestic series 2023-26 eligible (both teams
+profiled; SG lowest, 23-48 per year). LL 0.6161 vs ensemble 0.6135 (+0.0027, CI -0.0017..+0.0073), accuracy 64.9 vs
+66.1%, calibration slope .89 vs .95. PH +0.0016 (CI -0.0060..+0.0095), ID +0.0005, MY +0.0097, SG -0.0014 (all spans
+0). By year +0.0033, -0.0044, +0.0006, +0.0098. NEGATIVE: playstyle priority closed (profiles unstable, no added value).

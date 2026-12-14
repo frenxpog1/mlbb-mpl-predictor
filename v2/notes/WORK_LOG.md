@@ -968,3 +968,4 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-14 00:5xZ R483: REL-1 M8 dry run + 3 tests; ZIP r927.
 - 2026-12-14 06:5xZ R484: REL-2 CI green; H-P2 familiarity negative; p2_player_model crash fix + test; ZIP r929.
 - 2026-12-14 12:5xZ R485: NEW-2 step A style profiles, gate failed; ZIP r931.
+- 2026-12-14 18:5xZ R486: NEW-2B style differences negative; ZIP r933.

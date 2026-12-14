@@ -3567,3 +3567,10 @@ input validation, configurable P2 data paths, missing-ledger verify, test runner
 ensemble 65.55% / 0.6205 (was 65.52 / 0.6207); Elo 65.15 / 0.6254; PH ens 66.89 / 0.6024, Elo 67.58 / 0.6077;
 live series 71.95% / 0.5519 on 4,795 states. Legacy mode still byte-identical to r913.
 
+## 518. Round 483: REL-1 end-to-end M8 dry run (reliability, no modelling)
+Clean copy of r925: m8_model -> m8_sim -> freeze (temp ledger, event M8, first match 2026-12-17T12:00Z) -> verify (0
+problems) -> m8_score (no M8 results yet) -> m8_live replay of 60 saved MLBBHub matches (0 failures). The fixed
+series maths moves M8 ratings by up to 6 Elo points (intl Bo1/Bo2); 6 of 19 teams still have no rated players (rating
+0, LOW confidence: roster slots blank). m8_sim.series rejects bad formats/probabilities; m8_live --pre refuses bad
+values cleanly; m8_model writes the map chance to 4 dp (Bo1 reads it). 3 new tests (23 pass); scoreboard unchanged.
+

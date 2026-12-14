@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-482: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-483: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -512,6 +512,7 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 480 | Lineup table + check of the published repo | A fresh clone of the public repo reproduces the scoreboard; M8 viewing-pack exact scores now add up to the printed Bo3/Bo5 odds (test added, 10 pass). Built a per-map lineup table from two independent sources: 740/740 agree where both cover a map, 602 dated lineup changes, unknowns flagged; draft order unknown in both. Raw lineup data is not published (source terms) | No model change |
 | 481 | New priorities pre-registered; player availability; shrunk player Elo | No source publishes announced starters; the last lineup seen on an earlier day matches game 1 in 56-93% of cases. A shrunk player Elo on top of the ensemble (same 610 series, 2024-26) is not better: log loss +0.0014 (CI -0.0003 to +0.0030), accuracy 67.9% vs 67.4%; replicates rounds 154 and 235. Development data only | Null |
 | 482 | Fixes after a second independent audit (v2/notes/AUDIT2_FIXES.md) | All 10 findings confirmed and fixed: Bo1 series now use the map chance (was Bo3 maths); M8 live Bo1 lookup (was 50% for all 342 pairs); checkpoint names and windows validated (no false PASS); the M8 scorer verifies the prediction ledger (hash + event); one impossible map order quarantined (MPL SG S11); live input validation; configurable data paths; a missing ledger now fails verification. 20 regression tests and a CI workflow that re-runs them and the scoreboard on every push. Pre-match ensemble 65.55% / log loss 0.6205 (Elo 65.15% / 0.6254); live series 71.95%, map 62.38% | **Fix** |
+| 483 | End-to-end M8 dry run | Predict, freeze (temporary ledger), verify, score and 60 live replays all run clean; bad formats and probabilities are now refused by the M8 simulator and live tool. 3 new tests (23 pass) | No model change |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

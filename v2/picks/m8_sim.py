@@ -21,6 +21,7 @@ import argparse, collections, csv, random
 from pathlib import Path
 V = Path(__file__).resolve().parents[1]
 def series(pa, bo, rng):
+    if bo not in (1, 3, 5, 7) or not 0 <= pa <= 1: raise ValueError(f'bad series input p={pa!r} bo={bo!r}')  # round 483
     need = bo // 2 + 1; a = b = 0
     while a < need and b < need:
         if rng.random() < pa: a += 1

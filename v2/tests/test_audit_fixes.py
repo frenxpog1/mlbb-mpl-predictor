@@ -209,6 +209,30 @@ def test_bug10_direct_runner_runs_every_test():
     assert out.stdout.split() == sorted(names), out.stdout
 
 
+def test_rel1_m8_matrix_is_internally_consistent():
+    """Round 483 (REL-1): every M8 matrix row has map chance in (0,1) and Bo3/5/7 columns equal series_p(map) (3 dp)."""
+    import csv
+    sys.path.insert(0, str(V)); from mlbbpred import probability as P
+    rows = list(csv.DictReader(open(V / 'picks/m8_matrix.csv'))); assert rows
+    for r in rows:
+        q = float(r['map_p_a']); assert 0 < q < 1
+        for b in (3, 5, 7): assert abs(float(r[f"bo{b}_p_a"]) - P.series_p(q, b)) <= 0.0025, (r["team_a"], r["team_b"], b)  # map rounded to 3-4 dp
+
+
+def test_rel1_m8_sim_formats():
+    import random, importlib.util as u
+    sp = u.spec_from_file_location('m8s', V / 'picks/m8_sim.py'); m = u.module_from_spec(sp); sp.loader.exec_module(m)
+    rng = random.Random(483); n = 20000
+    assert abs(sum(m.series(.7, 1, rng) for _ in range(n)) / n - .7) < .015
+    assert abs(sum(m.series(.7, 3, rng) for _ in range(n)) / n - .784) < .015
+    for bad in ((.7, 4), (.7, 2), (1.3, 3)): _expect_exit(m.series, bad[0], bad[1], rng)
+
+
+def test_rel1_m8_live_cli_refuses_bad_pre():
+    out = subprocess.run([sys.executable, '-I', str(V / 'picks/m8_live.py'), '--pre', '1.4', '--once'], capture_output=True, text=True, timeout=60)
+    assert out.returncode != 0 and 'invalid --pre' in out.stderr and 'Traceback' not in out.stderr
+
+
 if __name__ == '__main__':   # round 482: at the END of the file so every test is defined (audit 2 bug 10)
     tests = sorted((n, f) for n, f in globals().items() if n.startswith('test_') and callable(f))
     if '--list' in sys.argv: print('\n'.join(n for n, _ in tests)); sys.exit(0)

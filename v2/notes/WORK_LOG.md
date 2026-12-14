@@ -965,3 +965,4 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-13 19:5xZ R480: P2 lineups (tools/p2_lineups.py), viewing-pack exact fix, published 8f46878 verified, scheduled tasks moved to P2 checkpoint mode; ZIP r921.
 - 2026-12-13 20:2xZ R481: new priorities preregistered, availability audit, H-P1 player model negative; ZIP r923.
 - 2026-12-14 00:xxZ R482: audit 2 fixes (10 bugs, 20 tests, CI workflow); ZIP r925.
+- 2026-12-14 00:5xZ R483: REL-1 M8 dry run + 3 tests; ZIP r927.

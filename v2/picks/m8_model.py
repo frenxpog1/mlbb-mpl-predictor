@@ -87,7 +87,7 @@ def main():
                                       + [f'bo{b}_p_a_{tag}' for b in (3, 5, 7)])
         for x, y in itertools.permutations(sorted(teams), 2):
             p = bt.expect(teams[x]['rating'], teams[y]['rating'])
-            w.writerow([x, y, round(p, 3)] + [round(bt.series_p(p, b), 3) for b in (3, 5, 7)]
+            w.writerow([x, y, round(p, 4)] + [round(bt.series_p(p, b), 3) for b in (3, 5, 7)]  # R483: map chance to 4 dp (Bo1 reads it)
                        + [int(teams[x]['confidence'] != 'ok' or teams[y]['confidence'] != 'ok')]
                        + [round(noisy(teams[x]['rating'] - teams[y]['rating'], b), 3) for b in (3, 5, 7)])
     print(f'{len(teams)} M8 teams; offsets', {k: round(v, 1) for k, v in sorted(eng.off.items(), key=lambda kv: -kv[1])})

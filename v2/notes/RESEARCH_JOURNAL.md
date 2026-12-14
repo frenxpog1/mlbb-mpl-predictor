@@ -1,5 +1,9 @@
 # Research journal (running, newest first)
 
+## Round 483 (2026-12-14): REL-1 M8 dry run
+Predict -> freeze -> verify -> score -> live replay all run clean on a temp ledger; 3 edge-case tests added (23 pass).
+6 M8 teams still unrated (blank rosters) - the Dec 16 run must regenerate with fixed code before freezing.
+
 ## Round 482 (2026-12-13): second audit fixes
 All 10 of Frenx's findings confirmed and fixed with tests (notes/AUDIT2_FIXES.md). Bo1 now = map chance; M8 live Bo1
 no longer 50%; checkpoints validated; scorer verifies the ledger. Scoreboard 65.55% / 0.6205.

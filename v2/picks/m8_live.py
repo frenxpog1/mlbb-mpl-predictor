@@ -195,6 +195,9 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--once', action='store_true'); ap.add_argument('--interval', type=int, default=60)
     ap.add_argument('--replay'); ap.add_argument('--pre', type=float); ap.add_argument('--matrix', default=str(V / 'picks/m8_matrix.csv'))
     a = ap.parse_args(); mx = load_matrix(a.matrix)
+    if a.pre is not None:
+        try: check_live(a.pre, 3)
+        except ValueError as err: sys.exit(f'invalid --pre: {err}')  # round 483: clean refusal, no traceback
     if a.replay:
         d = json.load(open(a.replay)); m = d.get('data', d); m = m.get('match') or m
         n = len([g for g in m.get('games') or [] if game_view(m, g)[0] is not None])

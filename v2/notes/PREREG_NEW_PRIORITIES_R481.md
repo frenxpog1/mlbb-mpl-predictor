@@ -55,3 +55,19 @@ Script: tools/p2_player_model.py.
   predict it from the other 9 (+ bans). Baselines: hero frequency, co-occurrence (PMI). Downstream: add the learned
   draft-quality score to the current live locked-draft model (form + counters) on 2023-26 maps, same rows. No pick-order
   models (order not independently verified). Draft never enters pre-match forecasts.
+
+## Priority 1, step C (round 484): what is left after the overlap check
+- Roles: only MPL MY S18 has per-map roles (MLBBHub lane, 41 eligible series) -> not testable; gap recorded.
+- Hero experience: player-hero records already null twice (R16 id-mpl.com, R236 MLBBHub) -> not repeated.
+- Hero synergy: R13 null -> not repeated.
+- Continuity: R8 (lineup changed vs not, per-map ID) and R233 (lineup deviation, MLBBHub) null -> not repeated.
+- Familiarity was only tested with season roster cards (R114, -0.0015 borderline). With dated per-map lineups it can be
+  measured on the players who actually play. That one test is H-P2.
+
+### H-P2 lineup familiarity (fixed before running; one run)
+- Feature per team: log1p(mean over the 10 player pairs of the last observed lineup of the number of maps that pair
+  played together for this team before the series day). x = feature(A) - feature(B).
+- Same data, linking, earlier-day cutoff, eligible series rule, baseline (official ensemble), beta fit (earlier years
+  only, pooled), metric and bootstrap as H-P1; the eligible set is required to be identical to H-P1's 610 series.
+- Stopping rule: one run; CI entirely below 0 -> development candidate (no adoption); otherwise negative and the
+  player-level priority closes until new data (announced starters, roles) exists.

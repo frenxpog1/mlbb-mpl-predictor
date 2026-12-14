@@ -30,10 +30,27 @@ def slope(ps, ys):
         g = sum((y - sg(b * z)) * z for z, y in zip(zs, ys)); h = sum(sg(b * z) * (1 - sg(b * z)) * z * z for z in zs); b += g / h
     return round(b, 3)
 
+def summ(rs):
+    if not rs: return None
+    t = collections.defaultdict(list)
+    for r in rs: t[r['tour']].append(ll(r['cand'], r['y']) - ll(r['ens'], r['y']))
+    keys = list(t); random.seed(481); bs = []
+    for _ in range(2000):
+        s = [random.choice(keys) for _ in keys]; v = [d for k in s for d in t[k]]; bs.append(sum(v) / len(v))
+    bs.sort(); d = sum(ll(r['cand'], r['y']) - ll(r['ens'], r['y']) for r in rs) / len(rs)
+    return dict(n=len(rs), tournaments=len(keys), acc_ens=round(100 * sum((r['ens'] > .5) == r['y'] for r in rs) / len(rs), 2),
+                acc_cand=round(100 * sum((r['cand'] > .5) == r['y'] for r in rs) / len(rs), 2),
+                acc_elo=round(100 * sum((r['elo'] > .5) == r['y'] for r in rs) / len(rs), 2),
+                ll_ens=round(sum(ll(r['ens'], r['y']) for r in rs) / len(rs), 4), ll_cand=round(sum(ll(r['cand'], r['y']) for r in rs) / len(rs), 4),
+                ll_elo=round(sum(ll(r['elo'], r['y']) for r in rs) / len(rs), 4),
+                dLL=round(d, 5), ci95=[round(bs[50], 5), round(bs[1949], 5)],
+                calib_slope_ens=slope([r['ens'] for r in rs], [r['y'] for r in rs]), calib_slope_cand=slope([r['cand'] for r in rs], [r['y'] for r in rs]))
+
+
 def main():
     import argparse
-    ap = argparse.ArgumentParser(); ap.add_argument('--lineups', default=A.LINEUPS); ap.add_argument('--out', default=str(V2 / 'research/2026-12-13_p2_lineups')); a = ap.parse_args()
-    E, rows = A.load(a.lineups); L, stat = A.link(E, rows)
+    ap = argparse.ArgumentParser(); ap.add_argument('--lineups', default=A.LINEUPS); ap.add_argument('--out', default=str(V2 / 'research/2026-12-13_p2_lineups')); args = ap.parse_args()  # R484: not 'a' (shadowed by the map loop)
+    E, rows = A.load(args.lineups); L, stat = A.link(E, rows)
     P = {r['sid']: r for r in csv.DictReader(open(R / 'out_rolling_predictions.csv'))}
     E.sort(key=lambda e: (e['day'], e['order']))
     rt = collections.defaultdict(float); n = collections.Counter(); last = {}
@@ -69,21 +86,6 @@ def main():
         betas[yr] = round(fit_beta(tr), 4)
         for f in feats:
             if f['year'] == yr: scored.append({**f, 'cand': sg(lg(f['ens']) + betas[yr] * f['x'])})
-    def summ(rs):
-        if not rs: return None
-        t = collections.defaultdict(list)
-        for r in rs: t[r['tour']].append(ll(r['cand'], r['y']) - ll(r['ens'], r['y']))
-        keys = list(t); random.seed(481); bs = []
-        for _ in range(2000):
-            s = [random.choice(keys) for _ in keys]; v = [d for k in s for d in t[k]]; bs.append(sum(v) / len(v))
-        bs.sort(); d = sum(ll(r['cand'], r['y']) - ll(r['ens'], r['y']) for r in rs) / len(rs)
-        return dict(n=len(rs), tournaments=len(keys), acc_ens=round(100 * sum((r['ens'] > .5) == r['y'] for r in rs) / len(rs), 2),
-                    acc_cand=round(100 * sum((r['cand'] > .5) == r['y'] for r in rs) / len(rs), 2),
-                    acc_elo=round(100 * sum((r['elo'] > .5) == r['y'] for r in rs) / len(rs), 2),
-                    ll_ens=round(sum(ll(r['ens'], r['y']) for r in rs) / len(rs), 4), ll_cand=round(sum(ll(r['cand'], r['y']) for r in rs) / len(rs), 4),
-                    ll_elo=round(sum(ll(r['elo'], r['y']) for r in rs) / len(rs), 4),
-                    dLL=round(d, 5), ci95=[round(bs[50], 5), round(bs[1949], 5)],
-                    calib_slope_ens=slope([r['ens'] for r in rs], [r['y'] for r in rs]), calib_slope_cand=slope([r['cand'] for r in rs], [r['y'] for r in rs]))
     elig = collections.Counter((r['league'], r['year']) for r in scored)
     cov = {f'{l} {y}': f'{elig[(l, y)]}/{dom_total[(l, y)]}' for (l, y) in sorted(dom_total)}
     out = dict(round=481, hypothesis='H-P1 (notes/PREREG_NEW_PRIORITIES_R481.md)', label='DEVELOPMENT DATA - not a prospective test',
@@ -92,7 +94,7 @@ def main():
                by_league={l: summ([r for r in scored if r['league'] == l]) for l in ('MPL ID', 'MPL PH', 'MPL MY')},
                by_year={y: summ([r for r in scored if r['year'] == y]) for y in YEARS})
     p = out['primary']; out['verdict'] = ('development candidate (CI below 0)' if p and p['ci95'][1] < 0 else 'negative: CI includes 0 or worse; recorded, no adoption')
-    o = Path(a.out); o.mkdir(parents=True, exist_ok=True); (o / 'out_player_model_hp1.json').write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))
+    o = Path(args.out); o.mkdir(parents=True, exist_ok=True); (o / 'out_player_model_hp1.json').write_text(json.dumps(out, indent=1)); print(json.dumps(out, indent=1))
 
 if __name__ == '__main__':
     main()

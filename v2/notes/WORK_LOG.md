@@ -966,3 +966,4 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-13 20:2xZ R481: new priorities preregistered, availability audit, H-P1 player model negative; ZIP r923.
 - 2026-12-14 00:xxZ R482: audit 2 fixes (10 bugs, 20 tests, CI workflow); ZIP r925.
 - 2026-12-14 00:5xZ R483: REL-1 M8 dry run + 3 tests; ZIP r927.
+- 2026-12-14 06:5xZ R484: REL-2 CI green; H-P2 familiarity negative; p2_player_model crash fix + test; ZIP r929.

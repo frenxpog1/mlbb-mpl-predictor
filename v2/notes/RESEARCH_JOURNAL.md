@@ -1,5 +1,9 @@
 # Research journal (running, newest first)
 
+## Round 484 (2026-12-14): lineup familiarity negative; CI green
+H-P2 familiarity from per-map lineups +0.0011 LL (CI -0.0013..+0.0035) on the H-P1 series; player priority closed until
+new data. Fixed a crash in p2_player_model.py from R482 and added an end-to-end test. Next: NEW-2 playstyle spec.
+
 ## Round 483 (2026-12-14): REL-1 M8 dry run
 Predict -> freeze -> verify -> score -> live replay all run clean on a temp ledger; 3 edge-case tests added (23 pass).
 6 M8 teams still unrated (blank rosters) - the Dec 16 run must regenerate with fixed code before freezing.

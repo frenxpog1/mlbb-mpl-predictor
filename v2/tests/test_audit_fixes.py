@@ -233,6 +233,19 @@ def test_rel1_m8_live_cli_refuses_bad_pre():
     assert out.returncode != 0 and 'invalid --pre' in out.stderr and 'Traceback' not in out.stderr
 
 
+def test_rel_p2_scripts_run_end_to_end_when_data_exists():
+    """Round 484: the P2 player scripts must run start to finish (R482 left a shadowed variable that only broke at the
+    last line). Skipped where the non-redistributable lineup data is absent (public repo / CI)."""
+    import os
+    lp = Path(os.environ.get('MLBB_LINEUPS', '/mnt/project-files/research_state/p2_lineups/lineups.csv'))
+    if not lp.exists(): return
+    with tempfile.TemporaryDirectory() as d:
+        for s in ('p2_player_model.py', 'p2_familiarity.py'):
+            out = subprocess.run([sys.executable, str(V / 'tools' / s), '--out', d], capture_output=True, text=True, timeout=900)
+            assert out.returncode == 0, (s, out.stderr[-500:])
+        assert json.loads(Path(d, 'out_familiarity_hp2.json').read_text())['primary']['n'] == json.loads(Path(d, 'out_player_model_hp1.json').read_text())['primary']['n']
+
+
 if __name__ == '__main__':   # round 482: at the END of the file so every test is defined (audit 2 bug 10)
     tests = sorted((n, f) for n, f in globals().items() if n.startswith('test_') and callable(f))
     if '--list' in sys.argv: print('\n'.join(n for n, _ in tests)); sys.exit(0)

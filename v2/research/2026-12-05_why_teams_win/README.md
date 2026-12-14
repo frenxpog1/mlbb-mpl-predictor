@@ -3574,3 +3574,12 @@ series maths moves M8 ratings by up to 6 Elo points (intl Bo1/Bo2); 6 of 19 team
 0, LOW confidence: roster slots blank). m8_sim.series rejects bad formats/probabilities; m8_live --pre refuses bad
 values cleanly; m8_model writes the map chance to 4 dp (Bo1 reads it). 3 new tests (23 pass); scoreboard unchanged.
 
+## 519. Round 484: player-level step C - lineup familiarity (H-P2) negative; player priority closed for now
+Overlap check: roles testable only for MY S18 (41 series, gap recorded); hero experience (R16, R236), hero synergy
+(R13) and lineup continuity (R8, R233) already null, not repeated. New: familiarity from dated per-map lineups (R114
+used season cards). tools/p2_familiarity.py, one run, same 610 series as H-P1: LL 0.6207 vs 0.6196 (+0.0011, CI
+-0.0013..+0.0035), acc 67.05 vs 67.38, calibration slope .86 vs .90; ID +0.0013 (CI spans 0); PH/MY 1-2 tournaments
+(insufficient). Negative. Player-level work waits for new data (announced starters, per-map roles). Also fixed: the
+R482 path change had left a shadowed variable in p2_player_model.py (crashed on the last line); end-to-end test added
+(24 pass; skipped where the lineup data is absent). CI on the public repo green for 5093c35 and 427d37e (REL-2).
+

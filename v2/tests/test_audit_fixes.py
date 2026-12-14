@@ -246,6 +246,18 @@ def test_rel_p2_scripts_run_end_to_end_when_data_exists():
         assert json.loads(Path(d, 'out_familiarity_hp2.json').read_text())['primary']['n'] == json.loads(Path(d, 'out_player_model_hp1.json').read_text())['primary']['n']
 
 
+def test_style_profiles_use_only_the_window_and_helpers_are_sane():
+    """Round 485: profiles ignore maps on/after the cut-off and before `lo`; ARI(a, a) = 1; k-means is deterministic."""
+    import numpy as np, p2_style_profiles as S
+    mk = lambda day, team, won, dur: dict(day=day, league='PH', team=team, won=won, dur=dur, blue=won, picks=['a', 'b', 'c', 'd', 'e'])
+    rows = [mk(d, t, (d + i) % 2 == 0, 12 + (d % 7)) for d in range(1, 60) for i, t in enumerate('xyz')]
+    later = rows + [mk(100, 'x', True, 40.)] * 50
+    assert S.profiles(rows, 60) == S.profiles(later, 60)                       # nothing from day >= cut
+    assert S.profiles(rows, 60, lo=30) != S.profiles(rows, 60)                 # lo really cuts
+    assert abs(S.ari([0, 0, 1, 1, 2], [5, 5, 3, 3, 9]) - 1) < 1e-12
+    X = np.random.default_rng(1).normal(size=(30, 3)); a1, _ = S.kmeans(X, 3, 5); a2, _ = S.kmeans(X, 3, 5); assert (a1 == a2).all()
+
+
 if __name__ == '__main__':   # round 482: at the END of the file so every test is defined (audit 2 bug 10)
     tests = sorted((n, f) for n, f in globals().items() if n.startswith('test_') and callable(f))
     if '--list' in sys.argv: print('\n'.join(n for n, _ in tests)); sys.exit(0)

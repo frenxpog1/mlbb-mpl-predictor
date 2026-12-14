@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-484: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-485: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -514,6 +514,7 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 482 | Fixes after a second independent audit (v2/notes/AUDIT2_FIXES.md) | All 10 findings confirmed and fixed: Bo1 series now use the map chance (was Bo3 maths); M8 live Bo1 lookup (was 50% for all 342 pairs); checkpoint names and windows validated (no false PASS); the M8 scorer verifies the prediction ledger (hash + event); one impossible map order quarantined (MPL SG S11); live input validation; configurable data paths; a missing ledger now fails verification. 20 regression tests and a CI workflow that re-runs them and the scoreboard on every push. Pre-match ensemble 65.55% / log loss 0.6205 (Elo 65.15% / 0.6254); live series 71.95%, map 62.38% | **Fix** |
 | 483 | End-to-end M8 dry run | Predict, freeze (temporary ledger), verify, score and 60 live replays all run clean; bad formats and probabilities are now refused by the M8 simulator and live tool. 3 new tests (23 pass) | No model change |
 | 484 | Lineup familiarity (who actually played together) | On top of the ensemble, same 610 series as round 481: log loss +0.0011 (CI -0.0013 to +0.0035). Roles not testable (one league-season); hero experience, synergy and continuity were already null. Player-level work paused until announced starters or per-map roles exist. Also fixed a crash from round 482 and added an end-to-end test (24 pass) | Null |
+| 485 | Do teams have a stable playstyle? | Six style features (game length, fast wins, loss-vs-win length, side split, hero-pool breadth, meta conformity) from earlier maps only. Across separate 6-month windows a team's profile barely resembles its own earlier one (r .11 vs -.02 for other teams; cluster agreement 0), so style clusters and labels are not used | Descriptive |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

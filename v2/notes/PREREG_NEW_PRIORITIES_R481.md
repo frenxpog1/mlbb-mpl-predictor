@@ -71,3 +71,33 @@ Script: tools/p2_player_model.py.
   only, pooled), metric and bootstrap as H-P1; the eligible set is required to be identical to H-P1's 610 series.
 - Stopping rule: one run; CI entirely below 0 -> development candidate (no adoption); otherwise negative and the
   player-level priority closes until new data (announced starters, roles) exists.
+
+## Priority 2: playstyle matchups (spec fixed in round 485, before any outcome is looked at)
+Earlier, single continuous style terms were null: pace and fast-win share (R39 style_clash.py), comeback/late game
+(R257), draft pace (R142), team comfort/discipline (R44, R286). New here: multi-feature profiles, window-fitted
+scaling and clustering, a stability gate, and cluster interactions compared against continuous differences.
+
+Profile (per team key, casefold across seasons; only maps dated on EARLIER days; 180-day exponential half-life; core
+Liquipedia maps, all four MPLs; a team needs >= 10 decayed maps):
+  p1 mean map duration (min); p2 share of wins under 13.3 min (shrunk to league share with 5 pseudo-wins);
+  p3 mean loss duration minus mean win duration; p4 blue-minus-red win rate (shrunk, 10 pseudo-maps per side);
+  p5 hero-pool breadth = exp(entropy) of the team's picks; p6 meta conformity = mean league pick share of the team's
+  picks in the same window.
+Step A (round 485, descriptive, no outcomes): profiles at each season's start (first day of every MPL season
+2021-26); z-scaling and k-means (k = 4, fixed, 20 seeds, best inertia) fitted on that cut-off's profiles only.
+Stability gate: (a) same-team profile correlation between consecutive season starts vs different-team pairs;
+(b) adjusted Rand index of cluster labels for teams present at consecutive cut-offs. Gate passes if (a) same-team
+mean r - different-team mean r >= 0.2 and (b) median ARI >= 0.2. Gate fails -> clusters are not used (only continuous
+features go to step B), and no style labels are assigned.
+Step B (one run, later): on the ensemble logit + league intercepts, rolling by year (fit on earlier years only),
+2023-26 domestic series: (i) continuous: 6 profile differences (A - B, z-scaled in window), (ii) only if the gate
+passed: cluster(A) x cluster(B) one-hot (16 cells, ridge 1.0). Primary: dLL vs ensemble on the same eligible series
+(both teams profiled), tournament bootstrap CI, PH separately, coverage, calibration. Stopping: one run each; a CI
+entirely below 0 makes a development candidate only.
+
+Step A result and one correction (round 485): the first stability run compared profiles at consecutive season starts,
+which share most of the same 180-day window and so looked very stable (r ~.93). Before any outcome was used, the gate
+was re-run as written in spirit, on DISJOINT windows ([c-180, c) vs [c, c+180), scaling and k-means fitted separately).
+Result: same-team r .11 vs different-team -.02 (gap .12 < .2), median ARI .00 (< .2) -> GATE FAILED. Clusters are not
+used and no style labels are assigned. Per-feature persistence: duration .23, pool breadth .25, fast wins .14,
+loss-minus-win duration .13, side split .02, meta conformity .01. Step B keeps only (i), the continuous differences.

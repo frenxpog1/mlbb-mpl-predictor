@@ -1,5 +1,9 @@
 # Research journal (running, newest first)
 
+## Round 485 (2026-12-14): playstyle profiles unstable
+Team style profiles barely persist across disjoint 6-month windows (r .11, ARI .00): cluster gate failed, no labels.
+Next: step B continuous profile differences only (one run).
+
 ## Round 484 (2026-12-14): lineup familiarity negative; CI green
 H-P2 familiarity from per-map lineups +0.0011 LL (CI -0.0013..+0.0035) on the H-P1 series; player priority closed until
 new data. Fixed a crash in p2_player_model.py from R482 and added an end-to-end test. Next: NEW-2 playstyle spec.

@@ -3583,3 +3583,10 @@ used season cards). tools/p2_familiarity.py, one run, same 610 series as H-P1: L
 R482 path change had left a shadowed variable in p2_player_model.py (crashed on the last line); end-to-end test added
 (24 pass; skipped where the lineup data is absent). CI on the public repo green for 5093c35 and 427d37e (REL-2).
 
+## 520. Round 485: playstyle step A - profiles are not stable enough for clusters (descriptive)
+tools/p2_style_profiles.py (spec in notes/PREREG_NEW_PRIORITIES_R481.md): 6 profile features from earlier-day maps
+(180-day decay), scaling and k-means (k 4) fitted per window. On disjoint 6-month windows (13 cut-offs 2021-26, 364
+team pairs): same-team profile r .11 vs -.02 for different teams, cluster agreement ARI median .00 -> stability gate
+failed; no clusters or style labels. Only map duration (.23) and hero-pool breadth (.25) persist at all. (A first run
+on overlapping windows showed r ~.93; that was window overlap, corrected before any outcome was used.) 25 tests pass.
+

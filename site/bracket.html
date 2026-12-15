@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Season review: brackets and forecasts · MLBB pro-match predictor</title>
+<meta name="description" content="Every MPL season's schedule and bracket with the model's pre-match win probability, the actual result, and why the model leaned the way it did.">
+<style>
+:root{--font-sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--font-serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+--bg:#0d1117;--panel:#161b22;--panel2:#1c2128;--fg:#e6edf3;--muted:#8b949e;--line:#262c36;--line2:#30363d;
+--ok:#3fb950;--bad:#f85149;--c1:#f78166;--c2:#58a6ff;--grid:#21262d;
+--r:10px;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-sans);font-size:15px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.top{max-width:1180px;margin:0 auto;padding:18px 24px 0;display:flex;align-items:center;gap:12px;font-size:13px;color:var(--muted)}
+.top b{color:var(--fg);font-weight:600}
+.top .sp{flex:1}
+.pill{text-decoration:none;border:1px solid var(--line);background:var(--panel);padding:6px 14px;border-radius:999px;color:var(--fg);font-size:13px;cursor:pointer;white-space:nowrap}
+.pill:hover{border-color:var(--muted)}
+.pill.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+@media (max-width:640px){.top .hide-sm{display:none}}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 24px 72px;display:flex;flex-direction:column;gap:40px}
+.eyebrow{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em}
+h1{font-family:var(--font-serif);font-weight:400;font-size:clamp(30px,5vw,46px);line-height:1.08;margin:8px 0 12px;max-width:22ch}
+h2{font-size:24px;font-weight:600;margin:0}
+h3{font-size:16px;font-weight:600;margin:0}
+.lead{font-size:18px;line-height:1.5;max-width:68ch;margin:0}
+.sub{color:var(--muted);line-height:1.5;max-width:75ch;margin:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.sec{display:flex;flex-direction:column;gap:16px;scroll-margin-top:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.note{font-size:13px;color:var(--muted);line-height:1.5}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:3px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--muted);background:var(--panel2)}
+.tag.dev{border-color:#3d444d;color:#c9d1d9}
+select{max-width:100%;font:inherit;font-size:14px;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+/* overview chart */
+.chart{position:relative}
+.chart svg{display:block;overflow:visible}
+.ax text{fill:var(--muted);font-size:12px}
+.ax line,.ax path{stroke:var(--line2)}
+.tip{position:absolute;pointer-events:none;background:var(--panel2);border:1px solid var(--line2);box-shadow:0 8px 28px rgba(0,0,0,.55);border-radius:8px;padding:8px 10px;font-size:12px;line-height:1.5;z-index:20;max-width:280px;opacity:0;transition:opacity .12s}
+.tip .h{font-weight:600;color:var(--fg)}
+.tip div{color:var(--muted)}
+/* season header */
+.shead{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between}
+.shead h2{font-family:var(--font-serif);font-weight:400;font-size:clamp(26px,4vw,36px)}
+.champ{display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:linear-gradient(90deg,rgba(247,129,102,.16),rgba(88,166,255,.10));border:1px solid var(--line2);font-size:14px}
+.champ b{font-size:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.kpi{display:flex;flex-direction:column;gap:6px}
+.big{font-family:var(--font-serif);font-size:40px;line-height:1;font-variant-numeric:tabular-nums}
+.lbl{font-size:13px;color:var(--muted);line-height:1.45}
+.lbl b{color:var(--fg);font-weight:600}
+.fmt{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.fmt .card{padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.fmt .when{font-size:13px;color:var(--c2)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+/* match card */
+.m{position:relative;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--line2);border-radius:8px;padding:8px 10px 8px 10px;cursor:pointer;display:flex;flex-direction:column;gap:5px;min-width:0;transition:border-color .12s,transform .12s}
+.m:hover{border-color:var(--muted);transform:translateY(-1px)}
+.m.ok{border-left-color:var(--ok)}
+.m.bad{border-left-color:var(--bad)}
+.m.na{border-left-color:var(--line2);opacity:.75}
+.m.dim{opacity:.28}
+.m .mt{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--muted)}
+.m .verd{font-weight:600;font-size:11.5px}
+.m.ok .verd{color:var(--ok)}
+.m.bad .verd{color:var(--bad)}
+.tm{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;font-size:13.5px}
+.tm .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tm .pc{font-variant-numeric:tabular-nums;font-size:12px;color:var(--muted);min-width:34px;text-align:right}
+.tm .sc{font-variant-numeric:tabular-nums;font-weight:600;min-width:14px;text-align:right}
+.tm.win .n{font-weight:600}
+.tm.lose{color:var(--muted)}
+.tm .fav{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.bar{display:flex;height:5px;border-radius:3px;overflow:hidden;background:var(--grid)}
+.bar i{display:block;height:100%}
+/* regular season */
+.week{display:flex;flex-direction:column;gap:10px}
+.weekh{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+.weekh .acc{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--muted);font-weight:500;font-size:12px}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tbl{overflow-x:auto}
+.mini{display:inline-flex;gap:2px;vertical-align:middle}
+.mini i{width:8px;height:12px;border-radius:2px;display:inline-block}
+/* bracket */
+.br{overflow-x:auto;padding-bottom:6px}
+.brrow{display:flex;gap:28px;align-items:stretch;min-width:max-content}
+.brlabel{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:6px 0 10px}
+.col{display:flex;flex-direction:column;gap:12px;width:240px;justify-content:space-around}
+.colh{font-size:12.5px;color:var(--fg);font-weight:600;display:flex;flex-direction:column;gap:2px;margin-bottom:2px}
+.colh span{font-weight:400;color:var(--muted);font-size:12px}
+.col .m{position:relative}
+.col:not(:last-child) .m::after{content:"";position:absolute;right:-29px;top:50%;width:28px;height:1px;background:var(--line2)}
+.final .m{box-shadow:0 0 0 1px rgba(247,129,102,.35),0 6px 24px rgba(247,129,102,.08)}
+/* modal */
+.ov{position:fixed;inset:0;background:rgba(1,4,9,.72);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+.ov.on{display:flex}
+.dlg{background:var(--panel);border:1px solid var(--line2);border-radius:14px;max-width:620px;width:100%;max-height:90vh;overflow:auto;padding:22px;display:flex;flex-direction:column;gap:16px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.dlg .x{align-self:flex-end;margin:-8px -8px -14px 0;background:none;border:0;color:var(--muted);font-size:22px;cursor:pointer;line-height:1}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;text-align:center}
+.vs .tn{font-size:17px;font-weight:600}
+.vs .tn.lose{color:var(--muted);font-weight:400}
+.vs .sc{font-family:var(--font-serif);font-size:34px;font-variant-numeric:tabular-nums}
+.pbar{display:flex;height:28px;border-radius:6px;overflow:hidden;font-size:12.5px;font-weight:600}
+.pbar i{display:flex;align-items:center;padding:0 8px;color:#0d1117;font-style:normal;white-space:nowrap}
+.why{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px;line-height:1.5}
+.why li::marker{color:var(--muted)}
+.diag{border:1px solid rgba(248,81,73,.35);background:rgba(248,81,73,.06);border-radius:10px;padding:12px 14px}
+.diag.good{border-color:rgba(63,185,80,.35);background:rgba(63,185,80,.06)}
+.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.parts div{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.parts b{display:block;font-family:var(--font-serif);font-weight:400;font-size:22px;font-variant-numeric:tabular-nums}
+.parts span{font-size:12px;color:var(--muted)}
+.foot{font-size:13px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);padding-top:20px}
+.skel{color:var(--muted)}
+</style>
+<script src="assets/d3.v7.min.js"></script>
+</head>
+<body>
+<div class="top"><b>MLBB pro-match predictor</b><span class="hide-sm">season review</span><span class="sp"></span><a class="pill" href="./">← Overview</a><a class="pill hide-sm" href="https://github.com/frenxpog1/mlbb-mpl-predictor">GitHub ↗</a></div>
+<main class="wrap">
+
+<header class="sec">
+<div class="eyebrow">Season review · brackets, forecasts and misses</div>
+<h1>Where the model was right, and where it went wrong</h1>
+<p class="lead">Pick a league and season to see its schedule and bracket. Every match shows the model's win chance from <b>before</b> the match, who actually won, and a green or red mark. Click a match to see why the model leaned the way it did.</p>
+<div class="row"><span class="tag dev">Development data, 2019–2026</span><span class="tag">Out-of-sample: each year's settings were tuned on the two years before it</span><span class="tag">Times in Manila time (UTC+8)</span></div>
+</header>
+
+<section class="sec" id="pick">
+<div class="row" id="leagues"></div>
+<div class="row"><select id="season" aria-label="Season"></select><span class="note" id="overall"></span></div>
+<div class="card"><h3>Accuracy by season</h3><p class="note" style="margin:4px 0 0">Each bar is one season. Click a bar to open it. The dashed line is 50% (coin flip).</p><div class="chart" id="ovchart"></div></div>
+</section>
+
+<section class="sec" id="season-view"><p class="skel">Loading…</p></section>
+
+<footer class="foot">
+How these numbers were made: for each year, the model's settings were picked using only the two previous years, then every series was forecast day by day using only results from earlier days (a rolling-origin backtest). The forecast is the average (in log-odds) of two rating models: Elo and an empirical-Bayes Kalman rating whose season-start values come from roster carry-over. The "why" notes show the situation before the match (records, form, head-to-head, returning players), all from earlier days only. They describe what the ratings had seen; they are not separate model inputs. The research used these seasons many times, so treat them as development data, not an untouched test. Accuracy and log loss are reported separately: accuracy counts right picks, log loss also punishes confident misses (lower is better; always guessing 50% gives 0.693). Match data: Liquipedia (CC BY-SA). <a href="https://github.com/frenxpog1/mlbb-mpl-predictor">Code and research log</a>.
+</footer>
+</main>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true"><div class="dlg" id="dlg"></div></div>
+<div class="tip" id="tip"></div>
+
+<script>
+(function(){
+const $ = s => document.querySelector(s);
+const LG = {'MPL PH':'Philippines','MPL ID':'Indonesia','MPL MY':'Malaysia','MPL SG':'Singapore'};
+const pct = x => Math.round(100*x) + '%';
+const pct1 = x => (100*x).toFixed(1) + '%';
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const DOW = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const dObj = d => new Date(d + 'T00:00:00Z');
+const fd = d => { if(!d) return '?'; const x = dObj(d); return MON[x.getUTCMonth()] + ' ' + x.getUTCDate(); };
+const fdl = d => { if(!d) return 'date unknown'; const x = dObj(d); return DOW[x.getUTCDay()] + ', ' + MON[x.getUTCMonth()] + ' ' + x.getUTCDate() + ', ' + x.getUTCFullYear(); };
+const ft = t => { if(!t) return ''; let [h,m] = t.split(':').map(Number); const ap = h>=12?'PM':'AM'; h = h%12||12; return h + ':' + String(m).padStart(2,'0') + ' ' + ap; };
+const range = (a,b) => { if(!a) return ''; if(a===b) return fd(a); const ya = a.slice(0,4), yb = b.slice(0,4); return fd(a) + (ya!==yb?', '+ya:'') + ' – ' + fd(b) + ', ' + yb; };
+const esc = s => String(s==null?'':s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tip = $('#tip');
+function showTip(ev, html){ tip.innerHTML = html; tip.style.opacity = 1; const r = tip.getBoundingClientRect(); let x = ev.pageX + 14, y = ev.pageY + 14; if (x + r.width > window.scrollX + innerWidth - 8) x = ev.pageX - r.width - 14; tip.style.left = x + 'px'; tip.style.top = y + 'px'; }
+function hideTip(){ tip.style.opacity = 0; }
+
+let INDEX = null, league = 'MPL PH', cur = null, missOnly = false;
+const cache = {};
+
+fetch('data/brackets/index.json').then(r => r.json()).then(d => {
+  INDEX = d;
+  $('#overall').textContent = `All ${d.meta.n.toLocaleString()} forecast series: ${pct1(d.meta.acc)} right, log loss ${d.meta.ll.toFixed(3)}.`;
+  const h = location.hash.slice(1); const hit = d.tournaments.find(t => t.id === h);
+  if (hit) league = hit.league;
+  drawLeagues(); fillSelect(); drawOverview();
+  open(hit ? hit.id : d.tournaments.find(t => t.league === league).id);
+}).catch(e => { $('#season-view').innerHTML = '<p class="note">Could not load data: ' + esc(e) + '</p>'; });
+
+function drawLeagues(){
+  const el = $('#leagues'); el.innerHTML = '';
+  Object.keys(LG).forEach(k => { const b = document.createElement('button'); b.className = 'pill' + (k===league?' on':''); b.textContent = 'MPL ' + LG[k]; b.onclick = () => { league = k; drawLeagues(); fillSelect(); drawOverview(); open(INDEX.tournaments.find(t => t.league === k).id); }; el.appendChild(b); });
+}
+function fillSelect(){
+  const s = $('#season'); s.innerHTML = '';
+  INDEX.tournaments.filter(t => t.league === league).forEach(t => { const o = document.createElement('option'); o.value = t.id; o.textContent = `${t.name} · ${range(t.start,t.end)} · ${pct(t.model.acc)} right`; s.appendChild(o); });
+  s.onchange = () => open(s.value);
+}
+function drawOverview(){
+  const T = INDEX.tournaments.filter(t => t.league === league).slice().reverse();
+  const el = $('#ovchart'); el.innerHTML = '';
+  const W = el.clientWidth || 900, H = 190, m = {t:14,r:8,b:34,l:36};
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H);
+  const x = d3.scaleBand().domain(T.map(t => t.id)).range([m.l, W-m.r]).padding(.22);
+  const y = d3.scaleLinear().domain([.3, 1]).range([H-m.b, m.t]);
+  svg.append('g').attr('class','ax').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('.0%')).tickSize(-(W-m.l-m.r))).call(g => { g.select('.domain').remove(); g.selectAll('line').attr('stroke','#21262d'); });
+  svg.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y(.5)).attr('y2',y(.5)).attr('stroke','#8b949e').attr('stroke-dasharray','4 4');
+  const every = Math.ceil(T.length / Math.max(1, Math.floor((W-m.l)/46)));
+  svg.append('g').attr('class','ax').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).tickFormat((d,i) => { const t = T[i]; return i % every ? '' : 'S' + t.season; }).tickSize(0)).call(g => g.select('.domain').attr('stroke','#30363d')).selectAll('text').attr('dy','1.2em');
+  svg.selectAll('rect.b').data(T).join('rect').attr('class','b').attr('x', t => x(t.id)).attr('width', x.bandwidth()).attr('y', t => y(t.model.acc)).attr('height', t => y(.3) - y(t.model.acc)).attr('rx',3)
+    .attr('fill', t => cur && cur.info.id === t.id ? '#f78166' : '#58a6ff').attr('opacity', t => cur && cur.info.id === t.id ? 1 : .75).style('cursor','pointer')
+    .on('mousemove', (ev,t) => showTip(ev, `<div class="h">${esc(t.name)}</div><div>${range(t.start,t.end)}</div><div>Model ${pct1(t.model.acc)} right · log loss ${t.model.ll.toFixed(3)}</div><div>Elo alone ${pct1(t.elo.acc)} · ${t.elo.ll.toFixed(3)}</div><div>${t.n} series${t.champion?' · champion '+esc(t.champion):''}</div>`))
+    .on('mouseleave', hideTip).on('click', (ev,t) => { hideTip(); open(t.id); });
+}
+
+function open(id){
+  $('#season').value = id; history.replaceState(null,'','#'+id);
+  const go = d => { cur = d; render(); drawOverview(); };
+  if (cache[id]) return go(cache[id]);
+  fetch('data/brackets/' + id + '.json').then(r => r.json()).then(d => { prep(d); cache[id] = d; go(d); });
+}
+
+/* ---------- structure inference ---------- */
+function prep(d){
+  d.matches.forEach((m,i) => { m.i = i; m.has = m.p != null; m.win = m.s1 > m.s2 ? 0 : m.s2 > m.s1 ? 1 : -1;
+    if (m.has){ m.fav = m.p >= .5 ? 0 : 1; m.conf = Math.max(m.p, 1-m.p); m.ok = m.win === m.fav; } });
+  const blocks = []; const byKey = {};
+  d.matches.forEach(m => { const k = m.stage + '|' + m.block; if (!byKey[k]) { byKey[k] = {key:k, stage:m.stage, block:m.block, matches:[]}; blocks.push(byKey[k]); } byKey[k].matches.push(m); });
+  d.reg = blocks.filter(b => b.block.startsWith('matchlist'));
+  d.brackets = blocks.filter(b => b.block.startsWith('bracket')).map(b => bracketize(b, d));
+  d.stages = [];
+  if (d.reg.length){ const ms = d.reg.flatMap(b => b.matches); d.stages.push({kind:'reg', name:'Regular season', matches:ms, start:minD(ms), end:maxD(ms), fmt:regFormat(ms, d.reg)}); }
+  d.brackets.forEach(b => d.stages.push({kind:'br', name:b.name, matches:b.matches, start:minD(b.matches), end:maxD(b.matches), fmt:b.fmt, br:b}));
+}
+const minD = ms => ms.map(m => m.date).filter(Boolean).sort()[0];
+const maxD = ms => ms.map(m => m.date).filter(Boolean).sort().slice(-1)[0];
+function blockName(b){ const parts = b.block.split(':'); return parts[2] || ''; }
+function regFormat(ms, blocks){
+  const teams = new Set(); const pair = {}; const adj = {};
+  ms.forEach(m => { teams.add(m.t1); teams.add(m.t2); const k = [m.t1,m.t2].sort().join('|'); pair[k] = (pair[k]||0)+1; (adj[m.t1] = adj[m.t1]||new Set()).add(m.t2); (adj[m.t2] = adj[m.t2]||new Set()).add(m.t1); });
+  // groups = connected parts of the "who played whom" graph
+  const seen = new Set(), groups = [];
+  teams.forEach(t => { if (seen.has(t)) return; const g = [], st = [t]; seen.add(t); while (st.length){ const u = st.pop(); g.push(u); (adj[u]||[]).forEach(v => { if (!seen.has(v)) { seen.add(v); st.push(v); } }); } groups.push(g); });
+  const n = teams.size, maxMeet = Math.max(...Object.values(pair)), allPairs = groups.reduce((s,g) => s + g.length*(g.length-1)/2, 0);
+  const complete = Object.keys(pair).length === allPairs;
+  const bos = {}; ms.forEach(m => { if (m.bo) bos[m.bo] = (bos[m.bo]||0)+1; });
+  const boTxt = Object.entries(bos).sort((a,b) => b[1]-a[1]).map(([b]) => 'Bo' + b).join(' / ') || 'Bo?';
+  const unit = blockName(blocks[0]).startsWith('Day') ? 'match days' : 'weeks';
+  let kind = groups.length > 1 ? `${groups.length} groups` : (complete ? (maxMeet >= 2 ? 'double round robin' : 'single round robin') : 'league table');
+  if (groups.length === 1 && complete && maxMeet > 2) kind = `round robin, each pair met up to ${maxMeet} times`;
+  return {text:`${n} teams, ${kind}, ${boTxt}, ${blocks.length} ${unit}`, groups: groups.length > 1 ? groups.map(g => g.sort()) : null};
+}
+function bracketize(b, d){
+  const code = (b.block.split(':')[1] || '').replace(/^MPL[A-Z]+S\d+/, '');
+  const names = {PL:'Playoffs', LCQ:'Last chance qualifier', CS:'Extra bracket', PLO:'Playoffs'};
+  const name = b.stage === 'Playoffs' ? 'Playoffs' : (names[code] || 'Bracket') + ' (regular season)';
+  const lost = new Set(); const ms = b.matches.slice().sort((x,y) => rnd(x) - rnd(y) || (x.date||'').localeCompare(y.date||'') || x.i - y.i);
+  const last = ms[ms.length-1];
+  ms.forEach(m => { m.side = (lost.has(m.t1) || lost.has(m.t2)) ? 'L' : 'U'; if (m.win === 0) lost.add(m.t2); if (m.win === 1) lost.add(m.t1); });
+  const dbl = ms.some(m => m.side === 'L');
+  if (dbl) last.side = 'F';
+  else if (ms.length > 1) last.side = 'F';
+  // columns: by row then round
+  const cols = {U:[], L:[], F:[]};
+  ['U','L'].forEach(s => { const rs = [...new Set(ms.filter(m => m.side === s).map(rnd))].sort((a,b) => a-b); rs.forEach((r,j) => cols[s].push({title:(dbl ? (s==='U'?'Upper':'Lower') + ' round ' : 'Round ') + (j+1), matches:ms.filter(m => m.side === s && rnd(m) === r)})); });
+  // label last columns
+  const lab = (arr, semi, fin) => { if (arr.length) arr[arr.length-1].title = fin; if (arr.length > 1 && semi) arr[arr.length-2].title = semi; };
+  if (dbl){ lab(cols.U, null, 'Upper final'); lab(cols.L, null, 'Lower final'); }
+  else { lab(cols.U, 'Semifinals', cols.U.length ? cols.U[cols.U.length-1].title : ''); }
+  if (last.side === 'F') cols.F.push({title: dbl ? 'Grand final' : 'Final', matches:[last]});
+  const teams = new Set(); ms.forEach(m => { teams.add(m.t1); teams.add(m.t2); });
+  const bos = [...new Set(ms.map(m => m.bo).filter(Boolean))].sort((a,b)=>a-b).map(x => 'Bo' + x).join(', ');
+  const byes = [...teams].filter(t => { const f = ms.find(m => m.t1===t || m.t2===t); return f && rnd(f) > rnd(ms[0]); }).length;
+  const fmt = `${teams.size} teams, ${dbl ? 'double elimination' : 'single elimination'}, ${bos || 'Bo?'}` + (byes ? `, ${byes} team${byes>1?'s':''} started in a later round` : '');
+  return {name, matches: ms, cols, dbl, fmt};
+}
+const rnd = m => { const r = /r(\d+)/.exec(m.slot||''); return r ? +r[1] : 0; };
+
+/* ---------- render ---------- */
+function render(){
+  const d = cur, I = d.info, P = d.matches.filter(m => m.has);
+  const miss = P.filter(m => !m.ok).sort((a,b) => b.conf - a.conf);
+  const champ = I.champion ? `<div class="champ">🏆 <span>Champion</span> <b>${esc(I.champion)}</b></div>` : '';
+  const dbeat = I.model.acc - I.elo.acc;
+  let h = `<div class="shead"><div><div class="eyebrow">${esc(LG[I.league] ? 'MPL ' + LG[I.league] : I.league)} · ${range(I.start, I.end)}</div><h2>${esc(I.name)}</h2></div>${champ}</div>
+  <div class="fmt">${d.stages.map(s => `<div class="card"><h3>${esc(s.name)}</h3><div class="when">${range(s.start, s.end)}</div><div class="note">${esc(s.fmt.text || s.fmt)}</div></div>`).join('')}</div>
+  <div class="kpis">
+   <div class="card kpi"><div class="big">${pct1(I.model.acc)}</div><div class="lbl"><b>Accuracy</b>: right winner in ${Math.round(I.model.acc*I.n)} of ${I.n} series. Elo alone: ${pct1(I.elo.acc)}${Math.abs(dbeat)>.0005 ? ` (${dbeat>0?'+':''}${(100*dbeat).toFixed(1)} pts)` : ''}.</div></div>
+   <div class="card kpi"><div class="big">${I.model.ll.toFixed(3)}</div><div class="lbl"><b>Log loss</b> (lower is better; 0.693 = coin flip). Elo alone: ${I.elo.ll.toFixed(3)}.</div></div>
+   <div class="card kpi"><div class="big">${I.conf_n ? pct(I.conf_acc) : '–'}</div><div class="lbl"><b>Confident picks</b> (70%+): ${I.conf_n ? Math.round(I.conf_acc*I.conf_n) + ' of ' + I.conf_n + ' right' : 'none this season'}.</div></div>
+   <div class="card kpi"><div class="big" style="color:var(--bad)">${miss.length}</div><div class="lbl"><b>Misses</b>${miss.length ? `. Biggest: ${esc(miss[0].win===0?miss[0].t1:miss[0].t2)} beat ${esc(miss[0].fav===0?miss[0].t1:miss[0].t2)} at ${pct(miss[0].conf)} against.` : '.'}</div></div>
+  </div>
+  <div class="card"><div class="row" style="justify-content:space-between"><h3>Confidence over the season</h3><div class="legend"><span><i class="dot" style="background:var(--ok)"></i>Model right</span><span><i class="dot" style="background:var(--bad)"></i>Model wrong</span><span><i class="dot" style="background:#484f58"></i>No forecast</span></div></div>
+   <p class="note" style="margin:4px 0 0">Each dot is a match, in date order. Higher means the model was more sure of its pick. Red dots high up are the painful misses. Click a dot for details.</p><div class="chart" id="tl"></div></div>
+  <div class="card"><h3>Was the confidence honest?</h3><p class="note" style="margin:4px 0 0">Matches grouped by how sure the model was. If it says 80%, the favourite should win about 8 in 10. Bars show how often the favourite actually won.</p><div class="chart" id="cal"></div></div>
+  <div class="row" style="justify-content:space-between"><div class="tabs" id="stabs"></div><button class="pill${missOnly?' on':''}" id="missbtn">Highlight misses only</button></div>
+  <div id="stagebody" class="sec"></div>`;
+  $('#season-view').innerHTML = h;
+  $('#missbtn').onclick = () => { missOnly = !missOnly; $('#missbtn').classList.toggle('on', missOnly); document.querySelectorAll('.m').forEach(el => el.classList.toggle('dim', missOnly && !el.classList.contains('bad'))); };
+  drawTimeline(d); drawCal(P);
+  const tabs = $('#stabs'); const order = d.stages.slice().reverse();
+  let active = order[0];
+  const pick = s => { active = s; [...tabs.children].forEach((b,i) => b.classList.toggle('on', order[i] === s)); drawStage(s, d); };
+  order.forEach(s => { const b = document.createElement('button'); b.className = 'pill'; b.textContent = s.name + ' · ' + range(s.start, s.end); b.onclick = () => pick(s); tabs.appendChild(b); });
+  if (active) pick(active);
+}
+
+function card(m){
+  const cls = !m.has ? 'na' : m.ok ? 'ok' : 'bad';
+  const verd = !m.has ? (m.win === -1 ? 'draw · not scored' : 'no forecast') : m.ok ? '✓ right' : '✗ miss';
+  const p = m.has ? [m.p, 1-m.p] : [null,null];
+  const row = (k) => { const t = k ? m.t2 : m.t1, s = k ? m.s2 : m.s1; const st = m.win === k ? 'win' : m.win === -1 ? '' : 'lose';
+    const dot = m.has && m.fav === k ? `<i class="fav" style="background:${k?'var(--c2)':'var(--c1)'}"></i>` : `<i class="fav"></i>`;
+    return `<div class="tm ${st}"><span class="n" title="${esc(t)}">${dot}${esc(t)}</span><span class="pc">${p[k]!=null?pct(p[k]):''}</span><span class="sc">${s}</span></div>`; };
+  const bar = m.has ? `<div class="bar"><i style="width:${100*m.p}%;background:var(--c1)"></i><i style="width:${100*(1-m.p)}%;background:var(--c2)"></i></div>` : '';
+  return `<div class="m ${cls}${missOnly && cls!=='bad'?' dim':''}" data-i="${m.i}" tabindex="0"><div class="mt"><span>${m.date?fd(m.date):'?'}${m.time?' · '+ft(m.time):''}${m.bo?' · Bo'+m.bo:''}</span><span class="verd">${verd}</span></div>${row(0)}${row(1)}${bar}</div>`;
+}
+function wire(root){ root.querySelectorAll('.m').forEach(el => { const go = () => detail(cur.matches[+el.dataset.i]); el.onclick = go; el.onkeydown = e => { if (e.key === 'Enter') go(); }; }); }
+
+function drawStage(s, d){
+  const body = $('#stagebody');
+  if (s.kind === 'reg') body.innerHTML = regHTML(s, d); else body.innerHTML = brHTML(s.br);
+  wire(body);
+}
+function regHTML(s, d){
+  const tables = (s.fmt.groups || [null]).map((g, gi) => standings(s.matches.filter(m => !g || g.includes(m.t1)), g ? 'Group ' + String.fromCharCode(65+gi) : 'Standings'));
+  const weeks = d.reg.map(b => { const P = b.matches.filter(m => m.has), r = P.filter(m => m.ok).length;
+    return `<div class="week"><div class="weekh"><h3>${esc(blockName(b))}</h3><span class="acc">${range(minD(b.matches), maxD(b.matches))} · ${P.length ? `${r} of ${P.length} right` : 'no forecasts'}</span></div><div class="grid">${b.matches.map(card).join('')}</div></div>`; }).join('');
+  return `<div class="card"><div class="row" style="justify-content:space-between;margin-bottom:8px"><h3>Final table</h3><span class="note">Sorted by series wins, then map difference. "Model on their games" = how often the model called this team's matches right.</span></div>${tables.join('')}</div>${weeks}`;
+}
+function standings(ms, title){
+  const T = {};
+  const get = t => T[t] = T[t] || {t, w:0, l:0, d:0, mw:0, ml:0, ok:0, n:0, form:[]};
+  ms.forEach(m => { const a = get(m.t1), b = get(m.t2); a.mw += m.s1; a.ml += m.s2; b.mw += m.s2; b.ml += m.s1;
+    if (m.win === 0) { a.w++; b.l++; a.form.push('W'); b.form.push('L'); } else if (m.win === 1) { b.w++; a.l++; a.form.push('L'); b.form.push('W'); } else { a.d++; b.d++; a.form.push('D'); b.form.push('D'); }
+    if (m.has) { a.n++; b.n++; if (m.ok) { a.ok++; b.ok++; } } });
+  const rows = Object.values(T).sort((x,y) => y.w - x.w || (y.mw-y.ml) - (x.mw-x.ml) || y.mw - x.mw);
+  const hasD = rows.some(r => r.d);
+  return `<div class="tbl"><div class="brlabel">${esc(title)}</div><table><thead><tr><th>#</th><th>Team</th><th class="num">W</th><th class="num">L</th>${hasD?'<th class="num">D</th>':''}<th class="num">Maps</th><th class="num">Diff</th><th>Results in order</th><th class="num">Model on their games</th></tr></thead><tbody>${rows.map((r,i) => `<tr><td>${i+1}</td><td>${esc(r.t)}</td><td class="num">${r.w}</td><td class="num">${r.l}</td>${hasD?`<td class="num">${r.d}</td>`:''}<td class="num">${r.mw}–${r.ml}</td><td class="num">${r.mw-r.ml>0?'+':''}${r.mw-r.ml}</td><td><span class="mini">${r.form.map(f => `<i title="${f}" style="background:${f==='W'?'var(--ok)':f==='L'?'var(--bad)':'#484f58'};opacity:${f==='W'?.85:.6}"></i>`).join('')}</span></td><td class="num">${r.n ? pct(r.ok/r.n) : '–'}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function brHTML(b){
+  const colH = c => { const a = minD(c.matches), z = maxD(c.matches); return `<div class="colh">${esc(c.title)}<span>${a ? (a===z ? fdl(a) : fd(a) + ' – ' + fd(z)) : ''}</span></div>`; };
+  const rowHTML = (cols, label, extra) => cols.length ? `<div>${label ? `<div class="brlabel">${label}</div>` : ''}<div class="br"><div class="brrow">${cols.map(c => `<div class="col">${colH(c)}${c.matches.map(card).join('')}</div>`).join('')}${extra||''}</div></div></div>` : '';
+  const fin = b.cols.F.length ? `<div class="col final">${colH(b.cols.F[0])}${b.cols.F[0].matches.map(card).join('')}</div>` : '';
+  const P = b.matches.filter(m => m.has), r = P.filter(m => m.ok).length;
+  const head = `<div class="row" style="justify-content:space-between"><h3>${esc(b.name)}</h3><span class="note">${esc(b.fmt)} · ${P.length ? `model ${r} of ${P.length} right` : ''}</span></div>`;
+  const how = b.dbl ? `<p class="note">Upper and lower brackets are worked out from the results: a team that loses in the upper bracket drops to the lower bracket; a loss there knocks it out. Columns run left to right in date order.</p>` : '';
+  if (b.dbl) return `<div class="card sec">${head}${how}${rowHTML(b.cols.U, 'Upper bracket', fin)}${rowHTML(b.cols.L, 'Lower bracket')}</div>`;
+  return `<div class="card sec">${head}${rowHTML(b.cols.U, '', fin)}</div>`;
+}
+
+function drawTimeline(d){
+  const el = $('#tl'); const ms = d.matches; const W = el.clientWidth || 900, H = 230, m = {t:16,r:12,b:40,l:40};
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H);
+  const x = d3.scaleLinear().domain([-0.5, ms.length - .5]).range([m.l, W-m.r]);
+  const y = d3.scaleLinear().domain([.5, 1]).range([H-m.b, m.t]);
+  svg.append('g').attr('class','ax').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(d3.format('.0%')).tickSize(-(W-m.l-m.r))).call(g => { g.select('.domain').remove(); g.selectAll('line').attr('stroke','#21262d'); });
+  // stage bands + month ticks
+  d.stages.forEach((s, k) => { const idx = s.matches.map(q => q.i); const a = Math.min(...idx), b = Math.max(...idx);
+    if (k % 2 === 1 || s.kind === 'br') svg.append('rect').attr('x', x(a-.5)).attr('width', x(b+.5)-x(a-.5)).attr('y', m.t).attr('height', H-m.b-m.t).attr('fill', s.kind==='br' ? 'rgba(247,129,102,.06)' : 'rgba(88,166,255,.04)');
+    svg.append('text').attr('x', x(a-.5)+6).attr('y', m.t+12).attr('fill','#8b949e').attr('font-size',12).text(s.name); });
+  let lastM = ''; const tk = svg.append('g').attr('class','ax');
+  ms.forEach(q => { if (!q.date) return; const mo = q.date.slice(0,7); if (mo !== lastM) { lastM = mo; tk.append('line').attr('x1', x(q.i-.5)).attr('x2', x(q.i-.5)).attr('y1', H-m.b).attr('y2', H-m.b+5); tk.append('text').attr('x', x(q.i-.5)+3).attr('y', H-m.b+18).text(MON[+mo.slice(5)-1] + (mo.slice(5)==='01'||!tk.attr('data-y') ? ' ' + mo.slice(0,4) : '')); tk.attr('data-y',1); } });
+  svg.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',H-m.b).attr('y2',H-m.b).attr('stroke','#30363d');
+  const r = Math.max(3, Math.min(6, (W-m.l-m.r) / ms.length / 2.4));
+  svg.selectAll('circle').data(ms).join('circle').attr('cx', q => x(q.i)).attr('cy', q => q.has ? y(q.conf) : y(.5)).attr('r', q => q.has && !q.ok && q.conf >= .7 ? r+1.5 : r)
+    .attr('fill', q => !q.has ? '#484f58' : q.ok ? '#3fb950' : '#f85149').attr('fill-opacity', q => q.has && q.ok ? .75 : .95).attr('stroke','#0d1117').attr('stroke-width',1).style('cursor','pointer')
+    .on('mousemove', (ev,q) => showTip(ev, `<div class="h">${esc(q.t1)} ${q.s1}–${q.s2} ${esc(q.t2)}</div><div>${fdl(q.date)}${q.time?' · '+ft(q.time):''}</div>` + (q.has ? `<div>Model: ${esc(q.fav===0?q.t1:q.t2)} ${pct(q.conf)} · ${q.ok?'right':'wrong'}</div>` : '<div>No forecast</div>')))
+    .on('mouseleave', hideTip).on('click', (ev,q) => { hideTip(); detail(q); });
+}
+function drawCal(P){
+  const el = $('#cal'); const bins = [[.5,.6],[.6,.7],[.7,.8],[.8,.9],[.9,1.001]];
+  const B = bins.map(([a,b]) => { const s = P.filter(m => m.conf >= a && m.conf < b); return {lab: Math.round(a*100) + '–' + Math.min(100, Math.round(b*100)) + '%', n: s.length, pred: s.length ? d3.mean(s, m => m.conf) : null, act: s.length ? s.filter(m => m.ok).length / s.length : null}; });
+  const W = el.clientWidth || 900, H = 200, m = {t:18,r:12,b:34,l:40};
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H);
+  const x = d3.scaleBand().domain(B.map(b => b.lab)).range([m.l, W-m.r]).padding(.3);
+  const y = d3.scaleLinear().domain([0, 1]).range([H-m.b, m.t]);
+  svg.append('g').attr('class','ax').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('.0%')).tickSize(-(W-m.l-m.r))).call(g => { g.select('.domain').remove(); g.selectAll('line').attr('stroke','#21262d'); });
+  svg.append('g').attr('class','ax').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).tickSize(0)).call(g => g.select('.domain').attr('stroke','#30363d')).selectAll('text').attr('dy','1.2em');
+  const g = svg.selectAll('g.b').data(B.filter(b => b.n)).join('g');
+  g.append('rect').attr('x', b => x(b.lab)).attr('width', x.bandwidth()).attr('y', b => y(b.act)).attr('height', b => y(0) - y(b.act)).attr('rx',3).attr('fill','#58a6ff').attr('opacity',.8)
+    .on('mousemove', (ev,b) => showTip(ev, `<div class="h">Model said ${b.lab}</div><div>${b.n} matches · average ${pct(b.pred)}</div><div>Favourite actually won ${pct(b.act)}</div>`)).on('mouseleave', hideTip);
+  g.append('line').attr('x1', b => x(b.lab)-4).attr('x2', b => x(b.lab)+x.bandwidth()+4).attr('y1', b => y(b.pred)).attr('y2', b => y(b.pred)).attr('stroke','#f78166').attr('stroke-width',3);
+  g.append('text').attr('x', b => x(b.lab)+x.bandwidth()/2).attr('y', b => y(Math.max(b.act,b.pred)) - 6).attr('text-anchor','middle').attr('fill','#e6edf3').attr('font-size',12).text(b => `${pct(b.act)} (n=${b.n})`);
+  d3.select(el).append('div').attr('class','legend').style('margin-top','6px').html('<span><i class="dot" style="background:#58a6ff;border-radius:2px"></i>Favourite actually won</span><span><i style="display:inline-block;width:16px;height:3px;background:#f78166;border-radius:2px"></i>What the model expected</span>');
+}
+
+/* ---------- match detail: why ---------- */
+function detail(m){
+  const T = [m.t1, m.t2];
+  let h = `<button class="x" aria-label="Close">×</button><div class="eyebrow">${esc(cur.info.name)} · ${esc(m.stage)}${m.side ? ' · ' + ({U:'upper bracket',L:'lower bracket',F:'final'}[m.side]) : ''}</div>
+  <div class="note">${fdl(m.date)}${m.time ? ' · ' + ft(m.time) + ' Manila time' : ''}${m.bo ? ' · best of ' + m.bo : ''}</div>
+  <div class="vs"><div class="tn ${m.win===1?'lose':''}">${esc(m.t1)}</div><div class="sc">${m.s1}–${m.s2}</div><div class="tn ${m.win===0?'lose':''}">${esc(m.t2)}</div></div>`;
+  if (!m.has) { h += `<p class="note">No forecast for this match (draws and matches outside the rolling backtest are not scored).</p>`; return show(h); }
+  const f = m.fav, u = 1 - f, F = T[f], U = T[u];
+  h += `<div class="pbar"><i style="width:${100*m.p}%;background:var(--c1)">${m.p>=.12?esc(m.t1)+' '+pct(m.p):''}</i><i style="width:${100*(1-m.p)}%;background:var(--c2);justify-content:flex-end">${1-m.p>=.12?pct(1-m.p)+' '+esc(m.t2):''}</i></div>`;
+  h += `<div class="${m.ok ? 'diag good' : 'diag'}"><b>${m.ok ? '✓ The model picked the winner' : '✗ The model got this one wrong'}</b>: it gave ${esc(F)} a ${pct(m.conf)} chance${m.ok ? '' : `, and ${esc(U)} won`}.</div>`;
+  const pe = f===0 ? m.pe : 1-m.pe, pk = f===0 ? m.pk : 1-m.pk;
+  h += `<div><h3 style="margin-bottom:8px">How the ${pct(m.conf)} was built</h3><div class="parts"><div><b>${pct(pe)}</b><span>Elo rating for ${esc(F)}</span></div><div><b>${pct(pk)}</b><span>Kalman rating for ${esc(F)}</span></div><div><b>${pct(m.conf)}</b><span>Blend (the forecast)</span></div></div><p class="note" style="margin:6px 0 0">${agreeTxt(pe, pk, F, U)}</p></div>`;
+  h += `<div><h3 style="margin-bottom:8px">Why the model leaned ${esc(F)}</h3><ul class="why">${whyList(m, f).map(x => '<li>' + x + '</li>').join('')}</ul></div>`;
+  if (!m.ok) h += `<div class="diag"><h3 style="margin-bottom:8px">What may have gone wrong</h3><ul class="why">${missList(m, f).map(x => '<li>' + x + '</li>').join('')}</ul><p class="note" style="margin:8px 0 0">These are possible explanations from the numbers above, not proven causes.</p></div>`;
+  h += `<p class="note">Everything here uses only matches played before this one.</p>`;
+  show(h);
+}
+function agreeTxt(pe, pk, F, U){
+  if ((pe >= .5) !== (pk >= .5)) return `The two ratings disagreed: ${pe < .5 ? 'Elo' : 'Kalman'} actually favoured ${esc(U)}. Split signals usually mean a less reliable pick.`;
+  if (Math.abs(pe - pk) > .15) return `Both favoured ${esc(F)}, but by quite different amounts.`;
+  return `Both rating models agreed on ${esc(F)}.`;
+}
+const rec = c => `${c.w}–${c.l}`;
+function formTxt(s){ return s ? s.split('').map(ch => `<span style="color:${ch==='W'?'var(--ok)':'var(--bad)'};font-weight:600">${ch}</span>`).join('') : ''; }
+function whyList(m, f){
+  const u = 1-f, T = [m.t1,m.t2], c = m.c || [], F = esc(T[f]), U = esc(T[u]), cf = c[f], cu = c[u], out = [];
+  if (!cf || !cu) return ['Context not available for this match.'];
+  const gp = cf.w + cf.l, gu = cu.w + cu.l;
+  if (gp === 0 && gu === 0) out.push(`First match of the season for both teams, so the ratings came from last season and from which players each team kept.`);
+  else out.push(`Record this season before the match: ${F} ${rec(cf)}, ${U} ${rec(cu)}.`);
+  if (cf.f || cu.f) out.push(`Last ${Math.max(cf.f.length, cu.f.length)} results (oldest first): ${F} ${formTxt(cf.f) || 'none yet'}, ${U} ${formTxt(cu.f) || 'none yet'}.`);
+  if (cf.hw + cf.hl) out.push(`Earlier meetings this season: ${F} won ${cf.hw} of ${cf.hw + cf.hl}.`);
+  if (cf.rf || cu.rf) {
+    const r = (x, n) => x.rf ? `${x.rc} of ${x.n} players from last season's ${esc(x.rf)}` : 'no returning players found';
+    out.push(`Roster carry-over: ${F} had ${r(cf)}, ${U} had ${r(cu)}.` + (m.ph === 'early' ? ' Early in a season this weighs a lot, because the ratings start from the players\' previous team.' : ''));
+  }
+  if (m.ph === 'early' && gp + gu > 0) out.push(`Early season: few matches played yet, so the ratings were still partly last season's.`);
+  return out;
+}
+function missList(m, f){
+  const u = 1-f, T = [m.t1,m.t2], c = m.c || [], F = esc(T[f]), U = esc(T[u]), out = [];
+  const pe = f===0 ? m.pe : 1-m.pe, pk = f===0 ? m.pk : 1-m.pk;
+  if (m.conf < .6) out.push(`It was close to a coin flip (${pct(m.conf)}). The model expected ${U} to win about ${Math.round(10*(1-m.conf))} times in 10, so this is not a big surprise.`);
+  if ((pe >= .5) !== (pk >= .5)) out.push(`The two ratings disagreed, which is a sign the pick was shaky.`);
+  const cf = c[f], cu = c[u];
+  if (cf && cu) {
+    const wf = (cf.f.match(/W/g) || []).length, wu = (cu.f.match(/W/g) || []).length;
+    if (cu.f.length >= 3 && wu > wf) out.push(`${U} was in better recent form (${wu} wins in its last ${cu.f.length} vs ${wf} in ${cf.f.length}). The ratings react slowly to hot streaks.`);
+    if (cu.hw > 0) out.push(`${U} had already beaten ${F} earlier this season (${cu.hw} of ${cu.hw + cu.hl}).`);
+    if (m.ph === 'early' && ((cf.rf && cf.rc <= 3) || (cu.rf && cu.rc <= 3))) out.push(`Early season after roster changes: the ratings were built from players' old teams, which can be far off.`);
+    if (cu.w + cu.l === 0 && cu.rf && cu.rc <= 2) out.push(`${U} was largely a new roster, so the model had little on it.`);
+  }
+  if (m.bo === 1) out.push(`Best of 1: single games are the most random format.`);
+  if (m.conf >= .8) out.push(`A real upset: at ${pct(m.conf)} the model expected this kind of result only about ${Math.max(1, Math.round(10*(1-m.conf)))} time${Math.round(10*(1-m.conf))>1?'s':''} in 10.`);
+  if (!out.length) out.push(`Nothing in the pre-match numbers pointed to ${U}. Upsets like this happen: at ${pct(m.conf)}, about ${Math.round(100*(1-m.conf))} in 100 such matches go the other way. Draft, patch or player form on the day are not in this model.`);
+  return out;
+}
+function show(h){ const ov = $('#ov'); $('#dlg').innerHTML = h; ov.classList.add('on'); $('#dlg .x').onclick = close; }
+function close(){ $('#ov').classList.remove('on'); }
+$('#ov').addEventListener('click', e => { if (e.target.id === 'ov') close(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+window.addEventListener('hashchange', () => { const t = INDEX && INDEX.tournaments.find(x => x.id === location.hash.slice(1)); if (t && (!cur || cur.info.id !== t.id)) { league = t.league; drawLeagues(); fillSelect(); open(t.id); } });
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (cur) { render(); drawOverview(); } }, 200); });
+})();
+</script>
+</body>
+</html>

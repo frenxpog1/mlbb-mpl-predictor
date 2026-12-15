@@ -106,3 +106,33 @@ Step B result (round 486, tools/p2_style_test.py, one run): 1,464 of 1,907 domes
 profiled; SG lowest, 23-48 per year). LL 0.6161 vs ensemble 0.6135 (+0.0027, CI -0.0017..+0.0073), accuracy 64.9 vs
 66.1%, calibration slope .89 vs .95. PH +0.0016 (CI -0.0060..+0.0095), ID +0.0005, MY +0.0097, SG -0.0014 (all spans
 0). By year +0.0033, -0.0044, +0.0006, +0.0098. NEGATIVE: playstyle priority closed (profiles unstable, no added value).
+
+## Priority 3: self-supervised masked-hero draft learning (spec fixed in round 487, before any outcome is looked at)
+Difference from round 159 (nn_pretrain.py): R159 pretrained a SUPERVISED win-label model (hero biases + antisymmetric
+counter embeddings, target = which side won) and was worse (+0.0046 LL). Here the training target never uses the map
+result: the model learns which hero completes a draft (masked-hero prediction, like a word-in-context model). No pick or
+ban order is used (pick order is not verified; lists are role-ordered from 2023), so every draft is treated as two
+unordered sets. Draft information stays out of pre-match forecasts.
+
+Data: all drafted maps of the core, extra and 'more' Liquipedia layers (deduplicated exactly as in R159; hero names via
+hero_alias.canon_maps). Bans are not in the map loader and are left out.
+Time: refit at the start of every quarter 2023Q1-2026Q4 on maps dated strictly before the cut-off, sample weights
+halving every 180 days back from the cut-off. Test rows = core-layer maps inside the quarter.
+Task: for each test map, each of its 10 heroes in turn is hidden; predict it from the other 9 (4 teammates, 5
+opponents) over all heroes seen before the cut-off minus the 9 shown (a hero unseen before the cut-off counts as
+p = 1/(n+1) for every model, so all models score the same rows).
+Models (fixed, no tuning on test quarters):
+  M0 frequency: decayed pick share before the cut-off (+1 pseudo-count each).
+  M1 co-occurrence (PMI): log M0(h) + sum over teammates t of shrunk PMI_team(h,t) + sum over opponents o of shrunk
+     PMI_opp(h,o); PMI from decayed pair counts with 5 pseudo-pairs toward independence.
+  M2 embedding (self-supervised, numpy, Adam): score(h) = b_h + e_h . (mean_t T_t + mean_o O_o), d = 16, full softmax,
+     L2 1e-4, 4 epochs, lr 3e-3, seed 487; trained on every hero position of every training map.
+Step A metric: mean masked log loss on 2023-26 test rows (primary), top-1 and top-5 accuracy, PH separately; tournament
+cluster bootstrap (2,000) for M2 - M1 and M2 - M0.
+Step A stopping rule: step B runs only if M2's log loss is below BOTH baselines with the CI vs M1 entirely below 0.
+Otherwise priority 3 closes for unordered drafts (record negative; reopen only with verified pick order).
+Step B (one run, next round, spec fixed now): draft-fit score per side = sum over its 5 heroes of log p_M2(h | other
+9) minus the same for the opponent (pseudo-likelihood difference), added as one extra term to the adopted live map
+model (pre-series map logit, score, side, form, counter, stomp) on the same 2023-26 rows as R159, rolling by year,
+series-cluster bootstrap, PH separately, accuracy, LL, calibration slope. CI entirely below 0 -> development candidate
+only (no adoption without prospective validation).

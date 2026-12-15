@@ -1,5 +1,9 @@
 # Research journal (running, newest first)
 
+## Round 487 (2026-12-15): masked-hero step A passes its gate
+A self-supervised embedding predicts a hidden hero from the other 9 far better than frequency or co-occurrence
+(masked LL 3.36 vs 3.76 PMI, CI excludes 0, PH too). Intrinsic only. Next: step B, draft-fit score in the live map model.
+
 ## Round 486 (2026-12-14): playstyle differences negative
 Continuous style differences on the ensemble: +0.0027 LL (CI -0.0017..+0.0073) on 1,464 series. Playstyle closed.
 Next: NEW-3 masked-hero draft learning (spec first).

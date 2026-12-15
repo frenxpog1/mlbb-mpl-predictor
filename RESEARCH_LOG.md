@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-486: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-487: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -516,6 +516,7 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 484 | Lineup familiarity (who actually played together) | On top of the ensemble, same 610 series as round 481: log loss +0.0011 (CI -0.0013 to +0.0035). Roles not testable (one league-season); hero experience, synergy and continuity were already null. Player-level work paused until announced starters or per-map roles exist. Also fixed a crash from round 482 and added an end-to-end test (24 pass) | Null |
 | 485 | Do teams have a stable playstyle? | Six style features (game length, fast wins, loss-vs-win length, side split, hero-pool breadth, meta conformity) from earlier maps only. Across separate 6-month windows a team's profile barely resembles its own earlier one (r .11 vs -.02 for other teams; cluster agreement 0), so style clusters and labels are not used | Descriptive |
 | 486 | Do playstyle differences predict results? | Six team-style differences on top of the ensemble, fitted on earlier years, 1,464 domestic series 2023-26: log loss +0.0027 (CI -0.0017 to +0.0073), accuracy 64.9% vs 66.1%. Playstyle line of research closed: styles are unstable and add nothing beyond strength | Null |
+| 487 | Learning hero relationships from drafts alone (masked-hero model, step A) | Hide one of the 10 picked heroes and predict it from the other 9, using no match results; quarterly refits 2023-26 on 41,056 maps. Masked log loss: pick frequency 4.355, co-occurrence 3.764, embedding model 3.359 (CI vs co-occurrence -0.439 to -0.367; PH the same). Passed its first gate; step B tests whether it helps predict winners | Step A passed |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

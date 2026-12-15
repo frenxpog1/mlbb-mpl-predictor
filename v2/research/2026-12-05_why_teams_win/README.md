@@ -3596,3 +3596,13 @@ earlier years, 2023-26 (1,464 series, 32 tournaments): LL +0.0027 (CI -0.0017..+
 calibration slope .89 vs .95; PH +0.0016 (CI spans 0). Playstyle priority closed: profiles are unstable (R485) and do
 not add information beyond strength. 26 tests pass.
 
+
+## 522. Round 487: masked-hero draft learning step A - the self-supervised model learns draft structure (gate passed)
+tools/p3_masked_hero.py, spec fixed first (notes/PREREG_NEW_PRIORITIES_R481.md, Priority 3). Hide one of the 10 heroes
+of an unordered draft and predict it from the other 9; map results are never used (unlike round 159's win-label
+pretraining). Quarterly refits 2023-26 on 41,056 deduplicated maps of all layers dated before each cut-off (274 maps
+with a repeated hero dropped as data errors); 76,915 masked heroes on core-layer test maps. Masked log loss: frequency
+4.355, co-occurrence (PMI) 3.764, embedding 3.359 (top-5 16.6 / 40.9 / 47.9%). Embedding vs PMI -0.405 (tournament CI
+-0.439..-0.367, 60 tournaments); MPL PH -0.405 (CI -0.501..-0.290); better in every league and year. This is
+intrinsic only: knowing which hero fits a draft is not yet evidence about who wins. Step B (pre-specified) adds the
+draft-fit score to the live locked-draft model next round. 27 tests pass; scoreboard reproduces (no mismatches).

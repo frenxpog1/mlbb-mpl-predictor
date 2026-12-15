@@ -363,3 +363,12 @@ When several files describe the same game, join them on a single identity (here:
 ## Versioning a research candidate — December 4, 2026
 
 A candidate model earns a bundle before it is used for anything forward-looking. The bundle holds the exact code and inputs with SHA-256 fingerprints, the runtime, the training features, and the state needed for inference, and it refuses to load if anything changed. That makes "this model said X on date Y" checkable later, which prospective evaluation depends on. A bundle is not a claim of better accuracy. Implemented in `candidate_bundle.py` for `map_share_residual_v1_2026-12-04`.
+
+## Masked-hero (self-supervised) draft learning — December 15, 2026
+Status: implemented (tools/p3_masked_hero.py, step A); step B downstream test planned.
+Idea: hide one hero of a finished draft and train a model to guess it from the other nine, as language models guess a
+hidden word. No match result is used, so every drafted map (all tiers) can teach which heroes go together and against
+which. Strengths: uses far more data than win-label models; learns hero roles and pairings without labels. Weaknesses:
+"fits the draft" is not "wins"; meta drift needs decay weights and refits; pick order is unverified so drafts are
+unordered sets. Data: hero lists per map (Liquipedia layers). Baselines: frequency, PMI co-occurrence. Reading: Devlin et
+al. 2019, BERT (https://arxiv.org/abs/1810.04805); Mikolov et al. 2013, word2vec CBOW (https://arxiv.org/abs/1301.3781).

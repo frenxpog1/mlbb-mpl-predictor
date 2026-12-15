@@ -267,6 +267,33 @@ def test_style_test_offset_fit_recovers_a_known_effect():
     assert T.summ([]) is None
 
 
+def test_p3_masked_hero_no_future_maps_masking_and_learning():
+    """Round 487: training never sees maps on/after the cut-off; 10 queries per map with the target removed from
+    the context; duplicate-hero maps are dropped; probabilities sum to 1 over candidates; the embedding learns a
+    planted pairing (y always drafted with x) better than frequency."""
+    import math, numpy as np, p3_masked_hero as P
+    hs = [f'h{i}' for i in range(20)]
+    mk = lambda d, a, b: dict(day=d, a=a, b=b, y=1, sid=f's{d}', g=1, layer='core')
+    rng = np.random.default_rng(0); maps = []
+    for d in range(1, 400):
+        r = list(rng.permutation(hs[2:]))
+        a = ['h0', 'h1'] + r[:3] if d % 2 else r[:5]; b = r[5:10] if d % 2 else r[5:10]
+        maps.append(mk(d, a, b))
+    tr, w = P.train_rows(maps + [mk(500, hs[:5], hs[5:10])], 300)
+    assert max(m['day'] for m in tr) < 300 and len(tr) == len(w) and w.max() <= 1
+    q = P.queries(maps[0]); assert len(q) == 10 and all(h not in mt + op and len(mt) == 4 and len(op) == 5 for h, mt, op in q)
+    kept, dropped = P.clean([mk(1, hs[:5], hs[4:9]), maps[0]]); assert dropped == 1 and kept == [maps[0]]
+    old = P.EPOCHS; P.EPOCHS = 60                                                  # tiny data: more passes
+    cnt = P.Counts(tr, w); emb = P.Embed(cnt.heroes, np.random.default_rng(1)).fit(tr, w, np.random.default_rng(2)); P.EPOCHS = old
+    mates, opps = ['h0', 'h2', 'h3', 'h4'], ['h5', 'h6', 'h7', 'h8', 'h9']
+    cands = [h for h in cnt.heroes if h not in mates + opps]
+    for lp in (cnt.freq_logp(cands), cnt.pmi_logp(cands, mates, opps), emb.logp(cands, mates, opps)):
+        assert abs(math.exp(np.logaddexp.reduce(lp)) - 1) < 1e-9
+    i = cands.index('h1')
+    assert emb.logp(cands, mates, opps)[i] > cnt.freq_logp(cands)[i] + 0.5
+    assert cnt.pmi_logp(cands, mates, opps)[i] > cnt.freq_logp(cands)[i] + 0.5
+
+
 if __name__ == '__main__':   # round 482: at the END of the file so every test is defined (audit 2 bug 10)
     tests = sorted((n, f) for n, f in globals().items() if n.startswith('test_') and callable(f))
     if '--list' in sys.argv: print('\n'.join(n for n, _ in tests)); sys.exit(0)

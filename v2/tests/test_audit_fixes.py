@@ -294,6 +294,23 @@ def test_p3_masked_hero_no_future_maps_masking_and_learning():
     assert cnt.pmi_logp(cands, mates, opps)[i] > cnt.freq_logp(cands)[i] + 0.5
 
 
+def test_p3_draft_fit_score_and_comparison_are_sane():
+    """Round 488: draft-fit is antisymmetric (swap sides -> minus), None for an unknown hero, and compare() refuses
+    different rows and gives dLL 0 / CI [0, 0] for identical predictions."""
+    import numpy as np, p3_draft_fit as F, p3_masked_hero as P
+    hs = [f'h{i}' for i in range(14)]
+    rng = np.random.default_rng(3)
+    maps = [dict(day=d, a=list(p[:5]), b=list(p[5:10]), y=1, sid=f's{d}', g=1, layer='core') for d in range(1, 120) for p in [rng.permutation(hs)]]
+    tr, w = P.train_rows(maps, 200); emb = P.Embed(hs, rng).fit(tr, w, rng)
+    a, b = hs[:5], hs[5:10]
+    assert abs(F.draft_fit(emb, a, b) + F.draft_fit(emb, b, a)) < 1e-9
+    assert F.draft_fit(emb, a[:4] + ['new_hero'], b) is None
+    rows = [dict(sid=f's{i // 2}', y=i % 2) for i in range(10)]
+    A = [(x, 0.6) for x in rows]; r = F.compare(A, list(A)); assert r['dLL'] == 0 and r['ci'] == [0.0, 0.0]
+    try: F.compare(A, [(dict(x), p) for x, p in A]); assert False
+    except AssertionError as e: assert 'rows differ' in str(e)
+
+
 if __name__ == '__main__':   # round 482: at the END of the file so every test is defined (audit 2 bug 10)
     tests = sorted((n, f) for n, f in globals().items() if n.startswith('test_') and callable(f))
     if '--list' in sys.argv: print('\n'.join(n for n, _ in tests)); sys.exit(0)

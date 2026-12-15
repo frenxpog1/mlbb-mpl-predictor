@@ -1,5 +1,9 @@
 # Research journal (running, newest first)
 
+## Round 488 (2026-12-15): masked-hero step B negative
+Draft-fit score from the self-supervised model adds nothing to the live map model (+0.0001 LL, CI -0.0002..+0.0004;
+alone 49.6%). Priority 3 closed; all three new priorities closed. Next: dated M8 freeze (Dec 16), then reliability items.
+
 ## Round 487 (2026-12-15): masked-hero step A passes its gate
 A self-supervised embedding predicts a hidden hero from the other 9 far better than frequency or co-occurrence
 (masked LL 3.36 vs 3.76 PMI, CI excludes 0, PH too). Intrinsic only. Next: step B, draft-fit score in the live map model.

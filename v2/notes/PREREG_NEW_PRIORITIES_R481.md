@@ -136,3 +136,13 @@ Step B (one run, next round, spec fixed now): draft-fit score per side = sum ove
 model (pre-series map logit, score, side, form, counter, stomp) on the same 2023-26 rows as R159, rolling by year,
 series-cluster bootstrap, PH separately, accuracy, LL, calibration slope. CI entirely below 0 -> development candidate
 only (no adoption without prospective validation).
+Step B implementation note (round 488, written before the run): as in round 159, the quarterly M2 models are also fit
+from 2022Q1 so that the 2023 coefficient of the rolling-by-year fit has earlier rows (2022) to learn from; scored test
+years stay 2023-26. A map whose 10 heroes are not all seen before its cut-off gets draft-fit 0 (row kept, counted).
+Rows = the R159/R138 live map rows (domestic Bo3/5/7 from out_rolling_predictions.csv, ensemble prior). Seed 488.
+
+Step B result (round 488, tools/p3_draft_fit.py, one run): 4,785 live map rows 2023-26 (1,819 series; 15% of maps had
+a hero unseen before the cut-off -> draft-fit 0). LL 0.6441 vs 0.6439 (+0.0001, CI -0.0002..+0.0004), accuracy 62.8 vs
+62.8%, slope 1.106 vs 1.109; PH +0.0003 (CI -0.0003..+0.0009); every league and year spans 0; coefficient ~0
+(-0.0003). Draft-fit alone picks the map winner 49.6%. NEGATIVE: knowing which heroes "belong" in a draft says nothing
+about who wins beyond form + counters. Priority 3 closes for unordered drafts (reopen only with verified pick order).

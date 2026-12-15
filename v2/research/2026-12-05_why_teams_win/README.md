@@ -3606,3 +3606,11 @@ with a repeated hero dropped as data errors); 76,915 masked heroes on core-layer
 -0.439..-0.367, 60 tournaments); MPL PH -0.405 (CI -0.501..-0.290); better in every league and year. This is
 intrinsic only: knowing which hero fits a draft is not yet evidence about who wins. Step B (pre-specified) adds the
 draft-fit score to the live locked-draft model next round. 27 tests pass; scoreboard reproduces (no mismatches).
+
+## 523. Round 488: masked-hero step B - draft "fit" does not predict winners (negative; priority 3 closed)
+tools/p3_draft_fit.py, one run as pre-specified: draft-fit = pseudo-likelihood of each side's heroes under the round 487
+self-supervised model, A minus B, added to the live map model (prior, score, side, form, counter, stomp), rolling by
+year on 4,785 rows 2023-26: LL +0.0001 (CI -0.0002..+0.0004), accuracy unchanged 62.8%, PH +0.0003 (CI spans 0),
+coefficient ~0; draft-fit alone 49.6% map accuracy. The model learns draft structure (R487) but conventional drafts
+are not more likely to win. All three new priorities are now closed as negative (player-level R481/R484, playstyle
+R485-486, masked-hero R487-488). 28 tests pass; scoreboard reproduces.

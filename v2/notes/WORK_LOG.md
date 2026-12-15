@@ -970,3 +970,4 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-14 12:5xZ R485: NEW-2 step A style profiles, gate failed; ZIP r931.
 - 2026-12-14 18:5xZ R486: NEW-2B style differences negative; ZIP r933.
 - 2026-12-15 00:5xZ R487: NEW-3 step A masked-hero (tools/p3_masked_hero.py), quarterly 2023-26, gate passed (embedding 3.359 vs PMI 3.764 masked LL); limitation: intrinsic only, no win evidence yet; ZIP r935.
+- 2026-12-15 06:5xZ R488: NEW-3B draft-fit score (tools/p3_draft_fit.py) in live map model, 4,785 rows 2023-26: +0.0001 LL (CI -0.0002..+0.0004), negative; priority 3 closed; limitation: unordered drafts only, 15% maps with unseen hero set to 0; ZIP r937.

@@ -30,9 +30,34 @@ def rd(p):
     with open(p, newline='', encoding='utf-8') as f: return list(csv.DictReader(f))
 
 
+def _norm(s): return ''.join(ch for ch in (s or '').casefold() if ch.isalnum())
+
+
+def align(participants, roster_names):
+    """Round 489: map official participant names (e.g. MLBBHub's) to snapshot roster team names. A roster name matches
+    when the alphanumeric casefolded names are equal (checked first for all), or one starts with the other and the shorter has >= 6 characters
+    ('leonesports' ~ 'leonesportsth'). Each roster name is used once. Returns (mapping participant -> roster name or
+    None, roster names left unmatched)."""
+    left = list(roster_names); out = {}
+    for p in participants:                                    # pass 1: exact (normalised) names first
+        hit = next((r for r in left if _norm(r) == _norm(p)), None)
+        if hit is not None: out[p] = hit; left.remove(hit)
+    for p in participants:                                    # pass 2: prefix matches for the rest
+        if p in out: continue
+        n = _norm(p)
+        hit = next((r for r in left if min(len(_norm(r)), len(n)) >= 6 and (_norm(r).startswith(n) or n.startswith(_norm(r)))), None)
+        out[p] = hit
+        if hit is not None: left.remove(hit)
+    out = {p: out[p] for p in participants}
+    return out, left
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--snapshot', default=str(V / 'data/multi_league/mac_update_2026-12-05'))
-    ap.add_argument('--fill'); ap.add_argument('--sd', type=float, default=75.); a = ap.parse_args(); snap = Path(a.snapshot)
+    ap.add_argument('--fill'); ap.add_argument('--sd', type=float, default=75.)
+    ap.add_argument('--participants', help='CSV with a team column (official names, e.g. MLBBHub); when given, the team list '
+                    'is exactly these teams, matched to snapshot rosters by align()')
+    a = ap.parse_args(); snap = Path(a.snapshot)
     ev = bt.load()
     eng = bt.Engine(scope='pooled', **SETTINGS)
     for e in ev:
@@ -56,6 +81,12 @@ def main():
         return None
     for t in {r['team'].strip() for r in rd(snap / 'liquipedia_2026-12-05/rosters.csv') if r['tournament'] == 'M8 World Championship' and r['team'].strip()}:
         roster.setdefault(t, [])
+    if a.participants:
+        names = [r['team'].strip() for r in rd(Path(a.participants)) if r['team'].strip()]
+        amap, unused = align(names, sorted(roster))
+        print('participants matched:', {p: r for p, r in amap.items() if r and r != p}, '| no snapshot roster:',
+              [p for p, r in amap.items() if r is None], '| snapshot teams dropped:', unused)
+        roster = {p: (roster[r] if r else []) for p, r in amap.items()}
     teams = {}
     for t, ps in sorted(roster.items()):
         ps = [p for p in ps if p != 'name:']

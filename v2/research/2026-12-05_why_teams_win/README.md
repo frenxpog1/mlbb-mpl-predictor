@@ -3614,3 +3614,13 @@ year on 4,785 rows 2023-26: LL +0.0001 (CI -0.0002..+0.0004), accuracy unchanged
 coefficient ~0; draft-fit alone 49.6% map accuracy. The model learns draft structure (R487) but conventional drafts
 are not more likely to win. All three new priorities are now closed as negative (player-level R481/R484, playstyle
 R485-486, masked-hero R487-488). 28 tests pass; scoreboard reproduces.
+
+## 524. Round 489: M8 freeze rehearsal finds a team-name gap (fixed before the freeze)
+Reliability work, no modelling. A full rehearsal of the Dec 16 freeze (copy of the work tree, temporary ledger) ran
+clean, but MLBBHub now names the 10 wildcard teams and only 6 of the 20 scheduled wildcard group matches had a forecast:
+Saigon Phantom and Tenacity were missing from the Liquipedia snapshot, and "Leon Esports" / "Titan Esports Club" are
+named differently there ("Leon Esports TH", "titan esports club ar"). picks/m8_model.py gained --participants (official
+names; exact matches first, then prefix matches of 6+ characters, each snapshot name used once; default unchanged) and
+picks/m8_participants.csv now holds the MLBBHub wildcard names. Rehearsal: 20/20 matches covered, sim + freeze + verify
+clean (0 problems). The Dec 16 freeze task now refreshes participants and checks coverage. New test (29 pass);
+scoreboard reproduces. Data: MLBBHub (mpl.mlbbhub.com).

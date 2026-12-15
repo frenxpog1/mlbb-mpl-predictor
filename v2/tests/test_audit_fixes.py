@@ -311,6 +311,21 @@ def test_p3_draft_fit_score_and_comparison_are_sane():
     except AssertionError as e: assert 'rows differ' in str(e)
 
 
+def test_m8_participant_names_align_to_snapshot_rosters():
+    """Round 489: MLBBHub names ('Leon Esports', 'Titan Esports Club') map to snapshot names ('Leon Esports TH',
+    'titan esports club ar'); new teams get None; short names never prefix-match; a roster name is used once."""
+    import importlib.util as u
+    spec = u.spec_from_file_location('m8m', V / 'picks/m8_model.py'); M = u.module_from_spec(spec); spec.loader.exec_module(M)
+    m, left = M.align(['Leon Esports', 'Titan Esports Club', 'Saigon Phantom', 'LYON', 'Team falcons', 'Team Falcons PH'],
+                      ['Leon Esports TH', 'titan esports club ar', 'LYON', 'Team falcons', 'Team Falcons PH', 'Old Team'])
+    assert m['Leon Esports'] == 'Leon Esports TH' and m['Titan Esports Club'] == 'titan esports club ar'
+    assert m['Saigon Phantom'] is None and m['LYON'] == 'LYON' and left == ['Old Team']
+    assert m['Team falcons'] == 'Team falcons' and m['Team Falcons PH'] == 'Team Falcons PH'
+    m2, _ = M.align(['ONE'], ['ONE Esports']); assert m2['ONE'] is None          # 3 chars: no prefix match
+    m3, _ = M.align(['Team falcons', 'Team Falcons PH'], ['Team Falcons PH', 'Team falcons'])   # exact beats prefix
+    assert m3 == {'Team falcons': 'Team falcons', 'Team Falcons PH': 'Team Falcons PH'}
+
+
 if __name__ == '__main__':   # round 482: at the END of the file so every test is defined (audit 2 bug 10)
     tests = sorted((n, f) for n, f in globals().items() if n.startswith('test_') and callable(f))
     if '--list' in sys.argv: print('\n'.join(n for n, _ in tests)); sys.exit(0)

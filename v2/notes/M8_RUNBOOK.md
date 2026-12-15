@@ -5,7 +5,7 @@ Jan 23. Everything below was dry-run on 2026-12-07 with snapshot mac_update_2026
 
 ## When player names land on Liquipedia's M8 page (rosters are blank as of 2026-12-06)
 1. Get a fresh Mac snapshot (data-expansion thread / weekly updater) into data/multi_league/mac_update_<date>/.
-2. `python -I picks/m8_model.py --snapshot data/multi_league/mac_update_<date>` -> m8_teams.csv, m8_matrix.csv.
+2. Refresh picks/m8_participants.csv wildcard rows to the MLBBHub events/m8 team names, then `python -I picks/m8_model.py --snapshot data/multi_league/mac_update_<date> --participants picks/m8_participants.csv` -> m8_teams.csv, m8_matrix.csv. Check every MLBBHub match has a matrix row (round 489).
    Check every team's `confidence`: today 6 teams are LOW (rating 0: Aurevia, DreamMax, FUT, LYON, Team Yandex,
    Titan AR) and the rest are team-name matches with 0 known players. Real rosters were worth ~5 pts at past
    internationals (round 90), so this rerun matters most.

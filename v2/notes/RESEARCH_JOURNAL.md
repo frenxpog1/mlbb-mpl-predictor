@@ -1,5 +1,9 @@
 # Research journal (running, newest first)
 
+## Round 489 (2026-12-15): M8 freeze rehearsal, wildcard name fix
+Rehearsal found only 6/20 wildcard matches would get a forecast (2 teams missing, 2 named differently). Added
+m8_model --participants + MLBBHub names; now 20/20. Freeze task updated. Next: the real freeze Dec 16 8:30 AM Manila.
+
 ## Round 488 (2026-12-15): masked-hero step B negative
 Draft-fit score from the self-supervised model adds nothing to the live map model (+0.0001 LL, CI -0.0002..+0.0004;
 alone 49.6%). Priority 3 closed; all three new priorities closed. Next: dated M8 freeze (Dec 16), then reliability items.

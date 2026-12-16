@@ -1,0 +1,421 @@
+team_a,team_b,map_p_a,bo3_p_a,bo5_p_a,bo7_p_a,low_confidence,bo3_p_a_sd75,bo5_p_a_sd75,bo7_p_a_sd75
+Aurevia Team,Aurora Gaming,0.1475,0.059,0.025,0.011,1,0.084,0.051,0.035
+Aurevia Team,Aurora Gaming PH,0.1466,0.058,0.025,0.011,1,0.083,0.051,0.035
+Aurevia Team,Bigetron By Vitality,0.2351,0.14,0.088,0.058,1,0.174,0.134,0.111
+Aurevia Team,DianFengYaoGuai,0.3161,0.237,0.185,0.148,1,0.268,0.233,0.211
+Aurevia Team,DreamMax e-Sports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Aurevia Team,FUT Esports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Aurevia Team,Guangzhou Gaming,0.2424,0.148,0.096,0.064,1,0.182,0.142,0.118
+Aurevia Team,LYON,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Aurevia Team,Leon Esports,0.3189,0.24,0.189,0.152,1,0.271,0.237,0.215
+Aurevia Team,Natus Vincere,0.2383,0.143,0.092,0.06,1,0.177,0.138,0.114
+Aurevia Team,Saigon Phantom,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Aurevia Team,Selangor Red Giants,0.2618,0.17,0.116,0.082,1,0.204,0.165,0.141
+Aurevia Team,Team Falcons PH,0.1746,0.081,0.04,0.021,1,0.109,0.073,0.054
+Aurevia Team,Team Rey,0.3382,0.266,0.217,0.181,1,0.295,0.263,0.242
+Aurevia Team,Team Spirit,0.1215,0.041,0.015,0.006,1,0.061,0.033,0.021
+Aurevia Team,Team Yandex,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Aurevia Team,Team falcons,0.2596,0.167,0.114,0.08,1,0.201,0.162,0.138
+Aurevia Team,Tenacity,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Aurevia Team,The MongolZ,0.2668,0.176,0.122,0.087,1,0.209,0.171,0.147
+Aurevia Team,Titan Esports Club,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Aurora Gaming,Aurevia Team,0.8525,0.941,0.975,0.989,1,0.916,0.949,0.965
+Aurora Gaming,Aurora Gaming PH,0.4983,0.497,0.497,0.496,1,0.498,0.497,0.497
+Aurora Gaming,Bigetron By Vitality,0.6399,0.704,0.749,0.783,1,0.678,0.706,0.725
+Aurora Gaming,DianFengYaoGuai,0.7276,0.818,0.871,0.907,1,0.784,0.822,0.846
+Aurora Gaming,DreamMax e-Sports,0.8525,0.941,0.975,0.989,1,0.916,0.949,0.965
+Aurora Gaming,FUT Esports,0.8525,0.941,0.975,0.989,1,0.916,0.949,0.965
+Aurora Gaming,Guangzhou Gaming,0.649,0.717,0.763,0.799,1,0.689,0.719,0.739
+Aurora Gaming,LYON,0.8525,0.941,0.975,0.989,1,0.916,0.949,0.965
+Aurora Gaming,Leon Esports,0.7302,0.821,0.875,0.91,1,0.787,0.826,0.85
+Aurora Gaming,Natus Vincere,0.6439,0.71,0.755,0.79,1,0.683,0.712,0.731
+Aurora Gaming,Saigon Phantom,0.8525,0.941,0.975,0.989,1,0.916,0.949,0.965
+Aurora Gaming,Selangor Red Giants,0.6721,0.748,0.798,0.835,1,0.718,0.751,0.773
+Aurora Gaming,Team Falcons PH,0.5501,0.575,0.593,0.608,1,0.564,0.575,0.583
+Aurora Gaming,Team Rey,0.7471,0.841,0.893,0.927,1,0.807,0.846,0.87
+Aurora Gaming,Team Spirit,0.4443,0.417,0.396,0.38,1,0.428,0.416,0.408
+Aurora Gaming,Team Yandex,0.8525,0.941,0.975,0.989,1,0.916,0.949,0.965
+Aurora Gaming,Team falcons,0.6696,0.745,0.794,0.831,1,0.715,0.747,0.769
+Aurora Gaming,Tenacity,0.8525,0.941,0.975,0.989,1,0.916,0.949,0.965
+Aurora Gaming,The MongolZ,0.6778,0.755,0.806,0.843,1,0.725,0.758,0.781
+Aurora Gaming,Titan Esports Club,0.8525,0.941,0.975,0.989,1,0.916,0.949,0.965
+Aurora Gaming PH,Aurevia Team,0.8534,0.942,0.975,0.989,1,0.917,0.949,0.965
+Aurora Gaming PH,Aurora Gaming,0.5017,0.503,0.503,0.504,1,0.502,0.503,0.503
+Aurora Gaming PH,Bigetron By Vitality,0.6415,0.707,0.752,0.786,1,0.68,0.709,0.728
+Aurora Gaming PH,DianFengYaoGuai,0.729,0.819,0.873,0.908,1,0.786,0.824,0.848
+Aurora Gaming PH,DreamMax e-Sports,0.8534,0.942,0.975,0.989,1,0.917,0.949,0.965
+Aurora Gaming PH,FUT Esports,0.8534,0.942,0.975,0.989,1,0.917,0.949,0.965
+Aurora Gaming PH,Guangzhou Gaming,0.6506,0.719,0.766,0.801,1,0.691,0.721,0.741
+Aurora Gaming PH,LYON,0.8534,0.942,0.975,0.989,1,0.917,0.949,0.965
+Aurora Gaming PH,Leon Esports,0.7316,0.823,0.876,0.911,1,0.789,0.827,0.851
+Aurora Gaming PH,Natus Vincere,0.6455,0.712,0.758,0.793,1,0.685,0.714,0.734
+Aurora Gaming PH,Saigon Phantom,0.8534,0.942,0.975,0.989,1,0.917,0.949,0.965
+Aurora Gaming PH,Selangor Red Giants,0.6736,0.75,0.8,0.837,1,0.72,0.753,0.775
+Aurora Gaming PH,Team Falcons PH,0.5518,0.577,0.596,0.612,1,0.566,0.578,0.586
+Aurora Gaming PH,Team Rey,0.7484,0.842,0.895,0.928,1,0.808,0.847,0.871
+Aurora Gaming PH,Team Spirit,0.446,0.419,0.399,0.383,1,0.431,0.419,0.41
+Aurora Gaming PH,Team Yandex,0.8534,0.942,0.975,0.989,1,0.917,0.949,0.965
+Aurora Gaming PH,Team falcons,0.6711,0.747,0.797,0.833,1,0.716,0.749,0.771
+Aurora Gaming PH,Tenacity,0.8534,0.942,0.975,0.989,1,0.917,0.949,0.965
+Aurora Gaming PH,The MongolZ,0.6793,0.757,0.809,0.846,1,0.726,0.76,0.783
+Aurora Gaming PH,Titan Esports Club,0.8534,0.942,0.975,0.989,1,0.917,0.949,0.965
+Bigetron By Vitality,Aurevia Team,0.7649,0.86,0.912,0.942,1,0.826,0.866,0.889
+Bigetron By Vitality,Aurora Gaming,0.3601,0.296,0.251,0.217,1,0.322,0.294,0.275
+Bigetron By Vitality,Aurora Gaming PH,0.3585,0.293,0.248,0.214,1,0.32,0.291,0.272
+Bigetron By Vitality,DianFengYaoGuai,0.6005,0.649,0.683,0.711,1,0.629,0.65,0.665
+Bigetron By Vitality,DreamMax e-Sports,0.7649,0.86,0.912,0.942,1,0.826,0.866,0.889
+Bigetron By Vitality,FUT Esports,0.7649,0.86,0.912,0.942,1,0.826,0.866,0.889
+Bigetron By Vitality,Guangzhou Gaming,0.5099,0.515,0.519,0.522,1,0.513,0.515,0.517
+Bigetron By Vitality,LYON,0.7649,0.86,0.912,0.942,1,0.826,0.866,0.889
+Bigetron By Vitality,Leon Esports,0.6037,0.653,0.689,0.717,1,0.633,0.655,0.67
+Bigetron By Vitality,Natus Vincere,0.5043,0.506,0.508,0.509,1,0.506,0.507,0.507
+Bigetron By Vitality,Saigon Phantom,0.7649,0.86,0.912,0.942,1,0.826,0.866,0.889
+Bigetron By Vitality,Selangor Red Giants,0.5356,0.553,0.567,0.578,1,0.546,0.554,0.559
+Bigetron By Vitality,Team Falcons PH,0.4075,0.363,0.331,0.305,1,0.382,0.362,0.348
+Bigetron By Vitality,Team Rey,0.6244,0.683,0.724,0.756,1,0.659,0.684,0.702
+Bigetron By Vitality,Team Spirit,0.3102,0.229,0.177,0.14,1,0.261,0.226,0.203
+Bigetron By Vitality,Team Yandex,0.7649,0.86,0.912,0.942,1,0.826,0.866,0.889
+Bigetron By Vitality,Team falcons,0.5328,0.549,0.561,0.571,1,0.542,0.549,0.554
+Bigetron By Vitality,Tenacity,0.7649,0.86,0.912,0.942,1,0.826,0.866,0.889
+Bigetron By Vitality,The MongolZ,0.5421,0.563,0.579,0.591,1,0.554,0.563,0.57
+Bigetron By Vitality,Titan Esports Club,0.7649,0.86,0.912,0.942,1,0.826,0.866,0.889
+DianFengYaoGuai,Aurevia Team,0.6839,0.763,0.815,0.852,1,0.732,0.767,0.789
+DianFengYaoGuai,Aurora Gaming,0.2724,0.182,0.129,0.093,1,0.216,0.178,0.154
+DianFengYaoGuai,Aurora Gaming PH,0.271,0.181,0.127,0.092,1,0.214,0.176,0.152
+DianFengYaoGuai,Bigetron By Vitality,0.3995,0.351,0.317,0.289,1,0.371,0.35,0.335
+DianFengYaoGuai,DreamMax e-Sports,0.6839,0.763,0.815,0.852,1,0.732,0.767,0.789
+DianFengYaoGuai,FUT Esports,0.6839,0.763,0.815,0.852,1,0.732,0.767,0.789
+DianFengYaoGuai,Guangzhou Gaming,0.4091,0.365,0.333,0.308,1,0.384,0.364,0.351
+DianFengYaoGuai,LYON,0.6839,0.763,0.815,0.852,1,0.732,0.767,0.789
+DianFengYaoGuai,Leon Esports,0.5033,0.505,0.506,0.507,1,0.504,0.505,0.506
+DianFengYaoGuai,Natus Vincere,0.4036,0.357,0.324,0.297,1,0.377,0.356,0.342
+DianFengYaoGuai,Saigon Phantom,0.6839,0.763,0.815,0.852,1,0.732,0.767,0.789
+DianFengYaoGuai,Selangor Red Giants,0.4342,0.402,0.378,0.358,1,0.416,0.401,0.391
+DianFengYaoGuai,Team Falcons PH,0.3139,0.234,0.182,0.145,1,0.265,0.231,0.208
+DianFengYaoGuai,Team Rey,0.5252,0.538,0.547,0.555,1,0.532,0.538,0.542
+DianFengYaoGuai,Team Spirit,0.2303,0.135,0.084,0.054,1,0.168,0.129,0.105
+DianFengYaoGuai,Team Yandex,0.6839,0.763,0.815,0.852,1,0.732,0.767,0.789
+DianFengYaoGuai,Team falcons,0.4314,0.398,0.373,0.353,1,0.412,0.397,0.387
+DianFengYaoGuai,Tenacity,0.6839,0.763,0.815,0.852,1,0.732,0.767,0.789
+DianFengYaoGuai,The MongolZ,0.4406,0.411,0.39,0.372,1,0.424,0.411,0.402
+DianFengYaoGuai,Titan Esports Club,0.6839,0.763,0.815,0.852,1,0.732,0.767,0.789
+DreamMax e-Sports,Aurevia Team,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+DreamMax e-Sports,Aurora Gaming,0.1475,0.059,0.025,0.011,1,0.084,0.051,0.035
+DreamMax e-Sports,Aurora Gaming PH,0.1466,0.058,0.025,0.011,1,0.083,0.051,0.035
+DreamMax e-Sports,Bigetron By Vitality,0.2351,0.14,0.088,0.058,1,0.174,0.134,0.111
+DreamMax e-Sports,DianFengYaoGuai,0.3161,0.237,0.185,0.148,1,0.268,0.233,0.211
+DreamMax e-Sports,FUT Esports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+DreamMax e-Sports,Guangzhou Gaming,0.2424,0.148,0.096,0.064,1,0.182,0.142,0.118
+DreamMax e-Sports,LYON,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+DreamMax e-Sports,Leon Esports,0.3189,0.24,0.189,0.152,1,0.271,0.237,0.215
+DreamMax e-Sports,Natus Vincere,0.2383,0.143,0.092,0.06,1,0.177,0.138,0.114
+DreamMax e-Sports,Saigon Phantom,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+DreamMax e-Sports,Selangor Red Giants,0.2618,0.17,0.116,0.082,1,0.204,0.165,0.141
+DreamMax e-Sports,Team Falcons PH,0.1746,0.081,0.04,0.021,1,0.109,0.073,0.054
+DreamMax e-Sports,Team Rey,0.3382,0.266,0.217,0.181,1,0.295,0.263,0.242
+DreamMax e-Sports,Team Spirit,0.1215,0.041,0.015,0.006,1,0.061,0.033,0.021
+DreamMax e-Sports,Team Yandex,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+DreamMax e-Sports,Team falcons,0.2596,0.167,0.114,0.08,1,0.201,0.162,0.138
+DreamMax e-Sports,Tenacity,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+DreamMax e-Sports,The MongolZ,0.2668,0.176,0.122,0.087,1,0.209,0.171,0.147
+DreamMax e-Sports,Titan Esports Club,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+FUT Esports,Aurevia Team,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+FUT Esports,Aurora Gaming,0.1475,0.059,0.025,0.011,1,0.084,0.051,0.035
+FUT Esports,Aurora Gaming PH,0.1466,0.058,0.025,0.011,1,0.083,0.051,0.035
+FUT Esports,Bigetron By Vitality,0.2351,0.14,0.088,0.058,1,0.174,0.134,0.111
+FUT Esports,DianFengYaoGuai,0.3161,0.237,0.185,0.148,1,0.268,0.233,0.211
+FUT Esports,DreamMax e-Sports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+FUT Esports,Guangzhou Gaming,0.2424,0.148,0.096,0.064,1,0.182,0.142,0.118
+FUT Esports,LYON,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+FUT Esports,Leon Esports,0.3189,0.24,0.189,0.152,1,0.271,0.237,0.215
+FUT Esports,Natus Vincere,0.2383,0.143,0.092,0.06,1,0.177,0.138,0.114
+FUT Esports,Saigon Phantom,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+FUT Esports,Selangor Red Giants,0.2618,0.17,0.116,0.082,1,0.204,0.165,0.141
+FUT Esports,Team Falcons PH,0.1746,0.081,0.04,0.021,1,0.109,0.073,0.054
+FUT Esports,Team Rey,0.3382,0.266,0.217,0.181,1,0.295,0.263,0.242
+FUT Esports,Team Spirit,0.1215,0.041,0.015,0.006,1,0.061,0.033,0.021
+FUT Esports,Team Yandex,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+FUT Esports,Team falcons,0.2596,0.167,0.114,0.08,1,0.201,0.162,0.138
+FUT Esports,Tenacity,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+FUT Esports,The MongolZ,0.2668,0.176,0.122,0.087,1,0.209,0.171,0.147
+FUT Esports,Titan Esports Club,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Guangzhou Gaming,Aurevia Team,0.7576,0.852,0.904,0.936,1,0.818,0.858,0.882
+Guangzhou Gaming,Aurora Gaming,0.351,0.283,0.237,0.201,1,0.311,0.281,0.261
+Guangzhou Gaming,Aurora Gaming PH,0.3494,0.281,0.234,0.199,1,0.309,0.279,0.259
+Guangzhou Gaming,Bigetron By Vitality,0.4901,0.485,0.481,0.478,1,0.487,0.485,0.483
+Guangzhou Gaming,DianFengYaoGuai,0.5909,0.635,0.667,0.692,1,0.616,0.636,0.649
+Guangzhou Gaming,DreamMax e-Sports,0.7576,0.852,0.904,0.936,1,0.818,0.858,0.882
+Guangzhou Gaming,FUT Esports,0.7576,0.852,0.904,0.936,1,0.818,0.858,0.882
+Guangzhou Gaming,LYON,0.7576,0.852,0.904,0.936,1,0.818,0.858,0.882
+Guangzhou Gaming,Leon Esports,0.5941,0.64,0.672,0.699,1,0.62,0.641,0.654
+Guangzhou Gaming,Natus Vincere,0.4944,0.492,0.489,0.488,1,0.493,0.492,0.491
+Guangzhou Gaming,Saigon Phantom,0.7576,0.852,0.904,0.936,1,0.818,0.858,0.882
+Guangzhou Gaming,Selangor Red Giants,0.5257,0.539,0.548,0.556,1,0.533,0.539,0.543
+Guangzhou Gaming,Team Falcons PH,0.398,0.349,0.314,0.286,1,0.37,0.348,0.333
+Guangzhou Gaming,Team Rey,0.615,0.67,0.708,0.739,1,0.647,0.671,0.687
+Guangzhou Gaming,Team Spirit,0.3018,0.218,0.165,0.128,1,0.251,0.215,0.191
+Guangzhou Gaming,Team Yandex,0.7576,0.852,0.904,0.936,1,0.818,0.858,0.882
+Guangzhou Gaming,Team falcons,0.5229,0.534,0.543,0.55,1,0.529,0.534,0.538
+Guangzhou Gaming,Tenacity,0.7576,0.852,0.904,0.936,1,0.818,0.858,0.882
+Guangzhou Gaming,The MongolZ,0.5322,0.548,0.56,0.57,1,0.541,0.549,0.554
+Guangzhou Gaming,Titan Esports Club,0.7576,0.852,0.904,0.936,1,0.818,0.858,0.882
+LYON,Aurevia Team,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+LYON,Aurora Gaming,0.1475,0.059,0.025,0.011,1,0.084,0.051,0.035
+LYON,Aurora Gaming PH,0.1466,0.058,0.025,0.011,1,0.083,0.051,0.035
+LYON,Bigetron By Vitality,0.2351,0.14,0.088,0.058,1,0.174,0.134,0.111
+LYON,DianFengYaoGuai,0.3161,0.237,0.185,0.148,1,0.268,0.233,0.211
+LYON,DreamMax e-Sports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+LYON,FUT Esports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+LYON,Guangzhou Gaming,0.2424,0.148,0.096,0.064,1,0.182,0.142,0.118
+LYON,Leon Esports,0.3189,0.24,0.189,0.152,1,0.271,0.237,0.215
+LYON,Natus Vincere,0.2383,0.143,0.092,0.06,1,0.177,0.138,0.114
+LYON,Saigon Phantom,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+LYON,Selangor Red Giants,0.2618,0.17,0.116,0.082,1,0.204,0.165,0.141
+LYON,Team Falcons PH,0.1746,0.081,0.04,0.021,1,0.109,0.073,0.054
+LYON,Team Rey,0.3382,0.266,0.217,0.181,1,0.295,0.263,0.242
+LYON,Team Spirit,0.1215,0.041,0.015,0.006,1,0.061,0.033,0.021
+LYON,Team Yandex,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+LYON,Team falcons,0.2596,0.167,0.114,0.08,1,0.201,0.162,0.138
+LYON,Tenacity,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+LYON,The MongolZ,0.2668,0.176,0.122,0.087,1,0.209,0.171,0.147
+LYON,Titan Esports Club,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Leon Esports,Aurevia Team,0.6811,0.76,0.811,0.848,1,0.729,0.763,0.785
+Leon Esports,Aurora Gaming,0.2698,0.179,0.125,0.09,1,0.213,0.174,0.15
+Leon Esports,Aurora Gaming PH,0.2684,0.177,0.124,0.089,1,0.211,0.173,0.149
+Leon Esports,Bigetron By Vitality,0.3963,0.347,0.311,0.283,1,0.367,0.345,0.33
+Leon Esports,DianFengYaoGuai,0.4967,0.495,0.494,0.493,1,0.496,0.495,0.494
+Leon Esports,DreamMax e-Sports,0.6811,0.76,0.811,0.848,1,0.729,0.763,0.785
+Leon Esports,FUT Esports,0.6811,0.76,0.811,0.848,1,0.729,0.763,0.785
+Leon Esports,Guangzhou Gaming,0.4059,0.36,0.328,0.301,1,0.38,0.359,0.346
+Leon Esports,LYON,0.6811,0.76,0.811,0.848,1,0.729,0.763,0.785
+Leon Esports,Natus Vincere,0.4005,0.353,0.318,0.291,1,0.373,0.351,0.337
+Leon Esports,Saigon Phantom,0.6811,0.76,0.811,0.848,1,0.729,0.763,0.785
+Leon Esports,Selangor Red Giants,0.4309,0.397,0.372,0.352,1,0.411,0.396,0.386
+Leon Esports,Team Falcons PH,0.3111,0.23,0.178,0.141,1,0.262,0.227,0.204
+Leon Esports,Team Rey,0.5219,0.533,0.541,0.548,1,0.528,0.533,0.536
+Leon Esports,Team Spirit,0.228,0.132,0.082,0.052,1,0.166,0.126,0.103
+Leon Esports,Team Yandex,0.6811,0.76,0.811,0.848,1,0.729,0.763,0.785
+Leon Esports,Team falcons,0.4281,0.393,0.367,0.346,1,0.408,0.392,0.381
+Leon Esports,Tenacity,0.6811,0.76,0.811,0.848,1,0.729,0.763,0.785
+Leon Esports,The MongolZ,0.4373,0.406,0.384,0.365,1,0.42,0.406,0.396
+Leon Esports,Titan Esports Club,0.6811,0.76,0.811,0.848,1,0.729,0.763,0.785
+Natus Vincere,Aurevia Team,0.7617,0.857,0.908,0.94,1,0.823,0.862,0.886
+Natus Vincere,Aurora Gaming,0.3561,0.29,0.245,0.21,1,0.317,0.288,0.269
+Natus Vincere,Aurora Gaming PH,0.3545,0.288,0.242,0.207,1,0.315,0.286,0.266
+Natus Vincere,Bigetron By Vitality,0.4957,0.494,0.492,0.491,1,0.494,0.493,0.493
+Natus Vincere,DianFengYaoGuai,0.5964,0.643,0.676,0.703,1,0.623,0.644,0.658
+Natus Vincere,DreamMax e-Sports,0.7617,0.857,0.908,0.94,1,0.823,0.862,0.886
+Natus Vincere,FUT Esports,0.7617,0.857,0.908,0.94,1,0.823,0.862,0.886
+Natus Vincere,Guangzhou Gaming,0.5056,0.508,0.511,0.512,1,0.507,0.508,0.509
+Natus Vincere,LYON,0.7617,0.857,0.908,0.94,1,0.823,0.862,0.886
+Natus Vincere,Leon Esports,0.5995,0.647,0.682,0.709,1,0.627,0.649,0.663
+Natus Vincere,Saigon Phantom,0.7617,0.857,0.908,0.94,1,0.823,0.862,0.886
+Natus Vincere,Selangor Red Giants,0.5313,0.547,0.559,0.568,1,0.54,0.547,0.552
+Natus Vincere,Team Falcons PH,0.4034,0.357,0.323,0.296,1,0.376,0.356,0.342
+Natus Vincere,Team Rey,0.6203,0.677,0.717,0.749,1,0.654,0.679,0.696
+Natus Vincere,Team Spirit,0.3066,0.224,0.172,0.135,1,0.256,0.221,0.198
+Natus Vincere,Team Yandex,0.7617,0.857,0.908,0.94,1,0.823,0.862,0.886
+Natus Vincere,Team falcons,0.5285,0.543,0.553,0.562,1,0.537,0.543,0.547
+Natus Vincere,Tenacity,0.7617,0.857,0.908,0.94,1,0.823,0.862,0.886
+Natus Vincere,The MongolZ,0.5378,0.557,0.571,0.582,1,0.549,0.557,0.563
+Natus Vincere,Titan Esports Club,0.7617,0.857,0.908,0.94,1,0.823,0.862,0.886
+Saigon Phantom,Aurevia Team,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Saigon Phantom,Aurora Gaming,0.1475,0.059,0.025,0.011,1,0.084,0.051,0.035
+Saigon Phantom,Aurora Gaming PH,0.1466,0.058,0.025,0.011,1,0.083,0.051,0.035
+Saigon Phantom,Bigetron By Vitality,0.2351,0.14,0.088,0.058,1,0.174,0.134,0.111
+Saigon Phantom,DianFengYaoGuai,0.3161,0.237,0.185,0.148,1,0.268,0.233,0.211
+Saigon Phantom,DreamMax e-Sports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Saigon Phantom,FUT Esports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Saigon Phantom,Guangzhou Gaming,0.2424,0.148,0.096,0.064,1,0.182,0.142,0.118
+Saigon Phantom,LYON,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Saigon Phantom,Leon Esports,0.3189,0.24,0.189,0.152,1,0.271,0.237,0.215
+Saigon Phantom,Natus Vincere,0.2383,0.143,0.092,0.06,1,0.177,0.138,0.114
+Saigon Phantom,Selangor Red Giants,0.2618,0.17,0.116,0.082,1,0.204,0.165,0.141
+Saigon Phantom,Team Falcons PH,0.1746,0.081,0.04,0.021,1,0.109,0.073,0.054
+Saigon Phantom,Team Rey,0.3382,0.266,0.217,0.181,1,0.295,0.263,0.242
+Saigon Phantom,Team Spirit,0.1215,0.041,0.015,0.006,1,0.061,0.033,0.021
+Saigon Phantom,Team Yandex,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Saigon Phantom,Team falcons,0.2596,0.167,0.114,0.08,1,0.201,0.162,0.138
+Saigon Phantom,Tenacity,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Saigon Phantom,The MongolZ,0.2668,0.176,0.122,0.087,1,0.209,0.171,0.147
+Saigon Phantom,Titan Esports Club,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Selangor Red Giants,Aurevia Team,0.7382,0.83,0.884,0.918,1,0.796,0.835,0.859
+Selangor Red Giants,Aurora Gaming,0.3279,0.252,0.202,0.165,1,0.282,0.249,0.227
+Selangor Red Giants,Aurora Gaming PH,0.3264,0.25,0.2,0.163,1,0.28,0.247,0.225
+Selangor Red Giants,Bigetron By Vitality,0.4644,0.447,0.433,0.422,1,0.454,0.446,0.441
+Selangor Red Giants,DianFengYaoGuai,0.5658,0.598,0.622,0.642,1,0.584,0.599,0.609
+Selangor Red Giants,DreamMax e-Sports,0.7382,0.83,0.884,0.918,1,0.796,0.835,0.859
+Selangor Red Giants,FUT Esports,0.7382,0.83,0.884,0.918,1,0.796,0.835,0.859
+Selangor Red Giants,Guangzhou Gaming,0.4743,0.461,0.452,0.444,1,0.467,0.461,0.457
+Selangor Red Giants,LYON,0.7382,0.83,0.884,0.918,1,0.796,0.835,0.859
+Selangor Red Giants,Leon Esports,0.5691,0.603,0.628,0.648,1,0.589,0.604,0.614
+Selangor Red Giants,Natus Vincere,0.4687,0.453,0.441,0.432,1,0.46,0.453,0.448
+Selangor Red Giants,Saigon Phantom,0.7382,0.83,0.884,0.918,1,0.796,0.835,0.859
+Selangor Red Giants,Team Falcons PH,0.3736,0.314,0.273,0.24,1,0.339,0.313,0.295
+Selangor Red Giants,Team Rey,0.5904,0.634,0.666,0.691,1,0.616,0.635,0.648
+Selangor Red Giants,Team Spirit,0.2805,0.192,0.138,0.102,1,0.226,0.188,0.164
+Selangor Red Giants,Team Yandex,0.7382,0.83,0.884,0.918,1,0.796,0.835,0.859
+Selangor Red Giants,Team falcons,0.4971,0.496,0.495,0.494,1,0.496,0.496,0.495
+Selangor Red Giants,Tenacity,0.7382,0.83,0.884,0.918,1,0.796,0.835,0.859
+Selangor Red Giants,The MongolZ,0.5065,0.51,0.512,0.514,1,0.508,0.51,0.511
+Selangor Red Giants,Titan Esports Club,0.7382,0.83,0.884,0.918,1,0.796,0.835,0.859
+Team Falcons PH,Aurevia Team,0.8254,0.919,0.96,0.979,1,0.891,0.927,0.946
+Team Falcons PH,Aurora Gaming,0.4499,0.425,0.407,0.392,1,0.436,0.425,0.417
+Team Falcons PH,Aurora Gaming PH,0.4482,0.423,0.404,0.388,1,0.434,0.422,0.414
+Team Falcons PH,Bigetron By Vitality,0.5925,0.637,0.669,0.695,1,0.618,0.638,0.652
+Team Falcons PH,DianFengYaoGuai,0.6861,0.766,0.818,0.855,1,0.735,0.769,0.792
+Team Falcons PH,DreamMax e-Sports,0.8254,0.919,0.96,0.979,1,0.891,0.927,0.946
+Team Falcons PH,FUT Esports,0.8254,0.919,0.96,0.979,1,0.891,0.927,0.946
+Team Falcons PH,Guangzhou Gaming,0.602,0.651,0.686,0.714,1,0.63,0.652,0.667
+Team Falcons PH,LYON,0.8254,0.919,0.96,0.979,1,0.891,0.927,0.946
+Team Falcons PH,Leon Esports,0.6889,0.77,0.822,0.859,1,0.738,0.773,0.796
+Team Falcons PH,Natus Vincere,0.5966,0.643,0.677,0.704,1,0.624,0.644,0.658
+Team Falcons PH,Saigon Phantom,0.8254,0.919,0.96,0.979,1,0.891,0.927,0.946
+Team Falcons PH,Selangor Red Giants,0.6264,0.686,0.727,0.76,1,0.661,0.687,0.705
+Team Falcons PH,Team Rey,0.7073,0.793,0.846,0.883,1,0.76,0.797,0.821
+Team Falcons PH,Team Spirit,0.3954,0.345,0.309,0.281,1,0.366,0.344,0.329
+Team Falcons PH,Team Yandex,0.8254,0.919,0.96,0.979,1,0.891,0.927,0.946
+Team Falcons PH,Team falcons,0.6237,0.682,0.723,0.755,1,0.658,0.683,0.701
+Team Falcons PH,Tenacity,0.8254,0.919,0.96,0.979,1,0.891,0.927,0.946
+Team Falcons PH,The MongolZ,0.6325,0.694,0.737,0.77,1,0.669,0.696,0.714
+Team Falcons PH,Titan Esports Club,0.8254,0.919,0.96,0.979,1,0.891,0.927,0.946
+Team Rey,Aurevia Team,0.6618,0.734,0.783,0.819,1,0.705,0.737,0.758
+Team Rey,Aurora Gaming,0.2529,0.159,0.107,0.073,1,0.193,0.154,0.13
+Team Rey,Aurora Gaming PH,0.2516,0.158,0.105,0.072,1,0.192,0.153,0.129
+Team Rey,Bigetron By Vitality,0.3756,0.317,0.276,0.244,1,0.341,0.316,0.298
+Team Rey,DianFengYaoGuai,0.4748,0.462,0.453,0.445,1,0.468,0.462,0.458
+Team Rey,DreamMax e-Sports,0.6618,0.734,0.783,0.819,1,0.705,0.737,0.758
+Team Rey,FUT Esports,0.6618,0.734,0.783,0.819,1,0.705,0.737,0.758
+Team Rey,Guangzhou Gaming,0.385,0.33,0.292,0.261,1,0.353,0.329,0.313
+Team Rey,LYON,0.6618,0.734,0.783,0.819,1,0.705,0.737,0.758
+Team Rey,Leon Esports,0.4781,0.467,0.459,0.452,1,0.472,0.467,0.464
+Team Rey,Natus Vincere,0.3797,0.323,0.283,0.251,1,0.346,0.321,0.304
+Team Rey,Saigon Phantom,0.6618,0.734,0.783,0.819,1,0.705,0.737,0.758
+Team Rey,Selangor Red Giants,0.4096,0.366,0.334,0.309,1,0.384,0.365,0.352
+Team Rey,Team Falcons PH,0.2927,0.207,0.154,0.117,1,0.24,0.203,0.179
+Team Rey,Team Spirit,0.2129,0.117,0.068,0.041,1,0.149,0.11,0.088
+Team Rey,Team Yandex,0.6618,0.734,0.783,0.819,1,0.705,0.737,0.758
+Team Rey,Team falcons,0.4068,0.362,0.329,0.303,1,0.381,0.361,0.347
+Team Rey,Tenacity,0.6618,0.734,0.783,0.819,1,0.705,0.737,0.758
+Team Rey,The MongolZ,0.4159,0.375,0.345,0.321,1,0.392,0.374,0.362
+Team Rey,Titan Esports Club,0.6618,0.734,0.783,0.819,1,0.705,0.737,0.758
+Team Spirit,Aurevia Team,0.8785,0.959,0.985,0.994,1,0.939,0.967,0.979
+Team Spirit,Aurora Gaming,0.5557,0.583,0.604,0.62,1,0.572,0.584,0.592
+Team Spirit,Aurora Gaming PH,0.554,0.581,0.601,0.617,1,0.569,0.581,0.59
+Team Spirit,Bigetron By Vitality,0.6898,0.771,0.823,0.86,1,0.739,0.774,0.797
+Team Spirit,DianFengYaoGuai,0.7697,0.865,0.916,0.946,1,0.832,0.871,0.895
+Team Spirit,DreamMax e-Sports,0.8785,0.959,0.985,0.994,1,0.939,0.967,0.979
+Team Spirit,FUT Esports,0.8785,0.959,0.985,0.994,1,0.939,0.967,0.979
+Team Spirit,Guangzhou Gaming,0.6982,0.782,0.835,0.872,1,0.749,0.785,0.809
+Team Spirit,LYON,0.8785,0.959,0.985,0.994,1,0.939,0.967,0.979
+Team Spirit,Leon Esports,0.772,0.868,0.918,0.948,1,0.834,0.874,0.897
+Team Spirit,Natus Vincere,0.6934,0.776,0.828,0.865,1,0.744,0.779,0.802
+Team Spirit,Saigon Phantom,0.8785,0.959,0.985,0.994,1,0.939,0.967,0.979
+Team Spirit,Selangor Red Giants,0.7195,0.808,0.862,0.898,1,0.774,0.812,0.836
+Team Spirit,Team Falcons PH,0.6046,0.655,0.691,0.719,1,0.634,0.656,0.671
+Team Spirit,Team Rey,0.7871,0.883,0.932,0.959,1,0.851,0.89,0.912
+Team Spirit,Team Yandex,0.8785,0.959,0.985,0.994,1,0.939,0.967,0.979
+Team Spirit,Team falcons,0.7171,0.805,0.859,0.895,1,0.772,0.809,0.833
+Team Spirit,Tenacity,0.8785,0.959,0.985,0.994,1,0.939,0.967,0.979
+Team Spirit,The MongolZ,0.7247,0.814,0.868,0.904,1,0.781,0.819,0.843
+Team Spirit,Titan Esports Club,0.8785,0.959,0.985,0.994,1,0.939,0.967,0.979
+Team Yandex,Aurevia Team,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Team Yandex,Aurora Gaming,0.1475,0.059,0.025,0.011,1,0.084,0.051,0.035
+Team Yandex,Aurora Gaming PH,0.1466,0.058,0.025,0.011,1,0.083,0.051,0.035
+Team Yandex,Bigetron By Vitality,0.2351,0.14,0.088,0.058,1,0.174,0.134,0.111
+Team Yandex,DianFengYaoGuai,0.3161,0.237,0.185,0.148,1,0.268,0.233,0.211
+Team Yandex,DreamMax e-Sports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Team Yandex,FUT Esports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Team Yandex,Guangzhou Gaming,0.2424,0.148,0.096,0.064,1,0.182,0.142,0.118
+Team Yandex,LYON,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Team Yandex,Leon Esports,0.3189,0.24,0.189,0.152,1,0.271,0.237,0.215
+Team Yandex,Natus Vincere,0.2383,0.143,0.092,0.06,1,0.177,0.138,0.114
+Team Yandex,Saigon Phantom,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Team Yandex,Selangor Red Giants,0.2618,0.17,0.116,0.082,1,0.204,0.165,0.141
+Team Yandex,Team Falcons PH,0.1746,0.081,0.04,0.021,1,0.109,0.073,0.054
+Team Yandex,Team Rey,0.3382,0.266,0.217,0.181,1,0.295,0.263,0.242
+Team Yandex,Team Spirit,0.1215,0.041,0.015,0.006,1,0.061,0.033,0.021
+Team Yandex,Team falcons,0.2596,0.167,0.114,0.08,1,0.201,0.162,0.138
+Team Yandex,Tenacity,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Team Yandex,The MongolZ,0.2668,0.176,0.122,0.087,1,0.209,0.171,0.147
+Team Yandex,Titan Esports Club,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Team falcons,Aurevia Team,0.7404,0.833,0.886,0.92,1,0.799,0.838,0.862
+Team falcons,Aurora Gaming,0.3304,0.255,0.206,0.169,1,0.285,0.253,0.231
+Team falcons,Aurora Gaming PH,0.3289,0.253,0.203,0.167,1,0.284,0.251,0.229
+Team falcons,Bigetron By Vitality,0.4672,0.451,0.439,0.429,1,0.458,0.451,0.446
+Team falcons,DianFengYaoGuai,0.5686,0.602,0.627,0.647,1,0.588,0.603,0.613
+Team falcons,DreamMax e-Sports,0.7404,0.833,0.886,0.92,1,0.799,0.838,0.862
+Team falcons,FUT Esports,0.7404,0.833,0.886,0.92,1,0.799,0.838,0.862
+Team falcons,Guangzhou Gaming,0.4771,0.466,0.457,0.45,1,0.471,0.466,0.462
+Team falcons,LYON,0.7404,0.833,0.886,0.92,1,0.799,0.838,0.862
+Team falcons,Leon Esports,0.5719,0.607,0.633,0.654,1,0.592,0.608,0.619
+Team falcons,Natus Vincere,0.4715,0.457,0.447,0.438,1,0.463,0.457,0.453
+Team falcons,Saigon Phantom,0.7404,0.833,0.886,0.92,1,0.799,0.838,0.862
+Team falcons,Selangor Red Giants,0.5029,0.504,0.505,0.506,1,0.504,0.504,0.505
+Team falcons,Team Falcons PH,0.3763,0.318,0.277,0.245,1,0.342,0.317,0.299
+Team falcons,Team Rey,0.5932,0.638,0.671,0.697,1,0.619,0.639,0.653
+Team falcons,Team Spirit,0.2829,0.195,0.141,0.105,1,0.228,0.191,0.167
+Team falcons,Team Yandex,0.7404,0.833,0.886,0.92,1,0.799,0.838,0.862
+Team falcons,Tenacity,0.7404,0.833,0.886,0.92,1,0.799,0.838,0.862
+Team falcons,The MongolZ,0.5094,0.514,0.518,0.52,1,0.512,0.514,0.516
+Team falcons,Titan Esports Club,0.7404,0.833,0.886,0.92,1,0.799,0.838,0.862
+Tenacity,Aurevia Team,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Tenacity,Aurora Gaming,0.1475,0.059,0.025,0.011,1,0.084,0.051,0.035
+Tenacity,Aurora Gaming PH,0.1466,0.058,0.025,0.011,1,0.083,0.051,0.035
+Tenacity,Bigetron By Vitality,0.2351,0.14,0.088,0.058,1,0.174,0.134,0.111
+Tenacity,DianFengYaoGuai,0.3161,0.237,0.185,0.148,1,0.268,0.233,0.211
+Tenacity,DreamMax e-Sports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Tenacity,FUT Esports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Tenacity,Guangzhou Gaming,0.2424,0.148,0.096,0.064,1,0.182,0.142,0.118
+Tenacity,LYON,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Tenacity,Leon Esports,0.3189,0.24,0.189,0.152,1,0.271,0.237,0.215
+Tenacity,Natus Vincere,0.2383,0.143,0.092,0.06,1,0.177,0.138,0.114
+Tenacity,Saigon Phantom,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Tenacity,Selangor Red Giants,0.2618,0.17,0.116,0.082,1,0.204,0.165,0.141
+Tenacity,Team Falcons PH,0.1746,0.081,0.04,0.021,1,0.109,0.073,0.054
+Tenacity,Team Rey,0.3382,0.266,0.217,0.181,1,0.295,0.263,0.242
+Tenacity,Team Spirit,0.1215,0.041,0.015,0.006,1,0.061,0.033,0.021
+Tenacity,Team Yandex,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Tenacity,Team falcons,0.2596,0.167,0.114,0.08,1,0.201,0.162,0.138
+Tenacity,The MongolZ,0.2668,0.176,0.122,0.087,1,0.209,0.171,0.147
+Tenacity,Titan Esports Club,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+The MongolZ,Aurevia Team,0.7332,0.824,0.878,0.913,1,0.791,0.829,0.853
+The MongolZ,Aurora Gaming,0.3222,0.245,0.194,0.157,1,0.275,0.242,0.219
+The MongolZ,Aurora Gaming PH,0.3207,0.243,0.191,0.154,1,0.274,0.24,0.217
+The MongolZ,Bigetron By Vitality,0.4579,0.437,0.421,0.409,1,0.446,0.437,0.43
+The MongolZ,DianFengYaoGuai,0.5594,0.589,0.61,0.628,1,0.576,0.589,0.598
+The MongolZ,DreamMax e-Sports,0.7332,0.824,0.878,0.913,1,0.791,0.829,0.853
+The MongolZ,FUT Esports,0.7332,0.824,0.878,0.913,1,0.791,0.829,0.853
+The MongolZ,Guangzhou Gaming,0.4678,0.452,0.44,0.43,1,0.459,0.451,0.446
+The MongolZ,LYON,0.7332,0.824,0.878,0.913,1,0.791,0.829,0.853
+The MongolZ,Leon Esports,0.5627,0.594,0.616,0.635,1,0.58,0.594,0.604
+The MongolZ,Natus Vincere,0.4622,0.443,0.429,0.418,1,0.451,0.443,0.437
+The MongolZ,Saigon Phantom,0.7332,0.824,0.878,0.913,1,0.791,0.829,0.853
+The MongolZ,Selangor Red Giants,0.4935,0.49,0.488,0.486,1,0.492,0.49,0.489
+The MongolZ,Team Falcons PH,0.3675,0.306,0.263,0.23,1,0.331,0.304,0.286
+The MongolZ,Team Rey,0.5841,0.625,0.655,0.679,1,0.608,0.626,0.638
+The MongolZ,Team Spirit,0.2753,0.186,0.132,0.096,1,0.219,0.181,0.157
+The MongolZ,Team Yandex,0.7332,0.824,0.878,0.913,1,0.791,0.829,0.853
+The MongolZ,Team falcons,0.4906,0.486,0.482,0.48,1,0.488,0.486,0.484
+The MongolZ,Tenacity,0.7332,0.824,0.878,0.913,1,0.791,0.829,0.853
+The MongolZ,Titan Esports Club,0.7332,0.824,0.878,0.913,1,0.791,0.829,0.853
+Titan Esports Club,Aurevia Team,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Titan Esports Club,Aurora Gaming,0.1475,0.059,0.025,0.011,1,0.084,0.051,0.035
+Titan Esports Club,Aurora Gaming PH,0.1466,0.058,0.025,0.011,1,0.083,0.051,0.035
+Titan Esports Club,Bigetron By Vitality,0.2351,0.14,0.088,0.058,1,0.174,0.134,0.111
+Titan Esports Club,DianFengYaoGuai,0.3161,0.237,0.185,0.148,1,0.268,0.233,0.211
+Titan Esports Club,DreamMax e-Sports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Titan Esports Club,FUT Esports,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Titan Esports Club,Guangzhou Gaming,0.2424,0.148,0.096,0.064,1,0.182,0.142,0.118
+Titan Esports Club,LYON,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Titan Esports Club,Leon Esports,0.3189,0.24,0.189,0.152,1,0.271,0.237,0.215
+Titan Esports Club,Natus Vincere,0.2383,0.143,0.092,0.06,1,0.177,0.138,0.114
+Titan Esports Club,Saigon Phantom,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Titan Esports Club,Selangor Red Giants,0.2618,0.17,0.116,0.082,1,0.204,0.165,0.141
+Titan Esports Club,Team Falcons PH,0.1746,0.081,0.04,0.021,1,0.109,0.073,0.054
+Titan Esports Club,Team Rey,0.3382,0.266,0.217,0.181,1,0.295,0.263,0.242
+Titan Esports Club,Team Spirit,0.1215,0.041,0.015,0.006,1,0.061,0.033,0.021
+Titan Esports Club,Team Yandex,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Titan Esports Club,Team falcons,0.2596,0.167,0.114,0.08,1,0.201,0.162,0.138
+Titan Esports Club,Tenacity,0.5,0.5,0.5,0.5,1,0.5,0.5,0.5
+Titan Esports Club,The MongolZ,0.2668,0.176,0.122,0.087,1,0.209,0.171,0.147

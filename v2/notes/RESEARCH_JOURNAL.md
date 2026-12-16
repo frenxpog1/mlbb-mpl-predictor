@@ -1,5 +1,9 @@
 # Research journal (running, newest first)
 
+## Round 490 (2026-12-16): M8 scorer can read MLBBHub results
+m8_score --hub scores completed MLBBHub M8 matches against the frozen ratings, with fuzzy-safe name lookup and a PH
+split; M7 output unchanged. First real scoring after wildcard day 1 (Dec 17).
+
 ## Round 489 (2026-12-15): M8 freeze rehearsal, wildcard name fix
 Rehearsal found only 6/20 wildcard matches would get a forecast (2 teams missing, 2 named differently). Added
 m8_model --participants + MLBBHub names; now 20/20. Freeze task updated. Next: the real freeze Dec 16 8:30 AM Manila.

@@ -326,6 +326,36 @@ def test_m8_participant_names_align_to_snapshot_rosters():
     assert m3 == {'Team falcons': 'Team falcons', 'Team Falcons PH': 'Team Falcons PH'}
 
 
+def test_m8_score_from_mlbbhub_feed_with_frozen_ledger(tmp_path=None):
+    """Round 490: m8_score --hub scores completed MLBBHub matches against the frozen ratings; incomplete, tied or
+    impossible scores are skipped; names match by normalised/prefix lookup; PH series are flagged; rows count as
+    prospective only with a verified freeze."""
+    import importlib.util as u, json, subprocess, tempfile, csv as _csv
+    tmp = Path(tmp_path or tempfile.mkdtemp())
+    spec = u.spec_from_file_location('m8s', V / 'picks/m8_score.py'); S = u.module_from_spec(spec); spec.loader.exec_module(S)
+    tbl = {S._norm('Leon Esports'): (100.0, '?'), S._norm('Team Falcons PH'): (200.0, 'MPL PH'), S._norm('Team falcons'): (150.0, '?')}
+    assert S.lookup(tbl, 'Leon Esports TH') == (100.0, '?') and S.lookup(tbl, 'team falcons') == (150.0, '?')
+    assert S.lookup(tbl, 'Team Falcons') == (150.0, '?') and S.lookup(tbl, 'XYZ') is None
+    teams = tmp / 'm8_teams.csv'
+    teams.write_text('team,rating,home,players,known_players,confidence\nTeam Falcons PH,200,MPL PH,0,0,x\nLeon Esports,100,?,0,0,x\nLYON,0,?,0,0,LOW\n')
+    led = tmp / 'ledger'
+    r = subprocess.run([sys.executable, '-I', str(V / 'tools/freeze_predictions.py'), 'freeze', '--ledger', str(led), '--event', 'M8 test',
+                        '--first-match', '2030-01-02T05:00:00Z', '--code', str(V / 'picks/m8_model.py'), '--files', str(teams)], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    mk = lambda i, a, b, sa, sb, bo, done=True, stage='wild-card-groups': dict(id=f'm{i}', stage=stage, day='2030-01-02', best_of=bo, team_a=a, team_b=b, score_a=sa, score_b=sb, completed=done)
+    feed = dict(matches=[mk(1, 'Team Falcons PH', 'LYON', 1, 0, 1), mk(2, 'Leon Esports TH', 'LYON', 0, 1, 1), mk(3, 'LYON', 'Leon Esports', None, None, 1, False),
+                         mk(4, 'LYON', 'Leon Esports', 2, 1, 5, stage='wild-card-bracket'), mk(5, 'LYON', None, 1, 0, 1), mk(6, 'Team Falcons PH', 'Leon Esports', 3, 1, 5, stage='wild-card-bracket')])
+    hub = tmp / 'm8.json'; hub.write_text(json.dumps(feed))
+    ev = S.hub_events(hub); assert [e['sid'] for e in ev] == ['hub-m1', 'hub-m2', 'hub-m6-KNOCKOUT']
+    out = tmp / 'out'; out.mkdir()
+    r = subprocess.run([sys.executable, '-I', str(V / 'picks/m8_score.py'), '--ledger', str(led), '--event', 'M8 test', '--hub', str(hub), '--out', str(out)],
+                       capture_output=True, text=True, cwd=str(V))
+    assert r.returncode == 0, r.stderr[-800:]
+    rows = list(_csv.DictReader(open(out / 'm8_scoreboard.csv')))
+    assert len(rows) == 3 and all(x['frozen_at'] != 'not_frozen' and x['rating_source'] == 'm8_teams' for x in rows)
+    assert [x['ph'] for x in rows] == ['1', '0', '1'] and rows[0]['p_after_g1'] == '' and 'PH-team series' in r.stdout
+
+
 if __name__ == '__main__':   # round 482: at the END of the file so every test is defined (audit 2 bug 10)
     tests = sorted((n, f) for n, f in globals().items() if n.startswith('test_') and callable(f))
     if '--list' in sys.argv: print('\n'.join(n for n, _ in tests)); sys.exit(0)

@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-489: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-490: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -519,6 +519,7 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 487 | Learning hero relationships from drafts alone (masked-hero model, step A) | Hide one of the 10 picked heroes and predict it from the other 9, using no match results; quarterly refits 2023-26 on 41,056 maps. Masked log loss: pick frequency 4.355, co-occurrence 3.764, embedding model 3.359 (CI vs co-occurrence -0.439 to -0.367; PH the same). Passed its first gate; step B tests whether it helps predict winners | Step A passed |
 | 488 | Masked-hero model, step B: does "draft fit" predict winners? | The round-487 model's draft-fit score (how conventional each side's heroes are) added to the live map model, rolling 2023-26, 4,785 maps: log loss +0.0001 (CI -0.0002 to +0.0004), accuracy unchanged at 62.8%; alone it picks the map winner 49.6% of the time. All three priorities pre-registered in round 481 are now closed | Null |
 | 489 | M8 freeze rehearsal | A full rehearsal of the pre-tournament freeze found that only 6 of 20 wildcard matches would get a forecast (two teams missing from the snapshot, two named differently). The M8 model now takes the official participant names (exact, then prefix matching): 20/20 covered, freeze and verify clean. New regression test (29 pass). Team names: MLBBHub (mpl.mlbbhub.com) | Fix |
+| 490 | M8 scorer reads MLBBHub results | Checking the scorer against the real M8 freeze found it could only read Liquipedia results, matched team names exactly (a renamed team would have dropped out of the prospective count) and had no PH split. Added an MLBBHub results path, normalised and prefix name matching and a PH-team summary; M7 output unchanged; end-to-end test with a temporary ledger (30 tests). Data: MLBBHub (mpl.mlbbhub.com) | Fix |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

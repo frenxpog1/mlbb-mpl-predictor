@@ -78,3 +78,10 @@ Check with `python3 -I tools/freeze_predictions.py verify`. Send the new ledger 
 outside timestamp. m8_score.py results count only for predictions frozen before each series' start.
 Prospective scorers (watch_first5.py, watch_score.py, score_preregistered.py) print "interim" unless run with
 --checkpoint C1-S19 / C2-S20 / C3-2028 (PREREGISTERED_S19.md "Evaluation schedule").
+
+## Scoring from MLBBHub (round 490)
+Liquipedia results reach this machine only with a new Mac snapshot. Score straight from MLBBHub instead:
+`curl -s https://mpl.mlbbhub.com/api/v2/events/m8 > /mnt/project-files/mlbbhub/m8_<date>.json` then
+`python3 -I picks/m8_score.py --ledger /mnt/project-files/forecast_ledger --event "M8 pre-tournament" --hub /mnt/project-files/mlbbhub/m8_<date>.json`.
+Prints prospective rows only in the summary, plus a PH-team split. No after-game-1 column (the feed has no map order).
+Data: MLBBHub (mpl.mlbbhub.com).

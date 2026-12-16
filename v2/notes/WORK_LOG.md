@@ -972,3 +972,5 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-15 00:5xZ R487: NEW-3 step A masked-hero (tools/p3_masked_hero.py), quarterly 2023-26, gate passed (embedding 3.359 vs PMI 3.764 masked LL); limitation: intrinsic only, no win evidence yet; ZIP r935.
 - 2026-12-15 06:5xZ R488: NEW-3B draft-fit score (tools/p3_draft_fit.py) in live map model, 4,785 rows 2023-26: +0.0001 LL (CI -0.0002..+0.0004), negative; priority 3 closed; limitation: unordered drafts only, 15% maps with unseen hero set to 0; ZIP r937.
 - 2026-12-15 18:4xZ R489: M8 freeze rehearsal (temp ledger) found wildcard coverage 6/20; m8_model --participants + MLBBHub wildcard names -> 20/20; test added (29 pass); limitation: Saigon Phantom/Tenacity/LYON/etc. unrated (rating 0, LOW); ZIP r939.
+- 2026-12-16 00:3xZ M8 pre-tournament freeze (ledger entry 1, first match 2026-12-17T05:00Z per MLBBHub), wildcard coverage 20/20, verify clean; ZIP r941.
+- 2026-12-16 00:5xZ R490: m8_score --hub (MLBBHub results), normalised/prefix name lookup, PH split; e2e test (30 pass); M7 rows identical; ZIP r943.

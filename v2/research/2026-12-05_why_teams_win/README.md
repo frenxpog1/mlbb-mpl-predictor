@@ -3624,3 +3624,11 @@ names; exact matches first, then prefix matches of 6+ characters, each snapshot 
 picks/m8_participants.csv now holds the MLBBHub wildcard names. Rehearsal: 20/20 matches covered, sim + freeze + verify
 clean (0 problems). The Dec 16 freeze task now refreshes participants and checks coverage. New test (29 pass);
 scoreboard reproduces. Data: MLBBHub (mpl.mlbbhub.com).
+
+## 525. Round 490: M8 scoring path from MLBBHub + name matching + PH split (reliability)
+Checking the scorer against the real freeze showed three gaps: m8_score.py read results only from the Liquipedia
+snapshot (which arrives here only with a new Mac snapshot), matched frozen ratings by exact casefolded name (so
+Liquipedia's 'Leon Esports TH' would have missed the frozen 'Leon Esports' and silently become retrospective), and had
+no PH split. Added --hub (MLBBHub events/m8 JSON; completed, decided, format-legal results only), normalised + unique
+6+ character prefix lookup, a ph column and PH/other summary lines. On M7 the old and new scorer give identical rows.
+End-to-end test with a temporary ledger (30 tests pass); scoreboard reproduces. Data: MLBBHub (mpl.mlbbhub.com).

@@ -57,6 +57,33 @@ class NL:
         if not hasattr(self, 'lastseen'): self.lastseen = {}
         for t in e['teams']: self.lastseen[t] = e['day']
 class Elo(NL, bt.Engine): pass
+_norm = lambda s: ''.join(ch for ch in (s or '').casefold() if ch.isalnum())
+
+
+def hub_events(path, tournament='M8 World Championship'):
+    """Round 490: played series from an MLBBHub events/<slug> JSON (Data: MLBBHub, mpl.mlbbhub.com), in the event
+    shape this script scores. Only completed matches with two named teams, a decided score and a known best-of are
+    kept; per-map order is not in this feed, so maps = [] (no after-game-1 column) and maps_known = True."""
+    d = json.load(open(path, encoding='utf-8')); out = []
+    for m in d.get('matches', []):
+        a, b, sa, sb, bo = m.get('team_a'), m.get('team_b'), m.get('score_a'), m.get('score_b'), m.get('best_of')
+        if not (m.get('completed') and a and b and isinstance(sa, int) and isinstance(sb, int) and sa != sb and bo in (1, 3, 5, 7)):
+            continue
+        if max(sa, sb) != bo // 2 + 1: continue                      # impossible final score for the format
+        stage = (m.get('stage') or '').upper()
+        out.append(dict(day=m['day'], sid='hub-' + m['id'] + ('-KNOCKOUT' if 'BRACKET' in stage or 'KNOCK' in stage or 'PLAYOFF' in stage else ''),
+                        tournament=tournament, kind='international', league='International', teams=[f'{tournament}|{a}', f'{tournament}|{b}'],
+                        homes=['?', '?'], players=[[], []], s1=sa, s2=sb, bo=bo, maps=[], maps_known=True, source='mlbbhub'))
+    return sorted(out, key=lambda e: (e['day'], e['sid']))
+
+
+def lookup(table, name):
+    """Round 490: frozen-rating lookup by normalised name; else a unique prefix match of 6+ characters
+    ('Leon Esports TH' -> 'Leon Esports'). None when absent or ambiguous."""
+    n = _norm(name)
+    if n in table: return table[n]
+    hits = [k for k in table if min(len(k), len(n)) >= 6 and (k.startswith(n) or n.startswith(k))]
+    return table[hits[0]] if len(hits) == 1 else None
 class KE(bt.Engine):
     """Round 84: k_first for a team's first series of an international event, k_in afterwards."""
     def __init__(self, k_first=32, k_in=16, **kw):
@@ -74,8 +101,10 @@ class KE(bt.Engine):
 class KENL(NL, KE): pass
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--tournament', default='M8 World Championship')
-    ap.add_argument('--out', default='/mnt/project-files/frenx_vs_model'); ap.add_argument('--ledger', default='/mnt/project-files/forecast_ledger'); ap.add_argument('--event', default='M8'); a = ap.parse_args(); out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    ap.add_argument('--out', default='/mnt/project-files/frenx_vs_model'); ap.add_argument('--ledger', default='/mnt/project-files/forecast_ledger'); ap.add_argument('--event', default='M8')
+    ap.add_argument('--hub', help='MLBBHub events/m8 JSON: score its completed matches instead of the Liquipedia snapshot (round 490)'); a = ap.parse_args(); out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     ev = bt.load(); T = [e for e in ev if e['tournament'] == a.tournament and e['s1'] != e['s2'] and e['maps'] and e.get('maps_known', True)]
+    if a.hub: T = hub_events(a.hub, a.tournament)
     if not T: print(f'no played series of {a.tournament} in the data yet'); return
     start = min(e['day'] for e in T); kw = dict(scope='pooled', k=32, regress=0.9, k_off=16)
     eng = Elo(**kw); roll = Elo(**kw); ke = KENL(**kw)
@@ -107,19 +136,21 @@ def main():
         ok = [x for x in FZ if x[0][:10] <= day]
         if not ok: return None, {}
         fz = ok[-1]
-        if fz[2] not in cache: cache[fz[2]] = {r['team'].casefold(): float(r['rating']) for r in csv.DictReader(open(fz[2], encoding='utf-8'))}
+        if fz[2] not in cache: cache[fz[2]] = {_norm(r['team']): (float(r['rating']), r.get('home', '?')) for r in csv.DictReader(open(fz[2], encoding='utf-8'))}
         return fz[1], cache[fz[2]]
     seen = collections.Counter(); rows = []
     for e in T:
         names = [t.split('|', 1)[1] for t in e['teams']]
         frozen_at, m8 = m8_for(e['day']) if a.tournament.startswith('M8') else (None, {})
-        r = [m8[n] if n in m8 else eng.team(e, i) for i, n in enumerate(names)]
+        fr = [lookup(m8, n) for n in names]
+        r = [f[0] if f else eng.team(e, i) for i, (n, f) in enumerate(zip(names, fr))]
         d = r[0] - r[1]; bo = max(e['bo'], 1); y = int(e['s1'] > e['s2']); pm = 1 / (1 + 10 ** (-d / 400))
-        g1 = after_g1(pm, bo, e['maps'][0] == 1)
+        g1 = after_g1(pm, bo, e['maps'][0] == 1) if e['maps'] else None
+        rq = rp.get(e['sid'])
         rows.append(dict(day=e['day'], sid=e['sid'], team_a=names[0], team_b=names[1], best_of=bo, score=f"{e['s1']}-{e['s2']}", a_won=y,
-                         rating_source='m8_teams' if all(n in m8 for n in names) else 'frozen_engine', frozen_at=frozen_at or 'not_frozen',
+                         rating_source='m8_teams' if all(fr) else 'frozen_engine', ph=int(any(f and f[1] == 'MPL PH' for f in fr)), frozen_at=frozen_at or 'not_frozen',
                          p_pre=round(sp(d, bo), 4), p_sd75=round(sp(d, bo, 75), 4), p_after_g1=None if g1 is None else round(g1, 4),
-                         p_roll=round(sp(rp[e['sid']][0], bo), 4), p_ke=round(sp(rp[e['sid']][1], bo, 75), 4),
+                         p_roll=None if rq is None else round(sp(rq[0], bo), 4), p_ke=None if rq is None else round(sp(rq[1], bo, 75), 4),
                          stage='knockout' if any(k in e['sid'] for k in KO) else 'group',
                          opener=int(any(seen[t] == 0 for t in e['teams']))))
         for t in e['teams']: seen[t] += 1
@@ -148,16 +179,19 @@ def main():
         for k in ('p_pre', 'p_sd75', 'p_roll', 'p_ke', 'p_after_g1'):
             n, acc, l = summ(RR, k); print(f'    {k:11s} n={n:3d} acc={acc:.1%} logloss={l:.4f}')
     rows = PRO  # every breakdown below is prospective only
+    for lab, R in (('PH-team series', [r for r in rows if r['ph']]), ('other series', [r for r in rows if not r['ph']])):
+        n, acc, l = summ(R, 'p_pre'); print(f'  {lab:15s} n={n:3d} acc={acc:.1%} logloss={l:.4f}')
     for lab, R in (('openers', [r for r in rows if r['opener']]), ('later', [r for r in rows if not r['opener']])):
         n, acc, l = summ(R, 'p_pre'); fav = sum(max(r['p_pre'], 1 - r['p_pre']) for r in R) / max(n, 1)
         print(f'  {lab:8s} n={n:3d} favourite given {fav:.1%}, won {acc:.1%}')
     for st in ('group', 'knockout'):
         R = [r for r in rows if r['stage'] == st]
         for k in ('p_pre', 'p_ke'):
-            n, acc, l = summ(R, k); fav = sum(max(r[k], 1 - r[k]) for r in R) / max(n, 1)
+            Rk = [r for r in R if r[k] is not None]
+            n, acc, l = summ(Rk, k); fav = sum(max(r[k], 1 - r[k]) for r in Rk) / max(n, 1)
             if n: print(f'  {st:8s} {k:6s} n={n:3d} favourite given {fav:.1%}, won {acc:.1%}, logloss={l:.4f}')
     bins = collections.defaultdict(list)
-    for r in rows: bins[min(int(max(r['p_pre'], 1 - r['p_pre']) * 10), 9)].append((r['p_pre'] > .5) == r['a_won'])
+    for r in [r for r in rows if r['p_pre'] is not None]: bins[min(int(max(r['p_pre'], 1 - r['p_pre']) * 10), 9)].append((r['p_pre'] > .5) == r['a_won'])
     print('  calibration (favourite p bin: n, win rate):', {f'{b/10:.1f}': (len(v), round(sum(v) / len(v), 2)) for b, v in sorted(bins.items())})
     pf = V / 'picks/frenx_picks.csv'
     if pf.exists() and sum(1 for _ in open(pf)) > 1:

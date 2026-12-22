@@ -105,7 +105,7 @@ The second real gain came here: hero statistics from extra events make the draft
 | 68 | Cross-league imports at season start | Small, not significant | Ruled out |
 | 69 | Fatigue from playing a lot the day before | None at pro level | Ruled out |
 
-## Rounds 70-490: shrinkage, lower tiers, heroes, in-event Elo, transfers
+## Rounds 70-491: shrinkage, lower tiers, heroes, in-event Elo, transfers
 
 This stretch adopted one more live-model fix (shrinking hero stats for rarely played heroes), found a practical M8 rule about group-stage favourites, and turned up a small transfer-data gain still being tested.
 
@@ -520,6 +520,7 @@ This stretch adopted one more live-model fix (shrinking hero stats for rarely pl
 | 488 | Masked-hero model, step B: does "draft fit" predict winners? | The round-487 model's draft-fit score (how conventional each side's heroes are) added to the live map model, rolling 2023-26, 4,785 maps: log loss +0.0001 (CI -0.0002 to +0.0004), accuracy unchanged at 62.8%; alone it picks the map winner 49.6% of the time. All three priorities pre-registered in round 481 are now closed | Null |
 | 489 | M8 freeze rehearsal | A full rehearsal of the pre-tournament freeze found that only 6 of 20 wildcard matches would get a forecast (two teams missing from the snapshot, two named differently). The M8 model now takes the official participant names (exact, then prefix matching): 20/20 covered, freeze and verify clean. New regression test (29 pass). Team names: MLBBHub (mpl.mlbbhub.com) | Fix |
 | 490 | M8 scorer reads MLBBHub results | Checking the scorer against the real M8 freeze found it could only read Liquipedia results, matched team names exactly (a renamed team would have dropped out of the prospective count) and had no PH split. Added an MLBBHub results path, normalised and prefix name matching and a PH-team summary; M7 output unchanged; end-to-end test with a temporary ledger (30 tests). Data: MLBBHub (mpl.mlbbhub.com) | Fix |
+| 491 | Fixed a data bug in the MLBBHub flatten tool: in 148 MPL PH games (S17 75, S18 73) where team A played red, the kill totals stayed blue side first, so kills were credited to the wrong team; two games had all totals reversed. Totals are now placed by matching each team's own player rows | Kills now match the player sums in 931/931 games and gold in 341/341 PH games; regression test added (31 tests pass). No model read the kill columns; one watch-only objectives test moved (-0.0104 to -0.0150 log loss) because one game changed | Nothing promoted: the objectives result rests on one game and two seasons of reused data, so it stays watch-only. Scoreboard, models, M8 forecasts and ledger unchanged |
 
 Side record: Frenx's M8 title pick, Team Falcons PH (model 11%, favourite Team Spirit 22%), is logged and will be scored after the final on 23 Jan 2027.
 

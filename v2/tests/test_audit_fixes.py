@@ -311,6 +311,29 @@ def test_p3_draft_fit_score_and_comparison_are_sane():
     except AssertionError as e: assert 'rows differ' in str(e)
 
 
+def test_hub_flatten_puts_totals_on_the_right_team(tmp_path=None):
+    """2026-12-22: PH team kills were left blue side first (148 games), 2 of them with a missing/wrong side label."""
+    import csv, json, subprocess, sys, tempfile
+    from pathlib import Path
+    tmp = Path(tmp_path or tempfile.mkdtemp()); d = tmp / 'ph/s18/matches'; d.mkdir(parents=True)
+    def game(no, side, kills, gold, pk, pg, summary=True, n=5):
+        pl = [dict(side=s, slot=i, team={'name': s.upper()}, kills=pk[s] if i == 0 else 0, deaths=0, gold=pg[s] if i == 0 else 0) for s in 'ab' for i in range(n)]
+        return dict(gameNo=no, teamA={'name': 'A'}, teamB={'name': 'B'}, sides=side and {'teamA': side}, winnerSide='a', teamAKills=kills[0], teamBKills=kills[1], players=pl,
+                    summary=[dict(label='Total Gold', teamA=gold[0], teamB=gold[1]), dict(label='Lord Kill', teamA=3, teamB=0)] if summary else [])
+    k, m = dict(a=9, b=4), dict(a=500, b=400)
+    G = [game(1, 'blue', (9, 4), (500, 400), k, m), game(2, 'red', (4, 9), (400, 500), k, m),           # normal blue / red
+         game(3, 'blue', (4, 9), (400, 500), k, m), game(4, None, (4, 9), (400, 500), k, m),              # wrong / missing side label
+         game(5, 'red', (9, 4), None, k, m, summary=False),                                               # MY style: no summary, already by team
+         game(6, 'red', (4, 9), (400, 500), k, m, n=0), game(7, 'red', (5, 5), (400, 500), dict(a=5, b=5), m)]   # no players -> side; tied kills -> gold
+    (d / 'x.json').write_text(json.dumps(dict(data=dict(match=dict(id='x', region='ph', season=18), games=G))))
+    subprocess.run([sys.executable, '-I', str(Path(__file__).resolve().parents[1] / 'tools/mlbbhub_flatten.py'), str(tmp)], check=True, capture_output=True)
+    R = list(csv.DictReader(open(tmp / 'games.csv', encoding='utf-8')))
+    assert [(r['kills_a'], r['kills_b']) for r in R] == [('9', '4')] * 6 + [('5', '5')]
+    assert all((r['total_gold_a'], r['total_gold_b']) == ('500', '400') for r in R if r['game'] != '5')
+    assert [r['lord_kill_a'] for r in R] == ['3', '0', '0', '0', '', '0', '0']
+    assert [r['summary_swapped_for_red'] for r in R] == ['0', '1', '1', '1', '0', '1', '1'] and R[5]['order_checked_with'] == 'side'
+
+
 def test_m8_participant_names_align_to_snapshot_rosters():
     """Round 489: MLBBHub names ('Leon Esports', 'Titan Esports Club') map to snapshot names ('Leon Esports TH',
     'titan esports club ar'); new teams get None; short names never prefix-match; a roster name is used once."""

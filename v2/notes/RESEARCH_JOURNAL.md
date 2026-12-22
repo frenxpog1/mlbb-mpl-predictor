@@ -1,5 +1,17 @@
 # Research journal (running, newest first)
 
+## 2026-12-22 — Round 491: MLBBHub team-kill fix (data quality, no modelling)
+Reported by the "Research features coaches need most" thread, confirmed. tools/mlbbhub_flatten.py swapped the PH summary
+(gold, Lords, ...) when team A was red but left the kill totals blue side first: kills_a/kills_b were on the wrong team in 148 PH
+games (S17 75, S18 73; one more S18 game had tied kills). ID and MY were already right. In two of these all other totals were reversed too: 2026-05-02
+Aurora vs Twisted Minds G2 (no side label) and 2026-10-25 Falcons vs Aurora G4 (side label disagrees with the player rows).
+Now totals are placed by comparing with each team's own player rows. After the fix, kills match the player sums in 931/931
+games and gold in 341/341 PH games. Regression test added (31 pass); players.csv and series.csv unchanged.
+Earlier results: no script read kills_a/kills_b. objectives_live.py (R225, watch item) read the other totals and one game
+changed there: all four features -0.0104 -> -0.0150 LL (CI -0.0279..-0.0018, was -0.0223..+0.0011). One game moved it that
+much, it is one of five uncorrected tests on two seasons of reused data, so nothing is promoted; it stays watch-only.
+Scoreboard reproduces with no mismatches; models, M8/S19 protocols and the ledger are untouched.
+
 ## Round 490 (2026-12-16): M8 scorer can read MLBBHub results
 m8_score --hub scores completed MLBBHub M8 matches against the frozen ratings, with fuzzy-safe name lookup and a PH
 split; M7 output unchanged. First real scoring after wildcard day 1 (Dec 17).

@@ -974,3 +974,4 @@ New picks/dryrun_m7.py: M7 replay through the pick-log scorer (copies in frenx_v
 - 2026-12-15 18:4xZ R489: M8 freeze rehearsal (temp ledger) found wildcard coverage 6/20; m8_model --participants + MLBBHub wildcard names -> 20/20; test added (29 pass); limitation: Saigon Phantom/Tenacity/LYON/etc. unrated (rating 0, LOW); ZIP r939.
 - 2026-12-16 00:3xZ M8 pre-tournament freeze (ledger entry 1, first match 2026-12-17T05:00Z per MLBBHub), wildcard coverage 20/20, verify clean; ZIP r941.
 - 2026-12-16 00:5xZ R490: m8_score --hub (MLBBHub results), normalised/prefix name lookup, PH split; e2e test (30 pass); M7 rows identical; ZIP r943.
+- 2026-12-22 06:5xZ R491: fixed MLBBHub PH team kills (148 games, 2 of them with all totals reversed) in tools/mlbbhub_flatten.py; games.csv rebuilt; 31 tests pass; ZIP r945.
